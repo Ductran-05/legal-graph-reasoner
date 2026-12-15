@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subgraph nhỏ 3 lớp · Điều 173, 175, 53</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font:13px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f2328;background:#f7f7f5}
+header{padding:10px 16px;background:#fff;border-bottom:1px solid #e5e7eb;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header h1{font-size:15px;margin:0}
+.modes{display:flex;gap:4px;margin-left:auto}
+.modes button{border:1px solid #d1d5db;background:#fff;border-radius:6px;padding:6px 11px;font:inherit;cursor:pointer}
+.modes button.on{background:#1f2328;color:#fff;border-color:#1f2328}
+main{display:flex;height:calc(100% - 52px)}
+#stage{flex:1;overflow:auto}
+svg{display:block}
+aside{width:400px;background:#fff;border-left:1px solid #e5e7eb;overflow:auto;padding:14px 16px}
+aside h2{font-size:15px;margin:0 0 4px}
+aside h3{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#6b7280;margin:16px 0 6px}
+.law{white-space:pre-wrap;background:#fffdf5;border:1px solid #f0e6c8;border-radius:6px;padding:8px 10px}
+pre{background:#f6f8fa;border:1px solid #e5e7eb;border-radius:6px;padding:8px 10px;white-space:pre-wrap;font:12px/1.45 ui-monospace,Menlo,monospace;margin:0}
+.trip{font:12px ui-monospace,Menlo,monospace;padding:4px 0;border-top:1px dashed #e5e7eb;cursor:pointer}
+.trip:hover{background:#f3f4f6}
+.box{background:#f0f9ff;border:1px solid #bae6fd;border-radius:6px;padding:8px 10px;margin-top:8px}
+.warn{background:#fef3c7;border-color:#fcd34d}
+.band{font-weight:700;font-size:12px;letter-spacing:.05em}
+.n{cursor:pointer}
+.n text{pointer-events:none}
+.dim{opacity:.13}
+.e{fill:none;stroke-width:1.6}
+.e.hot{stroke-width:3}
+.elab{font-size:10.5px;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.sel rect{stroke:#111!important;stroke-width:2.5!important}
+.chip{display:inline-block;border-radius:4px;padding:1px 6px;font-size:11px;color:#fff;margin-right:4px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Subgraph nhỏ 3 lớp · 173 k1 (a, b, d), 175 k1, 53 k1</h1>
+  <div class="modes" id="modes">
+    <button data-m="1">① Chỉ cấu trúc + dẫn chiếu (cách đang có)</button>
+    <button data-m="2">② + Lớp ngữ nghĩa (triplet)</button>
+    <button data-m="3" class="on">③ + Lớp logic</button>
+  </div>
+</header>
+<main>
+  <div id="stage"><svg id="svg" width="1180" height="760"><defs id="defs"></defs><g id="g"></g></svg></div>
+  <aside id="side"></aside>
+</main>
+<script>
+// ---------- dữ liệu (nguyên văn lấy từ BLHS trong bộ nguồn)
+const TYPES={
+  K:{name:'Khoản/điểm',fill:'#1f2937',ink:'#fff',layer:1},
+  HV:{name:'Hành vi',fill:'#dbeafe',stroke:'#2563eb',layer:2},
+  DT:{name:'Đối tượng',fill:'#fef3c7',stroke:'#d97706',layer:2},
+  CT:{name:'Chủ thể',fill:'#fce7f3',stroke:'#db2777',layer:2},
+  SK:{name:'Sự kiện (quá khứ)',fill:'#dcfce7',stroke:'#16a34a',layer:2},
+  TT:{name:'Trạng thái',fill:'#ede9fe',stroke:'#7c3aed',layer:2},
+  TC:{name:'Tính chất',fill:'#e0f2fe',stroke:'#0891b2',layer:2},
+  L:{name:'Biểu thức điều kiện',fill:'#fff',stroke:'#6b7280',layer:3},
+};
+const NODES=[
+  // lớp 1
+  {id:'173.k1',t:'K',x:40,y:70,w:150,label:'Điều 173 khoản 1',
+   text:'Người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm:'},
+  {id:'173.k1.a',t:'K',x:215,y:70,w:150,label:'173 k1 điểm a',text:'a) Đã bị xử phạt vi phạm hành chính về hành vi chiếm đoạt tài sản mà còn vi phạm;'},
+  {id:'173.k1.b',t:'K',x:390,y:70,w:150,label:'173 k1 điểm b',text:'b) Đã bị kết án về tội này hoặc về một trong các tội quy định tại các điều 168, 169, 170, 171, 172, 174, 175 và 290 của Bộ luật này, chưa được xóa án tích mà còn vi phạm;'},
+  {id:'173.k1.d',t:'K',x:565,y:70,w:150,label:'173 k1 điểm d',text:'d) Tài sản là phương tiện kiếm sống chính của người bị hại và gia đình họ;'},
+  {id:'175.k1',t:'K',x:780,y:70,w:150,label:'Điều 175 khoản 1',
+   text:'Người nào thực hiện một trong các hành vi sau đây chiếm đoạt tài sản của người khác trị giá từ 4.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 4.000.000 đồng nhưng đã bị xử phạt vi phạm hành chính về hành vi chiếm đoạt tài sản hoặc đã bị kết án về tội này hoặc về một trong các tội quy định tại các điều 168, 169, 170, 171, 172, 173, 174 và 290 của Bộ luật này, chưa được xóa án tích mà còn vi phạm hoặc tài sản là phương tiện kiếm sống chính của người bị hại và gia đình họ, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm:\na) Vay, mượn, thuê tài sản của người khác hoặc nhận được tài sản của người khác bằng hình thức hợp đồng rồi dùng thủ đoạn gian dối hoặc bỏ trốn để chiếm đoạt tài sản đó …\nb) …'},
+  {id:'53.k1',t:'K',x:990,y:70,w:150,label:'Điều 53 khoản 1',text:'1. Tái phạm là trường hợp đã bị kết án, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý hoặc thực hiện hành vi phạm tội về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do vô ý.'},
+  // lớp 2
+  {id:'HV:trộm cắp',t:'HV',x:30,y:250,w:120,label:'trộm cắp'},
+  {id:'DT:tài sản của người khác',t:'DT',x:175,y:250,w:170,label:'tài sản của người khác'},
+  {id:'SK:đã bị xử phạt VPHC',t:'SK',x:370,y:250,w:170,label:'đã bị xử phạt VPHC'},
+  {id:'SK:đã bị kết án',t:'SK',x:565,y:250,w:140,label:'đã bị kết án'},
+  {id:'TT:chưa xoá án tích',t:'TT',x:730,y:250,w:150,label:'chưa xoá án tích'},
+  {id:'HV:lạm dụng tín nhiệm',t:'HV',x:905,y:250,w:160,label:'lạm dụng tín nhiệm'},
+  {id:'HV:chiếm đoạt tài sản',t:'HV',x:240,y:360,w:170,label:'chiếm đoạt tài sản'},
+  {id:'DT:phương tiện kiếm sống chính',t:'DT',x:560,y:360,w:210,label:'phương tiện kiếm sống chính'},
+  {id:'CT:người bị hại',t:'CT',x:800,y:360,w:130,label:'người bị hại'},
+  {id:'TC:lỗi cố ý',t:'TC',x:1000,y:360,w:120,label:'lỗi cố ý'},
+  // lớp 3
+  {id:'L:173.k1',t:'L',x:30,y:520,w:360,h:190,label:'Logic của 173 k1',of:'173.k1',
+   code:`HOAC:
+  - gia_tri IN [2.000.000, 50.000.000)
+  - VA:
+    - gia_tri < 2.000.000
+    - MOT_TRONG:
+      a: [SK:đã bị xử phạt VPHC, con_vi_pham]
+      b: [SK:đã bị kết án, TT:chưa xoá án tích]
+      d: [DT:phương tiện kiếm sống chính]`,
+   refs:['SK:đã bị xử phạt VPHC','SK:đã bị kết án','TT:chưa xoá án tích','DT:phương tiện kiếm sống chính']},
+  {id:'L:175.k1',t:'L',x:410,y:520,w:360,h:190,label:'Logic của 175 k1',of:'175.k1',
+   code:`HOAC:
+  - gia_tri IN [4.000.000, 50.000.000)
+  - VA:
+    - gia_tri < 4.000.000
+    - MOT_TRONG:
+      - [SK:đã bị xử phạt VPHC, con_vi_pham]
+      - [SK:đã bị kết án, TT:chưa xoá án tích]
+      - [DT:phương tiện kiếm sống chính]`,
+   refs:['SK:đã bị xử phạt VPHC','SK:đã bị kết án','TT:chưa xoá án tích','DT:phương tiện kiếm sống chính']},
+  {id:'L:53.k1',t:'L',x:790,y:520,w:360,h:190,label:'Logic của 53 k1',of:'53.k1',
+   code:`VA:
+  - SK:đã bị kết án
+  - TT:chưa xoá án tích
+  - HOAC:
+    - toi_moi.loi == TC:lỗi cố ý
+    - VA: [toi_moi.loi == vo_y,
+           toi_moi.loai IN [RNT, ĐBNT]]`,
+   refs:['SK:đã bị kết án','TT:chưa xoá án tích','TC:lỗi cố ý']},
+];
+// cạnh: kind = cau_truc | dan_chieu | triplet | tham_chieu
+const EDGES=[
+  ['173.k1.a','THUOC','173.k1','cau_truc'],['173.k1.b','THUOC','173.k1','cau_truc'],['173.k1.d','THUOC','173.k1','cau_truc'],
+  ['173.k1.b','DAN_CHIEU','175.k1','dan_chieu','điểm b liệt kê "…174, 175 và 290"'],
+  ['175.k1','DAN_CHIEU','173.k1','dan_chieu','khoản 1 Điều 175 liệt kê "…172, 173, 174…"'],
+  ['173.k1','có_hành_vi','HV:trộm cắp','triplet'],
+  ['173.k1','đối_tượng','DT:tài sản của người khác','triplet'],
+  ['173.k1.a','yêu_cầu','SK:đã bị xử phạt VPHC','triplet'],
+  ['173.k1.b','yêu_cầu','SK:đã bị kết án','triplet'],
+  ['173.k1.b','yêu_cầu','TT:chưa xoá án tích','triplet'],
+  ['173.k1.d','đối_tượng','DT:phương tiện kiếm sống chính','triplet'],
+  ['175.k1','có_hành_vi','HV:lạm dụng tín nhiệm','triplet'],
+  ['175.k1','đối_tượng','DT:tài sản của người khác','triplet'],
+  ['175.k1','yêu_cầu','SK:đã bị xử phạt VPHC','triplet'],
+  ['175.k1','yêu_cầu','SK:đã bị kết án','triplet'],
+  ['175.k1','yêu_cầu','TT:chưa xoá án tích','triplet'],
+  ['175.k1','đối_tượng','DT:phương tiện kiếm sống chính','triplet'],
+  ['53.k1','yêu_cầu','SK:đã bị kết án','triplet'],
+  ['53.k1','yêu_cầu','TT:chưa xoá án tích','triplet'],
+  ['53.k1','yêu_cầu','TC:lỗi cố ý','triplet'],
+  ['HV:trộm cắp','là_dạng_của','HV:chiếm đoạt tài sản','triplet'],
+  ['HV:lạm dụng tín nhiệm','là_dạng_của','HV:chiếm đoạt tài sản','triplet'],
+  ['SK:đã bị xử phạt VPHC','về_hành_vi','HV:chiếm đoạt tài sản','triplet'],
+  ['TT:chưa xoá án tích','là_trạng_thái_của','SK:đã bị kết án','triplet'],
+  ['DT:phương tiện kiếm sống chính','thuộc_về','CT:người bị hại','triplet'],
+];
+NODES.filter(n=>n.t==='L').forEach(n=>{EDGES.push([n.of,'có_logic',n.id,'tham_chieu']);n.refs.forEach(r=>EDGES.push([n.id,'tham_chiếu',r,'tham_chieu']));});
+const KIND={cau_truc:{c:'#9ca3af',m:1},dan_chieu:{c:'#ea580c',m:1},triplet:{c:'#2563eb',m:2},tham_chieu:{c:'#6b7280',m:3,dash:'3 3'}};
+
+// ---------- vẽ
+const NS='http://www.w3.org/2000/svg',g=document.getElementById('g'),side=document.getElementById('side');
+const byId={};NODES.forEach(n=>{n.h=n.h||34;byId[n.id]=n;});
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e;}
+const defs=document.getElementById('defs');
+for(const k in KIND){const m=el('marker',{id:'a-'+k,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:7,markerHeight:7,orient:'auto'},defs);el('path',{d:'M0,0L10,5L0,10z',fill:KIND[k].c},m);}
+let mode=3,sel=null,hover=null;
+
+function visible(n){return TYPES[n.t].layer<=mode;}
+function anchor(a,b){ // điểm nối trên cạnh hộp
+  const ax=a.x+a.w/2,ay=a.y+a.h/2,bx=b.x+b.w/2,by=b.y+b.h/2;
+  if(Math.abs(by-ay)<5){return [ax+(bx>ax?a.w/2:-a.w/2),ay,bx+(bx>ax?-b.w/2:b.w/2),by];}
+  return [ax,by>ay?a.y+a.h:a.y,bx,by>ay?b.y:b.y+b.h];
+}
+function render(){
+  g.innerHTML='';
+  // dải lớp
+  const bands=[[1,'LỚP 1 · CẤU TRÚC VĂN BẢN (điều, khoản, điểm)',20,'#f3f4f6'],[2,'LỚP 2 · NGỮ NGHĨA: thực thể dùng chung (hành vi, đối tượng, sự kiện…)',200,'#eff6ff'],[3,'LỚP 3 · LOGIC: biểu thức điều kiện, trỏ vào node lớp 2',475,'#f9fafb']];
+  bands.forEach(([L,t,y,c])=>{if(L>mode)return;el('rect',{x:10,y,width:1160,height:L===1?95:L===2?250:265,fill:c,rx:10},g);el('text',{x:24,y:y+18,class:'band',fill:'#6b7280'},g).textContent=t;});
+  // tập nổi bật
+  const id=hover||sel;let focus=null,hot=new Set();
+  if(id){focus=new Set([id]);EDGES.forEach((e,i)=>{if(!edgeOn(e))return;if(e[0]===id||e[2]===id){focus.add(e[0]);focus.add(e[2]);hot.add(i);}});
+    // với node lớp 2: tô cả các khoản dùng chung nó
+  }
+  // cạnh
+  EDGES.forEach((e,i)=>{
+    if(!edgeOn(e))return;
+    const a=byId[e[0]],b=byId[e[2]],k=KIND[e[3]];
+    let [x1,y1,x2,y2]=anchor(a,b);
+    let d;
+    if(e[3]==='dan_chieu'){const top=Math.min(y1,y2)-(e[0]==='175.k1'?46:30);[x1,y1,x2,y2]=[a.x+a.w/2,a.y,b.x+b.w/2,b.y];d=`M${x1},${y1} C${x1},${top} ${x2},${top} ${x2},${y2}`;}
+    else if(e[3]==='cau_truc'){[x1,y1,x2,y2]=[a.x+a.w/2,a.y+a.h,b.x+b.w/2,b.y+b.h];const bot=a.y+a.h+18;d=`M${x1},${y1} C${x1},${bot} ${x2},${bot} ${x2},${y2}`;}
+    else{const my=(y1+y2)/2;d=`M${x1},${y1} C${x1},${my} ${x2},${my} ${x2},${y2}`;}
+    const cls='e'+(hot.has(i)?' hot':focus?' dim':'');
+    const p=el('path',{d,class:cls,stroke:k.c,'marker-end':`url(#a-${e[3]})`},g);
+    if(k.dash)p.setAttribute('stroke-dasharray',k.dash);
+    if(hot.has(i)&&e[3]!=='tham_chieu'){const mid=p.getPointAtLength(p.getTotalLength()/2);el('text',{x:mid.x+4,y:mid.y-3,class:'elab',fill:k.c},g).textContent=e[1];}
+  });
+  // node
+  NODES.forEach(n=>{
+    if(!visible(n))return;const T=TYPES[n.t];
+    const ng=el('g',{class:'n'+(focus&&!focus.has(n.id)?' dim':'')+(sel===n.id?' sel':'')},g);
+    if(n.t==='L'){
+      el('rect',{x:n.x,y:n.y,width:n.w,height:n.h,fill:'#fff',stroke:'#9ca3af',rx:8},ng);
+      el('text',{x:n.x+10,y:n.y+18,'font-weight':650,'font-size':12},ng).textContent=n.label;
+      n.code.split('\n').map(l=>l.replace(/^ +/,m=>'\u00a0'.repeat(m.length))).forEach((l,i)=>{const t=el('text',{x:n.x+10,y:n.y+38+i*15,'font-size':11.5,'font-family':'ui-monospace,Menlo,monospace',fill:'#374151','xml:space':'preserve'},ng);
+        // tô màu tên node lớp 2 trong dòng code
+        const re=/(SK|TT|DT|TC):[^,\]\n]+/g;let last=0,m;while((m=re.exec(l))){if(m.index>last)el('tspan',{},t).textContent=l.slice(last,m.index);const ty=TYPES[m[1]];el('tspan',{fill:ty.stroke,'font-weight':700},t).textContent=m[0];last=m.index+m[0].length;}
+        if(last<l.length)el('tspan',{},t).textContent=l.slice(last);});
+    }else{
+      el('rect',{x:n.x,y:n.y,width:n.w,height:n.h,rx:n.t==='K'?6:17,fill:T.fill,stroke:T.stroke||'#111','stroke-width':1.5},ng);
+      el('text',{x:n.x+n.w/2,y:n.y+21,'text-anchor':'middle','font-size':12,'font-weight':n.t==='K'?650:550,fill:T.ink||'#1f2328'},ng).textContent=n.label;
+      if(n.t!=='K'){const users=EDGES.filter(e=>e[2]===n.id&&e[3]==='triplet'&&byId[e[0]].t==='K').length;
+        if(users>1){el('circle',{cx:n.x+n.w-4,cy:n.y+2,r:9,fill:'#dc2626'},ng);el('text',{x:n.x+n.w-4,y:n.y+6,'text-anchor':'middle','font-size':10.5,'font-weight':700,fill:'#fff'},ng).textContent=users;}}
+    }
+    ng.addEventListener('mouseenter',()=>{hover=n.id;render();});
+    ng.addEventListener('mouseleave',()=>{hover=null;render();});
+    ng.addEventListener('click',()=>{sel=n.id;renderSide();render();});
+  });
+}
+function edgeOn(e){const k=KIND[e[3]];return k.m<=mode&&visible(byId[e[0]])&&visible(byId[e[2]]);}
+
+// ---------- panel
+function renderSide(){
+  if(!sel){side.innerHTML=intro();return;}
+  const n=byId[sel],T=TYPES[n.t];
+  let h=`<span class="chip" style="background:${T.stroke||'#1f2937'}">${T.name} · lớp ${T.layer}</span><h2>${esc(n.label)}</h2>`;
+  if(n.text)h+=`<h3>Nguyên văn</h3><div class="law">${esc(n.text)}</div>`;
+  if(n.code)h+=`<h3>Biểu thức điều kiện</h3><pre>${esc(n.code)}</pre>`;
+  if(T.layer===2){
+    const users=[...new Set(EDGES.filter(e=>e[2]===n.id&&e[3]==='triplet'&&byId[e[0]].t==='K').map(e=>e[0]))];
+    h+=`<h3>Các khoản/điểm dùng chung node này (${users.length})</h3>`+users.map(u=>`<div class="trip" data-go="${esc(u)}">${esc(byId[u].label)}</div>`).join('');
+    if(users.length>1)h+=`<div class="box">Đây là <b>điểm chung</b>: ${users.length} quy định nối với nhau qua node này mà không cần dẫn chiếu số điều.</div>`;
+  }
+  const out=EDGES.filter(e=>e[0]===sel&&edgeOn(e)),inn=EDGES.filter(e=>e[2]===sel&&edgeOn(e));
+  h+=`<h3>Triplet (${out.length+inn.length})</h3>`+[...out,...inn].map(e=>`<div class="trip" data-go="${esc(e[0]===sel?e[2]:e[0])}">(${esc(byId[e[0]].label)}) <b style="color:${KIND[e[3]].c}">—${esc(e[1])}→</b> (${esc(byId[e[2]].label)})${e[4]?`<div style="color:#6b7280;font-family:system-ui">${esc(e[4])}</div>`:''}</div>`).join('');
+  side.innerHTML=h;
+  side.querySelectorAll('[data-go]').forEach(d=>d.onclick=()=>{sel=d.dataset.go;renderSide();render();});
+}
+function intro(){
+  const txt={
+   1:`<h2>① Cách đang có</h2><p>Chỉ có <b>cấu trúc</b> (điểm thuộc khoản) và <b>dẫn chiếu</b> (văn bản ghi số điều).</p>
+      <div class="box warn"><b>Điều 53 khoản 1 đứng một mình.</b> Nó không ghi số điều nào, nên không có cạnh nào nối nó với Điều 173, dù cả hai cùng nói về "đã bị kết án, chưa xoá án tích".</div>
+      <p>173 và 175 nối được với nhau chỉ vì tình cờ hai điều liệt kê số của nhau.</p>`,
+   2:`<h2>② Thêm lớp ngữ nghĩa</h2><p>Mỗi khoản/điểm được tách thành triplet trỏ tới <b>thực thể dùng chung</b>. Số đỏ trên một node = số quy định đang dùng node đó.</p>
+      <div class="box">Bây giờ <b>53 k1 nối với 173 k1 b và 175 k1</b> qua hai node chung: <i>đã bị kết án</i> và <i>chưa xoá án tích</i>. Không cần số điều nào.</div>
+      <div class="box">173 và 175 có 4 điểm chung. Hai hành vi khác nhau (<i>trộm cắp</i>, <i>lạm dụng tín nhiệm</i>) gặp nhau ở <i>chiếm đoạt tài sản</i>.</div>
+      <p>Câu hỏi "lấy trộm điện thoại của người chạy xe ôm, đã từng ngồi tù" sẽ khớp vào node <i>trộm cắp</i>, <i>phương tiện kiếm sống chính</i>, <i>đã bị kết án</i>, chứ không phải khớp vào cả một đoạn văn dài.</p>`,
+   3:`<h2>③ Thêm lớp logic</h2><p>Triplet chỉ nói <b>có những mảnh gì</b>. Lớp logic nói <b>ghép chúng thế nào</b> (VÀ, HOẶC, ngưỡng), và nó dùng <b>chính các node của lớp 2</b> làm từ vựng.</p>
+      <div class="box">Nhìn lớp 2 thì 173 k1 và 175 k1 gần như giống nhau. Khác biệt nằm ở lớp 3: ngưỡng <b>2 triệu</b> so với <b>4 triệu</b>. Triplet không giữ được chuyện này, biểu thức thì giữ được.</div>
+      <p>Khi LLM đọc câu hỏi, nó điền sự kiện bằng đúng các tên node đó (ví dụ <code>SK:đã bị kết án = có</code>). Code thay vào biểu thức để tính đúng/sai.</p>`};
+  return txt[mode]+`<h3>Cách dùng</h3><p>Rê chuột để xem nhãn quan hệ. Bấm một node để xem nguyên văn và triplet. Đổi lớp bằng các nút ở trên.</p>
+   <h3>Loại node lớp 2</h3>${['HV','DT','CT','SK','TT','TC'].map(k=>`<span class="chip" style="background:${TYPES[k].stroke}">${TYPES[k].name}</span>`).join(' ')}
+   <h3>Loại cạnh</h3><span class="chip" style="background:#9ca3af">cấu trúc</span><span class="chip" style="background:#ea580c">dẫn chiếu</span><span class="chip" style="background:#2563eb">triplet ngữ nghĩa</span><span class="chip" style="background:#6b7280">logic tham chiếu</span>`;
+}
+document.querySelectorAll('#modes button').forEach(b=>b.onclick=()=>{mode=+b.dataset.m;document.querySelectorAll('#modes button').forEach(x=>x.classList.toggle('on',x===b));
+  if(sel&&!visible(byId[sel]))sel=null;renderSide();render();});
+const hm=location.hash.match(/^#lop-(\d)$/);if(hm){mode=+hm[1];document.querySelectorAll('#modes button').forEach(x=>x.classList.toggle('on',+x.dataset.m===mode));}
+renderSide();render();
+</script>
+</body>
+</html>
