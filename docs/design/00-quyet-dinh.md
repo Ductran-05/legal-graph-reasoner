@@ -9,6 +9,10 @@ Mỗi mục: mã, ngày, quyết định, lý do. Không xoá mục cũ; khi tha
   - Lý do: đồ thị chỉ có cấu trúc + dẫn chiếu bỏ sót các quy định liên quan mà không ghi số điều (ví dụ Điều 53 với Điều 173); đồ thị chỉ có triplet không giữ được logic VÀ/HOẶC, ngưỡng, ngoại lệ.
 - **D3 (2026-12-15)** **Thiết kế và nghiên cứu trước khi xây dựng.** Chỉ viết code sản phẩm khi người dùng đồng ý.
 
+- **D4 (2026-12-16)** Chốt [Ontology v1](10-ontology-v1.md) cho N1–N2. Dùng concept chung, nguồn trên từng mệnh đề, nhóm theo ngữ cảnh và tạo node sự kiện khi cần tham chiếu riêng. Mẫu 09 cho thấy nguồn phân biệt được các đơn vị, còn thuộc tính cùng nguồn có thể bị ghép sai. B có mã nhóm và D ngang nhau khi biết nhóm. Chuyển sang dựng mẫu trực tiếp theo yêu cầu chủ dự án.
+
+- **D5 (2026-12-16)** Chốt [Ontology v1.1](12-ontology-v1.1.md) mở rộng D4 sau khảo sát 10 văn bản. Thêm quan hệ danh mục, thành phần, quyền, thẩm quyền và bên nhận để phân biệt vai trò theo nguồn. Tách phạm vi và nhãn đoạn khỏi ID khái niệm. Các mục từ hạt giống chờ duyệt riêng.
+
 ## Kế thừa từ legal-reasoner-vn: CHỜ XÁC NHẬN
 
 Các quyết định Q1–Q16 trong `~/workspace/legal-reasoner-vn/design/00-quyet-dinh-chot.md` (2026-12-07). Đề xuất giữ các ý sau, cần người dùng xác nhận từng ý (câu N0 trong [cau-hoi-mo.md](cau-hoi-mo.md)):

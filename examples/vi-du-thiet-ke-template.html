@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiết kế hiện tại trên một đồ thị nhỏ · 3 lớp + luồng truy vấn</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font:13px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f2328;background:#f7f7f5}
+header{padding:9px 16px;background:#fff;border-bottom:1px solid #e5e7eb;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header h1{font-size:15px;margin:0}
+.modes{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.modes button,.steps button{border:1px solid #d1d5db;background:#fff;border-radius:6px;padding:6px 10px;font:inherit;cursor:pointer}
+.modes button.on,.steps button.on{background:#1f2328;color:#fff;border-color:#1f2328}
+.modes .sep{width:1px;background:#e5e7eb;margin:0 4px}
+main{display:flex;height:calc(100% - 50px)}
+#stage{flex:1;overflow:auto}
+svg{display:block}
+aside{width:430px;background:#fff;border-left:1px solid #e5e7eb;overflow:auto;padding:14px 16px}
+aside h2{font-size:15px;margin:0 0 4px}
+aside h3{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#6b7280;margin:16px 0 6px}
+aside table{border-collapse:collapse;width:100%;font-size:12px}
+aside td{border-top:1px solid #eee;padding:3px 4px}
+.law{white-space:pre-wrap;background:#fffdf5;border:1px solid #f0e6c8;border-radius:6px;padding:8px 10px}
+.src{color:#6b7280;font-size:12px;margin-top:3px}
+pre{background:#f6f8fa;border:1px solid #e5e7eb;border-radius:6px;padding:8px 10px;white-space:pre-wrap;font:12px/1.45 ui-monospace,Menlo,monospace;margin:0}
+.trip{font:12px ui-monospace,Menlo,monospace;padding:4px 0;border-top:1px dashed #e5e7eb;cursor:pointer}
+.trip:hover,.gap:hover{background:#f3f4f6}
+.gap{padding:6px 8px;border:1px solid #e5e7eb;border-radius:6px;margin:6px 0;cursor:pointer}
+.gap.on{border-color:#111;background:#fafafa}
+.box{background:#f0f9ff;border:1px solid #bae6fd;border-radius:6px;padding:8px 10px;margin-top:8px}
+.warn{background:#fef3c7;border-color:#fcd34d}
+.band{font-weight:700;font-size:12px;letter-spacing:.05em}
+.n{cursor:pointer}
+.n text{pointer-events:none}
+.dim{opacity:.12}
+.e{fill:none;stroke-width:1.5}
+.e.hot{stroke-width:3}
+.elab{font-size:10.5px;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.sel>rect:first-child{stroke:#111!important;stroke-width:3!important}
+.chip{display:inline-block;border-radius:4px;padding:1px 6px;font-size:11px;color:#fff;margin:0 4px 3px 0}
+.pill{display:inline-block;border:1px solid #d1d5db;border-radius:10px;padding:0 7px;font-size:11px;margin:0 4px 3px 0}
+.steps{display:flex;gap:4px;flex-wrap:wrap;margin:8px 0}
+.q{background:#f9fafb;border-left:3px solid #1f2328;padding:6px 10px;font-style:italic}
+a.back{font-size:12px;cursor:pointer;color:#2563eb}
+</style>
+</head>
+<body>
+<header>
+  <h1>Thiết kế hiện tại trên một đồ thị nhỏ</h1>
+  <div class="modes" id="modes">
+    <button data-m="1">Lớp 1 · cấu trúc</button>
+    <button data-m="2">+ Lớp 2 · ngữ nghĩa</button>
+    <button data-m="3" class="on">+ Lớp 3 · logic</button>
+    <span class="sep"></span>
+    <button data-m="q">▶ Chạy câu hỏi B1–B6</button>
+    <button data-m="h">⚠ Chỗ thiết kế còn hở</button>
+  </div>
+</header>
+<main>
+  <div id="stage"><svg id="svg" viewBox="0 0 1600 740" style="width:100%;min-width:1150px;height:auto"><defs id="defs"></defs><g id="g"></g></svg></div>
+  <aside id="side"></aside>
+</main>
+<script>
+const DATA=/*__DATA__*/null;
+const TYPES={
+  VB:{name:'Văn bản',fill:'#f3f4f6',stroke:'#6b7280',layer:1},
+  DIEU:{name:'Điều',fill:'#4b5563',ink:'#fff',layer:1},
+  K:{name:'Khoản / điểm',fill:'#1f2937',ink:'#fff',layer:1},
+  TOI:{name:'Tội',fill:'#fff',stroke:'#1f2937',dash:'4 3',layer:1},
+  HD:{name:'Hướng dẫn',fill:'#ccfbf1',stroke:'#0d9488',layer:1},
+  HV:{name:'Hành vi',fill:'#dbeafe',stroke:'#2563eb',layer:2},
+  DT:{name:'Đối tượng',fill:'#fef3c7',stroke:'#d97706',layer:2},
+  CT:{name:'Chủ thể',fill:'#fce7f3',stroke:'#db2777',layer:2},
+  SK:{name:'Sự kiện (quá khứ)',fill:'#dcfce7',stroke:'#16a34a',layer:2},
+  TT:{name:'Trạng thái',fill:'#ede9fe',stroke:'#7c3aed',layer:2},
+  TC:{name:'Tính chất',fill:'#e0f2fe',stroke:'#0891b2',layer:2},
+  KN:{name:'Khái niệm pháp lý',fill:'#f5f5f4',stroke:'#57534e',layer:2},
+};
+const KIND={
+  cau_truc:{c:'#9ca3af',m:1,name:'cấu trúc (THUOC, LA_TOI, CO_KHUNG)'},
+  dan_chieu:{c:'#ea580c',m:1,name:'dẫn chiếu số điều'},
+  huong_dan:{c:'#0d9488',m:1,name:'hướng dẫn'},
+  triplet:{c:'#2563eb',m:2,name:'triplet ngữ nghĩa'},
+  khai_niem:{c:'#4f46e5',m:2,dash:'6 3',name:'khái niệm (dung_khai_niem, dinh_nghia_tai)'},
+  loai_tru:{c:'#dc2626',m:3,name:'LOAI_TRU'},
+  suy_ra:{c:'#9333ea',m:3,dash:'2 3',name:'SUY_RA (code tính)'},
+  goi:{c:'#374151',m:3,dash:'3 3',name:'gọi quy định khác'},
+};
+const ST={in:{c:'#2563eb',t:'sự kiện'},hit:{c:'#111827',t:'ứng viên'},drop:{c:'#9ca3af',t:'loại'},T:{c:'#16a34a',t:'đúng'},F:{c:'#dc2626',t:'bị chặn'},U:{c:'#d97706',t:'chưa rõ'}};
+const NODES=DATA.nodes,EDGES=DATA.edges;
+const NS='http://www.w3.org/2000/svg',g=document.getElementById('g'),side=document.getElementById('side');
+const byId={};NODES.forEach(n=>{n.h=34;byId[n.id]=n;});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e;}
+const defs=document.getElementById('defs');
+for(const k in KIND){const m=el('marker',{id:'a-'+k,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:7,markerHeight:7,orient:'auto'},defs);el('path',{d:'M0,0L10,5L0,10z',fill:KIND[k].c},m);}
+let mode='3',sel=null,hover=null,step=0,gap=null;
+const layerMax=()=>mode==='q'||mode==='h'?3:+mode;
+const visible=n=>TYPES[n.t].layer<=layerMax();
+const edgeOn=e=>KIND[e[3]].m<=layerMax()&&visible(byId[e[0]])&&visible(byId[e[2]]);
+const BOXY=495;
+
+function edgePath(e){
+  const a=byId[e[0]],b=byId[e[2]],k=e[3];
+  const ax=a.x+a.w/2,bx=b.x+b.w/2;
+  if(Math.abs(a.y-b.y)<5){
+    const below=k==='cau_truc'||k==='goi';
+    const y=below?a.y+a.h:a.y,depth=k==='goi'?70:below?22:34;
+    const c=below?y+depth:y-depth;
+    return `M${ax},${y} C${ax},${c} ${bx},${c} ${bx},${y}`;
+  }
+  const down=b.y>a.y;
+  const y1=down?a.y+a.h:a.y,y2=down?b.y:b.y+b.h,my=(y1+y2)/2;
+  return `M${ax},${y1} C${ax},${my} ${bx},${my} ${bx},${y2}`;
+}
+function linesOf(n){return n.cond.split('\n');}
+function render(){
+  g.innerHTML='';
+  const L=layerMax();
+  [[1,'LỚP 1 · CẤU TRÚC VĂN BẢN: văn bản, điều, khoản/điểm, tội, hướng dẫn',18,232,'#f3f4f6'],
+   [2,'LỚP 2 · NGỮ NGHĨA: thực thể dùng chung',262,190,'#eff6ff'],
+   [3,'LỚP 3 · LOGIC: biểu thức điều kiện là THUỘC TÍNH của khoản/điểm (hộp dưới đây), cạnh LOAI_TRU / SUY_RA / gọi, cờ',466,262,'#faf5ff']]
+  .forEach(([l,t,y,h,c])=>{if(l>L)return;el('rect',{x:8,y,width:1584,height:h,fill:c,rx:10},g);el('text',{x:22,y:y+17,class:'band',fill:'#6b7280'},g).textContent=t;});
+
+  // tập tập trung
+  let focus=null,hot=new Set(),state={};
+  const id=hover||sel;
+  if(mode==='q'){state=DATA.steps[step].s;focus=new Set(Object.keys(state));}
+  else if(mode==='h'&&gap!==null){focus=new Set(DATA.gaps[gap].nodes);}
+  if(id){focus=focus?new Set([...focus,id]):new Set([id]);EDGES.forEach((e,i)=>{if(edgeOn(e)&&(e[0]===id||e[2]===id)){focus.add(e[0]);focus.add(e[2]);hot.add(i);}});}
+  else if(focus){EDGES.forEach((e,i)=>{if(edgeOn(e)&&focus.has(e[0])&&focus.has(e[2])&&state[e[0]]!=='drop'&&state[e[2]]!=='drop')hot.add(i);});}
+
+  // cạnh
+  EDGES.forEach((e,i)=>{
+    if(!edgeOn(e))return;const k=KIND[e[3]];
+    const p=el('path',{d:edgePath(e),class:'e'+(hot.has(i)?' hot':focus?' dim':''),stroke:k.c,'marker-end':`url(#a-${e[3]})`},g);
+    if(k.dash)p.setAttribute('stroke-dasharray',k.dash);
+    if(hot.has(i)&&(id||mode!=='q')){const mid=p.getPointAtLength(p.getTotalLength()/2);el('text',{x:mid.x+4,y:mid.y-3,class:'elab',fill:k.c},g).textContent=e[1];}
+  });
+  // hộp biểu thức (lớp 3)
+  if(L>=3)NODES.filter(n=>n.box).forEach(n=>{
+    const [bx,bw]=n.box,ls=linesOf(n),bh=30+ls.length*14.5;
+    const on=!focus||focus.has(n.id);
+    const bg=el('g',{class:'n'+(on?'':' dim')},g);
+    if(id===n.id){const c=el('path',{d:`M${n.x+n.w/2},${n.y+n.h} L${bx+bw/2},${BOXY}`,stroke:'#6b7280','stroke-dasharray':'2 3',fill:'none'},bg);}
+    el('rect',{x:bx,y:BOXY,width:bw,height:bh,fill:'#fff',stroke:state[n.id]?ST[state[n.id]].c:'#c4b5fd','stroke-width':state[n.id]?2.5:1.2,rx:8},bg);
+    el('text',{x:bx+10,y:BOXY+17,'font-weight':650,'font-size':12},bg).textContent='cond của '+n.label;
+    ls.forEach((l,i)=>{const t=el('text',{x:bx+10,y:BOXY+35+i*14.5,'font-size':11,'font-family':'ui-monospace,Menlo,monospace',fill:'#374151','xml:space':'preserve'},bg);
+      l=l.replace(/^ +/,m=>' '.repeat(m.length));
+      const re=/(HV|DT|CT|SK|TT|TC|KN):[^,\]\n{#=(]+/g;let last=0,m;
+      while((m=re.exec(l))){if(m.index>last)el('tspan',{},t).textContent=l.slice(last,m.index);el('tspan',{fill:TYPES[m[1]].stroke,'font-weight':700},t).textContent=m[0];last=m.index+m[0].length;}
+      if(last<l.length)el('tspan',{},t).textContent=l.slice(last);
+      if(l.includes('#'))t.lastChild&&t.lastChild.setAttribute('fill','#9ca3af');});
+    bg.addEventListener('click',()=>{sel=n.id;renderSide();render();});
+  });
+  // node
+  NODES.forEach(n=>{
+    if(!visible(n))return;const T=TYPES[n.t],s=state[n.id];
+    const ng=el('g',{class:'n'+(focus&&!focus.has(n.id)?' dim':'')+(sel===n.id?' sel':'')},g);
+    const r=el('rect',{x:n.x,y:n.y,width:n.w,height:n.h,rx:['K','DIEU','VB'].includes(n.t)?6:17,fill:s==='drop'?'#e5e7eb':T.fill,stroke:s?ST[s].c:(T.stroke||'#111'),'stroke-width':s?3.5:1.5},ng);
+    if(T.dash&&!s)r.setAttribute('stroke-dasharray',T.dash);
+    el('text',{x:n.x+n.w/2,y:n.y+21,'text-anchor':'middle','font-size':12,'font-weight':['K','DIEU'].includes(n.t)?650:550,fill:s==='drop'?'#6b7280':(T.ink||'#1f2328'),'text-decoration':s==='drop'?'line-through':''},ng).textContent=n.label;
+    if(n.role)el('text',{x:n.x+n.w/2,y:n.y+n.h+12,'text-anchor':'middle','font-size':9.5,fill:'#6b7280'},ng).textContent=n.role.join(' + ');
+    // badge góc phải trên
+    const badges=[];
+    if(s&&ST[s])badges.push([ST[s].t,ST[s].c]);
+    if(L>=3&&(n.flags||[]).includes('ap_dung_chung'))badges.push(['áp dụng chung','#7c3aed']);
+    if(L>=3&&(n.flags||[]).includes('dinh_tinh'))badges.push(['định tính','#d97706']);
+    if(L>=3&&n.derived)badges.push(['suy ra','#7c3aed']);
+    if(L>=3&&n.cond&&!n.box&&!s)badges.push(['ƒ','#7c3aed']);
+    let bx=n.x+n.w;badges.forEach(([t,c])=>{const w=t.length*6+10;bx-=w;el('rect',{x:bx,y:n.y-9,width:w,height:15,rx:7,fill:c},ng);el('text',{x:bx+w/2,y:n.y+2,'text-anchor':'middle','font-size':10,'font-weight':600,fill:'#fff'},ng).textContent=t;bx-=3;});
+    if(T.layer===2&&L>=2){const users=new Set(EDGES.filter(e=>e[2]===n.id&&byId[e[0]].t==='K').map(e=>e[0])).size;
+      if(users>1&&!s){el('circle',{cx:n.x+4,cy:n.y+2,r:9,fill:'#dc2626'},ng);el('text',{x:n.x+4,y:n.y+6,'text-anchor':'middle','font-size':10.5,'font-weight':700,fill:'#fff'},ng).textContent=users;}}
+    ng.addEventListener('mouseenter',()=>{hover=n.id;render();});
+    ng.addEventListener('mouseleave',()=>{hover=null;render();});
+    ng.addEventListener('click',()=>{sel=n.id;renderSide();render();});
+  });
+}
+
+// ---------- panel
+function nodeDetail(){
+  const n=byId[sel],T=TYPES[n.t];
+  let h=(mode==='q'||mode==='h')?`<a class="back" id="back">← quay lại ${mode==='q'?'các bước':'danh sách chỗ hở'}</a><br>`:`<a class="back" id="back">← giới thiệu</a><br>`;
+  h+=`<span class="chip" style="background:${T.stroke||T.fill}">${T.name} · lớp ${T.layer}</span><h2>${esc(n.label)}</h2>`;
+  if(n.src)h+=`<div class="src">Vị trí: ${esc(n.src)}</div>`;
+  if(n.role)h+=`<h3>Vai trò</h3>`+n.role.map(r=>`<span class="pill">${r}</span>`).join('');
+  if(n.flags&&n.flags.length)h+=`<h3>Cờ (lớp 3)</h3>`+n.flags.map(r=>`<span class="pill">${r}</span>`).join('');
+  if(n.derived)h+=`<h3>Cờ đề xuất</h3><span class="pill">derived</span> code tính, LLM không điền (xem H4)`;
+  if(n.attrs)h+=`<h3>Thuộc tính</h3><table>`+Object.entries(n.attrs).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')+`</table>`;
+  if(n.aliases)h+=`<h3>Cách gọi khác (nháp)</h3>`+n.aliases.map(a=>`<span class="pill">${esc(a)}</span>`).join('');
+  if(n.slots)h+=`<h3>Thuộc tính sự kiện (phiếu điền)</h3>`+n.slots.map(a=>`<span class="pill">${esc(a)}</span>`).join('');
+  if(n.text)h+=`<h3>Nguyên văn</h3><div class="law">${esc(n.text)}</div>`;
+  if(n.cond)h+=`<h3>Biểu thức điều kiện (lớp 3, nháp)</h3><pre>${esc(n.cond)}</pre>`;
+  if(T.layer===2){
+    const users=[...new Set(EDGES.filter(e=>e[2]===n.id&&byId[e[0]].t==='K').map(e=>e[0]))];
+    if(users.length)h+=`<h3>Khoản/điểm trỏ tới node này (${users.length})</h3>`+users.map(u=>`<div class="trip" data-go="${esc(u)}">${esc(byId[u].label)}</div>`).join('');
+    if(users.length>1)h+=`<div class="box">Điểm chung: ${users.length} quy định nối với nhau qua node này, không cần ghi số điều.</div>`;
+  }
+  const es=EDGES.filter(e=>(e[0]===sel||e[2]===sel)&&edgeOn(e));
+  h+=`<h3>Cạnh (${es.length})</h3>`+es.map(e=>`<div class="trip" data-go="${esc(e[0]===sel?e[2]:e[0])}">(${esc(byId[e[0]].label)}) <b style="color:${KIND[e[3]].c}">—${esc(e[1])}→</b> (${esc(byId[e[2]].label)})${e[4]?`<div style="color:#6b7280;font-family:system-ui">${esc(e[4])}</div>`:''}</div>`).join('');
+  return h;
+}
+function legend(){
+  return `<h3>Loại node</h3>`+Object.entries(TYPES).map(([k,T])=>`<span class="chip" style="background:${T.stroke||T.fill}">${T.layer} · ${T.name}</span>`).join('')+
+   `<h3>Loại cạnh</h3>`+Object.values(KIND).map(k=>`<div><span class="chip" style="background:${k.c}">lớp ${k.m}</span>${k.name}</div>`).join('')+
+   `<h3>Ký hiệu</h3><div><span class="chip" style="background:#dc2626">2</span>số khoản/điểm dùng chung node lớp 2</div><div><span class="chip" style="background:#7c3aed">ƒ</span>khoản có biểu thức điều kiện (bấm để xem)</div><div style="font-size:12px;color:#6b7280">Chữ nhỏ dưới khoản/điểm là vai trò.</div>`;
+}
+const INTRO={
+ '1':`<h2>Lớp 1 · cấu trúc văn bản</h2><p>Văn bản → Điều → Khoản/điểm, cộng node Tội và Hướng dẫn. Cạnh lấy bằng parser và regex.</p>
+   <div class="box warn">Chỉ với lớp này, <b>Điều 53 và 70 không nối được với 173</b>: không có chữ nào ghi số điều. Chỉ 173 ↔ 175 nối nhau vì tình cờ liệt kê số của nhau.</div>`,
+ '2':`<h2>+ Lớp 2 · thực thể dùng chung</h2><p>Mỗi khoản/điểm tách thành triplet trỏ tới thực thể. Thực thể dùng chung giữa nhiều quy định (số đỏ).</p>
+   <div class="box">53 k1 giờ nối với 173 k1 b qua <i>đã bị kết án</i> và <i>chưa xoá án tích</i>. <i>chưa xoá án tích</i> lại trỏ tới nơi định nghĩa nó (70 k2).</div>
+   <div class="box">Loại KN (khái niệm pháp lý) nối 52 k1 h → <i>tái phạm</i> → 53 k1: dẫn chiếu qua khái niệm, không qua số điều.</div>`,
+ '3':`<h2>+ Lớp 3 · logic</h2><p>Lớp 2 nói <b>có những mảnh gì</b>. Lớp 3 nói <b>ghép chúng thế nào</b>: VÀ / HOẶC / ngưỡng, gọi quy định khác, loại trừ.</p>
+   <div class="box">Biểu thức là <b>thuộc tính</b> của khoản/điểm, không phải node. Nó dùng tên node lớp 2 làm từ vựng (chữ màu).</div>
+   <div class="box">Cạnh lớp 3: <b>LOAI_TRU</b> (52 k2 chặn 52 k1 h), <b>SUY_RA</b> (173 k1 ⇒ ít nghiêm trọng), <b>gọi</b> (173 k1 b, 53 k1 hỏi 70 k2). Cờ: <i>áp dụng chung</i> (9, 52, 53), <i>định tính</i> (173 k1 d).</div>`,
+};
+function renderSide(){
+  let h='';
+  if(sel)h=nodeDetail();
+  else if(mode==='q'){
+    const s=DATA.steps[step];
+    h=`<h2>Chạy một câu hỏi (03-luong-truy-van)</h2><div class="q">${esc(DATA.question)}</div>
+     <div class="steps">${DATA.steps.map((x,i)=>`<button data-st="${i}" class="${i===step?'on':''}">${x.k}</button>`).join('')}</div>
+     <h2>${s.k} · ${esc(s.title)}</h2><div class="src">Ai làm: <b>${s.who}</b></div>${s.html}
+     <h3>Màu trên đồ thị</h3>${Object.values(ST).map(x=>`<span class="chip" style="background:${x.c}">${x.t}</span>`).join('')}
+     <p style="font-size:12px;color:#6b7280">Bấm một node để xem nguyên văn. Phím ← → để đổi bước.</p>`;
+  }else if(mode==='h'){
+    h=`<h2>Chỗ thiết kế còn hở</h2><p>Lộ ra khi dựng đồ thị này. Mỗi mục ghi câu hỏi mở liên quan trong <code>cau-hoi-mo.md</code>. Bấm để tô các node liên quan.</p>`+
+      DATA.gaps.map((x,i)=>`<div class="gap ${i===gap?'on':''}" data-gap="${i}"><b>${x.k} · ${esc(x.title)}</b> <span class="pill">${x.q}</span>${i===gap?`<div style="margin-top:4px">${x.text}</div>`:''}</div>`).join('');
+  }else h=INTRO[mode]+`<h3>Cách dùng</h3><p>Rê chuột để xem tên cạnh. Bấm node để xem nguyên văn, vai trò, biểu thức. Đổi lớp bằng các nút trên.</p>`+legend()+
+    `<p style="font-size:12px;color:#6b7280">Nguyên văn lấy từ file nguồn. Nhãn, vai trò, biểu thức, cách gọi khác là <b>nháp</b>, chưa có luật sư kiểm.</p>`;
+  side.innerHTML=h;
+  side.querySelectorAll('[data-go]').forEach(d=>d.onclick=()=>{sel=d.dataset.go;renderSide();render();});
+  side.querySelectorAll('[data-st]').forEach(d=>d.onclick=()=>{step=+d.dataset.st;location.hash='buoc-'+(step+1);renderSide();render();});
+  side.querySelectorAll('[data-gap]').forEach(d=>d.onclick=()=>{gap=+d.dataset.gap;location.hash='ho-'+(gap+1);renderSide();render();});
+  const b=document.getElementById('back');if(b)b.onclick=()=>{sel=null;renderSide();render();};
+}
+function setMode(m){mode=m;sel=null;document.querySelectorAll('#modes button').forEach(x=>x.classList.toggle('on',x.dataset.m===m));renderSide();render();}
+document.querySelectorAll('#modes button').forEach(b=>b.onclick=()=>{setMode(b.dataset.m);location.hash=b.dataset.m==='q'?'buoc-'+(step+1):b.dataset.m==='h'?'ho':'lop-'+b.dataset.m;});
+document.addEventListener('keydown',ev=>{if(mode!=='q')return;if(ev.key==='ArrowRight'&&step<DATA.steps.length-1)step++;else if(ev.key==='ArrowLeft'&&step>0)step--;else return;sel=null;renderSide();render();});
+const hs=location.hash;let m;
+if((m=hs.match(/^#lop-([123])$/)))setMode(m[1]);
+else if((m=hs.match(/^#buoc-(\d)$/))){step=Math.min(+m[1]-1,DATA.steps.length-1);setMode('q');}
+else if((m=hs.match(/^#ho(?:-(\d+))?$/))){gap=m[1]?+m[1]-1:null;setMode('h');}
+else{renderSide();render();}
+</script>
+</body>
+</html>

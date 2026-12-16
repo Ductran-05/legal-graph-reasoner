@@ -7,8 +7,8 @@ Khi một câu được trả lời: ghi quyết định vào [00-quyet-dinh.md]
 | # | Câu hỏi | Liên quan | Gợi ý hiện tại |
 |---|---|---|---|
 | N0 | Giữ những quyết định nào của legal-reasoner-vn (bảng trong 00)? | 00 | Giữ gần hết; xác nhận từng dòng |
-| N1 | Lớp 2 tách tới mức nào: mỗi điểm → triplet, hay chỉ các điểm có điều kiện? Khái niệm pháp lý (KN) và tính chất (TC) có gộp không? | 02 | Mọi khoản/điểm có vai trò cấu thành, điều kiện, tình tiết |
-| N2 | **Danh sách đóng** loại thực thể và quan hệ của lớp 2 là gì? Ai duyệt, thêm mới thế nào? | 02 | Bắt đầu từ bảng trong 02; thêm qua đề xuất + duyệt |
+| N1 | Lớp 2 tách tới mức nào: mỗi điểm → triplet, hay chỉ các điểm có điều kiện? Khái niệm pháp lý (KN) và tính chất (TC) có gộp không? | 02 | → D4 · [Ontology v1](10-ontology-v1.md) |
+| N2 | **Danh sách đóng** loại thực thể và quan hệ của lớp 2 là gì? Ai duyệt, thêm mới thế nào? | 02 | → D4 · [Ontology v1](10-ontology-v1.md) |
 | N3 | Danh sách vai trò cuối cùng của khoản/điểm | 02 | Bảng nháp trong 02 |
 | N4 | Có thêm `LOAI_TRU`, `SUY_RA`, `ap_dung_chung`, `kind: dinh_tinh` như đề xuất không? | 02, 04 | Có |
 | N5 | Bộ chạy logic: tự viết, Prolog/Datalog, Catala, hay theo LegalRuleML? | 04 | Tự viết, mượn khái niệm LegalRuleML; đọc tài liệu trước |

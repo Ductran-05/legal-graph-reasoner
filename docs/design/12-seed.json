@@ -1,0 +1,414 @@
+{
+  "version": "1.0",
+  "ontology": "1.1",
+  "documents": {
+    "1": "BLHS · 135/VBHN-VPQH",
+    "2": "BLTTHS · 172/2026/VBHN-LQ-VPQH",
+    "3": "BLDS · 91/2015/QH13",
+    "4": "XLVPHC · 171/2026/VBHN-LQ-VPQH",
+    "5": "NĐ 250/2025/NĐ-CP",
+    "6": "NĐ 282/2025/NĐ-CP",
+    "7": "NQ 04/2025/NQ-HĐTP",
+    "8": "NQ 03/2020/NQ-HĐTP",
+    "9": "NQ 02/2022/NQ-HĐTP",
+    "10": "TTLT 01/2017/TTLT-BCA-BQP-BTC-BNN&PTNT-VKSNDTC"
+  },
+  "concepts": [
+    {
+      "id": "C0001",
+      "type": "SANCTION",
+      "name": "Phạt tiền",
+      "gloss": "Hình phạt trong BLHS",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 1,
+          "unit": "32.1.b",
+          "line": 166,
+          "mention": "Phạt tiền"
+        },
+        {
+          "doc": 1,
+          "unit": "32.2.e",
+          "line": 178,
+          "mention": "Phạt tiền"
+        }
+      ]
+    },
+    {
+      "id": "C0002",
+      "type": "CATEGORY",
+      "name": "Hình phạt chính",
+      "gloss": "Danh mục chính ở Điều 32",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 1,
+          "unit": "32.1",
+          "line": 164,
+          "mention": "Hình phạt chính"
+        }
+      ]
+    },
+    {
+      "id": "C0003",
+      "type": "CATEGORY",
+      "name": "Hình phạt bổ sung",
+      "gloss": "Danh mục bổ sung ở Điều 32",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 1,
+          "unit": "32.2",
+          "line": 172,
+          "mention": "Hình phạt bổ sung"
+        }
+      ]
+    },
+    {
+      "id": "C0004",
+      "type": "LEGAL_CONCEPT",
+      "name": "Người tham gia tố tụng",
+      "gloss": "Vai trò tố tụng",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 2,
+          "unit": "4.1.c",
+          "line": 37,
+          "mention": "Người tham gia tố tụng"
+        }
+      ]
+    },
+    {
+      "id": "C0005",
+      "type": "LEGAL_CONCEPT",
+      "name": "Nguồn tin về tội phạm",
+      "gloss": "Khái niệm nguồn tin trong tố tụng",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 2,
+          "unit": "4.1.d",
+          "line": 38,
+          "mention": "Nguồn tin về tội phạm"
+        }
+      ]
+    },
+    {
+      "id": "C0006",
+      "type": "OBJECT",
+      "name": "Tài sản",
+      "gloss": "Đối tượng theo BLDS",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 3,
+          "unit": "105.1",
+          "line": 534,
+          "mention": "Tài sản"
+        }
+      ]
+    },
+    {
+      "id": "C0007",
+      "type": "RIGHT",
+      "name": "Quyền sở hữu",
+      "gloss": "Quyền tổng thể",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 3,
+          "unit": "158",
+          "line": 812,
+          "mention": "Quyền sở hữu"
+        }
+      ]
+    },
+    {
+      "id": "C0008",
+      "type": "RIGHT",
+      "name": "Quyền chiếm hữu",
+      "gloss": "Thành phần quyền sở hữu",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 3,
+          "unit": "158",
+          "line": 812,
+          "mention": "quyền chiếm hữu"
+        }
+      ]
+    },
+    {
+      "id": "C0009",
+      "type": "RIGHT",
+      "name": "Quyền sử dụng",
+      "gloss": "Thành phần quyền sở hữu trong mẫu BLDS",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 3,
+          "unit": "158",
+          "line": 812,
+          "mention": "quyền sử dụng"
+        }
+      ]
+    },
+    {
+      "id": "C0010",
+      "type": "RIGHT",
+      "name": "Quyền định đoạt",
+      "gloss": "Thành phần quyền sở hữu",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 3,
+          "unit": "158",
+          "line": 812,
+          "mention": "quyền định đoạt"
+        }
+      ]
+    },
+    {
+      "id": "C0011",
+      "type": "ACTION",
+      "name": "Vi phạm hành chính",
+      "gloss": "Hành vi được giải thích",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 4,
+          "unit": "2.1",
+          "line": 28,
+          "mention": "Vi phạm hành chính"
+        }
+      ]
+    },
+    {
+      "id": "C0012",
+      "type": "ACTION",
+      "name": "Xử phạt vi phạm hành chính",
+      "gloss": "Hoạt động xử phạt",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 4,
+          "unit": "2.2",
+          "line": 29,
+          "mention": "Xử phạt vi phạm hành chính"
+        }
+      ]
+    },
+    {
+      "id": "C0013",
+      "type": "ORGANIZATION",
+      "name": "Hội đồng định giá tài sản",
+      "gloss": "Chủ thể yêu cầu",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 5,
+          "unit": "13.1",
+          "line": 107,
+          "mention": "Hội đồng định giá tài sản"
+        }
+      ]
+    },
+    {
+      "id": "C0014",
+      "type": "OBJECT",
+      "name": "Văn bản yêu cầu định giá tài sản",
+      "gloss": "Tài liệu được gửi",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 5,
+          "unit": "18.1",
+          "line": 163,
+          "mention": "văn bản yêu cầu định giá tài sản"
+        }
+      ]
+    },
+    {
+      "id": "C0015",
+      "type": "SANCTION",
+      "name": "Phạt tiền",
+      "gloss": "Hình thức xử phạt trong NĐ 282",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 6,
+          "unit": "3.1.b",
+          "line": 38,
+          "mention": "Phạt tiền"
+        }
+      ]
+    },
+    {
+      "id": "C0016",
+      "type": "CATEGORY",
+      "name": "Các hình thức xử phạt chính",
+      "gloss": "Danh mục trong NĐ 282",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 6,
+          "unit": "3.1",
+          "line": 36,
+          "mention": "Các hình thức xử phạt chính"
+        }
+      ]
+    },
+    {
+      "id": "C0017",
+      "type": "ACTION",
+      "name": "Ngăn chặn tác hại của tội phạm",
+      "gloss": "Phân biệt với giảm bớt tác hại",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 7,
+          "unit": "2.1.a",
+          "line": 16,
+          "mention": "Ngăn chặn tác hại của tội phạm"
+        }
+      ]
+    },
+    {
+      "id": "C0018",
+      "type": "ACTION",
+      "name": "Làm giảm bớt tác hại của tội phạm",
+      "gloss": "Phân biệt với ngăn chặn",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 7,
+          "unit": "2.1.b",
+          "line": 17,
+          "mention": "Làm giảm bớt tác hại của tội phạm"
+        }
+      ]
+    },
+    {
+      "id": "C0019",
+      "type": "LEGAL_CONCEPT",
+      "name": "Cơ quan, tổ chức",
+      "gloss": "Ngữ cảnh hướng dẫn BLHS 352.1",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 8,
+          "unit": "2.1",
+          "line": 16,
+          "mention": "Cơ quan, tổ chức"
+        }
+      ]
+    },
+    {
+      "id": "C0020",
+      "type": "LEGAL_CONCEPT",
+      "name": "Doanh nghiệp, tổ chức ngoài nhà nước",
+      "gloss": "Ngữ cảnh hướng dẫn BLHS 353, 354, 364, 365",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 8,
+          "unit": "2.3",
+          "line": 18,
+          "mention": "Doanh nghiệp, tổ chức ngoài nhà nước"
+        }
+      ]
+    },
+    {
+      "id": "C0021",
+      "type": "ACTION",
+      "name": "Hành vi xâm phạm",
+      "gloss": "Hành vi trong mẫu bồi thường",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 9,
+          "unit": "2.1.a",
+          "line": 17,
+          "mention": "hành vi xâm phạm"
+        },
+        {
+          "doc": 9,
+          "unit": "2.1.c",
+          "line": 21,
+          "mention": "hành vi xâm phạm"
+        }
+      ]
+    },
+    {
+      "id": "C0022",
+      "type": "CONSEQUENCE",
+      "name": "Thiệt hại",
+      "gloss": "Hệ quả trong mẫu bồi thường",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 9,
+          "unit": "2.1.c",
+          "line": 21,
+          "mention": "thiệt hại"
+        }
+      ]
+    },
+    {
+      "id": "C0023",
+      "type": "ORGANIZATION",
+      "name": "Cơ quan điều tra",
+      "gloss": "Chủ thể tiếp nhận",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 10,
+          "unit": "5.1.a",
+          "line": 29,
+          "mention": "Cơ quan điều tra"
+        }
+      ]
+    },
+    {
+      "id": "C0024",
+      "type": "ACTION",
+      "name": "Giải quyết tố giác, tin báo về tội phạm",
+      "gloss": "Phân biệt với tiếp nhận",
+      "status": "proposed",
+      "aliases": [],
+      "references": [
+        {
+          "doc": 10,
+          "unit": "5.2.a",
+          "line": 34,
+          "mention": "giải quyết tố giác, tin báo về tội phạm"
+        }
+      ]
+    }
+  ]
+}

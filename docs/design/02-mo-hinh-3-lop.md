@@ -25,6 +25,8 @@ Vai trò (danh sách nháp, chốt ở N3): `CAU_THANH`, `KHUNG_HP`, `HP_BO_SUNG
 
 ## Lớp 2 · Ngữ nghĩa: thực thể dùng chung
 
+> D4 thay phần nháp dưới đây bằng [Ontology v1](10-ontology-v1.md). Khi dựng mới dùng ID ổn định thay cho tên node.
+
 Đây là lớp tạo ra **liên kết qua điểm chung**. Mỗi khoản/điểm được tách thành triplet trỏ tới các thực thể. Thực thể là node **dùng chung** giữa nhiều quy định.
 
 | Loại thực thể | Ví dụ |
