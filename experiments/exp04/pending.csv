@@ -1,0 +1,387 @@
+﻿Tên,Kiểu cũ,Xử lý
+người ở trong tình trạng không thể tự vệ được,PERSON,chờ duyệt
+trách nhiệm hình sự,LEGAL_CONCEPT,chờ duyệt
+người bào chữa,PERSON,chờ duyệt
+quyền sử dụng giấy phép,RIGHT,chờ duyệt
+người phiên dịch,PERSON,chờ duyệt
+người dịch thuật,PERSON,chờ duyệt
+người vi phạm,PERSON,chờ duyệt
+hành vi vi phạm hành chính,ACTION,chờ duyệt
+người già yếu,PERSON,chờ duyệt
+người đại diện,PERSON,chờ duyệt
+trách nhiệm bồi thường thiệt hại,OBLIGATION,chờ duyệt
+quyền yêu cầu,RIGHT,chờ duyệt
+quyền sử dụng đất,RIGHT,chờ duyệt
+nghĩa vụ dân sự,OBLIGATION,chờ duyệt
+quyền khiếu nại,RIGHT,chờ duyệt
+cơ quan thi hành án hình sự,ORGANIZATION,chờ duyệt
+người lao động,PERSON,chờ duyệt
+hành vi vi phạm pháp luật,ACTION,chờ duyệt
+nghĩa vụ cấp dưỡng,OBLIGATION,chờ duyệt
+quyền con người,RIGHT,chờ duyệt
+cơ quan đại diện ngoại giao,ORGANIZATION,chờ duyệt
+cơ quan lãnh sự,ORGANIZATION,chờ duyệt
+của hối lộ,LEGAL_CONCEPT,chờ duyệt
+người thứ ba,PERSON,chờ duyệt
+người tổ chức,PERSON,chờ duyệt
+người vô tội,PERSON,chờ duyệt
+người vắng mặt,PERSON,chờ duyệt
+trách nhiệm tiếp nhận,OBLIGATION,chờ duyệt
+đình chỉ hoạt động có thời hạn,SANCTION,chờ duyệt
+người đại diện theo pháp luật của pháp nhân,PERSON,chờ duyệt
+thành phần của hội đồng định giá tài sản,CATEGORY,chờ duyệt
+người bị khiếu nại,PERSON,chờ duyệt
+người bị tố cáo,PERSON,chờ duyệt
+người có chức vụ,PERSON,chờ duyệt
+người tố cáo,PERSON,chờ duyệt
+pháp nhân phi thương mại,ORGANIZATION,chờ duyệt
+pháp nhân thương mại,ORGANIZATION,chờ duyệt
+tái phạm,LEGAL_CONCEPT,chờ duyệt
+dùng thủ đoạn tàn ác để phạm tội,METHOD,chờ duyệt
+khôi phục lại tình trạng ban đầu,ACTION,chờ duyệt
+"lạm dụng chức vụ, quyền hạn",ACTION,chờ duyệt
+năng lực pháp luật dân sự của cá nhân,LEGAL_CONCEPT,chờ duyệt
+nơi tạm giữ người theo thủ tục hành chính,LOCATION,chờ duyệt
+thành phần của hội đồng định giá tài sản cấp bộ,CATEGORY,chờ duyệt
+thông báo về tình trạng di sản cho những người thừa kế,ACTION,chờ duyệt
+khai thác trái phép rừng phòng hộ,ACTION,chờ duyệt
+khai thác trái phép rừng sản xuất,ACTION,chờ duyệt
+khai thác trái phép rừng đặc dụng,ACTION,chờ duyệt
+người đang chiếm hữu,PERSON,chờ duyệt
+người đã chết,PERSON,chờ duyệt
+chiếm hữu,LEGAL_CONCEPT,chờ duyệt
+hợp tác quốc tế trong tố tụng hình sự,LEGAL_CONCEPT,chờ duyệt
+"người bảo vệ quyền và lợi ích hợp pháp của bị hại, đương sự",PERSON,chờ duyệt
+người có thẩm quyền xử phạt vi phạm hành chính,PERSON,chờ duyệt
+người không có năng lực trách nhiệm hành chính,PERSON,chờ duyệt
+quyền khác đối với tài sản,RIGHT,chờ duyệt
+tái phạm nguy hiểm,LEGAL_CONCEPT,chờ duyệt
+tù có thời hạn,SANCTION,chờ duyệt
+tử hình,SANCTION,chờ duyệt
+đình chỉ hoạt động vĩnh viễn,SANCTION,chờ duyệt
+đặt tiền để bảo đảm,LEGAL_CONCEPT,chờ duyệt
+biên bản ghi lời khai của người bị giữ trong trường hợp khẩn cấp,OBJECT,chờ duyệt
+biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính,CATEGORY,chờ duyệt
+biện pháp tư pháp đối với pháp nhân thương mại phạm tội,CATEGORY,chờ duyệt
+bào chữa viên nhân dân,PERSON,chờ duyệt
+bán đấu giá tài sản,ACTION,chờ duyệt
+báo cáo kết quả thực hiện biện pháp bảo vệ,OBJECT,chờ duyệt
+bí mật công tác,LEGAL_CONCEPT,chờ duyệt
+bảo lãnh,LEGAL_CONCEPT,chờ duyệt
+bảo lĩnh,LEGAL_CONCEPT,chờ duyệt
+bắt buộc chữa bệnh,LEGAL_CONCEPT,chờ duyệt
+bộ công an,ORGANIZATION,chờ duyệt
+chi phí trong tố tụng hình sự,CATEGORY,chờ duyệt
+chiếm hữu có căn cứ pháp luật,LEGAL_CONCEPT,chờ duyệt
+chiếm hữu công khai,LEGAL_CONCEPT,chờ duyệt
+chiếm hữu liên tục,LEGAL_CONCEPT,chờ duyệt
+chuẩn bị phạm tội,LEGAL_CONCEPT,chờ duyệt
+chấp nhận đề nghị giao kết hợp đồng,LEGAL_CONCEPT,chờ duyệt
+chậm thực hiện nghĩa vụ,LEGAL_CONCEPT,chờ duyệt
+chậm tiếp nhận việc thực hiện nghĩa vụ,LEGAL_CONCEPT,chờ duyệt
+chế độ áp dụng các biện pháp xử lý hành chính,LEGAL_CONCEPT,chờ duyệt
+chủ tịch ủy ban nhân dân các cấp,PERSON,chờ duyệt
+cuối năm,TIME,chờ duyệt
+cuối tháng,TIME,chờ duyệt
+các biện pháp khắc phục hậu quả áp dụng đối với người chưa thành niên,CATEGORY,chờ duyệt
+các cơ quan của bộ đội biên phòng,CATEGORY,chờ duyệt
+các cơ quan của hải quan,CATEGORY,chờ duyệt
+các cơ quan của kiểm lâm,CATEGORY,chờ duyệt
+các cơ quan của kiểm ngư,CATEGORY,chờ duyệt
+các cơ quan của lực lượng cảnh sát biển,CATEGORY,chờ duyệt
+các hình thức xử phạt áp dụng đối với người chưa thành niên,CATEGORY,chờ duyệt
+các tội phạm về chức vụ,CATEGORY,chờ duyệt
+các đối tượng bị xử phạt vi phạm hành chính,CATEGORY,chờ duyệt
+có tính chất chuyên nghiệp,CHARACTERISTIC,chờ duyệt
+"cơ quan, tổ chức, đơn vị nhà nước",CATEGORY,chờ duyệt
+cưỡng ép thành viên gia đình học tập quá sức,ACTION,chờ duyệt
+cưỡng ép thành viên gia đình lao động quá sức,ACTION,chờ duyệt
+cưỡng ép thành viên gia đình trình diễn hành vi khiêu dâm,ACTION,chờ duyệt
+cưỡng ép thành viên gia đình đóng góp tài chính quá khả năng của họ,ACTION,chờ duyệt
+cải tạo không giam giữ,SANCTION,chờ duyệt
+cản trở công dân thực hiện quyền tự do cư trú,ACTION,chờ duyệt
+cấm cư trú,SANCTION,chờ duyệt
+cấm huy động vốn,SANCTION,chờ duyệt
+di chúc không hợp pháp,STATE,chờ duyệt
+di tặng,LEGAL_CONCEPT,chờ duyệt
+giám hộ,LEGAL_CONCEPT,chờ duyệt
+giáo dục dựa vào cộng đồng,LEGAL_CONCEPT,chờ duyệt
+giảm giá thuê,ACTION,chờ duyệt
+giảm hình phạt cho bị cáo,ACTION,chờ duyệt
+giữa năm,TIME,chờ duyệt
+giữa tháng,TIME,chờ duyệt
+gửi bằng phương thức điện tử,METHOD,chờ duyệt
+gửi qua dịch vụ bưu chính bằng hình thức bảo đảm,METHOD,chờ duyệt
+hoa lợi,LEGAL_CONCEPT,chờ duyệt
+hình thức của giao dịch dân sự,LEGAL_CONCEPT,chờ duyệt
+"hủy hoại giấy tờ, tài liệu về cư trú",ACTION,chờ duyệt
+kiến nghị khởi tố,LEGAL_CONCEPT,chờ duyệt
+ký cược,LEGAL_CONCEPT,chờ duyệt
+ký quỹ,LEGAL_CONCEPT,chờ duyệt
+kết luận giám định,OBJECT,chờ duyệt
+kết luận định giá tài sản,OBJECT,chờ duyệt
+lệ phí,LEGAL_CONCEPT,chờ duyệt
+lợi tức,LEGAL_CONCEPT,chờ duyệt
+lợi ích phi vật chất,LEGAL_CONCEPT,chờ duyệt
+lợi ích vật chất khác,LEGAL_CONCEPT,chờ duyệt
+mắc bệnh hiểm nghèo,STATE,chờ duyệt
+mức tiền phạt cụ thể đối với một hành vi vi phạm hành chính,QUANTITY,chờ duyệt
+nguyên tắc áp dụng các biện pháp xử lý hành chính,CATEGORY,chờ duyệt
+nguồn nguy hiểm cao độ,LEGAL_CONCEPT,chờ duyệt
+người chưa đủ 18 tuổi,PERSON,chờ duyệt
+"người có khó khăn trong nhận thức, làm chủ hành vi",PERSON,chờ duyệt
+người có thẩm quyền thuộc viện kiểm sát nhân dân,PERSON,chờ duyệt
+nhắc nhở,LEGAL_CONCEPT,chờ duyệt
+phương pháp định giá tài sản,METHOD,chờ duyệt
+phương thức giải quyết tranh chấp,METHOD,chờ duyệt
+phạt vi phạm,LEGAL_CONCEPT,chờ duyệt
+quyết định chấm dứt biện pháp bảo vệ,OBJECT,chờ duyệt
+quyết định áp dụng biện pháp bảo vệ,OBJECT,chờ duyệt
+quyền tài sản đối với đối tượng quyền sở hữu trí tuệ,RIGHT,chờ duyệt
+quyền ứng cử đại biểu cơ quan quyền lực nhà nước,RIGHT,chờ duyệt
+quản chế,SANCTION,chờ duyệt
+quản lý tại gia đình,LEGAL_CONCEPT,chờ duyệt
+số lợi bất hợp pháp,LEGAL_CONCEPT,chờ duyệt
+sửa chữa tài sản,ACTION,chờ duyệt
+"thiệt hại do danh dự, nhân phẩm, uy tín bị xâm phạm",CONSEQUENCE,chờ duyệt
+thành khẩn khai báo,ACTION,chờ duyệt
+thế chấp tài sản,LEGAL_CONCEPT,chờ duyệt
+thời hiệu thi hành bản án hình sự đối với pháp nhân thương mại,TIME,chờ duyệt
+thời hiệu thi hành quyết định xử phạt vi phạm hành chính,TIME,chờ duyệt
+thời hiệu áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc,TIME,chờ duyệt
+thời hiệu áp dụng biện pháp đưa vào trường giáo dưỡng,TIME,chờ duyệt
+thời hiệu để người thừa kế yêu cầu chia di sản,TIME,chờ duyệt
+thời hạn kháng cáo đối với bản án sơ thẩm,TIME,chờ duyệt
+thời hạn kháng cáo đối với quyết định sơ thẩm,TIME,chờ duyệt
+thời hạn ra quyết định xử phạt vi phạm hành chính,TIME,chờ duyệt
+thời điểm chuyển quyền sở hữu đối với quyền tài sản,TIME,chờ duyệt
+trụ sở của pháp nhân,LOCATION,chờ duyệt
+tài liệu phản ánh diễn biến quá trình áp dụng biện pháp bảo vệ,OBJECT,chờ duyệt
+tài sản chưa hình thành,OBJECT,chờ duyệt
+tù chung thân,SANCTION,chờ duyệt
+tước một số quyền công dân,SANCTION,chờ duyệt
+tạm hoãn xuất cảnh,LEGAL_CONCEPT,chờ duyệt
+tập quán,LEGAL_CONCEPT,chờ duyệt
+việc định giá tài sản,ACTION,chờ duyệt
+việc định đoạt tài sản,ACTION,chờ duyệt
+văn bản đề nghị tha tù trước thời hạn của cơ quan lập hồ sơ,OBJECT,chờ duyệt
+vượt quá giới hạn phòng vệ chính đáng,LEGAL_CONCEPT,chờ duyệt
+vụ lợi,PURPOSE,chờ duyệt
+xét xử phúc thẩm,LEGAL_CONCEPT,chờ duyệt
+án phí,LEGAL_CONCEPT,chờ duyệt
+điều lệ của pháp nhân,OBJECT,chờ duyệt
+đã chấp hành xong hình phạt bổ sung,STATE,chờ duyệt
+đèn trời,OBJECT,chờ duyệt
+đăng ký pháp nhân,ACTION,chờ duyệt
+đơn vị sự nghiệp,ORGANIZATION,chờ duyệt
+đưa vào cơ sở giáo dục bắt buộc,LEGAL_CONCEPT,chờ duyệt
+đưa vào trường giáo dưỡng,LEGAL_CONCEPT,chờ duyệt
+đại diện,LEGAL_CONCEPT,chờ duyệt
+đất đai,OBJECT,chờ duyệt
+đầu năm,TIME,chờ duyệt
+đầu tháng,TIME,chờ duyệt
+đặt cọc,LEGAL_CONCEPT,chờ duyệt
+đề nghị giao kết hợp đồng,LEGAL_CONCEPT,chờ duyệt
+đối tượng bị áp dụng biện pháp xử lý hành chính,PERSON,chờ duyệt
+đối tượng bị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc,PERSON,chờ duyệt
+đối tượng của hợp đồng,LEGAL_CONCEPT,chờ duyệt
+đối tượng của nghĩa vụ,LEGAL_CONCEPT,chờ duyệt
+động sản,OBJECT,chờ duyệt
+người làm chứng,PERSON,chờ duyệt
+người giám định,PERSON,chờ duyệt
+người phạm tội,PERSON,chờ duyệt
+người chứng kiến,PERSON,chờ duyệt
+người định giá tài sản,PERSON,chờ duyệt
+hành vi phạm tội,ACTION,chờ duyệt
+người giám hộ,PERSON,chờ duyệt
+người chiếm hữu,PERSON,chờ duyệt
+quyền công tố,RIGHT,chờ duyệt
+cơ quan nhà nước,ORGANIZATION,chờ duyệt
+người tố giác,PERSON,chờ duyệt
+hành vi vi phạm,ACTION,chờ duyệt
+hành vi trái pháp luật,ACTION,chờ duyệt
+người nước ngoài,PERSON,chờ duyệt
+quyền sở hữu trí tuệ,RIGHT,chờ duyệt
+cơ quan ngang bộ,ORGANIZATION,chờ duyệt
+nghĩa vụ quân sự,OBLIGATION,chờ duyệt
+người khiếu nại,PERSON,chờ duyệt
+hành vi phạm tội mới,ACTION,chờ duyệt
+quyền công dân,RIGHT,chờ duyệt
+người tham gia phiên tòa,PERSON,chờ duyệt
+người đứng đầu cơ quan,PERSON,chờ duyệt
+"tịch thu tang vật, phương tiện vi phạm hành chính",SANCTION,chờ duyệt
+dùng thủ đoạn tinh vi để phạm tội,METHOD,chờ duyệt
+"lợi dụng chức vụ, quyền hạn",ACTION,chờ duyệt
+năng lực pháp luật dân sự của pháp nhân,LEGAL_CONCEPT,chờ duyệt
+thông báo về di sản cho những người thừa kế,ACTION,chờ duyệt
+vi phạm nghiêm trọng,LEGAL_CONCEPT,chờ duyệt
+người trở lên,PERSON,chờ duyệt
+hành vi bạo lực gia đình,ACTION,chờ duyệt
+người nước ngoài nhập cảnh,PERSON,chờ duyệt
+quyền dân sự,RIGHT,chờ duyệt
+người thừa kế,PERSON,chờ duyệt
+thời hạn điều tra,TIME,chờ duyệt
+cơ quan nhà nước ở trung ương,ORGANIZATION,chờ duyệt
+quyền nhân dân,RIGHT,trích lại
+người kháng cáo,PERSON,chờ duyệt
+người lập di chúc,PERSON,chờ duyệt
+quyền hưởng dụng,RIGHT,chờ duyệt
+trách nhiệm chăm sóc,LEGAL_CONCEPT,chờ duyệt
+nghĩa vụ liên quan đến kháng cáo,OBLIGATION,chờ duyệt
+quyền bề mặt,RIGHT,chờ duyệt
+nghĩa vụ bảo lãnh,OBLIGATION,chờ duyệt
+nghĩa vụ liên quan đến vụ án,OBLIGATION,chờ duyệt
+nghĩa vụ trả tiền,OBLIGATION,chờ duyệt
+người ngăn chặn,PERSON,chờ duyệt
+người quản lý di sản,PERSON,chờ duyệt
+người đại diện xác lập,PERSON,chờ duyệt
+thời hạn hợp lý,TIME,chờ duyệt
+thời hạn quyết định việc truy tố,TIME,chờ duyệt
+người giám sát việc giám hộ,PERSON,chờ duyệt
+người phạm tội gây ra,PERSON,chờ duyệt
+quyền yêu cầu bồi thường thiệt hại,RIGHT,chờ duyệt
+thời hạn bảo hành,TIME,chờ duyệt
+thời hạn kháng cáo,TIME,chờ duyệt
+cơ quan cấp trên trực tiếp,ORGANIZATION,chờ duyệt
+hành vi trốn tránh,ACTION,chờ duyệt
+người sử dụng tài sản,PERSON,chờ duyệt
+quyền hưởng di sản,RIGHT,chờ duyệt
+quyền tác giả,RIGHT,chờ duyệt
+quyền đồng ý,RIGHT,chờ duyệt
+thời hạn tạm giam,TIME,chờ duyệt
+vật chứng,OBJECT,chờ duyệt
+vật phạm pháp,OBJECT,chờ duyệt
+bị hại,PERSON,chờ duyệt
+cấm đi khỏi nơi cư trú,LEGAL_CONCEPT,chờ duyệt
+dùng thủ đoạn nguy hiểm,METHOD,chờ duyệt
+dùng thủ đoạn xảo quyệt,METHOD,chờ duyệt
+hội đồng xét xử phúc thẩm,ORGANIZATION,chờ duyệt
+người bị tạm giữ,PERSON,chờ duyệt
+người nào,PERSON,chờ duyệt
+người được bảo vệ,PERSON,chờ duyệt
+sở hữu chung,LEGAL_CONCEPT,chờ duyệt
+vật đặc định,OBJECT,chờ duyệt
+anh ruột,PERSON,chờ duyệt
+biên bản giữ người trong trường hợp khẩn cấp,OBJECT,chờ duyệt
+biện pháp tư pháp đối với người phạm tội,CATEGORY,chờ duyệt
+bất động sản,CATEGORY,chờ duyệt
+bị can,PERSON,chờ duyệt
+bị cáo,PERSON,chờ duyệt
+chiếm đoạt tài sản,ACTION,chờ duyệt
+các biện pháp cưỡng chế,CATEGORY,chờ duyệt
+các biện pháp khắc phục hậu quả,CATEGORY,chờ duyệt
+các hình thức cấm huy động vốn,CATEGORY,chờ duyệt
+các hình thức xử phạt bổ sung,CATEGORY,chờ duyệt
+các hình thức xử phạt vi phạm hành chính,CATEGORY,chờ duyệt
+cơ quan điều tra của công an nhân dân,ORGANIZATION,chờ duyệt
+cơ quan điều tra trong quân đội nhân dân,ORGANIZATION,chờ duyệt
+cản trở việc xử lý hành vi bạo lực gia đình,ACTION,chờ duyệt
+cố tình thực hiện tội phạm đến cùng,ACTION,chờ duyệt
+di chúc,LEGAL_CONCEPT,chờ duyệt
+dùng thủ đoạn xảo quyệt để phạm tội,METHOD,chờ duyệt
+dữ liệu điện tử,OBJECT,chờ duyệt
+giữ bí mật nội dung di chúc,ACTION,chờ duyệt
+hành vi tố tụng có thể bị khiếu nại,ACTION,chờ duyệt
+hội đồng phúc thẩm,ORGANIZATION,chờ duyệt
+hội đồng xét xử sơ thẩm,ORGANIZATION,chờ duyệt
+hợp đồng chính,LEGAL_CONCEPT,chờ duyệt
+hợp đồng hợp tác,LEGAL_CONCEPT,chờ duyệt
+hợp đồng phụ,LEGAL_CONCEPT,chờ duyệt
+hợp đồng song vụ,LEGAL_CONCEPT,chờ duyệt
+hợp đồng theo mẫu,LEGAL_CONCEPT,chờ duyệt
+hợp đồng trao đổi tài sản,LEGAL_CONCEPT,chờ duyệt
+hợp đồng vì lợi ích của người thứ ba,LEGAL_CONCEPT,chờ duyệt
+hợp đồng đơn vụ,LEGAL_CONCEPT,chờ duyệt
+nghĩa vụ có đối tượng tùy ý lựa chọn,OBLIGATION,chờ duyệt
+nghĩa vụ liên đới,OBLIGATION,chờ duyệt
+nguyên tắc xử phạt vi phạm hành chính,CATEGORY,chờ duyệt
+người che giấu tội phạm,PERSON,chờ duyệt
+người có thẩm quyền thuộc tòa án nhân dân,PERSON,chờ duyệt
+người khuyết tật nặng,PERSON,chờ duyệt
+người khuyết tật đặc biệt nặng,PERSON,chờ duyệt
+người mất năng lực hành vi dân sự,PERSON,chờ duyệt
+người mắc bệnh ung thư giai đoạn cuối,PERSON,chờ duyệt
+người phân chia di sản có thể đồng thời,PERSON,chờ duyệt
+người phạm tội là phụ nữ có thai,PERSON,chờ duyệt
+người phạm tội thành khẩn khai báo,PERSON,chờ duyệt
+người thông báo,PERSON,chờ duyệt
+người tố giác tội phạm,PERSON,chờ duyệt
+người vi phạm hành chính,PERSON,chờ duyệt
+người được chủ sở hữu ủy quyền quản lý tài sản,PERSON,chờ duyệt
+người được giám hộ,CATEGORY,chờ duyệt
+người được giám hộ chết,PERSON,chờ duyệt
+người được giám hộ được nhận làm con nuôi,PERSON,chờ duyệt
+người được pháp nhân chỉ định theo điều lệ,PERSON,chờ duyệt
+người được đại diện là cá nhân chết,PERSON,trích lại
+người được đại diện đồng ý,PERSON,chờ duyệt
+người đồng phạm,PERSON,chờ duyệt
+người đủ 75 tuổi trở lên,PERSON,chờ duyệt
+nơi cư trú của cá nhân,LOCATION,chờ duyệt
+phạm tội có tính chất chuyên nghiệp,CHARACTERISTIC,chờ duyệt
+phạm tội có tính chất côn đồ,CHARACTERISTIC,chờ duyệt
+phạm tội do lạc hậu,CHARACTERISTIC,chờ duyệt
+phạm tội lần đầu,CHARACTERISTIC,chờ duyệt
+phạm tội vì động cơ đê hèn,CHARACTERISTIC,chờ duyệt
+phạt tiền đến 80.000.000 đồng,SANCTION,chờ duyệt
+quan hệ dân sự có yếu tố nước ngoài,LEGAL_CONCEPT,chờ duyệt
+quan hệ nhân thân của người bị tuyên bố,LEGAL_CONCEPT,chờ duyệt
+quyền và thời hạn giải trình,RIGHT,chờ duyệt
+quyền đối với bất động sản liền kề,RIGHT,chờ duyệt
+sở hữu chung của cộng đồng,LEGAL_CONCEPT,chờ duyệt
+sở hữu chung của vợ chồng,LEGAL_CONCEPT,chờ duyệt
+sở hữu chung hỗn hợp,LEGAL_CONCEPT,chờ duyệt
+sở hữu chung hợp nhất,LEGAL_CONCEPT,chờ duyệt
+sở hữu chung theo phần,LEGAL_CONCEPT,chờ duyệt
+sở hữu riêng,LEGAL_CONCEPT,chờ duyệt
+sử dụng con dấu giả,ACTION,chờ duyệt
+sử dụng con dấu hết giá trị sử dụng,ACTION,chờ duyệt
+sử dụng người biết rõ,ACTION,chờ duyệt
+thiệt hại do hành vi phạm tội gây ra,CONSEQUENCE,chờ duyệt
+thiệt hại do sức khỏe bị xâm phạm,CATEGORY,chờ duyệt
+thiệt hại do tính mạng bị xâm phạm,CATEGORY,chờ duyệt
+thiệt hại do vi phạm nghĩa vụ,CONSEQUENCE,chờ duyệt
+thiệt hại do xâm phạm mồ mả,CONSEQUENCE,chờ duyệt
+thiệt hại do xâm phạm thi thể,CONSEQUENCE,chờ duyệt
+thiệt hại thực tế,CONSEQUENCE,chờ duyệt
+thiệt hại về tinh thần,CONSEQUENCE,chờ duyệt
+thiệt hại về vật chất,CONSEQUENCE,chờ duyệt
+thời hiệu,TIME,chờ duyệt
+thời hiệu hưởng quyền dân sự,TIME,chờ duyệt
+thời hiệu khiếu nại,TIME,chờ duyệt
+thời hiệu khởi kiện,TIME,chờ duyệt
+thời hiệu miễn trừ nghĩa vụ dân sự,TIME,chờ duyệt
+thời hiệu thi hành bản án hình sự,TIME,chờ duyệt
+thời hiệu truy cứu trách nhiệm hình sự,TIME,chờ duyệt
+thời hiệu xử phạt vi phạm hành chính,TIME,chờ duyệt
+thời hiệu yêu cầu giải quyết việc dân sự,TIME,chờ duyệt
+thời hạn,TIME,chờ duyệt
+thời hạn cấm huy động vốn,TIME,chờ duyệt
+thời hạn ra quyết định thi hành án,TIME,chờ duyệt
+thời hạn thi hành quyết định,TIME,chờ duyệt
+thời hạn tước một số quyền công dân,TIME,chờ duyệt
+thời điểm giao kết hợp đồng bằng lời nói,TIME,chờ duyệt
+thời điểm giao kết hợp đồng bằng văn bản,TIME,chờ duyệt
+thời điểm mở thừa kế,TIME,chờ duyệt
+tin báo về tội phạm,LEGAL_CONCEPT,chờ duyệt
+tiền thu từ xử phạt vi phạm hành chính,OBJECT,chờ duyệt
+trách nhiệm do vi phạm hợp đồng,LEGAL_CONCEPT,chờ duyệt
+tài sản bảo đảm có thể,OBJECT,chờ duyệt
+tài sản chung của cộng đồng,OBJECT,chờ duyệt
+tài sản cần định giá,OBJECT,chờ duyệt
+tài sản hiện có,OBJECT,chờ duyệt
+tài sản hình thành trong tương lai,CATEGORY,chờ duyệt
+tài sản tương tự,OBJECT,chờ duyệt
+tài sản vô chủ,OBJECT,chờ duyệt
+tòa án,ORGANIZATION,chờ duyệt
+tịch thu tang vật,SANCTION,chờ duyệt
+tịch thu tài sản,SANCTION,chờ duyệt
+tố giác về tội phạm,ACTION,chờ duyệt
+viện kiểm sát,ORGANIZATION,chờ duyệt
+viện kiểm sát nhân dân tối cao,ORGANIZATION,chờ duyệt
+văn bản tố tụng,OBJECT,chờ duyệt
+vật chính,OBJECT,chờ duyệt
+vật cùng loại,OBJECT,chờ duyệt
+vật phụ,OBJECT,chờ duyệt
+vật tiêu hao,OBJECT,chờ duyệt
+địa điểm mở thừa kế,LOCATION,chờ duyệt
+địa điểm trả nợ,LOCATION,chờ duyệt

@@ -1,0 +1,22 @@
+{
+  "keys": [
+    "8-1",
+    "8-2",
+    "8-3",
+    "8-4",
+    "9-0",
+    "9-1"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1535,
+    "total_tokens": 1537,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1767
+  },
+  "finish": "stop",
+  "content": "```json\n{\n  \"8-1\": {\n    \"action\": [\"gây ra\"],\n    \"category\": [\"tài sản liên quan trực tiếp đến tội phạm\"],\n    \"member\": [\"Thiệt hại do hành vi phạm tội\"]\n  },\n  \"8-2\": {\n    \"ref\": [\"khoản 1 Điều 352 của Bộ luật Hình sự\"],\n    \"category\": [\"Cơ quan, tổ chức\"],\n    \"member\": [\"cơ quan, tổ chức, đơn vị nhà nước\", \"doanh nghiệp, tổ chức ngoài nhà nước\"]\n  },\n  \"8-3\": {\n    \"ref\": [\"khoản 2 Điều 352 Bộ luật Hình sự\"],\n    \"term\": [\"Do một hình thức khác\"],\n    \"holder\": [\"người được giao thực hiện nhiệm vụ\"],\n    \"right\": [\"quyền hạn trong khi thực hiện nhiệm vụ\"],\n    \"condition\": [\"được giao thực hiện nhiệm vụ và có quyền hạn\"],\n    \"example\": [\"không phải do bổ nhiệm, do bầu cử, do tuyển dụng, do hợp đồng\"]\n  },\n  \"8-4\": {\n    \"subjects\": [\"tội phạm tham nhũng\", \"tội phạm khác về chức vụ\"]\n  },\n  \"9-0\": {\n    \"term\": [\"Thiệt hại phải được bồi thường toàn bộ\"]\n  },\n  \"9-1\": {\n    \"category\": [\"Trách nhiệm bồi thường thiệt hại\"],\n    \"member\": [\"thiệt hại về vật chất\", \"thiệt hại về tinh thần\"],\n    \"condition\": [\"Có thiệt hại xảy ra\"]\n  }\n}\n```"
+}

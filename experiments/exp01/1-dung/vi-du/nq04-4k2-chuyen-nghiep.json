@@ -1,0 +1,11 @@
+{
+  "_mo_ta": "Ví dụ tại NQ 04/2025, Điều 4, khoản 2: H thực hiện 10 vụ trộm cắp (10/2023 - 09/2024), tổng 500.000.000 đồng, lấy tiền tiêu xài và trả nợ. Ví dụ kết luận áp dụng điểm b khoản 1 Điều 52. Đồ thị chọn khung khoản 4 (500 triệu trở lên); điểm b khoản 2 (chuyên nghiệp) cũng đúng nên theo NQ04.5.k2.a bị loại khỏi tình tiết tăng nặng: mâu thuẫn, cần xác nhận.",
+  "ngay_pham_toi": "2024-09-30",
+  "su_kien": {
+    "HV:trom_cap": true,
+    "DT:tai_san_cua_nguoi_khac": true,
+    "TC:lay_loi_bat_chinh_lam_nguon_thu_nhap": true,
+    "SK:da_bi_ket_an": []
+  },
+  "so_lieu": {"gia_tri_tai_san": 500000000, "so_lan_pham_toi": 10, "tuoi": 30}
+}

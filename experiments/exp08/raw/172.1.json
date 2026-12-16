@@ -1,0 +1,22 @@
+{
+  "finish": "stop",
+  "sources": [
+    "172.1",
+    "172.1.a",
+    "172.1.b",
+    "172.1.c",
+    "172.1.d"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 21.7,
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1221,
+    "total_tokens": 1223,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1316
+  },
+  "content": "```json\n{\n  \"0\": {\n    \"action\": \"chiếm đoạt\",\n    \"actor\": \"Người nào\",\n    \"object\": \"tài sản\",\n    \"owner\": \"người khác\",\n    \"traits\": [\"công nhiên\"],\n    \"values\": [\"từ 2.000.000 đồng đến dưới 50.000.000 đồng\", \"dưới 2.000.000 đồng\"],\n    \"penalties\": [\"phạt cải tạo không giam giữ đến 03 năm\", \"phạt tù từ 06 tháng đến 03 năm\"]\n  },\n  \"1\": {\n    \"legal\": \"Đã bị xử phạt vi phạm hành chính\",\n    \"prior_action\": \"chiếm đoạt\",\n    \"object\": \"tài sản\",\n    \"repeat\": \"còn vi phạm\"\n  },\n  \"2\": {\n    \"legal\": \"Đã bị kết án, chưa được xóa án tích\",\n    \"actor_state\": \"chưa được xóa án tích\",\n    \"repeat\": \"còn vi phạm\"\n  },\n  \"3\": {\n    \"consequence\": \"Gây ảnh hưởng xấu đến an ninh trật tự an toàn xã hội\"\n  },\n  \"4\": {\n    \"object_state\": \"phương tiện kiếm sống chính\"\n  }\n}\n```"
+}

@@ -1,0 +1,539 @@
+﻿Tên,Phân luồng,Kiểu dự kiến,Căn cứ,Seed,Cờ,Tên gần,Số dòng,Tệp mẫu,Đơn vị,Dòng LF
+cơ quan điều tra,giữ,ORGANIZATION,đối chiếu seed theo tên,C0023,nhiều tệp,,131,10,10.2,65
+người làm chứng,giữ,PERSON,mẫu cũ,,nhiều tệp,,66,1,382.1,4412
+người giám định,giữ,PERSON,mẫu cũ,,nhiều tệp,,45,1,382.1,4412
+người phạm tội,giữ,PERSON,mẫu cũ,,nhiều tệp,,45,1,126,663
+người chứng kiến,giữ,PERSON,mẫu cũ,,nhiều tệp,,28,2,128.4.c,1105
+người định giá tài sản,giữ,PERSON,mẫu cũ,,nhiều tệp,,28,1,382.1,4412
+hành vi phạm tội,giữ,ACTION,mẫu cũ,,"nhiều tệp, gần chữ",hành vi phạm tội mới,27,1,1,18
+người giám hộ,giữ,PERSON,mẫu cũ,,nhiều tệp,,23,3,42.1,225
+người chiếm hữu,giữ,PERSON,mẫu cũ,,nhiều tệp,,19,3,166.1,848
+quyền công tố,giữ,RIGHT,mẫu cũ,,nhiều tệp,,17,10,10,63
+cơ quan nhà nước,giữ,ORGANIZATION,mẫu cũ,,nhiều tệp,,15,2,143.4,1209
+người tham gia tố tụng,giữ,LEGAL_CONCEPT,đối chiếu seed theo tên,C0004,"nhiều tệp, gần chữ",người tham gia tố tụng khác,14,1,376.1.b,4336
+người tố giác,giữ,PERSON,mẫu cũ,,nhiều tệp,,14,1,369.2.d,4242
+tài sản,giữ,OBJECT,đối chiếu seed theo tên,C0006,nhiều tệp,,14,1,172.1.d,1226
+hành vi vi phạm,giữ,ACTION,mẫu cũ,,nhiều tệp,,13,3,169,855
+hành vi trái pháp luật,giữ,ACTION,mẫu cũ,,nhiều tệp,,10,1,330.1,3870
+người nước ngoài,giữ,PERSON,mẫu cũ,,nhiều tệp,,9,1,6.2,51
+quyền sở hữu trí tuệ,giữ,RIGHT,mẫu cũ,,nhiều tệp,,8,1,82.3.c,507
+cơ quan ngang bộ,giữ,ORGANIZATION,mẫu cũ,,nhiều tệp,,7,4,18.2,179
+nghĩa vụ quân sự,giữ,OBLIGATION,mẫu cũ,,gần chữ,nghĩa vụ dân sự,7,1,332,3880
+người khiếu nại,giữ,PERSON,mẫu cũ,,"nhiều tệp, gần chữ",người bị khiếu nại,7,1,166.1.b,1123
+hành vi phạm tội mới,giữ,ACTION,mẫu cũ,,gần chữ,hành vi phạm tội,6,1,27.3,141
+quyền công dân,giữ,RIGHT,mẫu cũ,,nhiều tệp,,6,1,1,18
+quyền chiếm hữu,giữ,RIGHT,đối chiếu seed theo tên,C0008,nhiều tệp,,5,3,158,812
+người tham gia phiên tòa,giữ,PERSON,mẫu cũ,,nhiều tệp,,4,1,391.1,4477
+người đứng đầu cơ quan,giữ,PERSON,mẫu cũ,,nhiều tệp,,4,2,121.2,1036
+"tịch thu tang vật, phương tiện vi phạm hành chính",giữ,SANCTION,mẫu cũ,,nhiều tệp,,3,4,135.1.c,946
+dùng thủ đoạn tinh vi để phạm tội,giữ,METHOD,mẫu cũ,,gần chữ,dùng thủ đoạn tàn ác để phạm tội,1,7,4.12.a,140
+"lợi dụng chức vụ, quyền hạn",giữ,ACTION,mẫu cũ,,gần chữ,"lạm dụng chức vụ, quyền hạn",1,8,3.6,42
+năng lực pháp luật dân sự của pháp nhân,giữ,LEGAL_CONCEPT,mẫu cũ,,gần chữ,năng lực pháp luật dân sự của cá nhân,1,3,86.1,451
+thông báo về di sản cho những người thừa kế,giữ,ACTION,mẫu cũ,,gần chữ,thông báo về tình trạng di sản cho những người thừa kế,1,3,617.2.b,2635
+tội cản trở giao thông đường bộ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội cản trở giao thông đường không | tội cản trở giao thông đường sắt | tội cản trở giao thông đường thủy,1,1,261,2804
+tội cản trở giao thông đường không,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội cản trở giao thông đường bộ | tội cản trở giao thông đường thủy,1,1,278,3088
+tội cản trở giao thông đường sắt,giữ,LEGAL_CONCEPT,mẫu cũ,,gần chữ,tội cản trở giao thông đường bộ | tội cản trở giao thông đường thủy,1,1,268,2932
+tội cản trở giao thông đường thủy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội cản trở giao thông đường bộ | tội cản trở giao thông đường không | tội cản trở giao thông đường sắt,1,1,273,3012
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,giữ,LEGAL_CONCEPT,mẫu cũ,,gần chữ,tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,1,1,134,704
+tội cố ý làm lộ bí mật công tác quân sự,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội vô ý làm lộ bí mật công tác quân sự,1,1,404,4603
+tội cố ý truyền hiv cho người khác,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội lây truyền hiv cho người khác,1,1,149,892
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy | tội giao cho người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ | tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt | tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,1,1,271,2977
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt | tội giao cho người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ | tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt | tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,1,1,276,3057
+tội giao cho người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt | tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy | tội điều động người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,1,1,264,2850
+tội không chấp hành án,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội không thi hành án,1,1,380,4392
+tội không thi hành án,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội không chấp hành án,1,1,379,4378
+tội không truy cứu trách nhiệm hình sự người có tội,giữ,LEGAL_CONCEPT,mẫu cũ,,gần chữ,tội truy cứu trách nhiệm hình sự người không có tội,1,1,369,4236
+tội lây truyền hiv cho người khác,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội cố ý truyền hiv cho người khác,1,1,148,884
+"tội sản xuất, buôn bán hàng cấm",giữ,LEGAL_CONCEPT,mẫu cũ,,gần chữ,"tội sản xuất, buôn bán hàng giả",1,1,190,1423
+"tội sản xuất, buôn bán hàng giả",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,"tội sản xuất, buôn bán hàng cấm",1,1,192,1489
+tội sử dụng trái phép chất ma túy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội tổ chức sử dụng trái phép chất ma túy,1,1,256a,2723
+tội truy cứu trách nhiệm hình sự người không có tội,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội không truy cứu trách nhiệm hình sự người có tội,1,1,368,4221
+tội tổ chức sử dụng trái phép chất ma túy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội sử dụng trái phép chất ma túy,1,1,255,2694
+tội vi phạm các quy định về quản lý nhà ở,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội vi phạm các quy định về quản lý đất đai,1,1,343,3952
+tội vi phạm các quy định về quản lý đất đai,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội vi phạm các quy định về quản lý nhà ở,1,1,229,2061
+tội vi phạm quy định về kế toán gây hậu quả nghiêm trọng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội vi phạm quy định về xây dựng gây hậu quả nghiêm trọng | tội vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng,1,1,221,1952
+tội vi phạm quy định về xây dựng gây hậu quả nghiêm trọng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội vi phạm quy định về kế toán gây hậu quả nghiêm trọng,1,1,298,3365
+tội vi phạm quy định về điều khiển phương tiện giao thông đường sắt,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội vi phạm quy định về điều khiển phương tiện giao thông đường thủy,1,1,267,2912
+tội vi phạm quy định về điều khiển phương tiện giao thông đường thủy,giữ,LEGAL_CONCEPT,mẫu cũ,,gần chữ,tội vi phạm quy định về điều khiển phương tiện giao thông đường sắt,1,1,272,2992
+tội vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội vi phạm quy định về kế toán gây hậu quả nghiêm trọng,1,1,222,1966
+tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,giữ,LEGAL_CONCEPT,mẫu cũ,,gần chữ,tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,1,1,138,755
+tội vô ý làm lộ bí mật công tác quân sự,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội cố ý làm lộ bí mật công tác quân sự,1,1,406,4617
+tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt | tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy | tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy | tội điều động người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,1,1,270,2962
+tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt | tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy | tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt | tội điều động người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,1,1,275,3042
+tội điều động người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,giữ,LEGAL_CONCEPT,mẫu cũ,,gần chữ,tội giao cho người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ | tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt | tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,1,1,263,2835
+tội đưa vào sử dụng phương tiện giao thông đường thủy không bảo đảm an toàn,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,"tội đưa vào sử dụng phương tiện, thiết bị giao thông đường sắt không bảo đảm an toàn",1,1,274,3027
+"tội đưa vào sử dụng phương tiện, thiết bị giao thông đường sắt không bảo đảm an toàn",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,gần chữ,tội đưa vào sử dụng phương tiện giao thông đường thủy không bảo đảm an toàn,1,1,269,2947
+vi phạm nghiêm trọng,giữ,LEGAL_CONCEPT,mẫu cũ,,gần chữ,tội phạm nghiêm trọng,1,3,423.2,1867
+người trở lên,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,108,1,123.1.a,638
+quyền sở hữu,giữ,RIGHT,đối chiếu seed theo tên,C0007,,,34,3,106.1,537
+hành vi bạo lực gia đình,giữ,ACTION,kiểu theo dấu hiệu từ vựng,,,,16,6,37.3.c,835
+người nước ngoài nhập cảnh,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,14,6,21.1,511
+quyền dân sự,giữ,RIGHT,kiểu theo dấu hiệu từ vựng,,,,14,3,10,55
+người thừa kế,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,13,3,613,2613
+thời hạn điều tra,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,13,2,121.5,1045
+cơ quan nhà nước ở trung ương,giữ,ORGANIZATION,kiểu theo dấu hiệu từ vựng,,,,12,3,100,508
+quyền nhân dân,giữ,RIGHT,kiểu theo dấu hiệu từ vựng,,,,12,1,109,560
+người kháng cáo,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,11,2,255.2,1956
+người lập di chúc,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,10,3,625,2673
+quyền hưởng dụng,giữ,RIGHT,kiểu theo dấu hiệu từ vựng,,,,9,3,159.2.b,817
+trách nhiệm chăm sóc,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,8,1,141.2.b,778
+nghĩa vụ liên quan đến kháng cáo,giữ,OBLIGATION,kiểu theo dấu hiệu từ vựng,,,,7,2,346.4,2446
+quyền bề mặt,giữ,RIGHT,kiểu theo dấu hiệu từ vựng,,,,7,3,159.2.c,818
+nghĩa vụ bảo lãnh,giữ,OBLIGATION,kiểu theo dấu hiệu từ vựng,,,,6,3,335.2,1520
+nghĩa vụ liên quan đến vụ án,giữ,OBLIGATION,kiểu theo dấu hiệu từ vựng,,,,6,2,184.4,1521
+nghĩa vụ trả tiền,giữ,OBLIGATION,kiểu theo dấu hiệu từ vựng,,,,6,3,280,1276
+người ngăn chặn,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,6,6,46,899
+người quản lý di sản,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,6,3,616,2622
+người đại diện xác lập,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,6,3,104.1,529
+thời hạn hợp lý,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,6,3,142.1.b,710
+thời hạn quyết định việc truy tố,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,6,2,240,1842
+người giám sát việc giám hộ,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,5,3,51.1,263
+người phạm tội gây ra,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,5,7,2.11,57
+quyền yêu cầu bồi thường thiệt hại,giữ,RIGHT,kiểu theo dấu hiệu từ vựng,,,,5,3,170,856
+thời hạn bảo hành,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,5,3,446,1962
+thời hạn kháng cáo,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,5,2,333,2380
+cơ quan cấp trên trực tiếp,giữ,ORGANIZATION,kiểu theo dấu hiệu từ vựng,,,,4,4,76.1.b,511
+hành vi trốn tránh,giữ,ACTION,kiểu theo dấu hiệu từ vựng,,,,4,4,10.1.k,118
+người sử dụng tài sản,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,4,3,166.1,848
+quyền hưởng di sản,giữ,RIGHT,kiểu theo dấu hiệu từ vựng,,,,4,3,621.1,2655
+quyền tác giả,giữ,RIGHT,kiểu theo dấu hiệu từ vựng,,,,4,1,225,2007
+quyền đồng ý,giữ,RIGHT,kiểu theo dấu hiệu từ vựng,,,,4,3,283,1286
+thời hạn tạm giam,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,4,2,118.4,1013
+vật chứng,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,4,2,106.2.a,922
+vật phạm pháp,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,4,1,188.1.b,1377
+bị hại,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,2,2,484.1.c,3169
+cấm đi khỏi nơi cư trú,giữ,LEGAL_CONCEPT,mẫu cũ,,,,2,2,123.1,1059
+dùng thủ đoạn nguy hiểm,giữ,METHOD,kiểu theo dấu hiệu từ vựng,,,,2,8,4.1,50
+dùng thủ đoạn xảo quyệt,giữ,METHOD,mẫu cũ,,,,2,8,4.1,50
+hình phạt bổ sung,giữ,CATEGORY,đối chiếu seed theo tên,C0003,,,2,1,32.2,172
+hình phạt chính,giữ,CATEGORY,đối chiếu seed theo tên,C0002,,,2,1,32.1,164
+hội đồng xét xử phúc thẩm,giữ,ORGANIZATION,kiểu theo dấu hiệu từ vựng,,,,2,2,254.2,1943
+hội đồng định giá tài sản,giữ,ORGANIZATION,đối chiếu seed theo tên,C0013,,,2,5,13.1,107
+người bị tạm giữ,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,2,2,59.1,478
+người nào,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,2,1,333.1,3887
+người được bảo vệ,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,2,2,484.2,3171
+sở hữu chung,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,2,3,207.1,978
+văn bản yêu cầu định giá tài sản,giữ,OBJECT,đối chiếu seed theo tên,C0014,,,2,5,18.1,163
+vật đặc định,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,2,3,113.2,570
+anh ruột,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,3,52.1,274
+biên bản giữ người trong trường hợp khẩn cấp,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,2,110.5.c,963
+biện pháp tư pháp đối với người phạm tội,giữ,CATEGORY,mẫu cũ,,,,1,1,46.1,251
+biện pháp xử lý hành chính,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,4,2.3,30
+bất động sản,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,3,107.1,541
+bị can,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,2,60.1,489
+bị cáo,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,2,61.1,506
+chiếm đoạt tài sản,giữ,ACTION,kiểu theo dấu hiệu từ vựng,,,,1,1,172.2.d,1231
+các biện pháp cưỡng chế,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,4,86.2,580
+các biện pháp khắc phục hậu quả,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,4,28.1,255
+các hình thức cấm huy động vốn,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,1,81.2,490
+các hình thức xử phạt bổ sung,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,6,3.2,39
+các hình thức xử phạt chính,giữ,CATEGORY,đối chiếu seed theo tên,C0016,,,1,6,3.1,36
+các hình thức xử phạt vi phạm hành chính,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,4,21.1,204
+cơ quan có thẩm quyền tiến hành tố tụng,giữ,ORGANIZATION,kiểu theo dấu hiệu từ vựng,,,,1,2,4.1.a,35
+cơ quan điều tra của công an nhân dân,giữ,ORGANIZATION,kiểu theo dấu hiệu từ vựng,,,,1,2,485.1.a,3182
+cơ quan điều tra trong quân đội nhân dân,giữ,ORGANIZATION,kiểu theo dấu hiệu từ vựng,,,,1,2,485.1.b,3183
+"cơ quan, tổ chức",giữ,LEGAL_CONCEPT,đối chiếu seed theo tên,C0019,,,1,8,2.1,16
+cản trở việc xử lý hành vi bạo lực gia đình,giữ,ACTION,mẫu cũ,,,,1,6,48.2.a,920
+cố tình thực hiện tội phạm đến cùng,giữ,ACTION,mẫu cũ,,,,1,7,4.6,125
+di chúc,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,631.1,2703
+"doanh nghiệp, tổ chức ngoài nhà nước",giữ,LEGAL_CONCEPT,đối chiếu seed theo tên,C0020,,,1,8,2.3,18
+dùng thủ đoạn xảo quyệt để phạm tội,giữ,METHOD,kiểu theo dấu hiệu từ vựng,,,,1,7,4.12.b,141
+dữ liệu điện tử,giữ,OBJECT,mẫu cũ,,,,1,2,99.1,896
+"giải quyết tố giác, tin báo về tội phạm",giữ,ACTION,đối chiếu seed theo tên,C0024,,,1,10,5.2,33
+giữ bí mật nội dung di chúc,giữ,ACTION,mẫu cũ,,,,1,3,641.3.a,2751
+hành vi tố tụng có thể bị khiếu nại,giữ,ACTION,kiểu theo dấu hiệu từ vựng,,,,1,2,470.2,3062
+hành vi xâm phạm,giữ,ACTION,đối chiếu seed theo tên,C0021,,,1,9,2.1.c,21
+hội đồng phúc thẩm,giữ,ORGANIZATION,kiểu theo dấu hiệu từ vựng,,,,1,2,361.1,2539
+hội đồng xét xử sơ thẩm,giữ,ORGANIZATION,mẫu cũ,,,,1,2,254.1,1941
+hợp đồng chính,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,402.3,1770
+hợp đồng hợp tác,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,504.1,2163
+hợp đồng phụ,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,402.4,1771
+hợp đồng song vụ,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,402.1,1768
+hợp đồng theo mẫu,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,405.1,1785
+hợp đồng trao đổi tài sản,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,455.1,1994
+hợp đồng vì lợi ích của người thứ ba,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,402.5,1772
+hợp đồng đơn vụ,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,3,402.2,1769
+làm giảm bớt tác hại của tội phạm,giữ,ACTION,đối chiếu seed theo tên,C0018,,,1,7,2.1.b,17
+nghĩa vụ có đối tượng tùy ý lựa chọn,giữ,OBLIGATION,kiểu theo dấu hiệu từ vựng,,,,1,3,285.1,1291
+nghĩa vụ liên đới,giữ,OBLIGATION,kiểu theo dấu hiệu từ vựng,,,,1,3,288.1,1299
+nguyên tắc xử phạt vi phạm hành chính,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,4,3.1,46
+nguồn tin về tội phạm,giữ,LEGAL_CONCEPT,đối chiếu seed theo tên,C0005,,,1,2,4.1.d,38
+ngăn chặn tác hại của tội phạm,giữ,ACTION,đối chiếu seed theo tên,C0017,,,1,7,2.1.a,16
+người bị buộc tội,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,2,4.1.đ,39
+người che giấu tội phạm,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,1,18.2,103
+người có thẩm quyền thuộc tòa án nhân dân,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,4,37a.1.m,303
+người có thẩm quyền tiến hành tố tụng,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,2,4.1.b,36
+người khuyết tật nặng,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,7,2.14.a,64
+người khuyết tật đặc biệt nặng,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,7,2.14.b,65
+người mất năng lực hành vi dân sự,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,3,47.1.c,245
+người mắc bệnh ung thư giai đoạn cuối,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,1,40.3.c,227
+người phân chia di sản có thể đồng thời,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,3,657.1,2829
+người phạm tội là phụ nữ có thai,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,7,2.13,62
+người phạm tội thành khẩn khai báo,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,7,2.17.a,77
+người thành niên,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,3,20.1,95
+người thông báo,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,2,374.3,2644
+người tố giác tội phạm,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,2,484.1.a,3167
+người vi phạm hành chính,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,4,9.5,103
+người được chủ sở hữu ủy quyền quản lý tài sản,giữ,PERSON,mẫu cũ,,,,1,3,165.1.b,841
+người được giám hộ,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,3,47.1,242
+người được giám hộ chết,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,3,62.1.b,331
+người được giám hộ được nhận làm con nuôi,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,3,62.1.d,333
+người được pháp nhân chỉ định theo điều lệ,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,3,137.1.a,668
+người được đại diện là cá nhân chết,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,3,140.4.b,695
+người được đại diện đồng ý,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,3,143.1.a,717
+người đại diện hợp pháp,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,4,2.17,44
+người đồng phạm,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,1,17.3,95
+người đủ 75 tuổi trở lên,giữ,PERSON,kiểu theo dấu hiệu từ vựng,,,,1,1,40.3.b,226
+nơi cư trú của cá nhân,giữ,LOCATION,kiểu theo dấu hiệu từ vựng,,,,1,3,40.1,218
+phạm tội có tính chất chuyên nghiệp,giữ,CHARACTERISTIC,kiểu theo dấu hiệu từ vựng,,,,1,7,4.2,117
+phạm tội có tính chất côn đồ,giữ,CHARACTERISTIC,kiểu theo dấu hiệu từ vựng,,,,1,7,4.4,121
+phạm tội do lạc hậu,giữ,CHARACTERISTIC,kiểu theo dấu hiệu từ vựng,,,,1,7,2.12,60
+phạm tội lần đầu,giữ,CHARACTERISTIC,kiểu theo dấu hiệu từ vựng,,,,1,1,66.1.a,406
+phạm tội vì động cơ đê hèn,giữ,CHARACTERISTIC,kiểu theo dấu hiệu từ vựng,,,,1,7,4.5,123
+phạt tiền đến 80.000.000 đồng,giữ,SANCTION,kiểu theo dấu hiệu từ vựng,,,,1,6,67.5.b,1245
+quan hệ dân sự có yếu tố nước ngoài,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,663.2,2864
+quan hệ nhân thân của người bị tuyên bố,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,73.2,384
+quyền sử dụng,giữ,RIGHT,đối chiếu seed theo tên,C0009,,,1,3,158,812
+quyền và thời hạn giải trình,giữ,RIGHT,kiểu theo dấu hiệu từ vựng,,,,1,4,58.3.e,371
+quyền định đoạt,giữ,RIGHT,đối chiếu seed theo tên,C0010,,,1,3,158,812
+quyền đối với bất động sản liền kề,giữ,RIGHT,kiểu theo dấu hiệu từ vựng,,,,1,3,159.2.a,816
+sở hữu chung của cộng đồng,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,211.1,990
+sở hữu chung của vợ chồng,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,213.1,998
+sở hữu chung hỗn hợp,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,215.1,1008
+sở hữu chung hợp nhất,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,210.1,986
+sở hữu chung theo phần,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,3,209.1,983
+sở hữu riêng,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,205.1,971
+sử dụng con dấu giả,giữ,ACTION,kiểu theo dấu hiệu từ vựng,,,,1,6,16.4.b,400
+sử dụng con dấu hết giá trị sử dụng,giữ,ACTION,kiểu theo dấu hiệu từ vựng,,,,1,6,16.3.d,393
+sử dụng người biết rõ,giữ,ACTION,kiểu theo dấu hiệu từ vựng,,,,1,4,10.1.d,112
+thiệt hại,giữ,CONSEQUENCE,đối chiếu seed theo tên,C0022,,,1,9,2.1.b,18
+thiệt hại do hành vi phạm tội gây ra,giữ,CONSEQUENCE,kiểu theo dấu hiệu từ vựng,,,,1,8,11.2.d,103
+thiệt hại do sức khỏe bị xâm phạm,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,3,590.1,2523
+thiệt hại do tính mạng bị xâm phạm,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,3,591.1,2530
+thiệt hại do vi phạm nghĩa vụ,giữ,CONSEQUENCE,kiểu theo dấu hiệu từ vựng,,,,1,3,361.1,1614
+thiệt hại do xâm phạm mồ mả,giữ,CONSEQUENCE,kiểu theo dấu hiệu từ vựng,,,,1,3,607.2,2595
+thiệt hại do xâm phạm thi thể,giữ,CONSEQUENCE,kiểu theo dấu hiệu từ vựng,,,,1,3,606.2,2591
+thiệt hại thực tế,giữ,CONSEQUENCE,kiểu theo dấu hiệu từ vựng,,,,1,9,3.1.a,38
+thiệt hại về tinh thần,giữ,CONSEQUENCE,kiểu theo dấu hiệu từ vựng,,,,1,3,361.3,1616
+thiệt hại về vật chất,giữ,CONSEQUENCE,kiểu theo dấu hiệu từ vựng,,,,1,3,361.2,1615
+thời hiệu,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,3,149.1,763
+thời hiệu hưởng quyền dân sự,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,3,150.1,768
+thời hiệu khiếu nại,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,2,471.1,3064
+thời hiệu khởi kiện,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,3,150.3,770
+thời hiệu miễn trừ nghĩa vụ dân sự,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,3,150.2,769
+thời hiệu thi hành bản án hình sự,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,1,60.1,364
+thời hiệu truy cứu trách nhiệm hình sự,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,1,27.1,135
+thời hiệu xử phạt vi phạm hành chính,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,4,6.1.a,77
+thời hiệu yêu cầu giải quyết việc dân sự,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,3,150.4,771
+thời hạn,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,3,144.1,727
+thời hạn cấm huy động vốn,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,1,81.4,497
+thời hạn ra quyết định thi hành án,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,2,364.2,2559
+thời hạn thi hành quyết định,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,4,68.2,472
+thời hạn tước một số quyền công dân,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,1,44.2,243
+thời điểm giao kết hợp đồng bằng lời nói,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,3,400.3,1760
+thời điểm giao kết hợp đồng bằng văn bản,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,3,400.4,1761
+thời điểm mở thừa kế,giữ,TIME,kiểu theo dấu hiệu từ vựng,,,,1,3,611.1,2609
+tin báo về tội phạm,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,2,144.2,1214
+tiền thu từ xử phạt vi phạm hành chính,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,4,83.1,562
+trách nhiệm do vi phạm hợp đồng,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,3,398.2.e,1753
+tài sản bảo đảm có thể,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,3,295.3,1336
+tài sản chung của cộng đồng,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,3,211.3,992
+tài sản cần định giá,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,5,3.1,21
+tài sản hiện có,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,3,108.1,548
+tài sản hình thành trong tương lai,giữ,CATEGORY,kiểu theo dấu hiệu từ vựng,,,,1,3,108.2,549
+tài sản tương tự,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,5,3.4,24
+tài sản vô chủ,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,3,228.1,1074
+tòa án,giữ,ORGANIZATION,kiểu theo dấu hiệu từ vựng,,,,1,2,34.1.c,163
+tịch thu tang vật,giữ,SANCTION,kiểu theo dấu hiệu từ vựng,,,,1,6,29.4.b,710
+tịch thu tài sản,giữ,SANCTION,kiểu theo dấu hiệu từ vựng,,,,1,1,32.2.đ,177
+tố giác về tội phạm,giữ,ACTION,kiểu theo dấu hiệu từ vựng,,,,1,2,144.1,1213
+tội buôn lậu,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,188,1374
+"tội buộc công chức, viên chức thôi việc hoặc sa thải người lao động trái pháp luật",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,162,1083
+tội báo cáo sai,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,408,4631
+tội bạo loạn,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,112,578
+tội bắt cóc con tin,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,301,3398
+tội bắt cóc nhằm chiếm đoạt tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,169,1162
+"tội bắt, giữ hoặc giam người trái pháp luật",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,157,1027
+tội bỏ vị trí chiến đấu hoặc không làm nhiệm vụ trong chiến đấu,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,401,4572
+tội bức cung,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,374,4304
+tội bức tử,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,130,679
+tội che giấu tội phạm,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,389,4460
+tội chiếm giữ trái phép tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,176,1300
+tội chiếm đoạt chất ma túy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,252,2612
+tội chiếm đoạt hoặc hủy hoại chiến lợi phẩm,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,419,4701
+tội chiếm đoạt hoặc hủy hoại di vật của tử sĩ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,418,4696
+tội chiếm đoạt người dưới 16 tuổi,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,153,961
+"tội chiếm đoạt tàu bay, tàu thủy",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,282,3156
+"tội chiếm đoạt, mua bán hoặc tiêu hủy tài liệu bí mật công tác quân sự",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,405,4610
+"tội chiếm đoạt, mua bán, tiêu hủy con dấu, tài liệu của cơ quan, tổ chức",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,342,3944
+tội cho vay lãi nặng trong giao dịch dân sự,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,201,1692
+tội chấp hành không nghiêm chỉnh mệnh lệnh,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,395,4511
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,306,3489
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,304,3442
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vật liệu nổ",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,305,3464
+tội chống loài người,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,422,4720
+tội chống mệnh lệnh,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,394,4497
+tội chống người thi hành công vụ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,330,3869
+tội chống phá cơ sở giam giữ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,119,620
+tội chứa chấp hoặc tiêu thụ tài sản do người khác phạm tội mà có,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,323,3747
+tội chứa chấp việc sử dụng trái phép chất ma túy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,256,2714
+tội chứa mại dâm,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,327,3823
+tội cung cấp tài liệu sai sự thật hoặc khai báo gian dối,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,382,4411
+tội công nhiên chiếm đoạt tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,172,1221
+tội cướp biển,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,302,3409
+tội cướp giật tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,171,1199
+tội cướp tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,168,1140
+tội cưỡng bức lao động,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,297,3349
+tội cưỡng bức người khác sử dụng trái phép chất ma túy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,257,2730
+tội cưỡng dâm,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,143,813
+tội cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,144,829
+"tội cưỡng ép kết hôn, ly hôn hoặc cản trở hôn nhân tự nguyện, tiến bộ, cản trở ly hôn tự nguyện",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,181,1341
+tội cưỡng ép người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,350,4003
+tội cưỡng đoạt tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,170,1183
+"tội cản trở hoặc gây rối loạn hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,287,3216
+tội cản trở việc thi hành án,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,381,4399
+tội cản trở việc thực hiện nghĩa vụ quân sự,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,335,3895
+tội cản trở đồng đội thực hiện nhiệm vụ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,396,4519
+"tội cố ý bỏ thương binh, tử sĩ hoặc không chăm sóc, cứu chữa thương binh",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,417,4691
+tội cố ý công bố thông tin sai lệch hoặc che giấu thông tin trong hoạt động chứng khoán,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,209,1768
+tội cố ý gây nhiễu có hại,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,294,3311
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,136,742
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong trạng thái tinh thần bị kích động mạnh,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,135,737
+"tội cố ý làm trái quy định về phân phối tiền, hàng cứu trợ",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,231,2087
+tội dâm ô đối với người dưới 16 tuổi,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,146,857
+tội dùng nhục hình,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,373,4291
+"tội dụ dỗ, ép buộc hoặc chứa chấp người dưới 18 tuổi phạm pháp",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,325,3789
+"tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,214,1843
+tội gian lận bảo hiểm y tế,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,215,1858
+tội gian lận trong kinh doanh bảo hiểm,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,213,1822
+tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,145,844
+tội gián điệp,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,110,565
+"tội giả mạo chức vụ, cấp bậc, vị trí công tác",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,339,3922
+tội giả mạo trong công tác,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,359,4115
+tội giết hoặc vứt bỏ con mới đẻ,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,124,657
+tội giết người,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,123,636
+tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,126,663
+tội giết người trong trạng thái tinh thần bị kích động mạnh,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,125,660
+tội gây rối trật tự công cộng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,318,3703
+"tội gây rối trật tự phiên tòa, phiên họp",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,391,4476
+tội gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong khi thi hành công vụ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,137,748
+tội gây ô nhiễm môi trường,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,235,2186
+tội hiếp dâm,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,141,774
+tội hiếp dâm người dưới 16 tuổi,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,142,793
+tội hoạt động nhằm lật đổ chính quyền nhân dân,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,109,560
+tội hành hung đồng đội,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,398,4543
+tội hành hạ người khác,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,140,768
+"tội hành nghề mê tín, dị đoan",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,320,3719
+tội hủy hoại hoặc cố ý làm hư hỏng tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,178,1313
+"tội hủy hoại hoặc cố ý làm hư hỏng vũ khí quân dụng, trang bị kỹ thuật quân sự",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,413,4669
+tội hủy hoại nguồn lợi thủy sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,242,2312
+tội hủy hoại rừng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,243,2335
+"tội in, phát hành, mua bán trái phép hóa đơn, chứng từ thu nộp ngân sách nhà nước",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,203,1710
+tội khai báo hoặc tự nguyện làm việc cho địch khi bị bắt làm tù binh,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,400,4562
+tội không chấp hành lệnh gọi quân nhân dự bị nhập ngũ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,333,3886
+tội không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,132,689
+tội không tố giác tội phạm,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,390,4473
+tội khủng bố,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,299,3380
+tội khủng bố nhằm chống chính quyền nhân dân,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,113,583
+tội loạn luân,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,184,1352
+tội làm chết người trong khi thi hành công vụ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,127,666
+"tội làm giả tài liệu trong hồ sơ chào bán, niêm yết chứng khoán",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,212,1814
+"tội làm lây lan dịch bệnh nguy hiểm cho động vật, thực vật",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,241,2300
+tội làm lây lan dịch bệnh truyền nhiễm nguy hiểm cho người,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,240,2288
+tội làm lính đánh thuê,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,425,4728
+"tội làm mất hoặc vô ý làm hư hỏng vũ khí quân dụng, phương tiện kỹ thuật quân sự",giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,414,4677
+tội làm mất tài liệu bí mật công tác quân sự,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,407,4624
+tội làm nhục người khác,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,155,993
+tội làm nhục đồng đội,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,397,4532
+"tội làm sai lệch hồ sơ vụ án, vụ việc",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,375,4322
+"tội làm sai lệch kết quả bầu cử, kết quả trưng cầu ý dân",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,161,1077
+tội làm trái quy định về việc thực hiện nghĩa vụ quân sự,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,334,3891
+"tội làm, buôn bán tem giả, vé giả",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,202,1696
+"tội làm, tàng trữ, phát tán hoặc tuyên truyền thông tin, tài liệu, vật phẩm nhằm chống nhà nước cộng hòa xã hội chủ nghĩa việt nam",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,117,609
+"tội làm, tàng trữ, vận chuyển, lưu hành công cụ chuyển nhượng giả hoặc các giấy tờ có giá giả khác",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,208,1762
+"tội làm, tàng trữ, vận chuyển, lưu hành tiền giả",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,207,1756
+tội lôi kéo người khác sử dụng trái phép chất ma túy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,258,2749
+"tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,355,4062
+tội lạm dụng nhu cầu quân sự trong khi thực hiện nhiệm vụ,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,416,4688
+tội lạm dụng tín nhiệm chiếm đoạt tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,175,1287
+tội lạm quyền trong khi thi hành công vụ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,357,4090
+tội lập quỹ trái phép,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,205,1732
+"tội lợi dụng chức vụ, quyền hạn bắt, giữ, giam người trái pháp luật",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,377,4349
+"tội lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi",giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,358,4099
+"tội lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,356,4082
+"tội lợi dụng các quyền tự do dân chủ xâm phạm lợi ích của nhà nước, quyền, lợi ích hợp pháp của tổ chức, cá nhân",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,331,3877
+"tội lợi dụng ảnh hưởng đối với người có chức vụ, quyền hạn để trục lợi",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,366,4207
+tội lừa dối khách hàng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,198,1641
+tội lừa đảo chiếm đoạt tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,174,1264
+tội mua bán người,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,150,907
+tội mua bán người dưới 16 tuổi,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,151,927
+tội mua bán trái phép chất ma túy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,251,2565
+"tội mua bán, chiếm đoạt mô hoặc bộ phận cơ thể người",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,154,977
+"tội mua chuộc hoặc cưỡng ép người khác trong việc khai báo, cung cấp tài liệu",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,384,4423
+tội mua dâm người dưới 18 tuổi,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,329,3857
+tội môi giới hối lộ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,365,4190
+tội môi giới mại dâm,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,328,3843
+"tội ngược đãi hoặc hành hạ ông bà, cha mẹ, vợ chồng, con, cháu hoặc người có công nuôi dưỡng mình",giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,185,1354
+"tội ngược đãi tù binh, hàng binh",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,420,4713
+tội nhận hối lộ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,354,4042
+"tội nhập khẩu, phát tán các loài ngoại lai xâm hại",giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,246,2414
+tội phá hoại chính sách đoàn kết,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,116,601
+tội phá hoại cơ sở vật chất - kỹ thuật của nước cộng hòa xã hội chủ nghĩa việt nam,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,114,593
+"tội phá hoại hòa bình, gây chiến tranh xâm lược",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,421,4717
+tội phá hoại việc thực hiện các chính sách kinh tế - xã hội,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,115,597
+"tội phá hủy công trình, cơ sở, phương tiện quan trọng về an ninh quốc gia",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,303,3430
+tội phá rối an ninh,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,118,616
+tội phá thai trái phép,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,316,3656
+"tội phát tán chương trình tin học gây hại cho hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,286,3197
+tội phạm,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,1,8.1,60
+tội phạm chiến tranh,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,423,4723
+tội phạm đặc biệt nghiêm trọng,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,1,9.1.d,67
+tội phản bội tổ quốc,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,108,556
+tội quảng cáo gian dối,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,197,1638
+tội quấy nhiễu nhân dân,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,415,4680
+tội ra bản án trái pháp luật,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,370,4250
+tội ra mệnh lệnh trái pháp luật,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,393,4488
+tội ra quyết định trái pháp luật,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,371,4267
+tội rửa tiền,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,324,3762
+tội sản xuất trái phép chất ma túy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,248,2441
+"tội sản xuất, buôn bán hàng giả là lương thực, thực phẩm, phụ gia thực phẩm",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,193,1521
+"tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,194,1554
+"tội sản xuất, buôn bán hàng giả là thức ăn dùng để chăn nuôi, phân bón, thuốc thú y, thuốc bảo vệ thực vật, giống cây trồng, giống vật nuôi",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,195,1587
+"tội sản xuất, mua bán, trao đổi hoặc tặng cho công cụ, thiết bị, phần mềm để sử dụng vào mục đích trái pháp luật",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,285,3184
+"tội sản xuất, tàng trữ, vận chuyển hoặc mua bán phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy",giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,254,2680
+"tội sản xuất, tàng trữ, vận chuyển, sử dụng hoặc mua bán trái phép chất cháy, chất độc",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,311,3572
+"tội sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,309,3537
+"tội sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,290,3268
+tội sử dụng người dưới 16 tuổi vào mục đích khiêu dâm,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,147,870
+tội sử dụng thông tin nội bộ để mua bán chứng khoán,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,210,1783
+tội sử dụng trái phép tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,177,1303
+"tội sử dụng trái phép tần số vô tuyến điện dành riêng cho mục đích cấp cứu, an toàn, tìm kiếm, cứu hộ, cứu nạn, quốc phòng, an ninh",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,293,3305
+"tội sửa chữa và sử dụng giấy chứng nhận, các tài liệu của cơ quan, tổ chức",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,340,3924
+"tội tha trái pháp luật người bị bắt, người đang bị tạm giữ, tạm giam, người đang chấp hành án phạt tù",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,378,4367
+tội tham ô tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,353,4022
+tội thao túng thị trường chứng khoán,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,211,1795
+tội thiếu trách nhiệm gây hậu quả nghiêm trọng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,360,4132
+"tội thiếu trách nhiệm gây thiệt hại đến tài sản của nhà nước, cơ quan, tổ chức, doanh nghiệp",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,179,1331
+"tội thiếu trách nhiệm trong việc giữ vũ khí, vật liệu nổ, công cụ hỗ trợ gây hậu quả nghiêm trọng",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,308,3522
+"tội thiếu trách nhiệm để người bị bắt, người bị tạm giữ, tạm giam, người đang chấp hành án phạt tù trốn",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,376,4333
+"tội thông đồng, bao che cho người nộp thuế gây hậu quả nghiêm trọng",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,223,1983
+tội truyền bá văn hóa phẩm đồi trụy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,326,3801
+"tội trốn khỏi nơi giam, giữ hoặc trốn khi đang bị áp giải, đang bị xét xử",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,386,4437
+tội trốn thuế,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,200,1667
+tội trốn tránh nghĩa vụ quân sự,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,332,3880
+tội trốn tránh nhiệm vụ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,403,4593
+tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,121,628
+"tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,216,1873
+"tội trồng cây thuốc phiện, cây côca, cây cần sa hoặc các loại cây khác có chứa chất ma túy",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,247,2430
+tội trộm cắp tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,173,1242
+"tội tuyển mộ, huấn luyện hoặc sử dụng lính đánh thuê",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,424,4726
+tội tài trợ khủng bố,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,300,3390
+tội tàng trữ trái phép chất ma túy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,249,2474
+"tội tàng trữ, vận chuyển hàng cấm",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,191,1456
+"tội tàng trữ, vận chuyển, mua bán hoặc chiếm đoạt tiền chất dùng vào việc sản xuất trái phép chất ma túy",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,253,2657
+tội tổ chức mang thai hộ vì mục đích thương mại,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,187,1363
+tội tổ chức tảo hôn,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,183,1350
+tội tổ chức đua xe trái phép,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,265,2865
+tội tổ chức đánh bạc hoặc gá bạc,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,322,3734
+"tội tổ chức, cưỡng ép, xúi giục người khác trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,120,624
+"tội tổ chức, môi giới cho người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,349,3989
+"tội tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại việt nam trái phép",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,348,3975
+tội từ chối hoặc trốn tránh nghĩa vụ cấp dưỡng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,186,1361
+"tội từ chối khai báo, từ chối kết luận giám định, định giá tài sản hoặc từ chối cung cấp tài liệu",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,383,4420
+"tội vi phạm chế độ một vợ, một chồng",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,182,1343
+"tội vi phạm các quy định về bảo vệ và sử dụng di tích lịch sử - văn hóa, danh lam, thắng cảnh gây hậu quả nghiêm trọng",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,345,3966
+tội vi phạm các quy định về bảo đảm an toàn trong chiến đấu hoặc trong huấn luyện,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,411,4660
+tội vi phạm các quy định về sử dụng đất đai,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,228,2054
+tội vi phạm quy chế về khu vực biên giới,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,346,3969
+"tội vi phạm quy định về an toàn lao động, vệ sinh lao động, về an toàn ở nơi đông người",giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,295,3318
+tội vi phạm quy định về an toàn thực phẩm,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,317,3669
+tội vi phạm quy định về an toàn vận hành công trình điện lực,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,314,3625
+"tội vi phạm quy định về bảo quản, quản lý hóa đơn, chứng từ thu nộp ngân sách nhà nước",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,204,1726
+tội vi phạm quy định về bảo vệ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,410,4646
+tội vi phạm quy định về bảo vệ động vật hoang dã,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,234,2159
+"tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,244,2366
+"tội vi phạm quy định về bồi thường, hỗ trợ, tái định cư khi nhà nước thu hồi đất",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,230,2075
+tội vi phạm quy định về cung ứng điện,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,199,1651
+tội vi phạm quy định về cạnh tranh,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,217,1892
+"tội vi phạm quy định về duy tu, sửa chữa, quản lý công trình giao thông",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,281,3137
+tội vi phạm quy định về giam giữ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,388,4450
+tội vi phạm quy định về hoạt động bán đấu giá tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,218,1918
+"tội vi phạm quy định về hoạt động ngân hàng, hoạt động khác liên quan đến hoạt động ngân hàng",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,206,1740
+tội vi phạm quy định về hoạt động xuất bản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,344,3956
+"tội vi phạm quy định về khai thác, bảo vệ rừng và lâm sản",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,232,2095
+"tội vi phạm quy định về khám bệnh, chữa bệnh, sản xuất, pha chế, cấp phát, bán thuốc hoặc dịch vụ y tế khác",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,315,3641
+tội vi phạm quy định về kinh doanh theo phương thức đa cấp,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,217a,1908
+"tội vi phạm quy định về nghiên cứu, thăm dò, khai thác tài nguyên",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,227,2035
+"tội vi phạm quy định về phòng cháy, chữa cháy",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,313,3609
+"tội vi phạm quy định về phòng ngừa, ứng phó, khắc phục sự cố môi trường",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,237,2226
+"tội vi phạm quy định về quản lý chất cháy, chất độc",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,312,3594
+"tội vi phạm quy định về quản lý chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,259,2768
+"tội vi phạm quy định về quản lý chất phóng xạ, vật liệu hạt nhân",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,310,3556
+tội vi phạm quy định về quản lý chất thải nguy hại,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,236,2217
+tội vi phạm quy định về quản lý khu bảo tồn thiên nhiên,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,245,2397
+tội vi phạm quy định về quản lý rừng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,233,2142
+tội vi phạm quy định về quản lý và sử dụng vốn đầu tư công gây hậu quả nghiêm trọng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,220,1939
+"tội vi phạm quy định về quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,307,3506
+"tội vi phạm quy định về quản lý, sử dụng tài sản nhà nước gây thất thoát, lãng phí",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,219,1930
+tội vi phạm quy định về sử dụng người lao động dưới 16 tuổi,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,296,3335
+"tội vi phạm quy định về sử dụng vũ khí quân dụng, trang bị kỹ thuật quân sự",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,412,4663
+tội vi phạm quy định về tham gia giao thông đường bộ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,260,2784
+"tội vi phạm quy định về trực ban, trực chiến, trực chỉ huy",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,409,4638
+tội vi phạm quy định về điều khiển tàu bay,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,277,3072
+tội vi phạm quy định về đầu tư công trình xây dựng gây hậu quả nghiêm trọng,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,224,1994
+tội vu khống,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,156,1007
+tội vô ý gây thiệt hại nghiêm trọng đến tài sản,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,180,1336
+tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,139,761
+tội vô ý làm chết người,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,128,672
+tội vô ý làm chết người do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,129,675
+tội vận chuyển trái phép chất ma túy,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,250,2519
+"tội vận chuyển trái phép hàng hóa, tiền tệ qua biên giới",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,189,1403
+"tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,289,3253
+tội xâm phạm an ninh lãnh thổ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,111,573
+"tội xâm phạm bí mật hoặc an toàn thư tín, điện thoại, điện tín hoặc hình thức trao đổi thông tin riêng tư khác của người khác",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,159,1056
+tội xâm phạm chỗ ở của người khác,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,158,1043
+tội xâm phạm quyền bình đẳng giới,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,165,1113
+"tội xâm phạm quyền của công dân về bầu cử, ứng cử hoặc biểu quyết khi nhà nước trưng cầu ý dân",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,160,1070
+"tội xâm phạm quyền hội họp, lập hội của công dân",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,163,1095
+"tội xâm phạm quyền khiếu nại, tố cáo",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,166,1120
+tội xâm phạm quyền sở hữu công nghiệp,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,226,2022
+"tội xâm phạm quyền tác giả, quyền liên quan",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,225,2007
+"tội xâm phạm quyền tự do ngôn luận, tự do báo chí, tiếp cận thông tin, quyền biểu tình của công dân",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,167,1131
+"tội xâm phạm quyền tự do tín ngưỡng, tôn giáo của người khác",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,164,1104
+"tội xâm phạm thi thể, mồ mả, hài cốt",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,319,3712
+"tội xúc phạm quốc kỳ, quốc huy, quốc ca",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,351,4014
+tội xúi giục hoặc giúp người khác tự sát,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,131,684
+tội ép buộc người có thẩm quyền trong hoạt động tư pháp làm trái pháp luật,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,372,4281
+tội đe dọa giết người,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,133,696
+tội điều khiển phương tiện hàng hải vi phạm quy định về hàng hải của nước cộng hòa xã hội chủ nghĩa việt nam,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,284,3174
+tội điều khiển tàu bay vi phạm quy định về hàng không của nước cộng hòa xã hội chủ nghĩa việt nam,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,283,3170
+tội điều động hoặc giao cho người không đủ điều kiện điều khiển tàu bay,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,280,3121
+tội đua xe trái phép,giữ,LEGAL_CONCEPT,mẫu cũ,,,,1,1,266,2888
+tội đào ngũ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,402,4580
+tội đào nhiệm,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,363,4166
+tội đánh bạc,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,321,3726
+"tội đánh tháo người bị bắt, bị tạm giữ, tạm giam, người đang bị áp giải, xét xử, chấp hành án phạt tù",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,387,4442
+tội đánh tráo người dưới 01 tuổi,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,152,950
+tội đăng ký hộ tịch trái pháp luật,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,336,3898
+tội đưa chất thải vào lãnh thổ việt nam,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,239,2270
+"tội đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,288,3239
+tội đưa hối lộ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,364,4173
+"tội đưa vào sử dụng phương tiện giao thông cơ giới đường bộ, xe máy chuyên dùng không bảo đảm an toàn",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,262,2820
+"tội đưa vào sử dụng tàu bay, thiết bị bảo đảm hoạt động bay không bảo đảm an toàn",giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,279,3105
+tội đầu cơ,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,196,1617
+tội đầu hàng địch,giữ,LEGAL_CONCEPT,tiêu đề tội danh,,,,1,1,399,4551
+vi phạm hành chính,giữ,ACTION,đối chiếu seed theo tên,C0011,,,1,4,2.1,28
+vi phạm hành chính có tổ chức,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,4,2.7,34
+vi phạm hành chính nhiều lần,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,4,2.6,33
+vi phạm nghiêm trọng thủ tục tố tụng,giữ,LEGAL_CONCEPT,kiểu theo dấu hiệu từ vựng,,,,1,2,4.1.o,48
+viện kiểm sát,giữ,ORGANIZATION,mẫu cũ,,,,1,2,34.1.b,162
+viện kiểm sát có thẩm quyền,giữ,ORGANIZATION,kiểu theo dấu hiệu từ vựng,,,,1,2,4.1.p,49
+viện kiểm sát nhân dân tối cao,giữ,ORGANIZATION,kiểu theo dấu hiệu từ vựng,,,,1,2,493.2,3247
+văn bản tố tụng,giữ,OBJECT,mẫu cũ,,,,1,2,132.1,1136
+vật chính,giữ,OBJECT,mẫu cũ,,,,1,3,110.1,556
+vật cùng loại,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,3,113.1,568
+vật phụ,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,3,110.2,557
+vật tiêu hao,giữ,OBJECT,kiểu theo dấu hiệu từ vựng,,,,1,3,112.1,564
+xử phạt vi phạm hành chính,giữ,ACTION,đối chiếu seed theo tên,C0012,,,1,4,2.2,29
+địa điểm mở thừa kế,giữ,LOCATION,kiểu theo dấu hiệu từ vựng,,,,1,3,611.2,2610
+địa điểm trả nợ,giữ,LOCATION,kiểu theo dấu hiệu từ vựng,,,,1,3,466.3,2029

@@ -1,0 +1,22 @@
+{
+  "_mo_ta": "Q02. Người chưa có tiền án, tiền sự; lên kế hoạch trộm 'mấy cây vàng' của hàng xóm; trộm xong mới biết là vàng giả, giá trị chưa tới 1 triệu đồng. Hỏi đi tù hay chỉ phạt hành chính. Chưa biết: ngày phạm tội, tuổi, giá trị chính xác (ghi 999.999 đồng = cận trên 'chưa tới 1 triệu'), có gây ảnh hưởng xấu ANTT không. Phương tiện kiếm sống chính / di vật cổ vật: nhận định là không (vàng giả là đồ trang sức giả, câu hỏi không nói gì thêm).",
+  "su_kien": {
+    "HV:trom_cap": true,
+    "DT:tai_san_cua_nguoi_khac": true,
+    "SK:da_bi_ket_an": [],
+    "SK:da_bi_xu_phat_vphc": [],
+    "DT:phuong_tien_kiem_song_chinh": false,
+    "DT:di_vat_co_vat": false,
+    "DT:bao_vat_quoc_gia": false
+  },
+  "so_lieu": {
+    "gia_tri_tai_san": 999999,
+    "so_lan_pham_toi": 1
+  },
+  "danh_gia": {
+    "TC:anh_huong_xau_an_ninh_trat_tu": {
+      "gia_tri": false,
+      "ly_do": "Nhận định: trộm lén trong nhà hàng xóm, tài sản là vàng giả dưới 1 triệu; câu hỏi không nêu hậu quả gì về an ninh, trật tự (dư luận, tụ tập, gây hoang mang...). Cần xác nhận."
+    }
+  }
+}

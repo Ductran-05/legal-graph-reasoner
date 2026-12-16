@@ -1,0 +1,134 @@
+{
+  "6.1": {
+    "action": [
+      "phạm tội"
+    ],
+    "actor": [
+      "Công dân Việt Nam hoặc pháp nhân thương mại Việt Nam"
+    ],
+    "consequence": [
+      "có thể bị truy cứu trách nhiệm hình sự tại Việt Nam"
+    ]
+  },
+  "19.1": {
+    "action": [
+      "không tố giác"
+    ],
+    "actor": [
+      "Người nào"
+    ],
+    "legal": [
+      "tội không tố giác tội phạm"
+    ],
+    "consequence": [
+      "phải chịu trách nhiệm hình sự"
+    ]
+  },
+  "19.2": {
+    "action": [
+      "không tố giác"
+    ],
+    "actor": [
+      "ông, bà, cha, mẹ, con, cháu, anh chị em ruột, vợ hoặc chồng của người phạm tội"
+    ],
+    "consequence": [
+      "không phải chịu trách nhiệm hình sự"
+    ]
+  },
+  "19.3": {
+    "action": [
+      "không tố giác"
+    ],
+    "actor": [
+      "Người không tố giác"
+    ],
+    "legal": [
+      "tội phạm đặc biệt nghiêm trọng"
+    ],
+    "consequence": [
+      "không phải chịu trách nhiệm hình sự"
+    ]
+  },
+  "30.body": {
+    "object_state": [
+      "biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước được quy định trong Bộ luật này"
+    ],
+    "purpose": [
+      "tước bỏ hoặc hạn chế quyền, lợi ích của người, pháp nhân thương mại đó"
+    ]
+  },
+  "33.1": {},
+  "33.1.a": {},
+  "33.1.b": {},
+  "33.1.c": {},
+  "33.2": {},
+  "33.2.a": {
+    "penalties": [
+      "Cấm kinh doanh",
+      "cấm hoạt động trong một số lĩnh vực nhất định"
+    ]
+  },
+  "33.2.b": {
+    "penalties": [
+      "Cấm huy động vốn"
+    ]
+  },
+  "33.2.c": {
+    "penalties": [
+      "Phạt tiền"
+    ]
+  },
+  "33.3": {
+    "action": [
+      "áp dụng"
+    ],
+    "actor": [
+      "pháp nhân thương mại phạm tội"
+    ],
+    "object": [
+      "hình phạt"
+    ]
+  },
+  "180.1": {
+    "action": [
+      "gây thiệt hại"
+    ],
+    "actor": [
+      "Người nào"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "owner": [
+      "người khác"
+    ],
+    "traits": [
+      "vô ý"
+    ],
+    "values": [
+      "từ 100.000.000 đồng đến dưới 500.000.000 đồng"
+    ],
+    "penalties": [
+      "phạt cảnh cáo",
+      "phạt cải tạo không giam giữ đến 02 năm"
+    ]
+  },
+  "180.2": {
+    "action": [
+      "gây thiệt hại"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "owner": [
+      "người khác"
+    ],
+    "values": [
+      "trị giá 500.000.000 đồng trở lên"
+    ],
+    "penalties": [
+      "phạt cải tạo không giam giữ từ 02 năm đến 03 năm",
+      "phạt tù từ 03 tháng đến 02 năm"
+    ]
+  }
+}

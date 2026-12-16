@@ -1,0 +1,22 @@
+{
+  "finish": "stop",
+  "sources": [
+    "174.1",
+    "174.1.a",
+    "174.1.b",
+    "174.1.c",
+    "174.1.d"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 37.7,
+  "usage": {
+    "prompt_tokens": 1420,
+    "completion_tokens": 4719,
+    "total_tokens": 6139,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{\"action\":\"chiếm đoạt\",\"actor\":\"Người nào\",\"object\":\"tài sản\",\"owner\":\"người khác\",\"methods\":[\"thủ đoạn gian dối\"],\"values\":[\"từ 2.000.000 đồng đến dưới 50.000.000 đồng\",\"dưới 2.000.000 đồng\"],\"penalties\":[\"phạt cải tạo không giam giữ đến 03 năm\",\"phạt tù từ 06 tháng đến 03 năm\"]},\"1\":{\"past\":\"xử phạt vi phạm hành chính về hành vi chiếm đoạt tài sản\",\"prior_action\":\"chiếm đoạt\",\"repeat\":\"còn vi phạm\",\"legal\":[\"tái phạm\"]},\"2\":{\"past\":\"kết án về tội này hoặc về một trong các tội quy định tại các điều 168, 169, 170, 171, 172, 173, 175 và 290 của Bộ luật này\",\"prior_action\":\"kết án\",\"repeat\":\"còn vi phạm\",\"actor_state\":\"chưa được xóa án tích\",\"legal\":[\"tái phạm\"]},\"3\":{\"consequence\":\"ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội\"},\"4\":{\"object_state\":\"phương tiện kiếm sống chính của người bị hại và gia đình họ\"}}"
+}

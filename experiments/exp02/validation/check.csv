@@ -1,0 +1,41 @@
+﻿Tên,Nhãn đọc nguồn,Lý do,Phân luồng,Kiểu,Tệp,Đơn vị,Dòng LF
+tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,270,2962
+"tiền, tài sản bị chiếm đoạt",xem lại,Nhóm đối tượng kèm trạng thái,xem lại,OBJECT,8,11.2.b,101
+hợp đồng phụ,giữ,Cụm có nghĩa độc lập trong nguồn,giữ,LEGAL_CONCEPT,3,402.4,1771
+người chưa thành niên hoặc người đã thành thai,xem lại,Hai nhóm người và điều kiện đi kèm,xem lại,PERSON,3,593.2.a,2545
+người chấp hành án phạt cấm cư trú không cam kết việc chấp hành án,xem lại,Cả mệnh đề phủ định,xem lại,PERSON,6,17.3.s,436
+do một hình thức khác,xem lại,Cần phạm vi giải thích,xem lại,UNRESOLVED,8,2.5,20
+một tháng,xem lại,Đại lượng cụ thể,xem lại,UNRESOLVED,3,146.1.c,736
+bán ngay tài sản,xem lại,Kiểm tra loại tài sản bị lược,xem lại,UNRESOLVED,3,66.2,351
+tội trốn thuế,giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,200,1667
+thành phần của hội đồng định giá tài sản,giữ,Cụm có nghĩa độc lập trong nguồn,xem lại,CATEGORY,5,8.2.a,56
+"họ tên, chữ ký của người ra quyết định xử phạt vi phạm hành chính",xem lại,Tách họ tên và chữ ký,xem lại,UNRESOLVED,4,68.1.l,470
+pháp nhân phi thương mại,giữ,Cụm có nghĩa độc lập trong nguồn,xem lại,ORGANIZATION,3,76.1,405
+tội vu khống,giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,156,1007
+tội vi phạm quy định về hoạt động bán đấu giá tài sản,giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,218,1918
+tội không thi hành án,giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,379,4378
+một lãnh đạo cơ quan chuyên môn thuộc ủy ban nhân dân cấp xã,xem lại,Vai trò trong hội đồng,xem lại,UNRESOLVED,5,8.3.b,60
+đối tượng bị áp dụng biện pháp xử lý hành chính,giữ,Cụm có nghĩa độc lập trong nguồn,xem lại,UNRESOLVED,4,5.2,73
+sở hữu chung của cộng đồng,giữ,Cụm có nghĩa độc lập trong nguồn,giữ,LEGAL_CONCEPT,3,211.1,990
+người bị tuyên bố,nghi nhiễu,Cắt mất trạng thái sau từ là,giữ,PERSON,3,73.3,387
+"sử dụng trái phép hoặc chiếm đoạt pháo nổ, pháo hoa nổ, thuốc pháo",xem lại,Tách nhiều hành vi và vật,xem lại,ACTION,6,13.4.đ,273
+thời hiệu hưởng quyền dân sự,giữ,Cụm có nghĩa độc lập trong nguồn,giữ,TIME,3,150.1,768
+cấm cư trú,giữ,Cụm có nghĩa độc lập trong nguồn,xem lại,UNRESOLVED,1,32.2.b,174
+sử dụng lao động,xem lại,Thiếu điều kiện về đối tượng,giữ,ACTION,6,21.7.đ,545
+"tội vi phạm quy định về quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ",giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,307,3506
+"các chứng cứ, tài liệu liên quan đến vụ án",xem lại,Danh sách có phạm vi,xem lại,UNRESOLVED,2,131.2.c,1130
+tội phạm chiến tranh,giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,423,4723
+"tội sản xuất, buôn bán hàng giả là thức ăn dùng để chăn nuôi, phân bón, thuốc thú y, thuốc bảo vệ thực vật, giống cây trồng, giống vật nuôi",giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,195,1587
+người quản lý di sản,giữ,Cụm có nghĩa độc lập trong nguồn,giữ,PERSON,3,616,2622
+tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,139,761
+"người bị tố giác, người bị kiến nghị khởi tố",xem lại,Hai vai trò riêng,xem lại,PERSON,2,57.1,456
+phương pháp định giá tài sản,giữ,Cụm có nghĩa độc lập trong nguồn,xem lại,UNRESOLVED,5,3.3,23
+người dịch thuật,giữ,Cụm có nghĩa độc lập trong nguồn,xem lại,PERSON,1,382.1,4412
+có môi trường sống thuận lợi cho việc thực hiện biện pháp này,xem lại,Điều kiện tham chiếu biện pháp,xem lại,UNRESOLVED,4,140.1.b,974
+các hình thức xử phạt áp dụng đối với người chưa thành niên,giữ,Cụm có nghĩa độc lập trong nguồn,xem lại,CATEGORY,4,135.1,943
+bắt buộc chữa bệnh,giữ,Cụm có nghĩa độc lập trong nguồn,xem lại,UNRESOLVED,1,46.1.c,254
+bí mật công tác,giữ,Cụm có nghĩa độc lập trong nguồn,xem lại,UNRESOLVED,8,3.10,48
+"kiến nghị phòng ngừa tội phạm, khắc phục vi phạm",xem lại,Nhiều hành vi,xem lại,UNRESOLVED,2,326.3.h,2332
+trụ sở của pháp nhân,giữ,Cụm có nghĩa độc lập trong nguồn,xem lại,UNRESOLVED,3,79.1,428
+"tội hủy hoại hoặc cố ý làm hư hỏng vũ khí quân dụng, trang bị kỹ thuật quân sự",giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,413,4669
+tội cưỡng dâm,giữ,Tên tội danh,giữ,LEGAL_CONCEPT,1,143,813

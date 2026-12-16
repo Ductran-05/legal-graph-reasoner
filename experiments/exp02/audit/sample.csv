@@ -1,0 +1,101 @@
+﻿STT,Nhóm cũ,Tên,Tệp,Đơn vị,Dòng LF,Cách lấy,Đánh giá,Kiểu đề xuất,Ghi chú,Sau sửa
+1,có cờ,hành vi vi phạm,3,169,855,lặp,giữ,ACTION,,còn
+2,có cờ,người phạm tội,1,126,663,lặp,giữ,PERSON,,còn
+3,có cờ,người tham gia phiên tòa,1,391.1,4477,lặp,giữ,PERSON,,còn
+4,có cờ,người khiếu nại,1,166.1.b,1123,lặp,giữ,PERSON,,còn
+5,có cờ,quyền công dân,1,1,18,lặp,giữ,RIGHT,,còn
+6,có cờ,người tham gia tố tụng khác,2,133.2,1150,lặp,xem lại,,Khác phụ thuộc danh sách trước,còn
+7,có cờ,người tố giác,1,369.2.d,4242,lặp,giữ,PERSON,,còn
+8,có cờ,tội vi phạm quy định về điều khiển phương tiện giao thông đường thủy,1,272,2992,tội danh,giữ,LEGAL_CONCEPT,,còn
+9,có cờ,quyền công tố,10,10,63,lặp,giữ,RIGHT,,còn
+10,có cờ,thông báo về di sản cho những người thừa kế,3,617.2.b,2635,mục kê,giữ,ACTION,,còn
+11,có cờ,quyền sử dụng giấy phép,4,125.7,846,lặp,xem lại,,Cần đọc cả biện pháp tước quyền,còn
+12,có cờ,người giám định,1,382.1,4412,lặp,giữ,PERSON,,còn
+13,có cờ,cơ quan nhà nước,2,143.4,1209,lặp,giữ,ORGANIZATION,,còn
+14,có cờ,người đang thi hành công vụ,1,155.2.d,999,lặp,xem lại,,"So với dòng 18, giữ mốc đang",còn
+15,có cờ,đã tham gia với tư cách,2,49.2,391,vế định nghĩa,nhiễu,,Cụm kết thúc trước vai trò,loại
+16,có cờ,"tội sản xuất, buôn bán hàng cấm",1,190,1423,tội danh,giữ,LEGAL_CONCEPT,,còn
+17,có cờ,xử phạt vi phạm hành chính,4,2.2,29,vế định nghĩa,giữ,ACTION,,còn
+18,có cờ,người thi hành công vụ,1,118.1,617,lặp,xem lại,,"So với dòng 14, chưa gộp",còn
+19,có cờ,thành phần của hội đồng định giá tài sản cấp bộ,5,10.3,91,nhóm,xem lại,,Tên nhóm phụ thuộc cấp,còn
+20,có cờ,phạm tội 02 lần trở lên,7,4.7,127,ngoặc kép,xem lại,,"Điều kiện đếm, cần tách số",còn
+21,có cờ,tội cản trở giao thông đường sắt,1,268,2932,tội danh,giữ,LEGAL_CONCEPT,,còn
+22,có cờ,người đứng đầu cơ quan,2,121.2,1036,lặp,giữ,PERSON,,còn
+23,có cờ,hành vi sau đây,1,110.1,566,lặp,nhiễu,,Cụm dẫn nhập,loại
+24,có cờ,người nước ngoài,1,6.2,51,lặp,giữ,PERSON,,còn
+25,có cờ,bị tạm giữ người theo thủ tục hành chính,4,124.1.a,818,mục kê,xem lại,,Trạng thái bị áp dụng biện pháp,còn
+26,có cờ,hành vi phạm tội mới,1,27.3,141,lặp,giữ,ACTION,,còn
+27,có cờ,quyền sở hữu trí tuệ,1,82.3.c,507,lặp,giữ,RIGHT,,còn
+28,có cờ,tội điều động người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,1,263,2835,tội danh,giữ,LEGAL_CONCEPT,,còn
+29,có cờ,người chiếm hữu,3,166.1,848,lặp,giữ,PERSON,,còn
+30,có cờ,tài sản,1,172.1.d,1226,vế định nghĩa,giữ,OBJECT,,còn
+31,có cờ,"lợi dụng chức vụ, quyền hạn",8,3.6,42,ngoặc kép,giữ,ACTION,,còn
+32,có cờ,tội không truy cứu trách nhiệm hình sự người có tội,1,369,4236,tội danh,giữ,LEGAL_CONCEPT,,còn
+33,có cờ,người định giá tài sản,1,382.1,4412,lặp,giữ,PERSON,,còn
+34,có cờ,hành vi phạm tội,1,1,18,lặp,giữ,ACTION,,còn
+35,có cờ,nghĩa vụ quân sự,1,332,3880,lặp,giữ,OBLIGATION,,còn
+36,có cờ,người chứng kiến,2,128.4.c,1105,lặp,giữ,PERSON,,còn
+37,có cờ,cơ quan ngang bộ,4,18.2,179,lặp,giữ,ORGANIZATION,,còn
+38,có cờ,tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,1,138,755,tội danh,giữ,LEGAL_CONCEPT,,còn
+39,có cờ,quyền xử phạt,4,4.1.a,63,lặp,nhiễu,,Cắt mất thẩm trong thẩm quyền,loại
+40,có cờ,"tịch thu tang vật, phương tiện vi phạm hành chính",4,135.1.c,946,mục kê,giữ,SANCTION,,còn
+41,có cờ,hành vi trái pháp luật,1,330.1,3870,lặp,giữ,ACTION,,còn
+42,có cờ,năng lực pháp luật dân sự của pháp nhân,3,86.1,451,vế định nghĩa,giữ,LEGAL_CONCEPT,,còn
+43,có cờ,người làm chứng,1,382.1,4412,lặp,giữ,PERSON,,còn
+44,có cờ,dùng thủ đoạn tinh vi để phạm tội,7,4.12.a,140,vế định nghĩa,giữ,METHOD,,còn
+45,có cờ,thời hạn giải quyết tố giác,10,11,67,lặp,xem lại,,Có thể bị cắt tại dấu phẩy,còn
+46,có cờ,trục xuất,1,32.1.d,168,mục kê,xem lại,,Kiểm phạm vi chế tài,còn
+47,có cờ,người giám hộ,3,42.1,225,lặp,giữ,PERSON,,còn
+48,có cờ,tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,1,134,704,tội danh,giữ,LEGAL_CONCEPT,,còn
+49,có cờ,hành vi dân sự,3,125,611,lặp,nhiễu,,Cắt mất năng lực,loại
+50,có cờ,vi phạm nghiêm trọng,3,423.2,1867,vế định nghĩa,giữ,LEGAL_CONCEPT,,còn
+51,không cờ,kèm theo đơn kháng cáo hoặc cùng với việc trình bày trực tiếp,2,332.3,2379,vế định nghĩa,nhiễu,,Vế phụ trước từ là,loại
+52,không cờ,tội ép buộc người có thẩm quyền trong hoạt động tư pháp làm trái pháp luật,1,372,4281,tội danh,giữ,LEGAL_CONCEPT,,còn
+53,không cờ,tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong trạng thái tinh thần bị kích động mạnh,1,135,737,tội danh,giữ,LEGAL_CONCEPT,,còn
+54,không cờ,tội cưỡng ép người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép,1,350,4003,tội danh,giữ,LEGAL_CONCEPT,,còn
+55,không cờ,đưa ra bằng chứng để chứng minh nội dung tố cáo,2,480.1.b,3132,vế định nghĩa,nhiễu,,Cắt mất phủ định của nội dung tố cáo,loại
+56,không cờ,văn bản tố tụng,2,132.1,1136,vế định nghĩa,giữ,OBJECT,,còn
+57,không cờ,người phạm tội biết rõ người bị xúi giục,7,4.14.b,148,vế định nghĩa,nhiễu,,Thiếu điều kiện về tuổi,loại
+58,không cờ,"tổ chức tôn giáo, tổ chức tôn giáo trực thuộc, tổ chức nước ngoài",6,5.3.đ,68,mục kê,xem lại,,Liệt kê nhiều nhóm,còn
+59,không cờ,có ít nhất một trong các bên tham gia,3,663.2.a,2865,vế định nghĩa,nhiễu,,Mệnh đề dang dở,loại
+60,không cờ,"tội nhập khẩu, phát tán các loài ngoại lai xâm hại",1,246,2414,tội danh,giữ,LEGAL_CONCEPT,,còn
+61,không cờ,cấm đi khỏi nơi cư trú,2,123.1,1059,vế định nghĩa,giữ,LEGAL_CONCEPT,,còn
+62,không cờ,cơ quan điều tra hình sự,2,164.4,1357,lặp,xem lại,,Trong tên văn bản,còn
+63,không cờ,tội không tố giác tội phạm,1,390,4473,tội danh,giữ,LEGAL_CONCEPT,,còn
+64,không cờ,"doanh nghiệp, tổ chức ngoài nhà nước",8,2.3,18,ngoặc kép,giữ,LEGAL_CONCEPT,,còn
+65,không cờ,"tội vi phạm quy định về an toàn lao động, vệ sinh lao động, về an toàn ở nơi đông người",1,295,3318,tội danh,giữ,LEGAL_CONCEPT,,còn
+66,không cờ,không xác định được đối tượng vi phạm hành chính,4,65.1.b,440,mục kê,xem lại,,Mệnh đề phủ định,còn
+67,không cờ,người được đại diện biết mà không phản đối trong một thời hạn hợp lý,3,142.1.b,710,mục kê,xem lại,,Điều kiện kết hợp thời gian,còn
+68,không cờ,viện kiểm sát,2,34.1.b,162,mục kê,giữ,ORGANIZATION,,còn
+69,không cờ,dữ liệu điện tử,2,99.1,896,vế định nghĩa,giữ,OBJECT,,còn
+70,không cờ,vật chính,3,110.1,556,vế định nghĩa,giữ,OBJECT,,còn
+71,không cờ,biện pháp tư pháp đối với người phạm tội,1,46.1,251,nhóm,giữ,CATEGORY,,còn
+72,không cờ,người được chủ sở hữu ủy quyền quản lý tài sản,3,165.1.b,841,mục kê,giữ,PERSON,,còn
+73,không cờ,hợp đồng đơn vụ,3,402.2,1769,vế định nghĩa,giữ,LEGAL_CONCEPT,,còn
+74,không cờ,sau khi bị kết án đã lập công,1,62.2.a,378,mục kê,xem lại,,Gồm mốc và sự kiện,còn
+75,không cờ,tội gian lận trong kinh doanh bảo hiểm,1,213,1822,tội danh,giữ,LEGAL_CONCEPT,,còn
+76,không cờ,tội đua xe trái phép,1,266,2888,tội danh,giữ,LEGAL_CONCEPT,,còn
+77,không cờ,người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng,7,2.14,63,ngoặc kép,xem lại,,Mệnh đề nhiều trạng thái,còn
+78,không cờ,cuối tháng là ngày cuối cùng của tháng,3,146.2.c,745,mục kê,xem lại,,Mệnh đề thời gian,còn
+79,không cờ,người phạm tội ăn năn hối cải,7,2.17.b,78,vế định nghĩa,xem lại,,Cần tách chủ thể và trạng thái,còn
+80,không cờ,người khuyết tật nặng hoặc khuyết tật đặc biệt nặng,7,4.10.b,134,"ngoặc kép,vế định nghĩa",xem lại,,Hai mức độ nối bằng hoặc,còn
+81,không cờ,cản trở việc xử lý hành vi bạo lực gia đình,6,48.2.a,920,mục kê,giữ,ACTION,,còn
+82,không cờ,"tội làm mất hoặc vô ý làm hư hỏng vũ khí quân dụng, phương tiện kỹ thuật quân sự",1,414,4677,tội danh,giữ,LEGAL_CONCEPT,,còn
+83,không cờ,hồ sơ đề nghị,4,97.3,652,vế định nghĩa,xem lại,,Thiếu loại hồ sơ,còn
+84,không cờ,"tội ngược đãi hoặc hành hạ ông bà, cha mẹ, vợ chồng, con, cháu hoặc người có công nuôi dưỡng mình",1,185,1354,tội danh,giữ,LEGAL_CONCEPT,,còn
+85,không cờ,tội lạm dụng nhu cầu quân sự trong khi thực hiện nhiệm vụ,1,416,4688,tội danh,giữ,LEGAL_CONCEPT,,còn
+86,không cờ,tội hiếp dâm,1,141,774,tội danh,giữ,LEGAL_CONCEPT,,còn
+87,không cờ,dùng thủ đoạn xảo quyệt,8,4.1,50,ngoặc kép,giữ,METHOD,,còn
+88,không cờ,tội cung cấp tài liệu sai sự thật hoặc khai báo gian dối,1,382,4411,tội danh,giữ,LEGAL_CONCEPT,,còn
+89,không cờ,các cơ quan của bộ đội biên phòng,2,35.1.a,170,mục kê,xem lại,,Nhóm cơ quan,còn
+90,không cờ,tin báo về tội phạm,2,144.2,1214,vế định nghĩa,giữ,LEGAL_CONCEPT,,còn
+91,không cờ,"tội sản xuất, tàng trữ, vận chuyển hoặc mua bán phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy",1,254,2680,tội danh,giữ,LEGAL_CONCEPT,,còn
+92,không cờ,giữ bí mật nội dung di chúc,3,641.3.a,2751,mục kê,giữ,ACTION,,còn
+93,không cờ,"các biên bản tố tụng do cơ quan điều tra, viện kiểm sát lập",2,131.2.b,1129,mục kê,xem lại,,Loại tài liệu và cơ quan lập,còn
+94,không cờ,sở hữu chung theo phần,3,209.1,983,vế định nghĩa,giữ,LEGAL_CONCEPT,,còn
+95,không cờ,người đang,3,655.3,2820,vế định nghĩa,nhiễu,,Thiếu vị ngữ,loại
+96,không cờ,hội đồng xét xử sơ thẩm,2,254.1,1941,vế định nghĩa,giữ,ORGANIZATION,,còn
+97,không cờ,tội giết hoặc vứt bỏ con mới đẻ,1,124,657,tội danh,giữ,LEGAL_CONCEPT,,còn
+98,không cờ,"tội lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi",1,358,4099,tội danh,giữ,LEGAL_CONCEPT,,còn
+99,không cờ,tên gọi của pháp nhân,3,77.2.a,411,mục kê,xem lại,,Thuộc tính của pháp nhân,còn
+100,không cờ,cố tình thực hiện tội phạm đến cùng,7,4.6,125,ngoặc kép,giữ,ACTION,,còn

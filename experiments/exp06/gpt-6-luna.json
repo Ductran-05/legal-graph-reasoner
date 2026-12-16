@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1192,
+    "total_tokens": 1194,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1634
+  },
+  "content": "```json\n{\n  \"edges\": [\n    [\"172.1\", \"HAS_ACTION\", \"tmp/take\"],\n    [\"172.1\", \"HAS_CHARACTERISTIC\", \"tmp/open\"],\n    [\"172.1\", \"HAS_VALUE\", [2000000, 50000000, true, false]],\n    [\"172.1\", \"HAS_VALUE\", [null, 2000000, null, false]],\n    [\"174.1\", \"HAS_ACTION\", \"tmp/take\"],\n    [\"174.1\", \"HAS_METHOD\", \"tmp/fraud\"],\n    [\"174.1\", \"HAS_VALUE\", [2000000, 50000000, true, false]],\n    [\"174.1\", \"HAS_VALUE\", [null, 2000000, null, false]],\n    [\"172.2.a\", \"HAS_VALUE\", [50000000, 200000000, true, false]],\n    [\"174.2.c\", \"HAS_VALUE\", [50000000, 200000000, true, false]],\n    [\"172.2.c\", \"REQUIRES\", \"tmp/danger\"],\n    [\"174.2.d\", \"REQUIRES\", \"tmp/danger\"]\n  ]\n}\n```",
+  "finish": "stop"
+}

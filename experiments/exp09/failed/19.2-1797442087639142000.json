@@ -1,0 +1,18 @@
+{
+  "finish": "stop",
+  "sources": [
+    "19.2"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 6.3,
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 935,
+    "total_tokens": 937,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1092
+  },
+  "content": "```json\n{\n  \"2\": {\n    \"legal\": \"không phải chịu trách nhiệm hình sự\"\n  }\n}\n```"
+}

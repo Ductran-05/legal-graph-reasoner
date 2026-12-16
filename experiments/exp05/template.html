@@ -1,0 +1,31 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Điều 172 và 174 · Đồ thị ngữ nghĩa</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1200px;background:#f4f5f2;color:#183137;font:16px/1.55 system-ui;padding:3vw}small{font-weight:650;color:#496566;letter-spacing:.06em}h1{font:600 clamp(26px,4vw,42px) Georgia;margin:12px 0}main{display:grid;grid-template-columns:220px 1fr;gap:24px}button,select{font:inherit;border:1px solid #ccd9d4;border-radius:8px;background:white;padding:8px 14px;cursor:pointer;color:inherit}button:hover,button.on{background:#164b48;color:white}nav{display:flex;gap:6px;flex-wrap:wrap}aside{padding:12px 0}aside button{border-radius:5px;font-size:14px;padding:6px;margin:2px}article{background:#fff;border-radius:16px;padding:22px;min-width:0}blockquote{margin:10px 0 18px;border-left:3px solid #cc9648;background:#fff8e9;padding:15px;font:18px/1.65 Georgia}section{display:grid;grid-template-columns:1fr minmax(128px,1fr) 1fr;align-items:center;gap:9px;margin:14px 0}section div{padding:9px;border-radius:8px;background:#eaf0fa;text-align:center;overflow-wrap:anywhere}.proposal{background:#fcead2}.seed{background:#d8f4e5}.source{background:#e8e6f9}section span{text-align:center;font:12px monospace;overflow-wrap:anywhere;color:#416871}span b{display:block;font-size:22px}i{display:block;font:11px system-ui;color:#466164}details{margin:12px 0}summary{cursor:pointer}select{max-width:100%;margin:10px 0}footer{margin:24px 0;font-size:13px} @media(max-width:720px){main{display:block}article{padding:12px}section{grid-template-columns:1fr 90px 1fr;font-size:13px}}
+</style>
+<small>EXP05 · BLHS 135/VBHN-VPQH · 05/09/2025</small>
+<h1>Hai điều luật, một đồ thị</h1>
+<p>Chọn một đơn vị để xem các cạnh có nguồn tại đó. Chọn khái niệm để tìm các đơn vị dùng chung.</p>
+<select id="concept" aria-label="Tìm khái niệm"></select><nav id="refs"></nav>
+<main><aside id="menu"></aside><article id="panel"></article></main>
+<footer>Màu tím chỉ đơn vị luật, xanh dương chỉ biến cục bộ, xanh lá chỉ ứng viên RC1, cam chỉ đề xuất mới. Các nhánh điều kiện cần đọc cùng phần dẫn. Mô hình thử nghiệm cần xác nhận.</footer>
+<script>
+const {units:U,nodes:N,triples:T}=__DATA__;
+const el=id=>document.getElementById(id),keys=Object.keys(U),button=u=>'<button data-u="'+u+'">'+u+'</button>';
+el('menu').innerHTML=['172','174'].map(a=>'<h3>Điều '+a+'</h3>'+button(a)+[1,2,3,4,5].map(k=>'<div>'+keys.filter(u=>u===a+'.'+k||u.startsWith(a+'.'+k+'.')).map(button).join('')+'</div>').join('')).join('');
+function box(id){const n=N[id];return '<div class="'+n.kind+'">'+n.name+'<i>'+n.type+' · '+n.id+'</i></div>'}
+function show(u){
+const d=U[u],ts=T.filter(t=>t.source===u);
+document.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.u===u));
+el('panel').innerHTML='<small>BLHS · '+u+' · DÒNG '+d.line+'</small><blockquote>'+d.text+'</blockquote>'+
+(d.parent?'<details><summary>Xem đơn vị cha '+d.parent+'</summary>'+U[d.parent].text+'</details>':'')+
+(d.retired?'<p>Đã bãi bỏ. Chỉ giữ liên kết cấu trúc.</p>':'')+
+ts.map(t=>'<section>'+box(t.subject)+'<span>'+t.predicate+'<b>⟶</b>'+t.role+'</span>'+box(t.object)+'</section>').join('')+
+'<details><summary>JSON · '+ts.length+' cạnh và thông tin nhánh</summary><pre style="overflow:auto"></pre></details>';
+el('panel').querySelector('pre').textContent=JSON.stringify({unit:d,triples:ts},null,2)
+}
+document.onclick=e=>{if(e.target.dataset.u)show(e.target.dataset.u)};
+const sel=el('concept');sel.innerHTML=Object.values(N).filter(x=>['proposal','seed'].includes(x.kind)).map(x=>'<option value="'+x.id+'">'+x.name+' · '+x.type+'</option>').join('');
+sel.onchange=()=>{const ids=[...new Set(T.filter(t=>t.object===sel.value).map(t=>t.source))];el('refs').innerHTML=ids.map(button).join('');show(ids[0])};
+sel.value='tmp/take';sel.onchange()
+</script></html>

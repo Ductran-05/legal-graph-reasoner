@@ -1,0 +1,24 @@
+{
+  "finish": "stop",
+  "sources": [
+    "174.2",
+    "174.2.a",
+    "174.2.b",
+    "174.2.c",
+    "174.2.d",
+    "174.2.đ",
+    "174.2.e"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 11.9,
+  "usage": {
+    "prompt_tokens": 1278,
+    "completion_tokens": 1858,
+    "total_tokens": 3136,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{\"penalties\":[\"phạt tù từ 02 năm đến 07 năm\"]},\"1\":{\"traits\":[\"Có tổ chức\"]},\"2\":{\"traits\":[\"Có tính chất chuyên nghiệp\"]},\"3\":{\"values\":[\"từ 50.000.000 đồng đến dưới 200.000.000 đồng\"]},\"4\":{\"legal\":[\"Tái phạm nguy hiểm\"]},\"5\":{\"methods\":[\"Lợi dụng chức vụ, quyền hạn\",\"lợi dụng danh nghĩa cơ quan, tổ chức\"]},\"6\":{\"methods\":[\"Dùng thủ đoạn xảo quyệt\"]}}"
+}

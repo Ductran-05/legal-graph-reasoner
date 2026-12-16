@@ -1,0 +1,298 @@
+{
+  "172.1": {
+    "action": [
+      "chiếm đoạt"
+    ],
+    "actor": [
+      "Người nào"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "owner": [
+      "người khác"
+    ],
+    "traits": [
+      "công nhiên"
+    ],
+    "values": [
+      "từ 2.000.000 đồng đến dưới 50.000.000 đồng",
+      "dưới 2.000.000 đồng"
+    ],
+    "penalties": [
+      "phạt cải tạo không giam giữ đến 03 năm",
+      "phạt tù từ 06 tháng đến 03 năm"
+    ]
+  },
+  "172.1.a": {
+    "legal": [
+      "Đã bị xử phạt vi phạm hành chính"
+    ],
+    "prior_action": [
+      "chiếm đoạt"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "repeat": [
+      "còn vi phạm"
+    ]
+  },
+  "172.1.b": {
+    "actor_state": [
+      "chưa được xóa án tích"
+    ],
+    "repeat": [
+      "còn vi phạm"
+    ]
+  },
+  "172.1.c": {},
+  "172.1.d": {
+    "object_state": [
+      "phương tiện kiếm sống chính"
+    ]
+  },
+  "172.2": {
+    "penalties": [
+      "phạt tù từ 02 năm đến 07 năm"
+    ]
+  },
+  "172.2.a": {
+    "action": [
+      "chiếm đoạt"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "values": [
+      "trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng"
+    ]
+  },
+  "172.2.b": {
+    "action": [
+      "hành hung"
+    ],
+    "purpose": [
+      "tẩu thoát"
+    ]
+  },
+  "172.2.c": {
+    "legal": [
+      "tái phạm"
+    ],
+    "traits": [
+      "nguy hiểm"
+    ]
+  },
+  "172.2.d": {
+    "action": [
+      "chiếm đoạt"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "object_state": [
+      "hàng cứu trợ"
+    ]
+  },
+  "172.3": {
+    "penalties": [
+      "phạt tù từ 07 năm đến 15 năm"
+    ]
+  },
+  "172.3.a": {
+    "action": [
+      "chiếm đoạt"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "values": [
+      "từ 200.000.000 đồng đến dưới 500.000.000 đồng"
+    ]
+  },
+  "172.3.c": {
+    "action": [
+      "lợi dụng"
+    ],
+    "methods": [
+      "thiên tai",
+      "dịch bệnh"
+    ]
+  },
+  "172.4": {
+    "penalties": [
+      "phạt tù từ 12 năm đến 20 năm"
+    ]
+  },
+  "172.4.a": {
+    "action": [
+      "chiếm đoạt"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "values": [
+      "trị giá 500.000.000 đồng trở lên"
+    ]
+  },
+  "172.4.c": {
+    "methods": [
+      "lợi dụng hoàn cảnh chiến tranh"
+    ]
+  },
+  "172.5": {
+    "penalties": [
+      "phạt tiền từ 10.000.000 đồng đến 100.000.000 đồng"
+    ]
+  },
+  "174.1": {
+    "action": [
+      "chiếm đoạt"
+    ],
+    "actor": [
+      "Người nào"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "owner": [
+      "người khác"
+    ],
+    "methods": [
+      "thủ đoạn gian dối"
+    ],
+    "values": [
+      "từ 2.000.000 đồng đến dưới 50.000.000 đồng",
+      "dưới 2.000.000 đồng"
+    ],
+    "penalties": [
+      "phạt cải tạo không giam giữ đến 03 năm",
+      "phạt tù từ 06 tháng đến 03 năm"
+    ]
+  },
+  "174.1.a": {
+    "past": [
+      "xử phạt vi phạm hành chính về hành vi chiếm đoạt tài sản"
+    ],
+    "prior_action": [
+      "chiếm đoạt"
+    ],
+    "repeat": [
+      "còn vi phạm"
+    ]
+  },
+  "174.1.b": {
+    "past": [
+      "kết án về tội này hoặc về một trong các tội quy định tại các điều 168, 169, 170, 171, 172, 173, 175 và 290 của Bộ luật này"
+    ],
+    "prior_action": [
+      "kết án"
+    ],
+    "repeat": [
+      "còn vi phạm"
+    ],
+    "actor_state": [
+      "chưa được xóa án tích"
+    ]
+  },
+  "174.1.c": {
+    "consequence": [
+      "ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội"
+    ]
+  },
+  "174.1.d": {
+    "object_state": [
+      "phương tiện kiếm sống chính của người bị hại và gia đình họ"
+    ]
+  },
+  "174.2": {
+    "penalties": [
+      "phạt tù từ 02 năm đến 07 năm"
+    ]
+  },
+  "174.2.a": {
+    "traits": [
+      "Có tổ chức"
+    ]
+  },
+  "174.2.b": {
+    "traits": [
+      "Có tính chất chuyên nghiệp"
+    ]
+  },
+  "174.2.c": {
+    "values": [
+      "từ 50.000.000 đồng đến dưới 200.000.000 đồng"
+    ]
+  },
+  "174.2.d": {
+    "legal": [
+      "Tái phạm nguy hiểm"
+    ]
+  },
+  "174.2.đ": {
+    "methods": [
+      "Lợi dụng chức vụ, quyền hạn",
+      "lợi dụng danh nghĩa cơ quan, tổ chức"
+    ]
+  },
+  "174.2.e": {
+    "methods": [
+      "Dùng thủ đoạn xảo quyệt"
+    ]
+  },
+  "174.3": {
+    "penalties": [
+      "phạt tù từ 07 năm đến 15 năm"
+    ]
+  },
+  "174.3.a": {
+    "action": [
+      "chiếm đoạt"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "values": [
+      "từ 200.000.000 đồng đến dưới 500.000.000 đồng"
+    ]
+  },
+  "174.3.c": {
+    "action": [
+      "lợi dụng"
+    ],
+    "methods": [
+      "thiên tai",
+      "dịch bệnh"
+    ]
+  },
+  "174.4": {
+    "penalties": [
+      "phạt tù từ 12 năm đến 20 năm hoặc tù chung thân"
+    ]
+  },
+  "174.4.a": {
+    "action": [
+      "Chiếm đoạt"
+    ],
+    "object": [
+      "tài sản"
+    ],
+    "values": [
+      "trị giá 500.000.000 đồng trở lên"
+    ]
+  },
+  "174.4.c": {
+    "methods": [
+      "Lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp"
+    ]
+  },
+  "174.5": {
+    "penalties": [
+      "phạt tiền từ 10.000.000 đồng đến 100.000.000 đồng",
+      "cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định từ 01 năm đến 05 năm",
+      "tịch thu một phần hoặc toàn bộ tài sản"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+﻿STT,A,B,Cosine,Đề xuất theo nguồn
+1,hội đồng xét xử phúc thẩm,hội đồng phúc thẩm,0.960290,Giữ riêng. BLTTHS 355 và 361 có đối tượng xét xử khác nhau. Không rút gọn tên tự động.
+2,hành vi vi phạm,hành vi xâm phạm,0.934915,Giữ riêng. Cần biết quy định bị vi phạm và lợi ích bị xâm phạm.
+3,hành vi vi phạm hành chính,vi phạm hành chính,0.934281,Ứng viên tra cứu theo phạm vi tệp 4. Đề xuất C0011 cho cụm dài khi phù hợp Điều 2 khoản 1. Không gán tự động.
+4,hành vi vi phạm pháp luật,hành vi trái pháp luật,0.931838,"Giữ riêng. Các đoạn mô tả hành vi, chưa có căn cứ đồng nhất nghĩa trên mọi nguồn."
+5,hành vi vi phạm pháp luật,hành vi vi phạm,0.922997,Giữ riêng. Cụm ngắn cần phần dẫn để xác định phạm vi.
+6,người đang chiếm hữu,người chiếm hữu,0.915603,Tách vai chiếm hữu và trạng thái tại thời điểm xét. Không xóa từ đang khi ghép.
+7,người tố giác,người tố giác tội phạm,0.902751,Chỉ mở rộng truy vấn khi có ngữ cảnh tố giác tội phạm. Không gán bí danh toàn cục.
+8,cấm huy động vốn,các hình thức cấm huy động vốn,0.877406,Phân biệt biện pháp với danh mục
+9,người chưa thành niên,người chưa đủ 18 tuổi,0.871262,"Đối chiếu BLDS 21.1. Cùng điều kiện tuổi trong ngữ cảnh này, thử mở rộng truy vấn có phạm vi."
+10,người phạm tội,người bị buộc tội,0.870771,Khác vai trò
+11,tội hành hạ người khác,tội làm nhục người khác,0.880074,Khác tên tội danh
+12,"tội bắt, giữ hoặc giam người trái pháp luật","tội lợi dụng chức vụ, quyền hạn bắt, giữ, giam người trái pháp luật",0.873528,Khác điều kiện chủ thể
+13,quyền dân sự,quyền nhân dân,0.885806,Trích lại cụm B vì cắt mất chữ chính
+14,quyền sử dụng đất,quyền sở hữu,0.872315,Phân biệt hai quyền
+15,tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,0.899889,Giữ điều kiện nghề nghiệp
+16,người giám sát việc giám hộ,người được giám hộ,0.874075,Khác vai trong giám hộ
+17,thiệt hại,thiệt hại về vật chất,0.852942,Phân biệt tổng thể và loại thiệt hại
+18,"tội trốn khỏi nơi giam, giữ hoặc trốn khi đang bị áp giải, đang bị xét xử",tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân,0.699183,Khác tên tội danh
+19,đặt tiền để bảo đảm,ký cược,0.663523,Khác biện pháp và phạm vi
+20,quyết định chấm dứt biện pháp bảo vệ,quyết định áp dụng biện pháp bảo vệ,0.791481,Đảo chiều áp dụng và chấm dứt
+21,tội đưa vào sử dụng phương tiện giao thông đường thủy không bảo đảm an toàn,"tội đưa vào sử dụng tàu bay, thiết bị bảo đảm hoạt động bay không bảo đảm an toàn",0.795121,Khác loại phương tiện
+22,các hình thức xử phạt áp dụng đối với người chưa thành niên,các hình thức xử phạt chính,0.708258,Phạm vi danh mục khác nhau
+23,tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,tội điều động hoặc giao cho người không đủ điều kiện điều khiển tàu bay,0.798295,Khác đối tượng
+24,quyền con người,quyền công dân,0.848226,Phân biệt chủ thể quyền
+25,người đã chết,người được đại diện là cá nhân chết,0.783096,Tách điều kiện về người được đại diện
+26,đưa vào cơ sở giáo dục bắt buộc,đưa vào trường giáo dưỡng,0.781754,Khác loại cơ sở
+27,tội phạm rất nghiêm trọng,vi phạm nghiêm trọng,0.774294,Khác loại vi phạm và mức độ

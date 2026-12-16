@@ -1,0 +1,12 @@
+{
+  "model": "AITeamVN/Vietnamese_Embedding_v2",
+  "revision": "18b44161e041bf1d3a333ab5144b5b7b93f914d2",
+  "torch": "2.8.0",
+  "transformers": "4.57.6",
+  "numpy": "2.0.2",
+  "sha256": "cb45d79962ee7fad0a91e323fb131871b41a160411c25c62b8aca9d91df65979",
+  "shape": [
+    746,
+    1024
+  ]
+}

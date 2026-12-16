@@ -1,0 +1,11 @@
+{
+  "_mo_ta": "Ví dụ trong docs/design/03-luong-truy-van.md: B từng bị kết án 2 năm tù về tội lạm dụng tín nhiệm, ra tù được 1 năm; nay trộm điện thoại 1,8 triệu của người chạy xe ôm công nghệ.",
+  "ngay_pham_toi": "2025-10-01",
+  "su_kien": {
+    "HV:trom_cap": true,
+    "DT:tai_san_cua_nguoi_khac": true,
+    "DT:phuong_tien_kiem_song_chinh": null,
+    "SK:da_bi_ket_an": [{"toi": "BLHS.175", "khoan": "BLHS.175.k1", "loi": "co_y", "hinh_phat": {"loai": "tu", "thang": 24}, "thang_tu_khi_chap_hanh_xong": 12}]
+  },
+  "so_lieu": {"gia_tri_tai_san": 1800000, "tuoi": 30}
+}

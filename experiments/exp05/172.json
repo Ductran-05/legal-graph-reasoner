@@ -1,0 +1,890 @@
+[
+  {
+    "id": "172#1",
+    "subject": "172",
+    "predicate": "MENTIONS",
+    "object": "P-1-172",
+    "source": "172",
+    "context": "172",
+    "role": "tội danh",
+    "polarity": true
+  },
+  {
+    "id": "172.1#1",
+    "subject": "172.1",
+    "predicate": "THUOC",
+    "object": "172",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.1#2",
+    "subject": "172.1",
+    "predicate": "DESCRIBES",
+    "object": "172.1/e",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1#3",
+    "subject": "172.1/e",
+    "predicate": "HAS_ACTOR",
+    "object": "172.1/p",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1#4",
+    "subject": "172.1/e",
+    "predicate": "HAS_ACTION",
+    "object": "tmp/take",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1#5",
+    "subject": "172.1/e",
+    "predicate": "HAS_OBJECT",
+    "object": "172.1/x",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1#6",
+    "subject": "172.1/q",
+    "predicate": "OWNS",
+    "object": "172.1/x",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1#7",
+    "subject": "172.1/x",
+    "predicate": "INSTANCE_OF",
+    "object": "C0006",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1#8",
+    "subject": "172.1/e",
+    "predicate": "HAS_CHARACTERISTIC",
+    "object": "tmp/open",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1#9",
+    "subject": "172.1/x",
+    "predicate": "HAS_VALUE",
+    "object": "172.1/middle",
+    "source": "172.1",
+    "context": "172.1/range",
+    "role": "đại lượng",
+    "polarity": true,
+    "metric": "trị giá tài sản",
+    "measure": "VND"
+  },
+  {
+    "id": "172.1#10",
+    "subject": "172.1/x",
+    "predicate": "HAS_VALUE",
+    "object": "172.1/low",
+    "source": "172.1",
+    "context": "172.1/low",
+    "role": "đại lượng",
+    "polarity": true,
+    "metric": "trị giá tài sản",
+    "measure": "VND"
+  },
+  {
+    "id": "172.1#11",
+    "subject": "172.1",
+    "predicate": "HAS_SANCTION",
+    "object": "172.1/reform",
+    "source": "172.1",
+    "context": "172.1/penalties",
+    "role": "khung",
+    "polarity": true,
+    "selection": "lựa chọn"
+  },
+  {
+    "id": "172.1#12",
+    "subject": "172.1/reform",
+    "predicate": "INSTANCE_OF",
+    "object": "tmp/reform",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1#13",
+    "subject": "172.1/reform",
+    "predicate": "HAS_TIME",
+    "object": "172.1/reform-period",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1#14",
+    "subject": "172.1",
+    "predicate": "HAS_SANCTION",
+    "object": "172.1/prison",
+    "source": "172.1",
+    "context": "172.1/penalties",
+    "role": "khung",
+    "polarity": true,
+    "selection": "lựa chọn"
+  },
+  {
+    "id": "172.1#15",
+    "subject": "172.1/prison",
+    "predicate": "INSTANCE_OF",
+    "object": "tmp/prison",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1#16",
+    "subject": "172.1/prison",
+    "predicate": "HAS_TIME",
+    "object": "172.1/prison-period",
+    "source": "172.1",
+    "context": "172.1",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1.a#1",
+    "subject": "172.1.a",
+    "predicate": "THUOC",
+    "object": "172.1",
+    "source": "172.1.a",
+    "context": "172.1.a",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.1.a#2",
+    "subject": "172.1.a",
+    "predicate": "REQUIRES",
+    "object": "172.1.a/past",
+    "source": "172.1.a",
+    "context": "172.1/alternatives",
+    "role": "nhánh điều kiện",
+    "polarity": true
+  },
+  {
+    "id": "172.1.a#3",
+    "subject": "172.1.a/past",
+    "predicate": "BEFORE",
+    "object": "172.1/e",
+    "source": "172.1.a",
+    "context": "172.1.a",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1.a#4",
+    "subject": "172.1.a/past",
+    "predicate": "HAS_ACTION",
+    "object": "C0012",
+    "source": "172.1.a",
+    "context": "172.1.a",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1.a#5",
+    "subject": "172.1.a/past",
+    "predicate": "HAS_OBJECT",
+    "object": "172.1/p",
+    "source": "172.1.a",
+    "context": "172.1.a",
+    "role": "người chịu xử lý",
+    "polarity": true
+  },
+  {
+    "id": "172.1.a#6",
+    "subject": "172.1.a",
+    "predicate": "REQUIRES",
+    "object": "tmp/repeat",
+    "source": "172.1.a",
+    "context": "172.1.a",
+    "role": "đồng thời",
+    "polarity": true
+  },
+  {
+    "id": "172.1.a#7",
+    "subject": "172.1.a",
+    "predicate": "MENTIONS",
+    "object": "tmp/take",
+    "source": "172.1.a",
+    "context": "172.1.a",
+    "role": "hành vi bị xử phạt trước",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#1",
+    "subject": "172.1.b",
+    "predicate": "THUOC",
+    "object": "172.1",
+    "source": "172.1.b",
+    "context": "172.1.b",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#2",
+    "subject": "172.1.b",
+    "predicate": "REQUIRES",
+    "object": "172.1.b/past",
+    "source": "172.1.b",
+    "context": "172.1/alternatives",
+    "role": "nhánh điều kiện",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#3",
+    "subject": "172.1.b/past",
+    "predicate": "BEFORE",
+    "object": "172.1/e",
+    "source": "172.1.b",
+    "context": "172.1.b",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#4",
+    "subject": "172.1.b/past",
+    "predicate": "HAS_ACTION",
+    "object": "tmp/convict",
+    "source": "172.1.b",
+    "context": "172.1.b",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#5",
+    "subject": "172.1.b/past",
+    "predicate": "HAS_OBJECT",
+    "object": "172.1/p",
+    "source": "172.1.b",
+    "context": "172.1.b",
+    "role": "người chịu xử lý",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#6",
+    "subject": "172.1.b",
+    "predicate": "REQUIRES",
+    "object": "tmp/repeat",
+    "source": "172.1.b",
+    "context": "172.1.b",
+    "role": "đồng thời",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#7",
+    "subject": "172.1/p",
+    "predicate": "HAS_STATE",
+    "object": "tmp/record",
+    "source": "172.1.b",
+    "context": "172.1.b",
+    "role": "trạng thái theo điểm b",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#8",
+    "subject": "172.1.b",
+    "predicate": "MENTIONS",
+    "object": "P-1-172",
+    "source": "172.1.b",
+    "context": "172.1.b/prior",
+    "role": "tội này",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#9",
+    "subject": "172.1.b",
+    "predicate": "DAN_CHIEU",
+    "object": "168",
+    "source": "172.1.b",
+    "context": "172.1.b/prior",
+    "role": "tội được dẫn chiếu",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#10",
+    "subject": "172.1.b",
+    "predicate": "DAN_CHIEU",
+    "object": "169",
+    "source": "172.1.b",
+    "context": "172.1.b/prior",
+    "role": "tội được dẫn chiếu",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#11",
+    "subject": "172.1.b",
+    "predicate": "DAN_CHIEU",
+    "object": "170",
+    "source": "172.1.b",
+    "context": "172.1.b/prior",
+    "role": "tội được dẫn chiếu",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#12",
+    "subject": "172.1.b",
+    "predicate": "DAN_CHIEU",
+    "object": "171",
+    "source": "172.1.b",
+    "context": "172.1.b/prior",
+    "role": "tội được dẫn chiếu",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#13",
+    "subject": "172.1.b",
+    "predicate": "DAN_CHIEU",
+    "object": "173",
+    "source": "172.1.b",
+    "context": "172.1.b/prior",
+    "role": "tội được dẫn chiếu",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#14",
+    "subject": "172.1.b",
+    "predicate": "DAN_CHIEU",
+    "object": "174",
+    "source": "172.1.b",
+    "context": "172.1.b/prior",
+    "role": "tội được dẫn chiếu",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#15",
+    "subject": "172.1.b",
+    "predicate": "DAN_CHIEU",
+    "object": "175",
+    "source": "172.1.b",
+    "context": "172.1.b/prior",
+    "role": "tội được dẫn chiếu",
+    "polarity": true
+  },
+  {
+    "id": "172.1.b#16",
+    "subject": "172.1.b",
+    "predicate": "DAN_CHIEU",
+    "object": "290",
+    "source": "172.1.b",
+    "context": "172.1.b/prior",
+    "role": "tội được dẫn chiếu",
+    "polarity": true
+  },
+  {
+    "id": "172.1.c#1",
+    "subject": "172.1.c",
+    "predicate": "THUOC",
+    "object": "172.1",
+    "source": "172.1.c",
+    "context": "172.1.c",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.1.c#2",
+    "subject": "172.1.c",
+    "predicate": "REQUIRES",
+    "object": "tmp/impact",
+    "source": "172.1.c",
+    "context": "172.1/alternatives",
+    "role": "nhánh điều kiện",
+    "polarity": true
+  },
+  {
+    "id": "172.1.c#3",
+    "subject": "172.1/e",
+    "predicate": "CAUSES",
+    "object": "tmp/impact",
+    "source": "172.1.c",
+    "context": "172.1.c",
+    "role": "trong nhánh c",
+    "polarity": true
+  },
+  {
+    "id": "172.1.d#1",
+    "subject": "172.1.d",
+    "predicate": "THUOC",
+    "object": "172.1",
+    "source": "172.1.d",
+    "context": "172.1.d",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.1.d#2",
+    "subject": "172.1.d",
+    "predicate": "REQUIRES",
+    "object": "tmp/livelihood",
+    "source": "172.1.d",
+    "context": "172.1/alternatives",
+    "role": "nhánh điều kiện",
+    "polarity": true
+  },
+  {
+    "id": "172.1.d#3",
+    "subject": "172.1/x",
+    "predicate": "HAS_STATE",
+    "object": "tmp/livelihood",
+    "source": "172.1.d",
+    "context": "172.1.d",
+    "role": "trong nhánh d",
+    "polarity": true
+  },
+  {
+    "id": "172.2#1",
+    "subject": "172.2",
+    "predicate": "THUOC",
+    "object": "172",
+    "source": "172.2",
+    "context": "172.2",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.2#2",
+    "subject": "172.2",
+    "predicate": "HAS_SANCTION",
+    "object": "172.2/prison",
+    "source": "172.2",
+    "context": "172.2/penalties",
+    "role": "khung",
+    "polarity": true,
+    "selection": "lựa chọn"
+  },
+  {
+    "id": "172.2#3",
+    "subject": "172.2/prison",
+    "predicate": "INSTANCE_OF",
+    "object": "tmp/prison",
+    "source": "172.2",
+    "context": "172.2",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.2#4",
+    "subject": "172.2/prison",
+    "predicate": "HAS_TIME",
+    "object": "172.2/prison-period",
+    "source": "172.2",
+    "context": "172.2",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.2.a#1",
+    "subject": "172.2.a",
+    "predicate": "THUOC",
+    "object": "172.2",
+    "source": "172.2.a",
+    "context": "172.2.a",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.2.a#2",
+    "subject": "172.1/x",
+    "predicate": "HAS_VALUE",
+    "object": "172.2.a/amount",
+    "source": "172.2.a",
+    "context": "172.2.a",
+    "role": "đại lượng",
+    "polarity": true,
+    "metric": "trị giá tài sản",
+    "measure": "VND"
+  },
+  {
+    "id": "172.2.b#1",
+    "subject": "172.2.b",
+    "predicate": "THUOC",
+    "object": "172.2",
+    "source": "172.2.b",
+    "context": "172.2.b",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.2.b#2",
+    "subject": "172.2.b",
+    "predicate": "REQUIRES",
+    "object": "172.2.b/escape",
+    "source": "172.2.b",
+    "context": "172.2.b",
+    "role": "nhánh điều kiện",
+    "polarity": true
+  },
+  {
+    "id": "172.2.b#3",
+    "subject": "172.2.b/escape",
+    "predicate": "HAS_ACTOR",
+    "object": "172.1/p",
+    "source": "172.2.b",
+    "context": "172.2.b",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.2.b#4",
+    "subject": "172.2.b/escape",
+    "predicate": "HAS_ACTION",
+    "object": "tmp/attack",
+    "source": "172.2.b",
+    "context": "172.2.b",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.2.b#5",
+    "subject": "172.2.b/escape",
+    "predicate": "HAS_PURPOSE",
+    "object": "tmp/escape",
+    "source": "172.2.b",
+    "context": "172.2.b",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.2.c#1",
+    "subject": "172.2.c",
+    "predicate": "THUOC",
+    "object": "172.2",
+    "source": "172.2.c",
+    "context": "172.2.c",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.2.c#2",
+    "subject": "172.2.c",
+    "predicate": "REQUIRES",
+    "object": "tmp/danger",
+    "source": "172.2.c",
+    "context": "172.2/alternatives",
+    "role": "nhánh điều kiện",
+    "polarity": true
+  },
+  {
+    "id": "172.2.d#1",
+    "subject": "172.2.d",
+    "predicate": "THUOC",
+    "object": "172.2",
+    "source": "172.2.d",
+    "context": "172.2.d",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.2.d#2",
+    "subject": "172.2.d",
+    "predicate": "REQUIRES",
+    "object": "tmp/aid",
+    "source": "172.2.d",
+    "context": "172.2/alternatives",
+    "role": "nhánh điều kiện",
+    "polarity": true
+  },
+  {
+    "id": "172.2.d#3",
+    "subject": "172.1/x",
+    "predicate": "HAS_STATE",
+    "object": "tmp/aid",
+    "source": "172.2.d",
+    "context": "172.2.d",
+    "role": "trong nhánh",
+    "polarity": true
+  },
+  {
+    "id": "172.2.đ#1",
+    "subject": "172.2.đ",
+    "predicate": "THUOC",
+    "object": "172.2",
+    "source": "172.2.đ",
+    "context": "172.2.đ",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.3#1",
+    "subject": "172.3",
+    "predicate": "THUOC",
+    "object": "172",
+    "source": "172.3",
+    "context": "172.3",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.3#2",
+    "subject": "172.3",
+    "predicate": "HAS_SANCTION",
+    "object": "172.3/prison",
+    "source": "172.3",
+    "context": "172.3/penalties",
+    "role": "khung",
+    "polarity": true,
+    "selection": "lựa chọn"
+  },
+  {
+    "id": "172.3#3",
+    "subject": "172.3/prison",
+    "predicate": "INSTANCE_OF",
+    "object": "tmp/prison",
+    "source": "172.3",
+    "context": "172.3",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.3#4",
+    "subject": "172.3/prison",
+    "predicate": "HAS_TIME",
+    "object": "172.3/prison-period",
+    "source": "172.3",
+    "context": "172.3",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.3.a#1",
+    "subject": "172.3.a",
+    "predicate": "THUOC",
+    "object": "172.3",
+    "source": "172.3.a",
+    "context": "172.3.a",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.3.a#2",
+    "subject": "172.1/x",
+    "predicate": "HAS_VALUE",
+    "object": "172.3.a/amount",
+    "source": "172.3.a",
+    "context": "172.3.a",
+    "role": "đại lượng",
+    "polarity": true,
+    "metric": "trị giá tài sản",
+    "measure": "VND"
+  },
+  {
+    "id": "172.3.b#1",
+    "subject": "172.3.b",
+    "predicate": "THUOC",
+    "object": "172.3",
+    "source": "172.3.b",
+    "context": "172.3.b",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.3.c#1",
+    "subject": "172.3.c",
+    "predicate": "THUOC",
+    "object": "172.3",
+    "source": "172.3.c",
+    "context": "172.3.c",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.3.c#2",
+    "subject": "172.3.c",
+    "predicate": "REQUIRES",
+    "object": "tmp/lợi dụng thiên tai, dịch bệnh",
+    "source": "172.3.c",
+    "context": "172.3/alternatives",
+    "role": "nhánh điều kiện",
+    "polarity": true
+  },
+  {
+    "id": "172.3.c#3",
+    "subject": "172.1/e",
+    "predicate": "HAS_METHOD",
+    "object": "tmp/lợi dụng thiên tai, dịch bệnh",
+    "source": "172.3.c",
+    "context": "172.3.c",
+    "role": "trong nhánh",
+    "polarity": true
+  },
+  {
+    "id": "172.4#1",
+    "subject": "172.4",
+    "predicate": "THUOC",
+    "object": "172",
+    "source": "172.4",
+    "context": "172.4",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.4#2",
+    "subject": "172.4",
+    "predicate": "HAS_SANCTION",
+    "object": "172.4/prison",
+    "source": "172.4",
+    "context": "172.4/penalties",
+    "role": "khung",
+    "polarity": true,
+    "selection": "lựa chọn"
+  },
+  {
+    "id": "172.4#3",
+    "subject": "172.4/prison",
+    "predicate": "INSTANCE_OF",
+    "object": "tmp/prison",
+    "source": "172.4",
+    "context": "172.4",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.4#4",
+    "subject": "172.4/prison",
+    "predicate": "HAS_TIME",
+    "object": "172.4/prison-period",
+    "source": "172.4",
+    "context": "172.4",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.4.a#1",
+    "subject": "172.4.a",
+    "predicate": "THUOC",
+    "object": "172.4",
+    "source": "172.4.a",
+    "context": "172.4.a",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.4.a#2",
+    "subject": "172.1/x",
+    "predicate": "HAS_VALUE",
+    "object": "172.4.a/amount",
+    "source": "172.4.a",
+    "context": "172.4.a",
+    "role": "đại lượng",
+    "polarity": true,
+    "metric": "trị giá tài sản",
+    "measure": "VND"
+  },
+  {
+    "id": "172.4.b#1",
+    "subject": "172.4.b",
+    "predicate": "THUOC",
+    "object": "172.4",
+    "source": "172.4.b",
+    "context": "172.4.b",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.4.c#1",
+    "subject": "172.4.c",
+    "predicate": "THUOC",
+    "object": "172.4",
+    "source": "172.4.c",
+    "context": "172.4.c",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.4.c#2",
+    "subject": "172.4.c",
+    "predicate": "REQUIRES",
+    "object": "tmp/lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp",
+    "source": "172.4.c",
+    "context": "172.4/alternatives",
+    "role": "nhánh điều kiện",
+    "polarity": true
+  },
+  {
+    "id": "172.4.c#3",
+    "subject": "172.1/e",
+    "predicate": "HAS_METHOD",
+    "object": "tmp/lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp",
+    "source": "172.4.c",
+    "context": "172.4.c",
+    "role": "trong nhánh",
+    "polarity": true
+  },
+  {
+    "id": "172.5#1",
+    "subject": "172.5",
+    "predicate": "THUOC",
+    "object": "172",
+    "source": "172.5",
+    "context": "172.5",
+    "role": "cấu trúc",
+    "polarity": true
+  },
+  {
+    "id": "172.5#2",
+    "subject": "172.5",
+    "predicate": "HAS_SANCTION",
+    "object": "172.5/fine",
+    "source": "172.5",
+    "context": "172.5/penalties",
+    "role": "tùy nghi",
+    "polarity": true,
+    "selection": "theo nguyên văn"
+  },
+  {
+    "id": "172.5#3",
+    "subject": "172.5/fine",
+    "predicate": "INSTANCE_OF",
+    "object": "C0001",
+    "source": "172.5",
+    "context": "172.5",
+    "role": "mô tả",
+    "polarity": true
+  },
+  {
+    "id": "172.5#4",
+    "subject": "172.5/fine",
+    "predicate": "HAS_VALUE",
+    "object": "172.5/fine-amount",
+    "source": "172.5",
+    "context": "172.5",
+    "role": "đại lượng",
+    "polarity": true,
+    "metric": "mức phạt tiền",
+    "measure": "VND"
+  }
+]

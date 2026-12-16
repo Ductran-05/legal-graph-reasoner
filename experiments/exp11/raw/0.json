@@ -1,0 +1,17 @@
+{
+  "keys": [
+    "1-0"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 554,
+    "total_tokens": 556,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 583
+  },
+  "finish": "stop",
+  "content": "Tôi hiểu yêu cầu của bạn: trích xuất luật tiếng Việt thành JSON với ID dòng làm khóa, các trường được định nghĩa sẽ là mảng chuỗi nguyên văn từ văn bản.\n\nTuy nhiên, bạn chưa cung cấp **văn bản pháp luật cần trích xuất**. Vui lòng cung cấp:\n\n- Nội dung luật cần xử lý (có thể dán trực tiếp hoặc tham chiếu tệp)\n- Danh sách các trường cần trích xuất ngoài \"term\" (nếu có)\n- Quy tắc định danh ID dòng (ví dụ: \"1-0\", \"1-1\"...)\n\nSau khi nhận được, tôi sẽ trích xuất và trả về JSON theo đúng định dạng bạn yêu cầu."
+}

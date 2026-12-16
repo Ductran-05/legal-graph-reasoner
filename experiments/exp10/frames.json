@@ -1,0 +1,229 @@
+{
+  "6.1": {
+    "action": [
+      "phạm tội"
+    ],
+    "subjects": [
+      "Công dân Việt Nam",
+      "pháp nhân thương mại Việt Nam",
+      "người không quốc tịch thường trú ở Việt Nam"
+    ],
+    "groups": [
+      "truy cứu trách nhiệm hình sự"
+    ]
+  },
+  "33.1.a": {
+    "category": [
+      "Hình phạt chính"
+    ],
+    "member": [
+      "Phạt tiền"
+    ]
+  },
+  "33.1.b": {
+    "category": [
+      "Hình phạt chính"
+    ],
+    "member": [
+      "Đình chỉ hoạt động có thời hạn"
+    ],
+    "duration": [
+      "có thời hạn"
+    ]
+  },
+  "33.1.c": {
+    "category": [
+      "Hình phạt chính"
+    ],
+    "member": [
+      "Đình chỉ hoạt động vĩnh viễn"
+    ]
+  },
+  "33.2": {
+    "category": [
+      "Hình phạt bổ sung"
+    ]
+  },
+  "33.2.a": {
+    "category": [
+      "Hình phạt bổ sung"
+    ],
+    "member": [
+      "Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định"
+    ]
+  },
+  "33.2.b": {
+    "category": [
+      "Hình phạt bổ sung"
+    ],
+    "member": [
+      "Cấm huy động vốn"
+    ]
+  },
+  "33.2.c": {
+    "category": [
+      "Hình phạt bổ sung"
+    ],
+    "member": [
+      "Phạt tiền"
+    ],
+    "condition": [
+      "khi không áp dụng là hình phạt chính"
+    ]
+  },
+  "33.3": {
+    "subjects": [
+      "pháp nhân thương mại phạm tội"
+    ],
+    "groups": [
+      "hình phạt chính",
+      "hình phạt bổ sung"
+    ]
+  },
+  "180.1": {
+    "sanction": [
+      "phạt cảnh cáo hoặc phạt cải tạo không giam giữ đến 02 năm"
+    ],
+    "action": [
+      "gây thiệt hại cho tài sản của người khác"
+    ],
+    "mental": [
+      "vô ý"
+    ]
+  },
+  "180.2": {
+    "action": [
+      "gây thiệt hại cho tài sản của người khác"
+    ]
+  },
+  "D1": {
+    "category": [
+      "Hình phạt chính"
+    ],
+    "member": [
+      "Phạt tiền"
+    ]
+  },
+  "D2": {
+    "term": [
+      "Người tham gia tố tụng"
+    ]
+  },
+  "D3": {
+    "term": [
+      "Tài sản"
+    ]
+  },
+  "D4": {
+    "term": [
+      "Vi phạm hành chính"
+    ],
+    "action": [
+      "vi phạm"
+    ],
+    "mental": [
+      "có lỗi"
+    ],
+    "sanction": [
+      "xử phạt vi phạm hành chính"
+    ]
+  },
+  "D5": {
+    "holder": [
+      "Hội đồng định giá tài sản"
+    ],
+    "authority": [
+      "cơ quan có thẩm quyền"
+    ],
+    "condition": [
+      "trong quá trình thực hiện định giá tài sản"
+    ]
+  },
+  "D6": {
+    "sanction": [
+      "Phạt tiền"
+    ],
+    "category": [
+      "Các hình thức xử phạt chính"
+    ],
+    "member": [
+      "Phạt tiền"
+    ]
+  },
+  "D7": {
+    "term": [
+      "Ngăn chặn tác hại của tội phạm"
+    ],
+    "condition": [
+      "khi tội phạm đã được thực hiện và người phạm tội tự mình hoặc có sự tác động khách quan"
+    ]
+  },
+  "D8": {
+    "term": [
+      "Doanh nghiệp, tổ chức ngoài nhà nước"
+    ],
+    "ref": [
+      "quy định tại các điều 353, 354, 364 và 365 của Bộ luật Hình sự"
+    ],
+    "condition": [
+      "không thuộc trường hợp hướng dẫn tại khoản 2 Điều này"
+    ]
+  },
+  "D9": {
+    "action": [
+      "xâm phạm"
+    ],
+    "condition": [
+      "Có hành vi xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm, uy tín, tài sản, quyền, lợi ích hợp pháp khác của người khác"
+    ]
+  },
+  "D10": {
+    "category": [
+      "Các cơ quan, tổ chức có trách nhiệm tiếp nhận tố giác, tin báo về tội phạm"
+    ],
+    "member": [
+      "Cơ quan điều tra"
+    ]
+  },
+  "19.3": {
+    "ref": [
+      "khoản 1 Điều này"
+    ],
+    "exception": [
+      "trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng do chính người mà mình bào chữa đang chuẩn bị, đang thực hiện hoặc đã thực hiện mà người bào chữa biết rõ khi thực hiện việc bào chữa"
+    ],
+    "exception_type": [
+      "tội phạm đặc biệt nghiêm trọng"
+    ],
+    "condition": [
+      "khi thực hiện việc bào chữa"
+    ]
+  },
+  "30.body": {
+    "subjects": [
+      "người",
+      "pháp nhân thương mại"
+    ],
+    "term": [
+      "Hình phạt"
+    ]
+  },
+  "33.1": {
+    "category": [
+      "Hình phạt chính"
+    ]
+  },
+  "19.1": {},
+  "19.2": {
+    "ref": [
+      "theo quy định tại khoản 1 Điều này"
+    ],
+    "exception": [
+      "trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng"
+    ],
+    "exception_type": [
+      "các tội quy định tại Chương XIII của Bộ luật này",
+      "tội phạm đặc biệt nghiêm trọng"
+    ]
+  }
+}

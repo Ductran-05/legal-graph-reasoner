@@ -1,0 +1,17 @@
+{
+  "keys": [
+    "6.1"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 723,
+    "total_tokens": 725,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 844
+  },
+  "finish": "stop",
+  "content": "```json\n{\n  \"6.1\": {\n    \"action\": [\"phạm tội\"],\n    \"subjects\": [\"Công dân Việt Nam\", \"pháp nhân thương mại Việt Nam\", \"người không quốc tịch thường trú ở Việt Nam\"],\n    \"groups\": [\"truy cứu trách nhiệm hình sự\"]\n  }\n}\n```"
+}

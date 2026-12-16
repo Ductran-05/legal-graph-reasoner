@@ -1,0 +1,11 @@
+{
+  "_mo_ta": "Q04. Người hỏi bị kết án về tội đánh bạc, số tiền 15 triệu, phạt 15 tháng cải tạo không giam giữ; đã chấp hành xong được 1 năm (ghi thang_tu_khi_chap_hanh_xong = 12). Khoản bị kết án: câu hỏi không nói; suy ra từ số tiền 15 triệu là khoản 1 Điều 321 (nhận định, kiểm bằng chay.py ở phiếu phụ). Lỗi: cố ý (đánh bạc). Không biết: có hình phạt bổ sung (phạt tiền) / án phí / quyết định khác đã thi hành xong chưa; có phạm tội mới không (giả định không, vì người hỏi không nói).",
+  "su_kien": {
+    "SK:da_bi_ket_an": [
+      {"toi": "BLHS.321", "khoan": "BLHS.321.k1", "loi": "co_y",
+       "hinh_phat": {"loai": "cai_tao_khong_giam_giu", "thang": 15},
+       "thang_tu_khi_chap_hanh_xong": 12}
+    ]
+  },
+  "so_lieu": {}
+}

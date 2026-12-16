@@ -1,0 +1,15 @@
+{
+  "_mo_ta": "Biến thể C của Q09: giả định loại ma túy là lá/hoa/quả cần sa 30 gam. Giả định, không có trong câu hỏi.",
+  "su_kien": {
+    "HV:mua_ban_trai_phep_ma_tuy": true,
+    "HV:tang_tru_trai_phep_ma_tuy": true,
+    "HV:to_chuc_su_dung_ma_tuy": null,
+    "DT:chat_ma_tuy": true,
+    "DT:mt_la_coca_can_sa": {
+      "khoi_luong_gam": 30
+    }
+  },
+  "so_lieu": {
+    "tuoi": 17
+  }
+}

@@ -1,0 +1,1670 @@
+##### Q06
+$ python3 chay.py --su-kien ../2-truy-van/phieu/Q06.json --toi BLHS.134 --gon --sau 3
+=== BLHS.134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+Cấu thành cơ bản (hành vi + đối tượng): ĐÚNG
+    BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+      [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+    [ĐÚNG] ⇒ BLHS.134
+
+--- Các khung (thấp → cao)
+* BLHS, Điều 134, khoản 1: ĐÚNG  (mức cao nhất 3.0 năm, hạng 1)
+    BLHS, Điều 134, khoản 1 — Người nào cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 11% …
+      BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+        [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+      [ĐÚNG] ⇒ BLHS.134
+      [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 11 và ≤ 30 («từ 11% đến 30%»)  — giá trị = [6, 31], đếm được 0
+      [ĐÚNG] ít nhất 1 phần tử của ty_le_ton_thuong < 11 («dưới 11%»)  — giá trị = [6, 31], đếm được 1
+      BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+        [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+        [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+        [ĐÚNG] có TC:dung_hung_khi_nguy_hiem  — phiếu
+        [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+      [ĐÚNG] ⇒ BLHS.134.k1.a
+      BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+        [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.b
+      BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+        [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+        [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+        [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+        [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+        [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.c
+      BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+        [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+        [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.d
+      BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+        [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+      BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+        [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.e
+      BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+        [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.g
+      BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+        [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.h
+      BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+        [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.i
+      BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+        [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+        [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.k
+    [ĐÚNG] ⇒ BLHS.134.k1
+* BLHS, Điều 134, khoản 2: ĐÚNG  (mức cao nhất 6.0 năm, hạng 2)
+    BLHS, Điều 134, khoản 2 — Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 06 năm:
+      BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+        [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+      [ĐÚNG] ⇒ BLHS.134
+      BLHS, Điều 134, khoản 2, điểm a — Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 31% đến 60%;
+        [ĐÚNG] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 31 và ≤ 60 («từ 31% đến 60%»)  — giá trị = [6, 31], đếm được 1
+      [ĐÚNG] ⇒ BLHS.134.k2.a
+      BLHS, Điều 134, khoản 2, điểm b — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người từ…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 11 và ≤ 30 («từ 11% đến 30%»)  — giá trị = [6, 31], đếm được 0
+      [SAI] ⇒ BLHS.134.k2.b
+      BLHS, Điều 134, khoản 2, điểm c — Phạm tội 02 lần trở lên;
+          NQ 04/2025/NQ-HĐTP, Điều 4, khoản 7 — “Phạm tội 02 lần trở lên” quy định tại điểm g khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp người phạm tội…
+          [CHƯA RÕ] ⇒ NQ04.4.k7
+        [CHƯA RÕ] có TC:pham_toi_02_lan_tro_len  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k2.c
+      BLHS, Điều 134, khoản 2, điểm d — Tái phạm nguy hiểm;
+          BLHS, Điều 53, khoản 2 — Những trường hợp sau đây được coi là tái phạm nguy hiểm:
+          [CHƯA RÕ] ⇒ BLHS.53.k2
+        [CHƯA RÕ] có KN:tai_pham_nguy_hiem  — suy ra theo BLHS.53.k2
+      [CHƯA RÕ] ⇒ BLHS.134.k2.d
+      BLHS, Điều 134, khoản 2, điểm đ — Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 11% đến 30% nhưng t…
+        [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 11 và ≤ 30 («từ 11% đến 30%»)  — giá trị = [6, 31], đếm được 0
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [ĐÚNG] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [ĐÚNG] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [SAI] ⇒ BLHS.134.k2.đ
+    [ĐÚNG] ⇒ BLHS.134.k2
+* BLHS, Điều 134, khoản 3: ĐÚNG  (mức cao nhất 10.0 năm, hạng 3)
+    BLHS, Điều 134, khoản 3 — Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 05 năm đến 10 năm:
+      BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+        [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+      [ĐÚNG] ⇒ BLHS.134
+      BLHS, Điều 134, khoản 3, điểm a — Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể 61% trở lên, nếu không…
+        [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+        BLHS, Điều 134, khoản 4, điểm b — Gây thương tích làm biến dạng vùng mặt của người khác mà tỷ lệ tổn thương cơ thể 61% trở lên;
+          [CHƯA RÕ] có SK:bien_dang_vung_mat  — phiếu không ghi
+          [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+        [SAI] ⇒ BLHS.134.k4.b
+      [SAI] ⇒ BLHS.134.k3.a
+      BLHS, Điều 134, khoản 3, điểm b — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người từ…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 31 và ≤ 60 («từ 31% đến 60%»)  — giá trị = [6, 31], đếm được 1
+      [SAI] ⇒ BLHS.134.k3.b
+      BLHS, Điều 134, khoản 3, điểm c — Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 31% đến 60% nhưng t…
+        [ĐÚNG] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 31 và ≤ 60 («từ 31% đến 60%»)  — giá trị = [6, 31], đếm được 1
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [ĐÚNG] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [ĐÚNG] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [ĐÚNG] ⇒ BLHS.134.k3.c
+      BLHS, Điều 134, khoản 3, điểm d — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người từ…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 11 và ≤ 30 («từ 11% đến 30%»)  — giá trị = [6, 31], đếm được 0
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [ĐÚNG] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [ĐÚNG] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [SAI] ⇒ BLHS.134.k3.d
+    [ĐÚNG] ⇒ BLHS.134.k3
+* BLHS, Điều 134, khoản 4: SAI  (mức cao nhất 14.0 năm, hạng 3)
+    BLHS, Điều 134, khoản 4 — Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 07 năm đến 14 năm:
+      BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+        [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+      [ĐÚNG] ⇒ BLHS.134
+      BLHS, Điều 134, khoản 4, điểm a — Làm chết người;
+        [SAI] có SK:hau_qua_chet_nguoi  — phiếu
+      [SAI] ⇒ BLHS.134.k4.a
+      BLHS, Điều 134, khoản 4, điểm b — Gây thương tích làm biến dạng vùng mặt của người khác mà tỷ lệ tổn thương cơ thể 61% trở lên;
+        [CHƯA RÕ] có SK:bien_dang_vung_mat  — phiếu không ghi
+        [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+      [SAI] ⇒ BLHS.134.k4.b
+      BLHS, Điều 134, khoản 4, điểm c — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người 61…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+      [SAI] ⇒ BLHS.134.k4.c
+      BLHS, Điều 134, khoản 4, điểm d — Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể 61% trở lên nhưng thuộ…
+        [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [ĐÚNG] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [ĐÚNG] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [SAI] ⇒ BLHS.134.k4.d
+      BLHS, Điều 134, khoản 4, điểm đ — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người từ…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 31 và ≤ 60 («từ 31% đến 60%»)  — giá trị = [6, 31], đếm được 1
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [ĐÚNG] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [ĐÚNG] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [SAI] ⇒ BLHS.134.k4.đ
+    [SAI] ⇒ BLHS.134.k4
+* BLHS, Điều 134, khoản 5: SAI  (mức cao nhất 99 năm, hạng 4)
+    BLHS, Điều 134, khoản 5 — Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 12 năm đến 20 năm hoặc tù chung thân:
+      BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+        [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+      [ĐÚNG] ⇒ BLHS.134
+      BLHS, Điều 134, khoản 5, điểm a — Làm chết 02 người trở lên;
+        [SAI] có SK:hau_qua_chet_nguoi  — phiếu
+        [CHƯA RÕ] so_nguoi_chet ≥ 2 («chết 02 người trở lên»)  — phiếu thiếu so_nguoi_chet
+      [SAI] ⇒ BLHS.134.k5.a
+      BLHS, Điều 134, khoản 5, điểm b — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người 61…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [ĐÚNG] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [ĐÚNG] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [SAI] ⇒ BLHS.134.k5.b
+    [SAI] ⇒ BLHS.134.k5
+
+--- Kết luận định khung
+Phạm tội: ĐÚNG
+Khung áp dụng: BLHS.134.k3
+Loại tội: KN:toi_rat_nghiem_trong (theo BLHS.9.k1.c, mức cao nhất 10.0 năm)
+Sổ đã dùng (dấu hiệu định tội/định khung): TC:dung_hung_khi_nguy_hiem@BLHS.134.k3, HV:co_y_gay_thuong_tich@BLHS.134.k3
+
+--- Quy định chung
+* BLHS, Điều 12, khoản 1: CHƯA RÕ {"loai": "chiu_tnhs", "pham_vi": "mọi tội phạm, trừ tội Bộ luật có quy định khác", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 12, khoản 1 — Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm, trừ những tội phạm mà Bộ luật này c…
+      [CHƯA RÕ] tuoi ≥ 16 («từ đủ 16 tuổi trở lên»)  — phiếu thiếu tuoi
+    [CHƯA RÕ] ⇒ BLHS.12.k1
+* BLHS, Điều 12, khoản 2: CHƯA RÕ {"loai": "chiu_tnhs", "pham_vi": "tội rất nghiêm trọng, đặc biệt nghiêm trọng tại các điều liệt kê", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 12, khoản 2 — Người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc …
+      [CHƯA RÕ] tuoi ≥ 14 và < 16 («từ đủ 14 tuổi đến dưới 16 tuổi»)  — phiếu thiếu tuoi
+      [ĐÚNG] hang_loai_toi ≥ 3 («tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng»)  — giá trị = 3 (suy ra từ khung BLHS.134.k3 theo Điều 9)
+      [ĐÚNG] toi_dang_xet thuộc ['BLHS.123', 'BLHS.134', 'BLHS.141', 'BLHS.142', 'BLHS.143', 'BLHS.144', '…(28)']  — giá trị = ['BLHS.134']
+    [CHƯA RÕ] ⇒ BLHS.12.k2
+* BLHS, Điều 53, khoản 1: CHƯA RÕ {"loai": "khai_niem", "khai_niem": "KN:tai_pham"}
+    BLHS, Điều 53, khoản 1 — Tái phạm là trường hợp đã bị kết án, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý hoặc thực…
+      [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+      [ĐÚNG] có TC:loi_co_y  — lỗi của tội BLHS.134 (theo chữ luật)
+      [SAI] có TC:loi_vo_y  — lỗi của tội BLHS.134 (theo chữ luật)
+      [ĐÚNG] hang_loai_toi ≥ 3 («tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do vô ý»)  — giá trị = 3 (suy ra từ khung BLHS.134.k3 theo Điều 9)
+    [CHƯA RÕ] ⇒ BLHS.53.k1
+* BLHS, Điều 53, khoản 2: CHƯA RÕ {"loai": "khai_niem", "khai_niem": "KN:tai_pham_nguy_hiem"}
+    BLHS, Điều 53, khoản 2 — Những trường hợp sau đây được coi là tái phạm nguy hiểm:
+      BLHS, Điều 53, khoản 2, điểm a — Đã bị kết án về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do cố ý, chưa được xóa án tích mà lạ…
+        [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+        [ĐÚNG] hang_loai_toi ≥ 3 («tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng»)  — giá trị = 3 (suy ra từ khung BLHS.134.k3 theo Điều 9)
+        [ĐÚNG] có TC:loi_co_y  — lỗi của tội BLHS.134 (theo chữ luật)
+      [CHƯA RÕ] ⇒ BLHS.53.k2.a
+      BLHS, Điều 53, khoản 2, điểm b — Đã tái phạm, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý.
+        [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+        [ĐÚNG] có TC:loi_co_y  — lỗi của tội BLHS.134 (theo chữ luật)
+      [CHƯA RÕ] ⇒ BLHS.53.k2.b
+    [CHƯA RÕ] ⇒ BLHS.53.k2
+* BLHS, Điều 52, khoản 1, điểm a: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm a — Phạm tội có tổ chức;
+      [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.a
+* BLHS, Điều 52, khoản 1, điểm b: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm b — Phạm tội có tính chất chuyên nghiệp;
+        NQ 04/2025/NQ-HĐTP, Điều 4, khoản 2 — “Phạm tội có tính chất chuyên nghiệp” quy định tại điểm b khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp ng…
+          [CHƯA RÕ] so_lan_pham_toi ≥ 5 («từ 05 lần trở lên»)  — phiếu thiếu so_lan_pham_toi
+          [CHƯA RÕ] có TC:lay_loi_bat_chinh_lam_nguon_thu_nhap  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ NQ04.4.k2
+      [CHƯA RÕ] có TC:co_tinh_chat_chuyen_nghiep  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.b
+* BLHS, Điều 52, khoản 1, điểm c: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm c — Lợi dụng chức vụ, quyền hạn để phạm tội;
+      [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.c
+* BLHS, Điều 52, khoản 1, điểm d: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm d — Phạm tội có tính chất côn đồ;
+      [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.d
+* BLHS, Điều 52, khoản 1, điểm đ: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm đ — Phạm tội vì động cơ đê hèn;
+      [CHƯA RÕ] có TC:dong_co_de_hen  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.đ
+* BLHS, Điều 52, khoản 1, điểm e: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm e — Cố tình thực hiện tội phạm đến cùng;
+      [CHƯA RÕ] có TC:co_tinh_thuc_hien_den_cung  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.e
+* BLHS, Điều 52, khoản 1, điểm g: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm g — Phạm tội 02 lần trở lên;
+        NQ 04/2025/NQ-HĐTP, Điều 4, khoản 7 — “Phạm tội 02 lần trở lên” quy định tại điểm g khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp người phạm tội…
+          [CHƯA RÕ] so_lan_pham_toi ≥ 2 («từ 02 lần phạm tội trở lên»)  — phiếu thiếu so_lan_pham_toi
+          [CHƯA RÕ] có TC:chua_lan_nao_bi_truy_cuu  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ NQ04.4.k7
+      [CHƯA RÕ] có TC:pham_toi_02_lan_tro_len  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.g
+* BLHS, Điều 52, khoản 1, điểm h: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm h — Tái phạm hoặc tái phạm nguy hiểm;
+        BLHS, Điều 53, khoản 1 — Tái phạm là trường hợp đã bị kết án, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý hoặc thực…
+          [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+          [ĐÚNG] có TC:loi_co_y  — lỗi của tội BLHS.134 (theo chữ luật)
+          [SAI] có TC:loi_vo_y  — lỗi của tội BLHS.134 (theo chữ luật)
+          [ĐÚNG] hang_loai_toi ≥ 3 («tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do vô ý»)  — giá trị = 3 (suy ra từ khung BLHS.134.k3 theo Điều 9)
+        [CHƯA RÕ] ⇒ BLHS.53.k1
+      [CHƯA RÕ] có KN:tai_pham  — suy ra theo BLHS.53.k1
+        BLHS, Điều 53, khoản 2 — Những trường hợp sau đây được coi là tái phạm nguy hiểm:
+          BLHS, Điều 53, khoản 2, điểm a — Đã bị kết án về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do cố ý, chưa được xóa án tích mà lạ…
+          [CHƯA RÕ] ⇒ BLHS.53.k2.a
+          BLHS, Điều 53, khoản 2, điểm b — Đã tái phạm, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý.
+          [CHƯA RÕ] ⇒ BLHS.53.k2.b
+        [CHƯA RÕ] ⇒ BLHS.53.k2
+      [CHƯA RÕ] có KN:tai_pham_nguy_hiem  — suy ra theo BLHS.53.k2
+    [CHƯA RÕ] ⇒ BLHS.52.k1.h
+* BLHS, Điều 52, khoản 1, điểm i: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm i — Phạm tội đối với người dưới 16 tuổi, phụ nữ có thai hoặc người đủ 70 tuổi trở lên;
+      [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+      [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+      [CHƯA RÕ] có CT:nguoi_du_70_tuoi  — phiếu không ghi
+      NQ 04/2025/NQ-HĐTP, Điều 4, khoản 9 — “Phạm tội đối với người dưới 16 tuổi, phụ nữ có thai hoặc người đủ 70 tuổi trở lên” quy định tại điểm i khoản …
+        [ĐÚNG] có TC:loi_co_y  — lỗi của tội BLHS.134 (theo chữ luật)
+      [ĐÚNG] ⇒ NQ04.4.k9
+    [CHƯA RÕ] ⇒ BLHS.52.k1.i
+* BLHS, Điều 52, khoản 1, điểm k: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm k — Phạm tội đối với người ở trong tình trạng không thể tự vệ được, người khuyết tật nặng hoặc khuyết tật đặc biệt…
+      [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14 — “Người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng” quy định tại điểm p khoản 1 Điều 51 củ…
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14, điểm a — Người khuyết tật nặng là người do khuyết tật dẫn đến suy giảm hoặc mất một phần chức năng, không thể tự thực h…
+          [CHƯA RÕ] ⇒ NQ04.2.k14.a
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14, điểm b — Người khuyết tật đặc biệt nặng là người do khuyết tật dẫn đến mất hoàn toàn chức năng, không thể tự kiểm soát …
+          [CHƯA RÕ] ⇒ NQ04.2.k14.b
+        [CHƯA RÕ] ⇒ NQ04.2.k14
+      [CHƯA RÕ] có CT:nguoi_khuyet_tat_nang  — phiếu không ghi
+      [CHƯA RÕ] có CT:nguoi_bi_han_che_kha_nang_nhan_thuc  — phiếu không ghi
+      [CHƯA RÕ] có CT:nguoi_le_thuoc  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.k
+* BLHS, Điều 52, khoản 1, điểm l: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm l — Lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp, thiên tai, dịch bệnh hoặc những khó khăn đặc biệt khác củ…
+      [CHƯA RÕ] có TC:loi_dung_chien_tranh_khan_cap  — phiếu không ghi
+      [CHƯA RÕ] có TC:loi_dung_thien_tai_dich_benh  — phiếu không ghi
+      [CHƯA RÕ] có TC:loi_dung_kho_khan_dac_biet_khac  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.l
+* BLHS, Điều 52, khoản 1, điểm m: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm m — Dùng thủ đoạn tinh vi, xảo quyệt hoặc tàn ác để phạm tội;
+      [CHƯA RÕ] có TC:dung_thu_doan_tinh_vi  — phiếu không ghi
+      [CHƯA RÕ] có TC:dung_thu_doan_xao_quyet  — phiếu không ghi
+      [CHƯA RÕ] có TC:dung_thu_doan_tan_ac  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.m
+* BLHS, Điều 52, khoản 1, điểm n: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm n — Dùng thủ đoạn hoặc phương tiện có khả năng gây nguy hại cho nhiều người để phạm tội;
+      [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.n
+* BLHS, Điều 52, khoản 1, điểm o: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm o — Xúi giục người dưới 18 tuổi phạm tội;
+      [CHƯA RÕ] có TC:xui_giuc_nguoi_duoi_18  — phiếu không ghi
+      NQ 04/2025/NQ-HĐTP, Điều 4, khoản 14 — “Xúi giục người dưới 18 tuổi phạm tội” quy định tại điểm o khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp p…
+        [CHƯA RÕ] tuoi ≥ 18 («người đã thành niên»)  — phiếu thiếu tuoi
+        [CHƯA RÕ] có TC:biet_ro_nguoi_bi_xui_giuc_duoi_18  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.4.k14
+    [CHƯA RÕ] ⇒ BLHS.52.k1.o
+* BLHS, Điều 52, khoản 1, điểm p: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm p — Có hành động xảo quyệt hoặc hung hãn nhằm trốn tránh hoặc che giấu tội phạm.
+      [CHƯA RÕ] có TC:hanh_dong_xao_quyet_hung_han_tron_tranh  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.p
+* BLHS, Điều 51, khoản 1, điểm a: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm a — Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm;
+      [CHƯA RÕ] có TC:ngan_chan_giam_tac_hai  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.a
+* BLHS, Điều 51, khoản 1, điểm b: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm b — Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả;
+      [CHƯA RÕ] có TC:tu_nguyen_boi_thuong_khac_phuc  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.b
+* BLHS, Điều 51, khoản 1, điểm c: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm c — Phạm tội trong trường hợp vượt quá giới hạn phòng vệ chính đáng;
+      [CHƯA RÕ] có TC:vuot_qua_gioi_han_phong_ve_chinh_dang  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.c
+* BLHS, Điều 51, khoản 1, điểm d: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm d — Phạm tội trong trường hợp vượt quá yêu cầu của tình thế cấp thiết;
+      [CHƯA RÕ] có TC:vuot_qua_yeu_cau_tinh_the_cap_thiet  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.d
+* BLHS, Điều 51, khoản 1, điểm đ: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm đ — Phạm tội trong trường hợp vượt quá mức cần thiết khi bắt giữ người phạm tội;
+      [CHƯA RÕ] có TC:vuot_qua_muc_can_thiet_khi_bat_giu  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.đ
+* BLHS, Điều 51, khoản 1, điểm e: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm e — Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra;
+      [CHƯA RÕ] có TT:bi_kich_dong_tinh_than  — phiếu không ghi
+      [CHƯA RÕ] có SK:hanh_vi_trai_phap_luat_cua_nan_nhan  — phiếu không ghi
+      NQ 04/2025/NQ-HĐTP, Điều 2, khoản 6 — “Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra” quy định t…
+        [CHƯA RÕ] có SK:hanh_vi_trai_phap_luat_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] SK:hanh_vi_trai_phap_luat_cua_nan_nhan.xam_pham_nguoi_pham_toi_hoac_than_thich là đúng  — phiếu thiếu SK:hanh_vi_trai_phap_luat_cua_nan_nhan.xam_pham_nguoi_pham_toi_hoac_than_thich
+      [CHƯA RÕ] ⇒ NQ04.2.k6
+    [CHƯA RÕ] ⇒ BLHS.51.k1.e
+* BLHS, Điều 51, khoản 1, điểm g: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm g — Phạm tội vì hoàn cảnh đặc biệt khó khăn mà không phải do mình tự gây ra;
+      [CHƯA RÕ] có TC:hoan_canh_dac_biet_kho_khan  — [định tính] phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.g
+* BLHS, Điều 51, khoản 1, điểm h: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm h — Phạm tội nhưng chưa gây thiệt hại hoặc gây thiệt hại không lớn;
+      [CHƯA RÕ] có TC:chua_gay_thiet_hai_hoac_khong_lon  — [định tính] phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.h
+* BLHS, Điều 51, khoản 1, điểm i: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm i — Phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng;
+        NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm a — Phạm tội lần đầu là trường hợp từ trước đến nay chưa phạm tội lần nào hoặc trước đó đã thực hiện hành vi phạm …
+          [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+          [CHƯA RÕ] so_lan_pham_toi ≥ 2 («chưa phạm tội lần nào»)  — phiếu thiếu so_lan_pham_toi
+        [CHƯA RÕ] ⇒ NQ04.2.k9.a
+      [CHƯA RÕ] có TC:pham_toi_lan_dau  — phiếu không ghi
+      NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm b — Phạm tội thuộc trường hợp ít nghiêm trọng là trường hợp người phạm tội thực hiện hành vi phạm tội có tính chất…
+        [SAI] hang_loai_toi ≤ 1 («mức cao nhất của khung hình phạt … phạt tù đến 03 năm»)  — giá trị = 3 (suy ra từ khung BLHS.134.k3 theo Điều 9)
+        [CHƯA RÕ] có TC:vai_tro_khong_dang_ke  — phiếu không ghi
+        [ĐÚNG] hang_loai_toi ≥ 2 («tội nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng»)  — giá trị = 3 (suy ra từ khung BLHS.134.k3 theo Điều 9)
+      [CHƯA RÕ] ⇒ NQ04.2.k9.b
+    [CHƯA RÕ] ⇒ BLHS.51.k1.i
+* BLHS, Điều 51, khoản 1, điểm k: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm k — Phạm tội vì bị người khác đe dọa hoặc cưỡng bức;
+      [CHƯA RÕ] có TC:bi_de_doa_cuong_buc  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.k
+* BLHS, Điều 51, khoản 1, điểm l: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm l — Phạm tội trong trường hợp bị hạn chế khả năng nhận thức mà không phải do lỗi của mình gây ra;
+      [CHƯA RÕ] có TC:han_che_nhan_thuc_khong_do_loi_minh  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.l
+* BLHS, Điều 51, khoản 1, điểm m: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm m — Phạm tội do lạc hậu;
+      [CHƯA RÕ] có TC:lac_hau  — [định tính] phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.m
+* BLHS, Điều 51, khoản 1, điểm n: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm n — Người phạm tội là phụ nữ có thai;
+      [CHƯA RÕ] có CT:phu_nu_co_thai (vai nguoi_pham_toi)  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.n
+* BLHS, Điều 51, khoản 1, điểm o: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm o — Người phạm tội là người đủ 70 tuổi trở lên;
+      [CHƯA RÕ] có CT:nguoi_du_70_tuoi (vai nguoi_pham_toi)  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.o
+* BLHS, Điều 51, khoản 1, điểm p: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm p — Người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng;
+        NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14 — “Người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng” quy định tại điểm p khoản 1 Điều 51 củ…
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14, điểm a — Người khuyết tật nặng là người do khuyết tật dẫn đến suy giảm hoặc mất một phần chức năng, không thể tự thực h…
+          [CHƯA RÕ] ⇒ NQ04.2.k14.a
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14, điểm b — Người khuyết tật đặc biệt nặng là người do khuyết tật dẫn đến mất hoàn toàn chức năng, không thể tự kiểm soát …
+          [CHƯA RÕ] ⇒ NQ04.2.k14.b
+        [CHƯA RÕ] ⇒ NQ04.2.k14
+      [CHƯA RÕ] có CT:nguoi_khuyet_tat_nang (vai nguoi_pham_toi)  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.p
+* BLHS, Điều 51, khoản 1, điểm q: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm q — Người phạm tội là người có bệnh bị hạn chế khả năng nhận thức hoặc khả năng điều khiển hành vi của mình;
+      [CHƯA RÕ] có TC:co_benh_han_che_nhan_thuc_dieu_khien  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.q
+* BLHS, Điều 51, khoản 1, điểm r: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm r — Người phạm tội tự thú;
+      [CHƯA RÕ] có TC:tu_thu  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.r
+* BLHS, Điều 51, khoản 1, điểm s: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm s — Người phạm tội thành khẩn khai báo, ăn năn hối cải;
+      [CHƯA RÕ] có TC:thanh_khan_khai_bao_an_nan  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.s
+* BLHS, Điều 51, khoản 1, điểm t: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm t — Người phạm tội tích cực hợp tác với cơ quan có trách nhiệm trong việc phát hiện tội phạm hoặc trong quá trình …
+      [CHƯA RÕ] có TC:tich_cuc_hop_tac  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.t
+* BLHS, Điều 51, khoản 1, điểm u: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm u — Người phạm tội đã lập công chuộc tội;
+      [CHƯA RÕ] có TC:lap_cong_chuoc_toi  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.u
+* BLHS, Điều 51, khoản 1, điểm v: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm v — Người phạm tội là người có thành tích xuất sắc trong sản xuất, chiến đấu, học tập hoặc công tác;
+      [CHƯA RÕ] có TC:thanh_tich_xuat_sac  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.v
+* BLHS, Điều 51, khoản 1, điểm x: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm x — Người phạm tội là người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ.
+      [CHƯA RÕ] có CT:nguoi_co_cong_cach_mang_than_nhan_liet_si (vai nguoi_pham_toi)  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.x
+* BLHS, Điều 51, khoản 2: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "tuy_nghi", "ghi_chu": "Tòa án có thể coi; phải ghi rõ lý do"}
+    BLHS, Điều 51, khoản 2 — Khi quyết định hình phạt, Tòa án có thể coi đầu thú hoặc tình tiết khác là tình tiết giảm nhẹ, nhưng phải ghi …
+      [CHƯA RÕ] có TC:dau_thu  — phiếu không ghi
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 2 — Người phạm tội tự nguyện nộp lại ít nhất một phần hai số tiền thu lợi bất chính từ hành vi phạm tội hoặc tiền …
+        [CHƯA RÕ] có TC:tu_nguyen_nop_lai_thu_loi  — phiếu không ghi
+        [CHƯA RÕ] TC:tu_nguyen_nop_lai_thu_loi.ty_le ≥ 0.5 («ít nhất một phần hai»)  — phiếu thiếu TC:tu_nguyen_nop_lai_thu_loi.ty_le
+      [CHƯA RÕ] ⇒ NQ04.3.k2
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 3 — Phạm tội trong trường hợp vì phục vụ yêu cầu công tác đột xuất như đi chống bão, lụt, cấp cứu, chống dịch.
+        [CHƯA RÕ] có TC:phuc_vu_cong_tac_dot_xuat  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k3
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 4 — Người hoạt động kháng chiến giải phóng dân tộc, bảo vệ Tổ quốc, làm nghĩa vụ quốc tế được cấp có thẩm quyền xá…
+        [CHƯA RÕ] có TC:hoat_dong_khang_chien_chua_co_huan_chuong  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k4
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 5 — Người phạm tội có mẹ hoặc bà được Nhà nước tặng danh hiệu Bà mẹ Việt Nam anh hùng; có cha, mẹ, ông, bà được Nh…
+        [CHƯA RÕ] có TC:co_than_nhan_anh_hung  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k5
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 6 — Người phạm tội có cha, mẹ được tặng thưởng nhiều giấy khen, bằng khen về những thành tích xuất sắc trong công …
+        [CHƯA RÕ] có TC:cha_me_co_thanh_tich  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k6
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 7 — Người bị hại hoặc người đại diện của bị hại xin giảm nhẹ hình phạt cho người phạm tội trong trường hợp chỉ gây…
+        [CHƯA RÕ] có SK:bi_hai_xin_giam_nhe  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k7
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 8 — Người bị hại cũng có lỗi hoặc thiệt hại do lỗi của người thứ ba.
+        [CHƯA RÕ] có TC:bi_hai_cung_co_loi  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k8
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 9 — Người phạm tội có từ 03 con nhỏ trở lên đều dưới 15 tuổi hoặc có con bị khuyết tật nặng trở lên, bị bệnh hiểm …
+        [CHƯA RÕ] có TC:hoan_canh_gia_dinh_kho_khan_con_nho  — phiếu không ghi
+        [CHƯA RÕ] có TC:hoan_canh_gia_dinh_kho_khan_con_nho  — [định tính] phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k9
+    [CHƯA RÕ] ⇒ BLHS.51.k2
+* BLHS, Điều 54, khoản 1: CHƯA RÕ {"loai": "duoi_muc_thap_nhat", "tinh_chat": "tuy_nghi", "pham_vi": "trong khung hình phạt liền kề nhẹ hơn"}
+    BLHS, Điều 54, khoản 1 — Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong kh…
+        BLHS, Điều 51, khoản 1, điểm a — Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm;
+          [CHƯA RÕ] có TC:ngan_chan_giam_tac_hai  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.a
+        BLHS, Điều 51, khoản 1, điểm b — Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả;
+          [CHƯA RÕ] có TC:tu_nguyen_boi_thuong_khac_phuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.b
+        BLHS, Điều 51, khoản 1, điểm c — Phạm tội trong trường hợp vượt quá giới hạn phòng vệ chính đáng;
+          [CHƯA RÕ] có TC:vuot_qua_gioi_han_phong_ve_chinh_dang  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.c
+        BLHS, Điều 51, khoản 1, điểm d — Phạm tội trong trường hợp vượt quá yêu cầu của tình thế cấp thiết;
+          [CHƯA RÕ] có TC:vuot_qua_yeu_cau_tinh_the_cap_thiet  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.d
+        BLHS, Điều 51, khoản 1, điểm đ — Phạm tội trong trường hợp vượt quá mức cần thiết khi bắt giữ người phạm tội;
+          [CHƯA RÕ] có TC:vuot_qua_muc_can_thiet_khi_bat_giu  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.đ
+        BLHS, Điều 51, khoản 1, điểm e — Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra;
+          [CHƯA RÕ] có TT:bi_kich_dong_tinh_than  — phiếu không ghi
+          [CHƯA RÕ] có SK:hanh_vi_trai_phap_luat_cua_nan_nhan  — phiếu không ghi
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 6 — “Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra” quy định t…
+          [CHƯA RÕ] ⇒ NQ04.2.k6
+        [CHƯA RÕ] ⇒ BLHS.51.k1.e
+        BLHS, Điều 51, khoản 1, điểm g — Phạm tội vì hoàn cảnh đặc biệt khó khăn mà không phải do mình tự gây ra;
+          [CHƯA RÕ] có TC:hoan_canh_dac_biet_kho_khan  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.g
+        BLHS, Điều 51, khoản 1, điểm h — Phạm tội nhưng chưa gây thiệt hại hoặc gây thiệt hại không lớn;
+          [CHƯA RÕ] có TC:chua_gay_thiet_hai_hoac_khong_lon  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.h
+        BLHS, Điều 51, khoản 1, điểm i — Phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng;
+          [CHƯA RÕ] có TC:pham_toi_lan_dau  — phiếu không ghi
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm b — Phạm tội thuộc trường hợp ít nghiêm trọng là trường hợp người phạm tội thực hiện hành vi phạm tội có tính chất…
+          [CHƯA RÕ] ⇒ NQ04.2.k9.b
+        [CHƯA RÕ] ⇒ BLHS.51.k1.i
+        BLHS, Điều 51, khoản 1, điểm k — Phạm tội vì bị người khác đe dọa hoặc cưỡng bức;
+          [CHƯA RÕ] có TC:bi_de_doa_cuong_buc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.k
+        BLHS, Điều 51, khoản 1, điểm l — Phạm tội trong trường hợp bị hạn chế khả năng nhận thức mà không phải do lỗi của mình gây ra;
+          [CHƯA RÕ] có TC:han_che_nhan_thuc_khong_do_loi_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.l
+        BLHS, Điều 51, khoản 1, điểm m — Phạm tội do lạc hậu;
+          [CHƯA RÕ] có TC:lac_hau  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.m
+        BLHS, Điều 51, khoản 1, điểm n — Người phạm tội là phụ nữ có thai;
+          [CHƯA RÕ] có CT:phu_nu_co_thai (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.n
+        BLHS, Điều 51, khoản 1, điểm o — Người phạm tội là người đủ 70 tuổi trở lên;
+          [CHƯA RÕ] có CT:nguoi_du_70_tuoi (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.o
+        BLHS, Điều 51, khoản 1, điểm p — Người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng;
+          [CHƯA RÕ] có CT:nguoi_khuyet_tat_nang (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.p
+        BLHS, Điều 51, khoản 1, điểm q — Người phạm tội là người có bệnh bị hạn chế khả năng nhận thức hoặc khả năng điều khiển hành vi của mình;
+          [CHƯA RÕ] có TC:co_benh_han_che_nhan_thuc_dieu_khien  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.q
+        BLHS, Điều 51, khoản 1, điểm r — Người phạm tội tự thú;
+          [CHƯA RÕ] có TC:tu_thu  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.r
+        BLHS, Điều 51, khoản 1, điểm s — Người phạm tội thành khẩn khai báo, ăn năn hối cải;
+          [CHƯA RÕ] có TC:thanh_khan_khai_bao_an_nan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.s
+        BLHS, Điều 51, khoản 1, điểm t — Người phạm tội tích cực hợp tác với cơ quan có trách nhiệm trong việc phát hiện tội phạm hoặc trong quá trình …
+          [CHƯA RÕ] có TC:tich_cuc_hop_tac  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.t
+        BLHS, Điều 51, khoản 1, điểm u — Người phạm tội đã lập công chuộc tội;
+          [CHƯA RÕ] có TC:lap_cong_chuoc_toi  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.u
+        BLHS, Điều 51, khoản 1, điểm v — Người phạm tội là người có thành tích xuất sắc trong sản xuất, chiến đấu, học tập hoặc công tác;
+          [CHƯA RÕ] có TC:thanh_tich_xuat_sac  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.v
+        BLHS, Điều 51, khoản 1, điểm x — Người phạm tội là người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ.
+          [CHƯA RÕ] có CT:nguoi_co_cong_cach_mang_than_nhan_liet_si (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.x
+      [CHƯA RÕ] ít nhất 2 node đúng trong 22 node  — đúng 0, chưa rõ 22
+      NQ 04/2025/NQ-HĐTP, Điều 5, khoản 1 — Trường hợp quyết định hình phạt dưới mức thấp nhất của khung hình phạt theo quy định tại khoản 1 Điều 54 của B…
+        [CHƯA RÕ] hàm hieu_giam_nhe_tang_nang  — giảm nhẹ k1: đúng 0/chưa rõ 22; giảm nhẹ k2: CHƯA RÕ; tăng nặng: đúng 0/chưa rõ 15
+      [CHƯA RÕ] ⇒ NQ04.5.k1
+    [CHƯA RÕ] ⇒ BLHS.54.k1
+* BLHS, Điều 54, khoản 2: CHƯA RÕ {"loai": "duoi_muc_thap_nhat", "tinh_chat": "tuy_nghi", "pham_vi": "không bắt buộc trong khung liền kề nhẹ hơn"}
+    BLHS, Điều 54, khoản 2 — Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng không bắt buộ…
+        NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm a — Phạm tội lần đầu là trường hợp từ trước đến nay chưa phạm tội lần nào hoặc trước đó đã thực hiện hành vi phạm …
+          [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+          [CHƯA RÕ] so_lan_pham_toi ≥ 2 («chưa phạm tội lần nào»)  — phiếu thiếu so_lan_pham_toi
+        [CHƯA RÕ] ⇒ NQ04.2.k9.a
+      [CHƯA RÕ] có TC:pham_toi_lan_dau  — phiếu không ghi
+      [CHƯA RÕ] có CT:nguoi_giup_suc (vai nguoi_pham_toi)  — phiếu không ghi
+      [CHƯA RÕ] có TC:vai_tro_khong_dang_ke  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.54.k2
+* BLHS, Điều 54, khoản 3: SAI 
+* BLHS, Điều 65, khoản 1: CHƯA RÕ {"loai": "an_treo", "tinh_chat": "tuy_nghi", "thu_thach_thang": [12, 60]}
+    BLHS, Điều 65, khoản 1 — Khi xử phạt tù không quá 03 năm, căn cứ vào nhân thân của người phạm tội và các tình tiết giảm nhẹ, nếu xét th…
+      [CHƯA RÕ] hinh_phat_tu_thang ≤ 36 («phạt tù không quá 03 năm»)  — phiếu thiếu hinh_phat_tu_thang
+      [CHƯA RÕ] có TC:nhan_than_tot  — [định tính] định tính: cần LLM đánh giá kèm lý do (ghi vào 'danh_gia')
+        BLHS, Điều 51, khoản 1, điểm a — Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm;
+          [CHƯA RÕ] có TC:ngan_chan_giam_tac_hai  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.a
+        BLHS, Điều 51, khoản 1, điểm b — Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả;
+          [CHƯA RÕ] có TC:tu_nguyen_boi_thuong_khac_phuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.b
+        BLHS, Điều 51, khoản 1, điểm c — Phạm tội trong trường hợp vượt quá giới hạn phòng vệ chính đáng;
+          [CHƯA RÕ] có TC:vuot_qua_gioi_han_phong_ve_chinh_dang  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.c
+        BLHS, Điều 51, khoản 1, điểm d — Phạm tội trong trường hợp vượt quá yêu cầu của tình thế cấp thiết;
+          [CHƯA RÕ] có TC:vuot_qua_yeu_cau_tinh_the_cap_thiet  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.d
+        BLHS, Điều 51, khoản 1, điểm đ — Phạm tội trong trường hợp vượt quá mức cần thiết khi bắt giữ người phạm tội;
+          [CHƯA RÕ] có TC:vuot_qua_muc_can_thiet_khi_bat_giu  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.đ
+        BLHS, Điều 51, khoản 1, điểm e — Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra;
+          [CHƯA RÕ] có TT:bi_kich_dong_tinh_than  — phiếu không ghi
+          [CHƯA RÕ] có SK:hanh_vi_trai_phap_luat_cua_nan_nhan  — phiếu không ghi
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 6 — “Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra” quy định t…
+          [CHƯA RÕ] ⇒ NQ04.2.k6
+        [CHƯA RÕ] ⇒ BLHS.51.k1.e
+        BLHS, Điều 51, khoản 1, điểm g — Phạm tội vì hoàn cảnh đặc biệt khó khăn mà không phải do mình tự gây ra;
+          [CHƯA RÕ] có TC:hoan_canh_dac_biet_kho_khan  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.g
+        BLHS, Điều 51, khoản 1, điểm h — Phạm tội nhưng chưa gây thiệt hại hoặc gây thiệt hại không lớn;
+          [CHƯA RÕ] có TC:chua_gay_thiet_hai_hoac_khong_lon  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.h
+        BLHS, Điều 51, khoản 1, điểm i — Phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng;
+          [CHƯA RÕ] có TC:pham_toi_lan_dau  — phiếu không ghi
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm b — Phạm tội thuộc trường hợp ít nghiêm trọng là trường hợp người phạm tội thực hiện hành vi phạm tội có tính chất…
+          [CHƯA RÕ] ⇒ NQ04.2.k9.b
+        [CHƯA RÕ] ⇒ BLHS.51.k1.i
+        BLHS, Điều 51, khoản 1, điểm k — Phạm tội vì bị người khác đe dọa hoặc cưỡng bức;
+          [CHƯA RÕ] có TC:bi_de_doa_cuong_buc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.k
+        BLHS, Điều 51, khoản 1, điểm l — Phạm tội trong trường hợp bị hạn chế khả năng nhận thức mà không phải do lỗi của mình gây ra;
+          [CHƯA RÕ] có TC:han_che_nhan_thuc_khong_do_loi_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.l
+        BLHS, Điều 51, khoản 1, điểm m — Phạm tội do lạc hậu;
+          [CHƯA RÕ] có TC:lac_hau  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.m
+        BLHS, Điều 51, khoản 1, điểm n — Người phạm tội là phụ nữ có thai;
+          [CHƯA RÕ] có CT:phu_nu_co_thai (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.n
+        BLHS, Điều 51, khoản 1, điểm o — Người phạm tội là người đủ 70 tuổi trở lên;
+          [CHƯA RÕ] có CT:nguoi_du_70_tuoi (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.o
+        BLHS, Điều 51, khoản 1, điểm p — Người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng;
+          [CHƯA RÕ] có CT:nguoi_khuyet_tat_nang (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.p
+        BLHS, Điều 51, khoản 1, điểm q — Người phạm tội là người có bệnh bị hạn chế khả năng nhận thức hoặc khả năng điều khiển hành vi của mình;
+          [CHƯA RÕ] có TC:co_benh_han_che_nhan_thuc_dieu_khien  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.q
+        BLHS, Điều 51, khoản 1, điểm r — Người phạm tội tự thú;
+          [CHƯA RÕ] có TC:tu_thu  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.r
+        BLHS, Điều 51, khoản 1, điểm s — Người phạm tội thành khẩn khai báo, ăn năn hối cải;
+          [CHƯA RÕ] có TC:thanh_khan_khai_bao_an_nan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.s
+        BLHS, Điều 51, khoản 1, điểm t — Người phạm tội tích cực hợp tác với cơ quan có trách nhiệm trong việc phát hiện tội phạm hoặc trong quá trình …
+          [CHƯA RÕ] có TC:tich_cuc_hop_tac  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.t
+        BLHS, Điều 51, khoản 1, điểm u — Người phạm tội đã lập công chuộc tội;
+          [CHƯA RÕ] có TC:lap_cong_chuoc_toi  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.u
+        BLHS, Điều 51, khoản 1, điểm v — Người phạm tội là người có thành tích xuất sắc trong sản xuất, chiến đấu, học tập hoặc công tác;
+          [CHƯA RÕ] có TC:thanh_tich_xuat_sac  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.v
+        BLHS, Điều 51, khoản 1, điểm x — Người phạm tội là người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ.
+          [CHƯA RÕ] có CT:nguoi_co_cong_cach_mang_than_nhan_liet_si (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.x
+        BLHS, Điều 51, khoản 2 — Khi quyết định hình phạt, Tòa án có thể coi đầu thú hoặc tình tiết khác là tình tiết giảm nhẹ, nhưng phải ghi …
+          [CHƯA RÕ] có TC:dau_thu  — phiếu không ghi
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 2 — Người phạm tội tự nguyện nộp lại ít nhất một phần hai số tiền thu lợi bất chính từ hành vi phạm tội hoặc tiền …
+          [CHƯA RÕ] ⇒ NQ04.3.k2
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 3 — Phạm tội trong trường hợp vì phục vụ yêu cầu công tác đột xuất như đi chống bão, lụt, cấp cứu, chống dịch.
+          [CHƯA RÕ] ⇒ NQ04.3.k3
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 4 — Người hoạt động kháng chiến giải phóng dân tộc, bảo vệ Tổ quốc, làm nghĩa vụ quốc tế được cấp có thẩm quyền xá…
+          [CHƯA RÕ] ⇒ NQ04.3.k4
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 5 — Người phạm tội có mẹ hoặc bà được Nhà nước tặng danh hiệu Bà mẹ Việt Nam anh hùng; có cha, mẹ, ông, bà được Nh…
+          [CHƯA RÕ] ⇒ NQ04.3.k5
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 6 — Người phạm tội có cha, mẹ được tặng thưởng nhiều giấy khen, bằng khen về những thành tích xuất sắc trong công …
+          [CHƯA RÕ] ⇒ NQ04.3.k6
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 7 — Người bị hại hoặc người đại diện của bị hại xin giảm nhẹ hình phạt cho người phạm tội trong trường hợp chỉ gây…
+          [CHƯA RÕ] ⇒ NQ04.3.k7
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 8 — Người bị hại cũng có lỗi hoặc thiệt hại do lỗi của người thứ ba.
+          [CHƯA RÕ] ⇒ NQ04.3.k8
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 9 — Người phạm tội có từ 03 con nhỏ trở lên đều dưới 15 tuổi hoặc có con bị khuyết tật nặng trở lên, bị bệnh hiểm …
+          [CHƯA RÕ] ⇒ NQ04.3.k9
+        [CHƯA RÕ] ⇒ BLHS.51.k2
+      [CHƯA RÕ] ít nhất 1 node đúng trong 23 node  — đúng 0, chưa rõ 23
+      [CHƯA RÕ] có TC:khong_can_bat_chap_hanh_tu  — [định tính] định tính: cần LLM đánh giá kèm lý do (ghi vào 'danh_gia')
+    [CHƯA RÕ] ⇒ BLHS.65.k1
+* BLTTHS, Điều 155, khoản 1: SAI 
+##### Q06-khong-hung-khi
+$ python3 chay.py --su-kien ../2-truy-van/phieu/Q06-khong-hung-khi.json --toi BLHS.134 --gon --sau 3
+=== BLHS.134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+Cấu thành cơ bản (hành vi + đối tượng): ĐÚNG
+    BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+      [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+    [ĐÚNG] ⇒ BLHS.134
+
+--- Các khung (thấp → cao)
+* BLHS, Điều 134, khoản 1: CHƯA RÕ  (mức cao nhất 3.0 năm, hạng 1)
+    BLHS, Điều 134, khoản 1 — Người nào cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 11% …
+      BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+        [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+      [ĐÚNG] ⇒ BLHS.134
+      [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 11 và ≤ 30 («từ 11% đến 30%»)  — giá trị = [6, 31], đếm được 0
+      [ĐÚNG] ít nhất 1 phần tử của ty_le_ton_thuong < 11 («dưới 11%»)  — giá trị = [6, 31], đếm được 1
+      BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+        [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+        [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+        [CHƯA RÕ] có TC:dung_hung_khi_nguy_hiem  — phiếu
+        [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.a
+      BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+        [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.b
+      BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+        [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+        [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+        [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+        [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+        [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.c
+      BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+        [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+        [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.d
+      BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+        [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+      BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+        [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.e
+      BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+        [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.g
+      BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+        [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.h
+      BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+        [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.i
+      BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+        [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+        [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k1.k
+    [CHƯA RÕ] ⇒ BLHS.134.k1
+* BLHS, Điều 134, khoản 2: ĐÚNG  (mức cao nhất 6.0 năm, hạng 2)
+    BLHS, Điều 134, khoản 2 — Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 06 năm:
+      BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+        [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+      [ĐÚNG] ⇒ BLHS.134
+      BLHS, Điều 134, khoản 2, điểm a — Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 31% đến 60%;
+        [ĐÚNG] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 31 và ≤ 60 («từ 31% đến 60%»)  — giá trị = [6, 31], đếm được 1
+      [ĐÚNG] ⇒ BLHS.134.k2.a
+      BLHS, Điều 134, khoản 2, điểm b — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người từ…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 11 và ≤ 30 («từ 11% đến 30%»)  — giá trị = [6, 31], đếm được 0
+      [SAI] ⇒ BLHS.134.k2.b
+      BLHS, Điều 134, khoản 2, điểm c — Phạm tội 02 lần trở lên;
+          NQ 04/2025/NQ-HĐTP, Điều 4, khoản 7 — “Phạm tội 02 lần trở lên” quy định tại điểm g khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp người phạm tội…
+          [CHƯA RÕ] ⇒ NQ04.4.k7
+        [CHƯA RÕ] có TC:pham_toi_02_lan_tro_len  — phiếu không ghi
+      [CHƯA RÕ] ⇒ BLHS.134.k2.c
+      BLHS, Điều 134, khoản 2, điểm d — Tái phạm nguy hiểm;
+          BLHS, Điều 53, khoản 2 — Những trường hợp sau đây được coi là tái phạm nguy hiểm:
+          [CHƯA RÕ] ⇒ BLHS.53.k2
+        [CHƯA RÕ] có KN:tai_pham_nguy_hiem  — suy ra theo BLHS.53.k2
+      [CHƯA RÕ] ⇒ BLHS.134.k2.d
+      BLHS, Điều 134, khoản 2, điểm đ — Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 11% đến 30% nhưng t…
+        [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 11 và ≤ 30 («từ 11% đến 30%»)  — giá trị = [6, 31], đếm được 0
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [SAI] ⇒ BLHS.134.k2.đ
+    [ĐÚNG] ⇒ BLHS.134.k2
+* BLHS, Điều 134, khoản 3: CHƯA RÕ  (mức cao nhất 10.0 năm, hạng 3)
+    BLHS, Điều 134, khoản 3 — Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 05 năm đến 10 năm:
+      BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+        [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+      [ĐÚNG] ⇒ BLHS.134
+      BLHS, Điều 134, khoản 3, điểm a — Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể 61% trở lên, nếu không…
+        [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+        BLHS, Điều 134, khoản 4, điểm b — Gây thương tích làm biến dạng vùng mặt của người khác mà tỷ lệ tổn thương cơ thể 61% trở lên;
+          [CHƯA RÕ] có SK:bien_dang_vung_mat  — phiếu không ghi
+          [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+        [SAI] ⇒ BLHS.134.k4.b
+      [SAI] ⇒ BLHS.134.k3.a
+      BLHS, Điều 134, khoản 3, điểm b — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người từ…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 31 và ≤ 60 («từ 31% đến 60%»)  — giá trị = [6, 31], đếm được 1
+      [SAI] ⇒ BLHS.134.k3.b
+      BLHS, Điều 134, khoản 3, điểm c — Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 31% đến 60% nhưng t…
+        [ĐÚNG] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 31 và ≤ 60 («từ 31% đến 60%»)  — giá trị = [6, 31], đếm được 1
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [CHƯA RÕ] ⇒ BLHS.134.k3.c
+      BLHS, Điều 134, khoản 3, điểm d — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người từ…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 11 và ≤ 30 («từ 11% đến 30%»)  — giá trị = [6, 31], đếm được 0
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [SAI] ⇒ BLHS.134.k3.d
+    [CHƯA RÕ] ⇒ BLHS.134.k3
+* BLHS, Điều 134, khoản 4: SAI  (mức cao nhất 14.0 năm, hạng 3)
+    BLHS, Điều 134, khoản 4 — Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 07 năm đến 14 năm:
+      BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+        [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+      [ĐÚNG] ⇒ BLHS.134
+      BLHS, Điều 134, khoản 4, điểm a — Làm chết người;
+        [SAI] có SK:hau_qua_chet_nguoi  — phiếu
+      [SAI] ⇒ BLHS.134.k4.a
+      BLHS, Điều 134, khoản 4, điểm b — Gây thương tích làm biến dạng vùng mặt của người khác mà tỷ lệ tổn thương cơ thể 61% trở lên;
+        [CHƯA RÕ] có SK:bien_dang_vung_mat  — phiếu không ghi
+        [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+      [SAI] ⇒ BLHS.134.k4.b
+      BLHS, Điều 134, khoản 4, điểm c — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người 61…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+      [SAI] ⇒ BLHS.134.k4.c
+      BLHS, Điều 134, khoản 4, điểm d — Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể 61% trở lên nhưng thuộ…
+        [SAI] ít nhất 1 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [SAI] ⇒ BLHS.134.k4.d
+      BLHS, Điều 134, khoản 4, điểm đ — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người từ…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 31 và ≤ 60 («từ 31% đến 60%»)  — giá trị = [6, 31], đếm được 1
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [SAI] ⇒ BLHS.134.k4.đ
+    [SAI] ⇒ BLHS.134.k4
+* BLHS, Điều 134, khoản 5: SAI  (mức cao nhất 99 năm, hạng 4)
+    BLHS, Điều 134, khoản 5 — Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 12 năm đến 20 năm hoặc tù chung thân:
+      BLHS, Điều 134 — Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác
+        [ĐÚNG] có HV:co_y_gay_thuong_tich  — phiếu
+      [ĐÚNG] ⇒ BLHS.134
+      BLHS, Điều 134, khoản 5, điểm a — Làm chết 02 người trở lên;
+        [SAI] có SK:hau_qua_chet_nguoi  — phiếu
+        [CHƯA RÕ] so_nguoi_chet ≥ 2 («chết 02 người trở lên»)  — phiếu thiếu so_nguoi_chet
+      [SAI] ⇒ BLHS.134.k5.a
+      BLHS, Điều 134, khoản 5, điểm b — Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tỷ lệ tổn thương cơ thể của mỗi người 61…
+        [SAI] ít nhất 2 phần tử của ty_le_ton_thuong ≥ 61 («61% trở lên»)  — giá trị = [6, 31], đếm được 0
+        BLHS, Điều 134, khoản 1, điểm a — Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;
+          [CHƯA RÕ] có TC:dung_vu_khi  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_vat_lieu_no  — phiếu không ghi
+          [CHƯA RÕ] có TC:dung_hung_khi_nguy_hiem  — phiếu
+          [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.a
+        BLHS, Điều 134, khoản 1, điểm b — Dùng a-xít nguy hiểm hoặc hóa chất nguy hiểm;
+          [CHƯA RÕ] có TC:dung_axit_hoa_chat_nguy_hiem  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.b
+        BLHS, Điều 134, khoản 1, điểm c — Đối với người dưới 16 tuổi, phụ nữ mà biết là có thai, người già yếu, ốm đau hoặc người khác không có khả năng…
+          [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+          [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có TC:biet_nan_nhan_co_thai  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_gia_yeu_om_dau  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.c
+        BLHS, Điều 134, khoản 1, điểm d — Đối với ông, bà, cha, mẹ, thầy giáo, cô giáo của mình, người nuôi dưỡng, chữa bệnh cho mình;
+          [CHƯA RÕ] có CT:ong_ba_cha_me_thay_co  — phiếu không ghi
+          [CHƯA RÕ] có CT:nguoi_nuoi_duong_chua_benh_cho_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.d
+        BLHS, Điều 134, khoản 1, điểm đ — Có tổ chức;
+          [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.đ
+        BLHS, Điều 134, khoản 1, điểm e — Lợi dụng chức vụ, quyền hạn;
+          [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.e
+        BLHS, Điều 134, khoản 1, điểm g — Trong thời gian đang bị giữ, tạm giữ, tạm giam, đang chấp hành án phạt tù, đang chấp hành biện pháp giáo dục t…
+          [CHƯA RÕ] có SK:dang_bi_giu_tam_giam_chap_hanh_an  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.g
+        BLHS, Điều 134, khoản 1, điểm h — Thuê gây thương tích hoặc gây tổn hại cho sức khỏe của người khác hoặc gây thương tích hoặc gây tổn hại cho sứ…
+          [CHƯA RÕ] có TC:thue_hoac_duoc_thue  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.h
+        BLHS, Điều 134, khoản 1, điểm i — Có tính chất côn đồ;
+          [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.i
+        BLHS, Điều 134, khoản 1, điểm k — Đối với người đang thi hành công vụ hoặc vì lý do công vụ của nạn nhân.
+          [CHƯA RÕ] có CT:nguoi_thi_hanh_cong_vu  — phiếu không ghi
+          [CHƯA RÕ] có TC:vi_ly_do_cong_vu_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.134.k1.k
+      [SAI] ⇒ BLHS.134.k5.b
+    [SAI] ⇒ BLHS.134.k5
+
+--- Kết luận định khung
+Phạm tội: ĐÚNG
+Khung áp dụng: BLHS.134.k2
+Nhánh chưa rõ (khung cao hơn, cần thêm sự kiện): BLHS.134.k3
+Loại tội: KN:toi_nghiem_trong (theo BLHS.9.k1.b, mức cao nhất 6.0 năm)
+Sổ đã dùng (dấu hiệu định tội/định khung): HV:co_y_gay_thuong_tich@BLHS.134.k2
+
+--- Quy định chung
+* BLHS, Điều 12, khoản 1: CHƯA RÕ {"loai": "chiu_tnhs", "pham_vi": "mọi tội phạm, trừ tội Bộ luật có quy định khác", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 12, khoản 1 — Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm, trừ những tội phạm mà Bộ luật này c…
+      [CHƯA RÕ] tuoi ≥ 16 («từ đủ 16 tuổi trở lên»)  — phiếu thiếu tuoi
+    [CHƯA RÕ] ⇒ BLHS.12.k1
+* BLHS, Điều 12, khoản 2: SAI 
+* BLHS, Điều 53, khoản 1: CHƯA RÕ {"loai": "khai_niem", "khai_niem": "KN:tai_pham"}
+    BLHS, Điều 53, khoản 1 — Tái phạm là trường hợp đã bị kết án, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý hoặc thực…
+      [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+      [ĐÚNG] có TC:loi_co_y  — lỗi của tội BLHS.134 (theo chữ luật)
+      [SAI] có TC:loi_vo_y  — lỗi của tội BLHS.134 (theo chữ luật)
+      [SAI] hang_loai_toi ≥ 3 («tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do vô ý»)  — giá trị = 2 (suy ra từ khung BLHS.134.k2 theo Điều 9)
+    [CHƯA RÕ] ⇒ BLHS.53.k1
+* BLHS, Điều 53, khoản 2: CHƯA RÕ {"loai": "khai_niem", "khai_niem": "KN:tai_pham_nguy_hiem"}
+    BLHS, Điều 53, khoản 2 — Những trường hợp sau đây được coi là tái phạm nguy hiểm:
+      BLHS, Điều 53, khoản 2, điểm a — Đã bị kết án về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do cố ý, chưa được xóa án tích mà lạ…
+        [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+        [SAI] hang_loai_toi ≥ 3 («tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng»)  — giá trị = 2 (suy ra từ khung BLHS.134.k2 theo Điều 9)
+        [ĐÚNG] có TC:loi_co_y  — lỗi của tội BLHS.134 (theo chữ luật)
+      [SAI] ⇒ BLHS.53.k2.a
+      BLHS, Điều 53, khoản 2, điểm b — Đã tái phạm, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý.
+        [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+        [ĐÚNG] có TC:loi_co_y  — lỗi của tội BLHS.134 (theo chữ luật)
+      [CHƯA RÕ] ⇒ BLHS.53.k2.b
+    [CHƯA RÕ] ⇒ BLHS.53.k2
+* BLHS, Điều 52, khoản 1, điểm a: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm a — Phạm tội có tổ chức;
+      [CHƯA RÕ] có TC:co_to_chuc  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.a
+* BLHS, Điều 52, khoản 1, điểm b: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm b — Phạm tội có tính chất chuyên nghiệp;
+        NQ 04/2025/NQ-HĐTP, Điều 4, khoản 2 — “Phạm tội có tính chất chuyên nghiệp” quy định tại điểm b khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp ng…
+          [CHƯA RÕ] so_lan_pham_toi ≥ 5 («từ 05 lần trở lên»)  — phiếu thiếu so_lan_pham_toi
+          [CHƯA RÕ] có TC:lay_loi_bat_chinh_lam_nguon_thu_nhap  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ NQ04.4.k2
+      [CHƯA RÕ] có TC:co_tinh_chat_chuyen_nghiep  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.b
+* BLHS, Điều 52, khoản 1, điểm c: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm c — Lợi dụng chức vụ, quyền hạn để phạm tội;
+      [CHƯA RÕ] có TC:loi_dung_chuc_vu_quyen_han  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.c
+* BLHS, Điều 52, khoản 1, điểm d: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm d — Phạm tội có tính chất côn đồ;
+      [CHƯA RÕ] có TC:co_tinh_chat_con_do  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.d
+* BLHS, Điều 52, khoản 1, điểm đ: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm đ — Phạm tội vì động cơ đê hèn;
+      [CHƯA RÕ] có TC:dong_co_de_hen  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.đ
+* BLHS, Điều 52, khoản 1, điểm e: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm e — Cố tình thực hiện tội phạm đến cùng;
+      [CHƯA RÕ] có TC:co_tinh_thuc_hien_den_cung  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.e
+* BLHS, Điều 52, khoản 1, điểm g: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm g — Phạm tội 02 lần trở lên;
+        NQ 04/2025/NQ-HĐTP, Điều 4, khoản 7 — “Phạm tội 02 lần trở lên” quy định tại điểm g khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp người phạm tội…
+          [CHƯA RÕ] so_lan_pham_toi ≥ 2 («từ 02 lần phạm tội trở lên»)  — phiếu thiếu so_lan_pham_toi
+          [CHƯA RÕ] có TC:chua_lan_nao_bi_truy_cuu  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ NQ04.4.k7
+      [CHƯA RÕ] có TC:pham_toi_02_lan_tro_len  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.g
+* BLHS, Điều 52, khoản 1, điểm h: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm h — Tái phạm hoặc tái phạm nguy hiểm;
+        BLHS, Điều 53, khoản 1 — Tái phạm là trường hợp đã bị kết án, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý hoặc thực…
+          [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+          [ĐÚNG] có TC:loi_co_y  — lỗi của tội BLHS.134 (theo chữ luật)
+          [SAI] có TC:loi_vo_y  — lỗi của tội BLHS.134 (theo chữ luật)
+          [SAI] hang_loai_toi ≥ 3 («tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do vô ý»)  — giá trị = 2 (suy ra từ khung BLHS.134.k2 theo Điều 9)
+        [CHƯA RÕ] ⇒ BLHS.53.k1
+      [CHƯA RÕ] có KN:tai_pham  — suy ra theo BLHS.53.k1
+        BLHS, Điều 53, khoản 2 — Những trường hợp sau đây được coi là tái phạm nguy hiểm:
+          BLHS, Điều 53, khoản 2, điểm a — Đã bị kết án về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do cố ý, chưa được xóa án tích mà lạ…
+          [SAI] ⇒ BLHS.53.k2.a
+          BLHS, Điều 53, khoản 2, điểm b — Đã tái phạm, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý.
+          [CHƯA RÕ] ⇒ BLHS.53.k2.b
+        [CHƯA RÕ] ⇒ BLHS.53.k2
+      [CHƯA RÕ] có KN:tai_pham_nguy_hiem  — suy ra theo BLHS.53.k2
+    [CHƯA RÕ] ⇒ BLHS.52.k1.h
+* BLHS, Điều 52, khoản 1, điểm i: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm i — Phạm tội đối với người dưới 16 tuổi, phụ nữ có thai hoặc người đủ 70 tuổi trở lên;
+      [CHƯA RÕ] có CT:nguoi_duoi_16_tuoi  — phiếu không ghi
+      [CHƯA RÕ] có CT:phu_nu_co_thai  — phiếu không ghi
+      [CHƯA RÕ] có CT:nguoi_du_70_tuoi  — phiếu không ghi
+      NQ 04/2025/NQ-HĐTP, Điều 4, khoản 9 — “Phạm tội đối với người dưới 16 tuổi, phụ nữ có thai hoặc người đủ 70 tuổi trở lên” quy định tại điểm i khoản …
+        [ĐÚNG] có TC:loi_co_y  — lỗi của tội BLHS.134 (theo chữ luật)
+      [ĐÚNG] ⇒ NQ04.4.k9
+    [CHƯA RÕ] ⇒ BLHS.52.k1.i
+* BLHS, Điều 52, khoản 1, điểm k: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm k — Phạm tội đối với người ở trong tình trạng không thể tự vệ được, người khuyết tật nặng hoặc khuyết tật đặc biệt…
+      [CHƯA RÕ] có CT:nguoi_khong_the_tu_ve  — phiếu không ghi
+        NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14 — “Người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng” quy định tại điểm p khoản 1 Điều 51 củ…
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14, điểm a — Người khuyết tật nặng là người do khuyết tật dẫn đến suy giảm hoặc mất một phần chức năng, không thể tự thực h…
+          [CHƯA RÕ] ⇒ NQ04.2.k14.a
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14, điểm b — Người khuyết tật đặc biệt nặng là người do khuyết tật dẫn đến mất hoàn toàn chức năng, không thể tự kiểm soát …
+          [CHƯA RÕ] ⇒ NQ04.2.k14.b
+        [CHƯA RÕ] ⇒ NQ04.2.k14
+      [CHƯA RÕ] có CT:nguoi_khuyet_tat_nang  — phiếu không ghi
+      [CHƯA RÕ] có CT:nguoi_bi_han_che_kha_nang_nhan_thuc  — phiếu không ghi
+      [CHƯA RÕ] có CT:nguoi_le_thuoc  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.k
+* BLHS, Điều 52, khoản 1, điểm l: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm l — Lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp, thiên tai, dịch bệnh hoặc những khó khăn đặc biệt khác củ…
+      [CHƯA RÕ] có TC:loi_dung_chien_tranh_khan_cap  — phiếu không ghi
+      [CHƯA RÕ] có TC:loi_dung_thien_tai_dich_benh  — phiếu không ghi
+      [CHƯA RÕ] có TC:loi_dung_kho_khan_dac_biet_khac  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.l
+* BLHS, Điều 52, khoản 1, điểm m: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm m — Dùng thủ đoạn tinh vi, xảo quyệt hoặc tàn ác để phạm tội;
+      [CHƯA RÕ] có TC:dung_thu_doan_tinh_vi  — phiếu không ghi
+      [CHƯA RÕ] có TC:dung_thu_doan_xao_quyet  — phiếu không ghi
+      [CHƯA RÕ] có TC:dung_thu_doan_tan_ac  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.m
+* BLHS, Điều 52, khoản 1, điểm n: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm n — Dùng thủ đoạn hoặc phương tiện có khả năng gây nguy hại cho nhiều người để phạm tội;
+      [CHƯA RÕ] có TC:thu_doan_gay_nguy_hai_cho_nhieu_nguoi  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.n
+* BLHS, Điều 52, khoản 1, điểm o: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm o — Xúi giục người dưới 18 tuổi phạm tội;
+      [CHƯA RÕ] có TC:xui_giuc_nguoi_duoi_18  — phiếu không ghi
+      NQ 04/2025/NQ-HĐTP, Điều 4, khoản 14 — “Xúi giục người dưới 18 tuổi phạm tội” quy định tại điểm o khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp p…
+        [CHƯA RÕ] tuoi ≥ 18 («người đã thành niên»)  — phiếu thiếu tuoi
+        [CHƯA RÕ] có TC:biet_ro_nguoi_bi_xui_giuc_duoi_18  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.4.k14
+    [CHƯA RÕ] ⇒ BLHS.52.k1.o
+* BLHS, Điều 52, khoản 1, điểm p: CHƯA RÕ {"loai": "tinh_tiet_tang_nang", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 52, khoản 1, điểm p — Có hành động xảo quyệt hoặc hung hãn nhằm trốn tránh hoặc che giấu tội phạm.
+      [CHƯA RÕ] có TC:hanh_dong_xao_quyet_hung_han_tron_tranh  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.52.k1.p
+* BLHS, Điều 51, khoản 1, điểm a: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm a — Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm;
+      [CHƯA RÕ] có TC:ngan_chan_giam_tac_hai  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.a
+* BLHS, Điều 51, khoản 1, điểm b: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm b — Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả;
+      [CHƯA RÕ] có TC:tu_nguyen_boi_thuong_khac_phuc  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.b
+* BLHS, Điều 51, khoản 1, điểm c: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm c — Phạm tội trong trường hợp vượt quá giới hạn phòng vệ chính đáng;
+      [CHƯA RÕ] có TC:vuot_qua_gioi_han_phong_ve_chinh_dang  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.c
+* BLHS, Điều 51, khoản 1, điểm d: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm d — Phạm tội trong trường hợp vượt quá yêu cầu của tình thế cấp thiết;
+      [CHƯA RÕ] có TC:vuot_qua_yeu_cau_tinh_the_cap_thiet  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.d
+* BLHS, Điều 51, khoản 1, điểm đ: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm đ — Phạm tội trong trường hợp vượt quá mức cần thiết khi bắt giữ người phạm tội;
+      [CHƯA RÕ] có TC:vuot_qua_muc_can_thiet_khi_bat_giu  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.đ
+* BLHS, Điều 51, khoản 1, điểm e: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm e — Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra;
+      [CHƯA RÕ] có TT:bi_kich_dong_tinh_than  — phiếu không ghi
+      [CHƯA RÕ] có SK:hanh_vi_trai_phap_luat_cua_nan_nhan  — phiếu không ghi
+      NQ 04/2025/NQ-HĐTP, Điều 2, khoản 6 — “Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra” quy định t…
+        [CHƯA RÕ] có SK:hanh_vi_trai_phap_luat_cua_nan_nhan  — phiếu không ghi
+        [CHƯA RÕ] SK:hanh_vi_trai_phap_luat_cua_nan_nhan.xam_pham_nguoi_pham_toi_hoac_than_thich là đúng  — phiếu thiếu SK:hanh_vi_trai_phap_luat_cua_nan_nhan.xam_pham_nguoi_pham_toi_hoac_than_thich
+      [CHƯA RÕ] ⇒ NQ04.2.k6
+    [CHƯA RÕ] ⇒ BLHS.51.k1.e
+* BLHS, Điều 51, khoản 1, điểm g: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm g — Phạm tội vì hoàn cảnh đặc biệt khó khăn mà không phải do mình tự gây ra;
+      [CHƯA RÕ] có TC:hoan_canh_dac_biet_kho_khan  — [định tính] phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.g
+* BLHS, Điều 51, khoản 1, điểm h: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm h — Phạm tội nhưng chưa gây thiệt hại hoặc gây thiệt hại không lớn;
+      [CHƯA RÕ] có TC:chua_gay_thiet_hai_hoac_khong_lon  — [định tính] phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.h
+* BLHS, Điều 51, khoản 1, điểm i: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm i — Phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng;
+        NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm a — Phạm tội lần đầu là trường hợp từ trước đến nay chưa phạm tội lần nào hoặc trước đó đã thực hiện hành vi phạm …
+          [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+          [CHƯA RÕ] so_lan_pham_toi ≥ 2 («chưa phạm tội lần nào»)  — phiếu thiếu so_lan_pham_toi
+        [CHƯA RÕ] ⇒ NQ04.2.k9.a
+      [CHƯA RÕ] có TC:pham_toi_lan_dau  — phiếu không ghi
+      NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm b — Phạm tội thuộc trường hợp ít nghiêm trọng là trường hợp người phạm tội thực hiện hành vi phạm tội có tính chất…
+        [SAI] hang_loai_toi ≤ 1 («mức cao nhất của khung hình phạt … phạt tù đến 03 năm»)  — giá trị = 2 (suy ra từ khung BLHS.134.k2 theo Điều 9)
+        [CHƯA RÕ] có TC:vai_tro_khong_dang_ke  — phiếu không ghi
+        [ĐÚNG] hang_loai_toi ≥ 2 («tội nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng»)  — giá trị = 2 (suy ra từ khung BLHS.134.k2 theo Điều 9)
+      [CHƯA RÕ] ⇒ NQ04.2.k9.b
+    [CHƯA RÕ] ⇒ BLHS.51.k1.i
+* BLHS, Điều 51, khoản 1, điểm k: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm k — Phạm tội vì bị người khác đe dọa hoặc cưỡng bức;
+      [CHƯA RÕ] có TC:bi_de_doa_cuong_buc  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.k
+* BLHS, Điều 51, khoản 1, điểm l: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm l — Phạm tội trong trường hợp bị hạn chế khả năng nhận thức mà không phải do lỗi của mình gây ra;
+      [CHƯA RÕ] có TC:han_che_nhan_thuc_khong_do_loi_minh  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.l
+* BLHS, Điều 51, khoản 1, điểm m: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm m — Phạm tội do lạc hậu;
+      [CHƯA RÕ] có TC:lac_hau  — [định tính] phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.m
+* BLHS, Điều 51, khoản 1, điểm n: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm n — Người phạm tội là phụ nữ có thai;
+      [CHƯA RÕ] có CT:phu_nu_co_thai (vai nguoi_pham_toi)  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.n
+* BLHS, Điều 51, khoản 1, điểm o: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm o — Người phạm tội là người đủ 70 tuổi trở lên;
+      [CHƯA RÕ] có CT:nguoi_du_70_tuoi (vai nguoi_pham_toi)  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.o
+* BLHS, Điều 51, khoản 1, điểm p: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm p — Người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng;
+        NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14 — “Người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng” quy định tại điểm p khoản 1 Điều 51 củ…
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14, điểm a — Người khuyết tật nặng là người do khuyết tật dẫn đến suy giảm hoặc mất một phần chức năng, không thể tự thực h…
+          [CHƯA RÕ] ⇒ NQ04.2.k14.a
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 14, điểm b — Người khuyết tật đặc biệt nặng là người do khuyết tật dẫn đến mất hoàn toàn chức năng, không thể tự kiểm soát …
+          [CHƯA RÕ] ⇒ NQ04.2.k14.b
+        [CHƯA RÕ] ⇒ NQ04.2.k14
+      [CHƯA RÕ] có CT:nguoi_khuyet_tat_nang (vai nguoi_pham_toi)  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.p
+* BLHS, Điều 51, khoản 1, điểm q: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm q — Người phạm tội là người có bệnh bị hạn chế khả năng nhận thức hoặc khả năng điều khiển hành vi của mình;
+      [CHƯA RÕ] có TC:co_benh_han_che_nhan_thuc_dieu_khien  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.q
+* BLHS, Điều 51, khoản 1, điểm r: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm r — Người phạm tội tự thú;
+      [CHƯA RÕ] có TC:tu_thu  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.r
+* BLHS, Điều 51, khoản 1, điểm s: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm s — Người phạm tội thành khẩn khai báo, ăn năn hối cải;
+      [CHƯA RÕ] có TC:thanh_khan_khai_bao_an_nan  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.s
+* BLHS, Điều 51, khoản 1, điểm t: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm t — Người phạm tội tích cực hợp tác với cơ quan có trách nhiệm trong việc phát hiện tội phạm hoặc trong quá trình …
+      [CHƯA RÕ] có TC:tich_cuc_hop_tac  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.t
+* BLHS, Điều 51, khoản 1, điểm u: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm u — Người phạm tội đã lập công chuộc tội;
+      [CHƯA RÕ] có TC:lap_cong_chuoc_toi  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.u
+* BLHS, Điều 51, khoản 1, điểm v: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm v — Người phạm tội là người có thành tích xuất sắc trong sản xuất, chiến đấu, học tập hoặc công tác;
+      [CHƯA RÕ] có TC:thanh_tich_xuat_sac  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.v
+* BLHS, Điều 51, khoản 1, điểm x: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "bat_buoc"}
+    BLHS, Điều 51, khoản 1, điểm x — Người phạm tội là người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ.
+      [CHƯA RÕ] có CT:nguoi_co_cong_cach_mang_than_nhan_liet_si (vai nguoi_pham_toi)  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.51.k1.x
+* BLHS, Điều 51, khoản 2: CHƯA RÕ {"loai": "tinh_tiet_giam_nhe", "tinh_chat": "tuy_nghi", "ghi_chu": "Tòa án có thể coi; phải ghi rõ lý do"}
+    BLHS, Điều 51, khoản 2 — Khi quyết định hình phạt, Tòa án có thể coi đầu thú hoặc tình tiết khác là tình tiết giảm nhẹ, nhưng phải ghi …
+      [CHƯA RÕ] có TC:dau_thu  — phiếu không ghi
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 2 — Người phạm tội tự nguyện nộp lại ít nhất một phần hai số tiền thu lợi bất chính từ hành vi phạm tội hoặc tiền …
+        [CHƯA RÕ] có TC:tu_nguyen_nop_lai_thu_loi  — phiếu không ghi
+        [CHƯA RÕ] TC:tu_nguyen_nop_lai_thu_loi.ty_le ≥ 0.5 («ít nhất một phần hai»)  — phiếu thiếu TC:tu_nguyen_nop_lai_thu_loi.ty_le
+      [CHƯA RÕ] ⇒ NQ04.3.k2
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 3 — Phạm tội trong trường hợp vì phục vụ yêu cầu công tác đột xuất như đi chống bão, lụt, cấp cứu, chống dịch.
+        [CHƯA RÕ] có TC:phuc_vu_cong_tac_dot_xuat  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k3
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 4 — Người hoạt động kháng chiến giải phóng dân tộc, bảo vệ Tổ quốc, làm nghĩa vụ quốc tế được cấp có thẩm quyền xá…
+        [CHƯA RÕ] có TC:hoat_dong_khang_chien_chua_co_huan_chuong  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k4
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 5 — Người phạm tội có mẹ hoặc bà được Nhà nước tặng danh hiệu Bà mẹ Việt Nam anh hùng; có cha, mẹ, ông, bà được Nh…
+        [CHƯA RÕ] có TC:co_than_nhan_anh_hung  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k5
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 6 — Người phạm tội có cha, mẹ được tặng thưởng nhiều giấy khen, bằng khen về những thành tích xuất sắc trong công …
+        [CHƯA RÕ] có TC:cha_me_co_thanh_tich  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k6
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 7 — Người bị hại hoặc người đại diện của bị hại xin giảm nhẹ hình phạt cho người phạm tội trong trường hợp chỉ gây…
+        [CHƯA RÕ] có SK:bi_hai_xin_giam_nhe  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k7
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 8 — Người bị hại cũng có lỗi hoặc thiệt hại do lỗi của người thứ ba.
+        [CHƯA RÕ] có TC:bi_hai_cung_co_loi  — phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k8
+      NQ 04/2025/NQ-HĐTP, Điều 3, khoản 9 — Người phạm tội có từ 03 con nhỏ trở lên đều dưới 15 tuổi hoặc có con bị khuyết tật nặng trở lên, bị bệnh hiểm …
+        [CHƯA RÕ] có TC:hoan_canh_gia_dinh_kho_khan_con_nho  — phiếu không ghi
+        [CHƯA RÕ] có TC:hoan_canh_gia_dinh_kho_khan_con_nho  — [định tính] phiếu không ghi
+      [CHƯA RÕ] ⇒ NQ04.3.k9
+    [CHƯA RÕ] ⇒ BLHS.51.k2
+* BLHS, Điều 54, khoản 1: CHƯA RÕ {"loai": "duoi_muc_thap_nhat", "tinh_chat": "tuy_nghi", "pham_vi": "trong khung hình phạt liền kề nhẹ hơn"}
+    BLHS, Điều 54, khoản 1 — Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong kh…
+        BLHS, Điều 51, khoản 1, điểm a — Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm;
+          [CHƯA RÕ] có TC:ngan_chan_giam_tac_hai  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.a
+        BLHS, Điều 51, khoản 1, điểm b — Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả;
+          [CHƯA RÕ] có TC:tu_nguyen_boi_thuong_khac_phuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.b
+        BLHS, Điều 51, khoản 1, điểm c — Phạm tội trong trường hợp vượt quá giới hạn phòng vệ chính đáng;
+          [CHƯA RÕ] có TC:vuot_qua_gioi_han_phong_ve_chinh_dang  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.c
+        BLHS, Điều 51, khoản 1, điểm d — Phạm tội trong trường hợp vượt quá yêu cầu của tình thế cấp thiết;
+          [CHƯA RÕ] có TC:vuot_qua_yeu_cau_tinh_the_cap_thiet  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.d
+        BLHS, Điều 51, khoản 1, điểm đ — Phạm tội trong trường hợp vượt quá mức cần thiết khi bắt giữ người phạm tội;
+          [CHƯA RÕ] có TC:vuot_qua_muc_can_thiet_khi_bat_giu  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.đ
+        BLHS, Điều 51, khoản 1, điểm e — Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra;
+          [CHƯA RÕ] có TT:bi_kich_dong_tinh_than  — phiếu không ghi
+          [CHƯA RÕ] có SK:hanh_vi_trai_phap_luat_cua_nan_nhan  — phiếu không ghi
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 6 — “Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra” quy định t…
+          [CHƯA RÕ] ⇒ NQ04.2.k6
+        [CHƯA RÕ] ⇒ BLHS.51.k1.e
+        BLHS, Điều 51, khoản 1, điểm g — Phạm tội vì hoàn cảnh đặc biệt khó khăn mà không phải do mình tự gây ra;
+          [CHƯA RÕ] có TC:hoan_canh_dac_biet_kho_khan  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.g
+        BLHS, Điều 51, khoản 1, điểm h — Phạm tội nhưng chưa gây thiệt hại hoặc gây thiệt hại không lớn;
+          [CHƯA RÕ] có TC:chua_gay_thiet_hai_hoac_khong_lon  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.h
+        BLHS, Điều 51, khoản 1, điểm i — Phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng;
+          [CHƯA RÕ] có TC:pham_toi_lan_dau  — phiếu không ghi
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm b — Phạm tội thuộc trường hợp ít nghiêm trọng là trường hợp người phạm tội thực hiện hành vi phạm tội có tính chất…
+          [CHƯA RÕ] ⇒ NQ04.2.k9.b
+        [CHƯA RÕ] ⇒ BLHS.51.k1.i
+        BLHS, Điều 51, khoản 1, điểm k — Phạm tội vì bị người khác đe dọa hoặc cưỡng bức;
+          [CHƯA RÕ] có TC:bi_de_doa_cuong_buc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.k
+        BLHS, Điều 51, khoản 1, điểm l — Phạm tội trong trường hợp bị hạn chế khả năng nhận thức mà không phải do lỗi của mình gây ra;
+          [CHƯA RÕ] có TC:han_che_nhan_thuc_khong_do_loi_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.l
+        BLHS, Điều 51, khoản 1, điểm m — Phạm tội do lạc hậu;
+          [CHƯA RÕ] có TC:lac_hau  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.m
+        BLHS, Điều 51, khoản 1, điểm n — Người phạm tội là phụ nữ có thai;
+          [CHƯA RÕ] có CT:phu_nu_co_thai (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.n
+        BLHS, Điều 51, khoản 1, điểm o — Người phạm tội là người đủ 70 tuổi trở lên;
+          [CHƯA RÕ] có CT:nguoi_du_70_tuoi (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.o
+        BLHS, Điều 51, khoản 1, điểm p — Người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng;
+          [CHƯA RÕ] có CT:nguoi_khuyet_tat_nang (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.p
+        BLHS, Điều 51, khoản 1, điểm q — Người phạm tội là người có bệnh bị hạn chế khả năng nhận thức hoặc khả năng điều khiển hành vi của mình;
+          [CHƯA RÕ] có TC:co_benh_han_che_nhan_thuc_dieu_khien  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.q
+        BLHS, Điều 51, khoản 1, điểm r — Người phạm tội tự thú;
+          [CHƯA RÕ] có TC:tu_thu  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.r
+        BLHS, Điều 51, khoản 1, điểm s — Người phạm tội thành khẩn khai báo, ăn năn hối cải;
+          [CHƯA RÕ] có TC:thanh_khan_khai_bao_an_nan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.s
+        BLHS, Điều 51, khoản 1, điểm t — Người phạm tội tích cực hợp tác với cơ quan có trách nhiệm trong việc phát hiện tội phạm hoặc trong quá trình …
+          [CHƯA RÕ] có TC:tich_cuc_hop_tac  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.t
+        BLHS, Điều 51, khoản 1, điểm u — Người phạm tội đã lập công chuộc tội;
+          [CHƯA RÕ] có TC:lap_cong_chuoc_toi  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.u
+        BLHS, Điều 51, khoản 1, điểm v — Người phạm tội là người có thành tích xuất sắc trong sản xuất, chiến đấu, học tập hoặc công tác;
+          [CHƯA RÕ] có TC:thanh_tich_xuat_sac  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.v
+        BLHS, Điều 51, khoản 1, điểm x — Người phạm tội là người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ.
+          [CHƯA RÕ] có CT:nguoi_co_cong_cach_mang_than_nhan_liet_si (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.x
+      [CHƯA RÕ] ít nhất 2 node đúng trong 22 node  — đúng 0, chưa rõ 22
+      NQ 04/2025/NQ-HĐTP, Điều 5, khoản 1 — Trường hợp quyết định hình phạt dưới mức thấp nhất của khung hình phạt theo quy định tại khoản 1 Điều 54 của B…
+        [CHƯA RÕ] hàm hieu_giam_nhe_tang_nang  — giảm nhẹ k1: đúng 0/chưa rõ 22; giảm nhẹ k2: CHƯA RÕ; tăng nặng: đúng 0/chưa rõ 15
+      [CHƯA RÕ] ⇒ NQ04.5.k1
+    [CHƯA RÕ] ⇒ BLHS.54.k1
+* BLHS, Điều 54, khoản 2: CHƯA RÕ {"loai": "duoi_muc_thap_nhat", "tinh_chat": "tuy_nghi", "pham_vi": "không bắt buộc trong khung liền kề nhẹ hơn"}
+    BLHS, Điều 54, khoản 2 — Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng không bắt buộ…
+        NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm a — Phạm tội lần đầu là trường hợp từ trước đến nay chưa phạm tội lần nào hoặc trước đó đã thực hiện hành vi phạm …
+          [CHƯA RÕ] có bản ghi SK:da_bi_ket_an thoả điều kiện  — phiếu không ghi SK:da_bi_ket_an
+          [CHƯA RÕ] so_lan_pham_toi ≥ 2 («chưa phạm tội lần nào»)  — phiếu thiếu so_lan_pham_toi
+        [CHƯA RÕ] ⇒ NQ04.2.k9.a
+      [CHƯA RÕ] có TC:pham_toi_lan_dau  — phiếu không ghi
+      [CHƯA RÕ] có CT:nguoi_giup_suc (vai nguoi_pham_toi)  — phiếu không ghi
+      [CHƯA RÕ] có TC:vai_tro_khong_dang_ke  — phiếu không ghi
+    [CHƯA RÕ] ⇒ BLHS.54.k2
+* BLHS, Điều 54, khoản 3: SAI 
+* BLHS, Điều 65, khoản 1: CHƯA RÕ {"loai": "an_treo", "tinh_chat": "tuy_nghi", "thu_thach_thang": [12, 60]}
+    BLHS, Điều 65, khoản 1 — Khi xử phạt tù không quá 03 năm, căn cứ vào nhân thân của người phạm tội và các tình tiết giảm nhẹ, nếu xét th…
+      [CHƯA RÕ] hinh_phat_tu_thang ≤ 36 («phạt tù không quá 03 năm»)  — phiếu thiếu hinh_phat_tu_thang
+      [CHƯA RÕ] có TC:nhan_than_tot  — [định tính] định tính: cần LLM đánh giá kèm lý do (ghi vào 'danh_gia')
+        BLHS, Điều 51, khoản 1, điểm a — Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm;
+          [CHƯA RÕ] có TC:ngan_chan_giam_tac_hai  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.a
+        BLHS, Điều 51, khoản 1, điểm b — Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả;
+          [CHƯA RÕ] có TC:tu_nguyen_boi_thuong_khac_phuc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.b
+        BLHS, Điều 51, khoản 1, điểm c — Phạm tội trong trường hợp vượt quá giới hạn phòng vệ chính đáng;
+          [CHƯA RÕ] có TC:vuot_qua_gioi_han_phong_ve_chinh_dang  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.c
+        BLHS, Điều 51, khoản 1, điểm d — Phạm tội trong trường hợp vượt quá yêu cầu của tình thế cấp thiết;
+          [CHƯA RÕ] có TC:vuot_qua_yeu_cau_tinh_the_cap_thiet  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.d
+        BLHS, Điều 51, khoản 1, điểm đ — Phạm tội trong trường hợp vượt quá mức cần thiết khi bắt giữ người phạm tội;
+          [CHƯA RÕ] có TC:vuot_qua_muc_can_thiet_khi_bat_giu  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.đ
+        BLHS, Điều 51, khoản 1, điểm e — Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra;
+          [CHƯA RÕ] có TT:bi_kich_dong_tinh_than  — phiếu không ghi
+          [CHƯA RÕ] có SK:hanh_vi_trai_phap_luat_cua_nan_nhan  — phiếu không ghi
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 6 — “Phạm tội trong trường hợp bị kích động về tinh thần do hành vi trái pháp luật của nạn nhân gây ra” quy định t…
+          [CHƯA RÕ] ⇒ NQ04.2.k6
+        [CHƯA RÕ] ⇒ BLHS.51.k1.e
+        BLHS, Điều 51, khoản 1, điểm g — Phạm tội vì hoàn cảnh đặc biệt khó khăn mà không phải do mình tự gây ra;
+          [CHƯA RÕ] có TC:hoan_canh_dac_biet_kho_khan  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.g
+        BLHS, Điều 51, khoản 1, điểm h — Phạm tội nhưng chưa gây thiệt hại hoặc gây thiệt hại không lớn;
+          [CHƯA RÕ] có TC:chua_gay_thiet_hai_hoac_khong_lon  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.h
+        BLHS, Điều 51, khoản 1, điểm i — Phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng;
+          [CHƯA RÕ] có TC:pham_toi_lan_dau  — phiếu không ghi
+          NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm b — Phạm tội thuộc trường hợp ít nghiêm trọng là trường hợp người phạm tội thực hiện hành vi phạm tội có tính chất…
+          [CHƯA RÕ] ⇒ NQ04.2.k9.b
+        [CHƯA RÕ] ⇒ BLHS.51.k1.i
+        BLHS, Điều 51, khoản 1, điểm k — Phạm tội vì bị người khác đe dọa hoặc cưỡng bức;
+          [CHƯA RÕ] có TC:bi_de_doa_cuong_buc  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.k
+        BLHS, Điều 51, khoản 1, điểm l — Phạm tội trong trường hợp bị hạn chế khả năng nhận thức mà không phải do lỗi của mình gây ra;
+          [CHƯA RÕ] có TC:han_che_nhan_thuc_khong_do_loi_minh  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.l
+        BLHS, Điều 51, khoản 1, điểm m — Phạm tội do lạc hậu;
+          [CHƯA RÕ] có TC:lac_hau  — [định tính] phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.m
+        BLHS, Điều 51, khoản 1, điểm n — Người phạm tội là phụ nữ có thai;
+          [CHƯA RÕ] có CT:phu_nu_co_thai (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.n
+        BLHS, Điều 51, khoản 1, điểm o — Người phạm tội là người đủ 70 tuổi trở lên;
+          [CHƯA RÕ] có CT:nguoi_du_70_tuoi (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.o
+        BLHS, Điều 51, khoản 1, điểm p — Người phạm tội là người khuyết tật nặng hoặc khuyết tật đặc biệt nặng;
+          [CHƯA RÕ] có CT:nguoi_khuyet_tat_nang (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.p
+        BLHS, Điều 51, khoản 1, điểm q — Người phạm tội là người có bệnh bị hạn chế khả năng nhận thức hoặc khả năng điều khiển hành vi của mình;
+          [CHƯA RÕ] có TC:co_benh_han_che_nhan_thuc_dieu_khien  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.q
+        BLHS, Điều 51, khoản 1, điểm r — Người phạm tội tự thú;
+          [CHƯA RÕ] có TC:tu_thu  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.r
+        BLHS, Điều 51, khoản 1, điểm s — Người phạm tội thành khẩn khai báo, ăn năn hối cải;
+          [CHƯA RÕ] có TC:thanh_khan_khai_bao_an_nan  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.s
+        BLHS, Điều 51, khoản 1, điểm t — Người phạm tội tích cực hợp tác với cơ quan có trách nhiệm trong việc phát hiện tội phạm hoặc trong quá trình …
+          [CHƯA RÕ] có TC:tich_cuc_hop_tac  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.t
+        BLHS, Điều 51, khoản 1, điểm u — Người phạm tội đã lập công chuộc tội;
+          [CHƯA RÕ] có TC:lap_cong_chuoc_toi  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.u
+        BLHS, Điều 51, khoản 1, điểm v — Người phạm tội là người có thành tích xuất sắc trong sản xuất, chiến đấu, học tập hoặc công tác;
+          [CHƯA RÕ] có TC:thanh_tich_xuat_sac  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.v
+        BLHS, Điều 51, khoản 1, điểm x — Người phạm tội là người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ.
+          [CHƯA RÕ] có CT:nguoi_co_cong_cach_mang_than_nhan_liet_si (vai nguoi_pham_toi)  — phiếu không ghi
+        [CHƯA RÕ] ⇒ BLHS.51.k1.x
+        BLHS, Điều 51, khoản 2 — Khi quyết định hình phạt, Tòa án có thể coi đầu thú hoặc tình tiết khác là tình tiết giảm nhẹ, nhưng phải ghi …
+          [CHƯA RÕ] có TC:dau_thu  — phiếu không ghi
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 2 — Người phạm tội tự nguyện nộp lại ít nhất một phần hai số tiền thu lợi bất chính từ hành vi phạm tội hoặc tiền …
+          [CHƯA RÕ] ⇒ NQ04.3.k2
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 3 — Phạm tội trong trường hợp vì phục vụ yêu cầu công tác đột xuất như đi chống bão, lụt, cấp cứu, chống dịch.
+          [CHƯA RÕ] ⇒ NQ04.3.k3
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 4 — Người hoạt động kháng chiến giải phóng dân tộc, bảo vệ Tổ quốc, làm nghĩa vụ quốc tế được cấp có thẩm quyền xá…
+          [CHƯA RÕ] ⇒ NQ04.3.k4
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 5 — Người phạm tội có mẹ hoặc bà được Nhà nước tặng danh hiệu Bà mẹ Việt Nam anh hùng; có cha, mẹ, ông, bà được Nh…
+          [CHƯA RÕ] ⇒ NQ04.3.k5
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 6 — Người phạm tội có cha, mẹ được tặng thưởng nhiều giấy khen, bằng khen về những thành tích xuất sắc trong công …
+          [CHƯA RÕ] ⇒ NQ04.3.k6
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 7 — Người bị hại hoặc người đại diện của bị hại xin giảm nhẹ hình phạt cho người phạm tội trong trường hợp chỉ gây…
+          [CHƯA RÕ] ⇒ NQ04.3.k7
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 8 — Người bị hại cũng có lỗi hoặc thiệt hại do lỗi của người thứ ba.
+          [CHƯA RÕ] ⇒ NQ04.3.k8
+          NQ 04/2025/NQ-HĐTP, Điều 3, khoản 9 — Người phạm tội có từ 03 con nhỏ trở lên đều dưới 15 tuổi hoặc có con bị khuyết tật nặng trở lên, bị bệnh hiểm …
+          [CHƯA RÕ] ⇒ NQ04.3.k9
+        [CHƯA RÕ] ⇒ BLHS.51.k2
+      [CHƯA RÕ] ít nhất 1 node đúng trong 23 node  — đúng 0, chưa rõ 23
+      [CHƯA RÕ] có TC:khong_can_bat_chap_hanh_tu  — [định tính] định tính: cần LLM đánh giá kèm lý do (ghi vào 'danh_gia')
+    [CHƯA RÕ] ⇒ BLHS.65.k1
+* BLTTHS, Điều 155, khoản 1: SAI 

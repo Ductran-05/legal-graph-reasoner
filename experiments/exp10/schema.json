@@ -1,0 +1,56 @@
+{
+  "Định nghĩa": {
+    "term": "thuật ngữ được định nghĩa, bỏ dấu ngoặc kép"
+  },
+  "Liệt kê": {
+    "category": "tên danh mục từ phần dẫn, bỏ bao gồm và dẫn chiếu",
+    "member": "thành viên ở dòng con, giữ nguyên cụm, tách điều kiện"
+  },
+  "Phân loại": {
+    "classes": "các lớp được phân chia"
+  },
+  "Quyền": {
+    "holder": "chủ thể quyền",
+    "right": "quyền hoặc hành động được phép"
+  },
+  "Nghĩa vụ": {
+    "duty": "nội dung nghĩa vụ"
+  },
+  "Thẩm quyền": {
+    "authority": "chủ thể có thẩm quyền"
+  },
+  "Thủ tục": {
+    "step": "hành động thủ tục",
+    "recipient": "bên nhận"
+  },
+  "Thời hạn": {
+    "duration": "khoảng thời gian"
+  },
+  "Chế tài": {
+    "sanction": "cụm hình phạt kèm mức"
+  },
+  "Điều kiện": {
+    "condition": "điều kiện áp dụng"
+  },
+  "Ngoại lệ": {
+    "exception": "đoạn ngoại lệ sau trừ",
+    "exception_type": "tên loại tội nằm trong ngoại lệ, bỏ từ là và phần mô tả phía sau"
+  },
+  "Nguyên tắc": {
+    "subjects": "từng nhóm chủ thể đầy đủ, tách hoặc, bao gồm nhóm được mở rộng",
+    "groups": "từng loại hình phạt được nhắc, bỏ số lượng"
+  },
+  "Ví dụ": {
+    "example": "đoạn ví dụ, không biến thành quy tắc"
+  },
+  "Phạm vi": {
+    "scope": "giới hạn áp dụng"
+  },
+  "Hành vi": {
+    "action": "động từ hành vi chính",
+    "mental": "trạng thái lỗi"
+  },
+  "Dẫn chiếu": {
+    "ref": "cụm dẫn chiếu nguyên văn gồm địa chỉ đích"
+  }
+}

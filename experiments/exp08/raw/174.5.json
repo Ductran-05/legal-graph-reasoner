@@ -1,0 +1,18 @@
+{
+  "finish": "stop",
+  "sources": [
+    "174.5"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 46.6,
+  "usage": {
+    "prompt_tokens": 1160,
+    "completion_tokens": 1411,
+    "total_tokens": 2571,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{\"penalties\":[\"phạt tiền từ 10.000.000 đồng đến 100.000.000 đồng\",\"cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định từ 01 năm đến 05 năm\",\"tịch thu một phần hoặc toàn bộ tài sản\"]}}"
+}

@@ -1,0 +1,670 @@
+{
+  "edges": [
+    [
+      "6",
+      "6",
+      "MENTIONS",
+      "draft/6dd92a43d124"
+    ],
+    [
+      "6.1",
+      "6.1",
+      "THUOC",
+      "6"
+    ],
+    [
+      "6.1",
+      "6.1",
+      "DESCRIBES",
+      "6.1/e"
+    ],
+    [
+      "6.1",
+      "6.1/e",
+      "HAS_ACTION",
+      "draft/f89873a5c921"
+    ],
+    [
+      "6.1",
+      "6.1/e",
+      "HAS_ACTOR",
+      "6.1/p"
+    ],
+    [
+      "6.1",
+      "6.1/e",
+      "CAUSES",
+      "draft/92a378b9f3dd"
+    ],
+    [
+      "19",
+      "19",
+      "MENTIONS",
+      "draft/b492e485e2aa"
+    ],
+    [
+      "19.1",
+      "19.1",
+      "THUOC",
+      "19"
+    ],
+    [
+      "19.1",
+      "19.1",
+      "DESCRIBES",
+      "19.1/e"
+    ],
+    [
+      "19.1",
+      "19.1/e",
+      "HAS_ACTION",
+      "draft/4e43611c109b"
+    ],
+    [
+      "19.1",
+      "19.1/e",
+      "HAS_ACTOR",
+      "19.1/p"
+    ],
+    [
+      "19.1",
+      "19.1/e",
+      "CAUSES",
+      "draft/35ea4a02ee6f"
+    ],
+    [
+      "19.1",
+      "19.1",
+      "REQUIRES",
+      "P-1-390"
+    ],
+    [
+      "19.2",
+      "19.2",
+      "THUOC",
+      "19"
+    ],
+    [
+      "19.2",
+      "19.2",
+      "DESCRIBES",
+      "19.1/e"
+    ],
+    [
+      "19.2",
+      "19.1/e",
+      "HAS_ACTION",
+      "draft/4e43611c109b"
+    ],
+    [
+      "19.2",
+      "19.1/e",
+      "HAS_ACTOR",
+      "19.1/p"
+    ],
+    [
+      "19.2",
+      "19.1/e",
+      "CAUSES",
+      "draft/e750f6d08677"
+    ],
+    [
+      "19.3",
+      "19.3",
+      "THUOC",
+      "19"
+    ],
+    [
+      "19.3",
+      "19.3",
+      "DESCRIBES",
+      "19.1/e"
+    ],
+    [
+      "19.3",
+      "19.1/e",
+      "HAS_ACTION",
+      "draft/4e43611c109b"
+    ],
+    [
+      "19.3",
+      "19.1/e",
+      "HAS_ACTOR",
+      "19.1/p"
+    ],
+    [
+      "19.3",
+      "19.1/e",
+      "CAUSES",
+      "draft/e750f6d08677"
+    ],
+    [
+      "19.3",
+      "19.3",
+      "REQUIRES",
+      "P-1-9.1.d"
+    ],
+    [
+      "30",
+      "30",
+      "MENTIONS",
+      "draft/35b350b76741"
+    ],
+    [
+      "30.body",
+      "30.body",
+      "THUOC",
+      "30"
+    ],
+    [
+      "30.body",
+      "30.1/x",
+      "HAS_STATE",
+      "draft/047281b6d894"
+    ],
+    [
+      "33",
+      "33",
+      "MENTIONS",
+      "draft/c0358d515617"
+    ],
+    [
+      "33.1",
+      "33.1",
+      "THUOC",
+      "33"
+    ],
+    [
+      "33.1.a",
+      "33.1.a",
+      "THUOC",
+      "33.1"
+    ],
+    [
+      "33.1.b",
+      "33.1.b",
+      "THUOC",
+      "33.1"
+    ],
+    [
+      "33.1.c",
+      "33.1.c",
+      "THUOC",
+      "33.1"
+    ],
+    [
+      "33.2",
+      "33.2",
+      "THUOC",
+      "33"
+    ],
+    [
+      "33.2.a",
+      "33.2.a",
+      "THUOC",
+      "33.2"
+    ],
+    [
+      "33.2.a",
+      "33.2.a",
+      "HAS_SANCTION",
+      "33.2.a/s1"
+    ],
+    [
+      "33.2.a",
+      "33.2.a/s1",
+      "INSTANCE_OF",
+      "draft/dbae84246480"
+    ],
+    [
+      "33.2.a",
+      "33.2.a",
+      "HAS_SANCTION",
+      "33.2.a/s2"
+    ],
+    [
+      "33.2.a",
+      "33.2.a/s2",
+      "INSTANCE_OF",
+      "draft/eba8b9e0f135"
+    ],
+    [
+      "33.2.b",
+      "33.2.b",
+      "THUOC",
+      "33.2"
+    ],
+    [
+      "33.2.b",
+      "33.2.b",
+      "HAS_SANCTION",
+      "33.2.b/s1"
+    ],
+    [
+      "33.2.b",
+      "33.2.b/s1",
+      "INSTANCE_OF",
+      "draft/1cf32402ffff"
+    ],
+    [
+      "33.2.c",
+      "33.2.c",
+      "THUOC",
+      "33.2"
+    ],
+    [
+      "33.2.c",
+      "33.2.c",
+      "HAS_SANCTION",
+      "33.2.c/s1"
+    ],
+    [
+      "33.2.c",
+      "33.2.c/s1",
+      "INSTANCE_OF",
+      "C0001"
+    ],
+    [
+      "33.3",
+      "33.3",
+      "THUOC",
+      "33"
+    ],
+    [
+      "33.3",
+      "33.3",
+      "DESCRIBES",
+      "33.1/e"
+    ],
+    [
+      "33.3",
+      "33.1/e",
+      "HAS_ACTION",
+      "draft/b655d05c33be"
+    ],
+    [
+      "33.3",
+      "33.1/e",
+      "HAS_ACTOR",
+      "33.1/p"
+    ],
+    [
+      "33.3",
+      "33.1/e",
+      "HAS_OBJECT",
+      "33.1/x"
+    ],
+    [
+      "33.3",
+      "33.1/x",
+      "INSTANCE_OF",
+      "draft/e90a4b90360f"
+    ],
+    [
+      "180",
+      "180",
+      "MENTIONS",
+      "P-1-180"
+    ],
+    [
+      "180.1",
+      "180.1",
+      "THUOC",
+      "180"
+    ],
+    [
+      "180.1",
+      "180.1",
+      "DESCRIBES",
+      "180.1/e"
+    ],
+    [
+      "180.1",
+      "180.1/e",
+      "HAS_ACTION",
+      "draft/f3a6a740c19d"
+    ],
+    [
+      "180.1",
+      "180.1/e",
+      "HAS_ACTOR",
+      "180.1/p"
+    ],
+    [
+      "180.1",
+      "180.1/e",
+      "HAS_OBJECT",
+      "180.1/x"
+    ],
+    [
+      "180.1",
+      "180.1/x",
+      "INSTANCE_OF",
+      "C0006"
+    ],
+    [
+      "180.1",
+      "180.1/q",
+      "OWNS",
+      "180.1/x"
+    ],
+    [
+      "180.1",
+      "180.1/e",
+      "HAS_CHARACTERISTIC",
+      "draft/19a3d041bcf0"
+    ],
+    [
+      "180.1",
+      "180.1/x",
+      "HAS_VALUE",
+      [
+        100000000,
+        500000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "180.1",
+      "180.1",
+      "HAS_SANCTION",
+      "180.1/s1"
+    ],
+    [
+      "180.1",
+      "180.1/s1",
+      "INSTANCE_OF",
+      "draft/37b30f7be5c5"
+    ],
+    [
+      "180.1",
+      "180.1",
+      "HAS_SANCTION",
+      "180.1/s2"
+    ],
+    [
+      "180.1",
+      "180.1/s2",
+      "INSTANCE_OF",
+      "draft/273491329730"
+    ],
+    [
+      "180.1",
+      "180.1/s2",
+      "HAS_TIME",
+      [
+        null,
+        24
+      ]
+    ],
+    [
+      "180.2",
+      "180.2",
+      "THUOC",
+      "180"
+    ],
+    [
+      "180.2",
+      "180.2",
+      "DESCRIBES",
+      "180.1/e"
+    ],
+    [
+      "180.2",
+      "180.1/e",
+      "HAS_ACTION",
+      "draft/f3a6a740c19d"
+    ],
+    [
+      "180.2",
+      "180.1/e",
+      "HAS_OBJECT",
+      "180.1/x"
+    ],
+    [
+      "180.2",
+      "180.1/x",
+      "INSTANCE_OF",
+      "C0006"
+    ],
+    [
+      "180.2",
+      "180.1/q",
+      "OWNS",
+      "180.1/x"
+    ],
+    [
+      "180.2",
+      "180.1/x",
+      "HAS_VALUE",
+      [
+        500000000,
+        null,
+        true,
+        false
+      ]
+    ],
+    [
+      "180.2",
+      "180.2",
+      "HAS_SANCTION",
+      "180.2/s1"
+    ],
+    [
+      "180.2",
+      "180.2/s1",
+      "INSTANCE_OF",
+      "draft/273491329730"
+    ],
+    [
+      "180.2",
+      "180.2/s1",
+      "HAS_TIME",
+      [
+        24,
+        36
+      ]
+    ],
+    [
+      "180.2",
+      "180.2",
+      "HAS_SANCTION",
+      "180.2/s2"
+    ],
+    [
+      "180.2",
+      "180.2/s2",
+      "INSTANCE_OF",
+      "draft/dc61fad8ab0b"
+    ],
+    [
+      "180.2",
+      "180.2/s2",
+      "HAS_TIME",
+      [
+        3,
+        24
+      ]
+    ]
+  ],
+  "registry": {
+    "draft/6dd92a43d124": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Hiệu lực của Bộ luật Hình sự đối với những hành vi phạm tội ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "status": "candidate"
+    },
+    "draft/f89873a5c921": {
+      "type": "ACTION",
+      "name": "phạm tội",
+      "status": "candidate"
+    },
+    "draft/92a378b9f3dd": {
+      "type": "CONSEQUENCE",
+      "name": "có thể bị truy cứu trách nhiệm hình sự tại Việt Nam",
+      "status": "candidate"
+    },
+    "draft/b492e485e2aa": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Không tố giác tội phạm[8]",
+      "status": "candidate"
+    },
+    "draft/4e43611c109b": {
+      "type": "ACTION",
+      "name": "không tố giác",
+      "status": "candidate"
+    },
+    "draft/35ea4a02ee6f": {
+      "type": "CONSEQUENCE",
+      "name": "phải chịu trách nhiệm hình sự",
+      "status": "candidate"
+    },
+    "P-1-390": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Tội không tố giác tội phạm",
+      "status": "seed"
+    },
+    "draft/e750f6d08677": {
+      "type": "CONSEQUENCE",
+      "name": "không phải chịu trách nhiệm hình sự",
+      "status": "candidate"
+    },
+    "P-1-9.1.d": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Tội phạm đặc biệt nghiêm trọng",
+      "status": "seed"
+    },
+    "draft/35b350b76741": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Khái niệm hình phạt",
+      "status": "candidate"
+    },
+    "draft/047281b6d894": {
+      "type": "STATE",
+      "name": "biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước được quy định trong Bộ luật này",
+      "status": "candidate"
+    },
+    "draft/c0358d515617": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Các hình phạt đối với pháp nhân thương mại phạm tội",
+      "status": "candidate"
+    },
+    "draft/dbae84246480": {
+      "type": "SANCTION",
+      "name": "cấm kinh doanh",
+      "status": "candidate"
+    },
+    "draft/eba8b9e0f135": {
+      "type": "SANCTION",
+      "name": "cấm hoạt động trong một số lĩnh vực nhất định",
+      "status": "candidate"
+    },
+    "draft/1cf32402ffff": {
+      "type": "SANCTION",
+      "name": "cấm huy động vốn",
+      "status": "candidate"
+    },
+    "C0001": {
+      "type": "SANCTION",
+      "name": "Phạt tiền",
+      "status": "seed"
+    },
+    "draft/b655d05c33be": {
+      "type": "ACTION",
+      "name": "áp dụng",
+      "status": "candidate"
+    },
+    "draft/e90a4b90360f": {
+      "type": "OBJECT",
+      "name": "hình phạt",
+      "status": "candidate"
+    },
+    "P-1-180": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Tội vô ý gây thiệt hại nghiêm trọng đến tài sản",
+      "status": "seed"
+    },
+    "draft/f3a6a740c19d": {
+      "type": "ACTION",
+      "name": "gây thiệt hại",
+      "status": "candidate"
+    },
+    "C0006": {
+      "type": "OBJECT",
+      "name": "Tài sản",
+      "status": "seed"
+    },
+    "draft/19a3d041bcf0": {
+      "type": "CHARACTERISTIC",
+      "name": "vô ý",
+      "status": "candidate"
+    },
+    "draft/37b30f7be5c5": {
+      "type": "SANCTION",
+      "name": "phạt cảnh cáo",
+      "status": "candidate"
+    },
+    "draft/273491329730": {
+      "type": "SANCTION",
+      "name": "cải tạo không giam giữ",
+      "status": "candidate"
+    },
+    "draft/dc61fad8ab0b": {
+      "type": "SANCTION",
+      "name": "phạt tù",
+      "status": "candidate"
+    }
+  },
+  "types": {
+    "6": "UNIT",
+    "6.1": "UNIT",
+    "19": "UNIT",
+    "19.1": "UNIT",
+    "19.2": "UNIT",
+    "19.3": "UNIT",
+    "30": "UNIT",
+    "30.body": "UNIT",
+    "33": "UNIT",
+    "33.1": "UNIT",
+    "33.1.a": "UNIT",
+    "33.1.b": "UNIT",
+    "33.1.c": "UNIT",
+    "33.2": "UNIT",
+    "33.2.a": "UNIT",
+    "33.2.b": "UNIT",
+    "33.2.c": "UNIT",
+    "33.3": "UNIT",
+    "180": "UNIT",
+    "180.1": "UNIT",
+    "180.2": "UNIT",
+    "6.1/e": "EVENT",
+    "6.1/p": "PERSON",
+    "6.1/q": "PERSON",
+    "6.1/x": "OBJECT",
+    "19.1/e": "EVENT",
+    "19.1/p": "PERSON",
+    "19.1/q": "PERSON",
+    "19.1/x": "OBJECT",
+    "30.1/e": "EVENT",
+    "30.1/p": "PERSON",
+    "30.1/q": "PERSON",
+    "30.1/x": "OBJECT",
+    "33.1/e": "EVENT",
+    "33.1/p": "PERSON",
+    "33.1/q": "PERSON",
+    "33.1/x": "OBJECT",
+    "33.2.a/s1": "SANCTION",
+    "33.2.a/s2": "SANCTION",
+    "33.2.b/s1": "SANCTION",
+    "33.2.c/s1": "SANCTION",
+    "180.1/e": "EVENT",
+    "180.1/p": "PERSON",
+    "180.1/q": "PERSON",
+    "180.1/x": "OBJECT",
+    "180.1/s1": "SANCTION",
+    "180.1/s2": "SANCTION",
+    "180.2/s1": "SANCTION",
+    "180.2/s2": "SANCTION"
+  },
+  "issues": []
+}

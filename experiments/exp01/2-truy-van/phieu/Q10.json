@@ -1,0 +1,16 @@
+{
+  "_mo_ta": "Q10. A quan hệ tình dục (ghi HV:giao_cau – câu hỏi nói 'qhtd', hiểu là giao cấu; nhận định) với B 14 tuổi; B tự nguyện, không bị ép buộc (TC:trai_y_muon_nan_nhan = false, CT:nguoi_le_thuoc / tình trạng quẫn bách không được nêu). Gia đình B muốn 'kiện'. Hỏi mức án của A. KHÔNG BIẾT TUỔI CỦA A ('bạn A' – có thể cũng là người chưa thành niên) – quyết định việc có áp dụng Điều 145 hay không. Không biết: số lần, có thai không, ngày. 'Tự nguyện, không bị ép buộc' => ghi HV:cuong_ep_mien_cuong_giao_cau, HV:dung_vu_luc, HV:de_doa_dung_vu_luc = false (suy ra trực tiếp từ câu hỏi).",
+  "su_kien": {
+    "HV:giao_cau": true,
+    "CT:nguoi_tu_du_13_den_duoi_16_tuoi": {
+      "vai": "bi_hai"
+    },
+    "TC:trai_y_muon_nan_nhan": false,
+    "HV:cuong_ep_mien_cuong_giao_cau": false,
+    "HV:dung_vu_luc": false,
+    "HV:de_doa_dung_vu_luc": false
+  },
+  "so_lieu": {
+    "tuoi_bi_hai": 14
+  }
+}

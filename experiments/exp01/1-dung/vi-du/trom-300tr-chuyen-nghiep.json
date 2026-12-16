@@ -1,0 +1,6 @@
+{
+  "_mo_ta": "Trộm 300 triệu, phạm tội 6 lần, lấy tiền làm nguồn sống. Khung khoản 3 (điểm a); điểm b khoản 2 (chuyên nghiệp) cũng đúng nên theo NQ04.5.k2.a không coi là tăng nặng điểm b khoản 1 Điều 52.",
+  "ngay_pham_toi": "2025-08-01",
+  "su_kien": {"HV:trom_cap": true, "DT:tai_san_cua_nguoi_khac": true, "TC:lay_loi_bat_chinh_lam_nguon_thu_nhap": true, "TC:chua_lan_nao_bi_truy_cuu": true, "SK:da_bi_ket_an": []},
+  "so_lieu": {"gia_tri_tai_san": 300000000, "so_lan_pham_toi": 6, "tuoi": 30}
+}

@@ -1,0 +1,19 @@
+{
+  "keys": [
+    "19.3",
+    "30.body",
+    "33.1"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 1370,
+    "completion_tokens": 3843,
+    "total_tokens": 5213,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "finish": "stop",
+  "content": "{\"19.3\":{\"ref\":[\"khoản 1 Điều này\"],\"exception\":[\"trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng do chính người mà mình bào chữa đang chuẩn bị, đang thực hiện hoặc đã thực hiện mà người bào chữa biết rõ khi thực hiện việc bào chữa\"],\"exception_type\":[\"tội phạm đặc biệt nghiêm trọng\"],\"condition\":[\"khi thực hiện việc bào chữa\"]},\"30.body\":{\"subjects\":[\"người\",\"pháp nhân thương mại\"],\"term\":[\"Hình phạt\"]},\"33.1\":{\"category\":[\"Hình phạt chính\"]}}"
+}

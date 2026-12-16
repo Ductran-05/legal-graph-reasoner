@@ -1,0 +1,10 @@
+{
+  "_mo_ta": "Đánh bạc 3 triệu đồng, trước đó đã bị xử phạt vi phạm hành chính về đánh bạc, chưa hết thời hạn. Kỳ vọng: Điều 321 khoản 1.",
+  "ngay_pham_toi": "2025-08-01",
+  "su_kien": {
+    "HV:danh_bac_trai_phep": true,
+    "SK:da_bi_xu_phat_vphc": [{"hanh_vi": "HV:danh_bac_trai_phep", "chua_het_thoi_han": true, "ngay": "2025-03-01"}],
+    "SK:da_bi_ket_an": []
+  },
+  "so_lieu": {"tien_danh_bac": 3000000, "tuoi": 40}
+}

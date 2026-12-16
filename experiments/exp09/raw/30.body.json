@@ -1,0 +1,18 @@
+{
+  "finish": "stop",
+  "sources": [
+    "30.body"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 30.9,
+  "usage": {
+    "prompt_tokens": 1167,
+    "completion_tokens": 2371,
+    "total_tokens": 3538,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{\"object_state\":\"biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước được quy định trong Bộ luật này\",\"purpose\":\"tước bỏ hoặc hạn chế quyền, lợi ích của người, pháp nhân thương mại đó\"}}"
+}

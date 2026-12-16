@@ -1,0 +1,17 @@
+{
+  "keys": [
+    "1-2"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 667,
+    "completion_tokens": 595,
+    "total_tokens": 1262,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "finish": "stop",
+  "content": "{\"1-2\":{\"ref\":[\"Điều 77 của Bộ luật này\"]}}"
+}

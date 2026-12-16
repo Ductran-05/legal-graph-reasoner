@@ -1,0 +1,1075 @@
+[
+ {
+  "ma": "Q01",
+  "ket_luan_ngan": "Nếu tội của con không thuộc Chương XIII, XXVI BLHS: đương nhiên được xóa án tích sau 02 năm kể từ khi chấp hành xong hình phạt chính (ở đây là ngày được thả tại tòa), với điều kiện đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không phạm tội mới. Nếu thuộc Chương XIII, XXVI: 03 năm và do Tòa án quyết định. Cần xác nhận.",
+  "muc_do": "tra_loi_duoc",
+  "khang_dinh": [
+   {
+    "noi_dung": "Con bị tuyên phạt tù 3 tháng 10 ngày, bằng đúng thời gian đã bị tạm giam, và được thả tự do tại tòa. Câu hỏi không nêu tội danh, lỗi, hình phạt bổ sung.",
+    "loai": "su_kien",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Mốc 'chấp hành xong hình phạt chính' được coi là ngày tuyên án (thả tại tòa), vì thời gian tạm giam đã bằng mức tù. Quy định về trừ thời gian tạm giam vào thời hạn tù không có trong đồ thị, nên đây là nhận định, cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Thời hạn xóa án tích tính theo hình phạt chính đã tuyên (tù 3 tháng 10 ngày), không theo thời gian thực tế bị giam.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 73, khoản 1",
+      "node": "BLHS.73.k1",
+      "nguyen_van": "Thời hạn để xóa án tích quy định tại Điều 70 và Điều 71 của Bộ luật này căn cứ vào hình phạt chính đã tuyên."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu tội không thuộc Chương XIII, XXVI thì áp dụng đương nhiên xóa án tích (Điều 70). chay.py: BLHS.70.k1 CHƯA RÕ vì không biết tội nào.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 1",
+      "node": "BLHS.70.k1",
+      "nguyen_van": "Đương nhiên được xóa án tích được áp dụng đối với người bị kết án không phải về các tội quy định tại Chương XIII và Chương XXVI của Bộ luật này khi họ đã chấp hành xong hình phạt chính …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Thời hạn là 02 năm vì bị phạt tù đến 05 năm (chay.py: BLHS.70.k2.b ĐÚNG, 3,33 tháng ≤ 60 tháng). Trong 02 năm đó phải đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không phạm tội mới.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 2",
+      "node": "BLHS.70.k2",
+      "nguyen_van": "Người bị kết án đương nhiên được xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc hết thời gian thử thách án treo, người đó đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không thực hiện hành vi phạm tội mới trong thời hạn sau đây:"
+     },
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 2, điểm b",
+      "node": "BLHS.70.k2.b",
+      "nguyen_van": "02 năm trong trong trường hợp bị phạt tù đến 05 năm;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu tội thuộc Chương XIII hoặc XXVI thì do Tòa án quyết định xóa án tích, thời hạn 03 năm (chay.py: BLHS.71.k2.b ĐÚNG).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 71, khoản 1",
+      "node": "BLHS.71.k1",
+      "nguyen_van": "Xóa án tích theo quyết định của Tòa án được áp dụng đối với người bị kết án về một trong các tội quy định tại Chương XIII và Chương XXVI của Bộ luật này. …"
+     },
+     {
+      "vi_tri": "BLHS, Điều 71, khoản 2, điểm b",
+      "node": "BLHS.71.k2.b",
+      "nguyen_van": "03 năm trong trường hợp bị phạt tù đến 05 năm;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu con bị kết án do lỗi vô ý về tội ít nghiêm trọng hoặc nghiêm trọng (hoặc được miễn hình phạt) thì không bị coi là có án tích (chay.py: BLHS.69.k2 CHƯA RÕ vì thiếu lỗi và loại tội).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 69, khoản 2",
+      "node": "BLHS.69.k2",
+      "nguyen_van": "Người bị kết án do lỗi vô ý về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và người được miễn hình phạt không bị coi là có án tích."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Khi đủ điều kiện, cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp cập nhật và cấp phiếu lý lịch tư pháp xác nhận không có án tích khi có yêu cầu.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 4",
+      "node": "BLHS.70.k4",
+      "nguyen_van": "Cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp có trách nhiệm cập nhật thông tin về tình hình án tích của người bị kết án và khi có yêu cầu thì cấp phiếu lý lịch tư pháp xác nhận không có án tích, nếu có đủ điều kiện quy định tại khoản 2 hoặc khoản 3 Điều này."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Kết luận: trong trường hợp thường gặp (tội cố ý, không thuộc Chương XIII/XXVI, không có hình phạt bổ sung còn dở dang), con đương nhiên được xóa án tích khi tròn 02 năm kể từ ngày được thả tại tòa mà không phạm tội mới (chay.py thăm dò: 0 tháng → chưa đủ; 25 tháng → đã đủ, kèm 'cần xác nhận' về hình phạt bổ sung). Cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 2, điểm b",
+      "node": "BLHS.70.k2.b",
+      "nguyen_van": "02 năm trong trong trường hợp bị phạt tù đến 05 năm;"
+     }
+    ]
+   }
+  ],
+  "thieu": [
+   "Tội danh cụ thể (để biết có thuộc Chương XIII, XXVI hay không)",
+   "Lỗi cố ý hay vô ý; loại tội (Điều 69 khoản 2)",
+   "Có hình phạt bổ sung, án phí, bồi thường hoặc quyết định khác của bản án chưa thi hành xong không",
+   "Ngày tuyên án/thả tại tòa",
+   "Ngoài đồ thị: quy định trừ thời gian tạm giữ, tạm giam vào thời hạn chấp hành hình phạt tù"
+  ]
+ },
+ {
+  "ma": "Q02",
+  "ket_luan_ngan": "Theo đồ thị: trộm tài sản trị giá dưới 1 triệu, chưa có tiền án, tiền sự, không thuộc các điểm a–đ khoản 1 Điều 173 thì chưa đủ dấu hiệu tội trộm cắp tài sản theo khoản 1 (chay.py: 173.k1 SAI), nên nhiều khả năng không bị truy cứu trách nhiệm hình sự, không đi tù về tội này. Việc 'định trộm vàng thật' có làm thay đổi kết luận không, và mức phạt hành chính, là ngoài đồ thị. Cần xác nhận.",
+  "muc_do": "mot_phan",
+  "khang_dinh": [
+   {
+    "noi_dung": "Người hỏi chưa có tiền án, tiền sự; lên kế hoạch trộm vàng của hàng xóm; tài sản lấy được là vàng giả, trị giá chưa tới 1 triệu đồng.",
+    "loai": "su_kien",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Khoản 1 Điều 173 đòi trị giá từ 2.000.000 đồng, hoặc dưới 2.000.000 đồng nhưng thuộc một trong các điểm a–đ. chay.py: nhánh trị giá 2–50 triệu SAI, nhánh 'dưới 2.000.000' ĐÚNG nhưng các điểm a–đ đều SAI → BLHS.173.k1 SAI.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 173, khoản 1",
+      "node": "BLHS.173.k1",
+      "nguyen_van": "Người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Chưa có tiền sự, tiền án nên điểm a và b khoản 1 Điều 173 SAI (phiếu ghi danh sách rỗng).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 173, khoản 1, điểm a",
+      "node": "BLHS.173.k1.a",
+      "nguyen_van": "Đã bị xử phạt vi phạm hành chính về hành vi chiếm đoạt tài sản mà còn vi phạm;"
+     },
+     {
+      "vi_tri": "BLHS, Điều 173, khoản 1, điểm b",
+      "node": "BLHS.173.k1.b",
+      "nguyen_van": "Đã bị kết án về tội này …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Điểm c ('gây ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội') là định tính; tôi nhận định là SAI vì câu hỏi chỉ mô tả một vụ trộm lén trong nhà hàng xóm, không có hậu quả gì về trật tự xã hội. Điểm d, đ (phương tiện kiếm sống chính, di vật cổ vật) nhận định SAI vì là vàng giả. Cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 173, khoản 1, điểm c",
+      "node": "BLHS.173.k1.c",
+      "nguyen_van": "Gây ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Các khung 2–4 của Điều 173 chay.py ra CHƯA RÕ chỉ vì phiếu để trống các tình tiết câu hỏi không nhắc tới (có tổ chức, thủ đoạn xảo quyệt, hành hung để tẩu thoát, lợi dụng thiên tai…); không có dấu hiệu nào trong câu hỏi.",
+    "loai": "nhan_dinh",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Kết luận theo đồ thị: hành vi chưa đủ dấu hiệu của khoản 1 Điều 173, nên theo đồ thị không có căn cứ để phạt tù về tội trộm cắp tài sản. Cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 173, khoản 1",
+      "node": "BLHS.173.k1",
+      "nguyen_van": "… thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm:"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Người hỏi cố ý trộm 'mấy cây vàng' (thật) nhưng thực tế lấy được vàng giả. Đồ thị không có quy định nào về trường hợp nhầm đối tượng hay cách xác định trị giá theo ý định. Điều 15 chỉ định nghĩa phạm tội chưa đạt; có áp dụng cho trường hợp này (tính theo trị giá vàng thật định lấy) hay không thì đồ thị không trả lời được, và trị giá 'mấy cây vàng' cũng không có. Cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 15, đoạn 1",
+      "node": "BLHS.15.p1",
+      "nguyen_van": "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội."
+     }
+    ]
+   }
+  ],
+  "thieu": [
+   "Trị giá chính xác tài sản bị lấy (kết luận định giá)",
+   "Trị giá vàng thật dự định lấy, nếu cơ quan tiến hành tố tụng xét theo ý định",
+   "Có gây ảnh hưởng xấu đến an ninh, trật tự không",
+   "Tuổi, ngày thực hiện",
+   "Ngoài đồ thị: quy định xử phạt vi phạm hành chính về hành vi trộm cắp (mức phạt hành chính)",
+   "Ngoài đồ thị: hướng dẫn về sai lầm đối tượng / xác định trị giá tài sản khi định trộm tài sản có giá trị lớn hơn"
+  ]
+ },
+ {
+  "ma": "Q03",
+  "ket_luan_ngan": "Phụ thuộc vào việc dừng lại vì 'sợ bị phát hiện' được coi là nguyên nhân ngoài ý muốn (phạm tội chưa đạt, Điều 15: vẫn chịu trách nhiệm hình sự về tội chưa đạt) hay tự ý nửa chừng chấm dứt (Điều 16: được miễn trách nhiệm hình sự về tội định phạm). Kể cả khi là chưa đạt, đồ thị không xác định được khung vì không biết trị giá tài sản định trộm. Việc con gái chủ nhà báo hay không không quyết định việc khởi tố tội trộm cắp. Cần xác nhận.",
+  "muc_do": "mot_phan",
+  "khang_dinh": [
+   {
+    "noi_dung": "Người hỏi định trộm tài sản nhà hàng xóm, đã vào nhà tìm nhưng chưa lấy được gì, nghe tiếng động sợ bị phát hiện nên bỏ đi; con gái chủ nhà thấy nhà bị lục lọi và đòi báo công an.",
+    "loai": "su_kien",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Nếu không thực hiện được đến cùng vì nguyên nhân ngoài ý muốn thì là phạm tội chưa đạt và vẫn phải chịu trách nhiệm hình sự về tội chưa đạt (chay.py biến thể A: BLHS.15.p1 ĐÚNG).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 15, đoạn 1",
+      "node": "BLHS.15.p1",
+      "nguyen_van": "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội."
+     },
+     {
+      "vi_tri": "BLHS, Điều 15, đoạn 2",
+      "node": "BLHS.15.p2",
+      "nguyen_van": "Người phạm tội chưa đạt phải chịu trách nhiệm hình sự về tội phạm chưa đạt."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu tự mình dừng dù không có gì ngăn cản thì là tự ý nửa chừng chấm dứt, được miễn trách nhiệm hình sự về tội định phạm (trộm cắp); nhưng nếu hành vi đã làm (vào nhà, lục lọi) đủ yếu tố một tội khác thì chịu trách nhiệm về tội đó (chay.py biến thể B: BLHS.16.p1 ĐÚNG).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 16, đoạn 1",
+      "node": "BLHS.16.p1",
+      "nguyen_van": "Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản."
+     },
+     {
+      "vi_tri": "BLHS, Điều 16, đoạn 2",
+      "node": "BLHS.16.p2",
+      "nguyen_van": "Người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi thực tế đã thực hiện có đủ yếu tố cấu thành của một tội khác, thì người đó phải chịu trách nhiệm hình sự về tội này."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Tiếng động khiến sợ bị phát hiện có thể xem là yếu tố bên ngoài thúc đẩy việc dừng lại, nên tôi nghiêng về hướng chưa đạt, nhưng câu hỏi không đủ rõ (không có ai ngăn cản thực sự). Đây là nhận định, cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Khi là chưa đạt, khung vẫn xác định theo Điều 173. Chưa lấy được tài sản nên không có trị giá; khoản 1 Điều 173 phụ thuộc trị giá (hoặc các điểm a–đ) nên chay.py ra CHƯA RÕ cho mọi khung.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 173, khoản 1",
+      "node": "BLHS.173.k1",
+      "nguyen_van": "… trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu là chưa đạt và áp dụng khoản 1 Điều 173 (tù tối đa 03 năm), mức tù không quá ba phần tư: chay.py --chua-dat BLHS.173.k1 tính được tối đa 27 tháng.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 57, khoản 3",
+      "node": "BLHS.57.k3",
+      "nguyen_van": "… nếu là tù có thời hạn thì mức hình phạt không quá ba phần tư mức phạt tù mà điều luật quy định."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Tội trộm cắp tài sản không nằm trong danh sách tội chỉ khởi tố theo yêu cầu của bị hại (chay.py: BLTTHS.155.k1 SAI), nên việc gia đình kia báo hay không báo không phải điều kiện để khởi tố.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLTTHS, Điều 155, khoản 1",
+      "node": "BLTTHS.155.k1",
+      "nguyen_van": "Chỉ được khởi tố vụ án hình sự về tội phạm quy định tại khoản 1 các điều 134, 135, 136, 138, 139, 141, 143, 155 và 156 của Bộ luật Hình sự khi có yêu cầu của bị hại …"
+     }
+    ]
+   }
+  ],
+  "thieu": [
+   "Vì sao dừng lại: có thật bị ai phát hiện/ngăn cản không, hay chỉ tự lo sợ",
+   "Định lấy tài sản gì, trị giá bao nhiêu",
+   "Tiền án, tiền sự (điểm a, b khoản 1 Điều 173)",
+   "Tuổi người hỏi",
+   "Ngoài đồ thị: tội danh có thể áp dụng cho hành vi tự ý vào nhà người khác, lục lọi (Điều 16 nói 'tội khác' nhưng đồ thị không có điều đó)"
+  ]
+ },
+ {
+  "ma": "Q04",
+  "ket_luan_ngan": "Có án tích từ khi bị kết án (tội đánh bạc là tội cố ý). Với hình phạt cải tạo không giam giữ, thời hạn đương nhiên xóa án tích là 01 năm từ khi chấp hành xong; đã qua 1 năm nên đã đương nhiên được xóa án tích, không cần làm thủ tục xin Tòa xóa, nếu đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không phạm tội mới. Khi cần chứng minh thì xin phiếu lý lịch tư pháp. Cần xác nhận.",
+  "muc_do": "tra_loi_duoc",
+  "khang_dinh": [
+   {
+    "noi_dung": "Người hỏi bị kết án về tội đánh bạc với số tiền 15 triệu, phạt 15 tháng cải tạo không giam giữ, đã chấp hành xong được 1 năm.",
+    "loai": "su_kien",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Đánh bạc 15 triệu thuộc khoản 1 Điều 321 (chay.py phiếu phụ: BLHS.321.k1 ĐÚNG), tức tội ít nghiêm trọng (mức cao nhất 03 năm).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 321, khoản 1",
+      "node": "BLHS.321.k1",
+      "nguyen_van": "Người nào đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá từ 5.000.000 đồng đến dưới 50.000.000 đồng …"
+     },
+     {
+      "vi_tri": "BLHS, Điều 9, khoản 1, điểm a",
+      "node": "BLHS.9.k1.a",
+      "nguyen_van": "Tội phạm ít nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội không lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Chỉ người bị kết án do lỗi vô ý về tội ít nghiêm trọng, nghiêm trọng hoặc được miễn hình phạt mới không bị coi là có án tích; đánh bạc là lỗi cố ý nên có án tích (chay.py: BLHS.69.k2 SAI). Lỗi cố ý của tội đánh bạc là suy ra, cần xác nhận.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 69, khoản 2",
+      "node": "BLHS.69.k2",
+      "nguyen_van": "Người bị kết án do lỗi vô ý về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và người được miễn hình phạt không bị coi là có án tích."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Tội đánh bạc không thuộc Chương XIII, XXVI nên thuộc diện đương nhiên được xóa án tích (chay.py: BLHS.70.k1 ĐÚNG, chương 21).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 1",
+      "node": "BLHS.70.k1",
+      "nguyen_van": "Đương nhiên được xóa án tích được áp dụng đối với người bị kết án không phải về các tội quy định tại Chương XIII và Chương XXVI của Bộ luật này …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Thời hạn là 01 năm từ khi chấp hành xong hình phạt chính, với điều kiện đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không phạm tội mới (chay.py: BLHS.70.k2.a ĐÚNG).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 2",
+      "node": "BLHS.70.k2",
+      "nguyen_van": "Người bị kết án đương nhiên được xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc hết thời gian thử thách án treo, người đó đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không thực hiện hành vi phạm tội mới trong thời hạn sau đây:"
+     },
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 2, điểm a",
+      "node": "BLHS.70.k2.a",
+      "nguyen_van": "01 năm trong trường hợp bị phạt cảnh cáo, phạt tiền, cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "chay.py tính: 12 tháng từ khi chấp hành xong ≥ thời hạn 1 năm → 'đã đủ thời hạn' (TT:chua_xoa_an_tich SAI), kèm ghi chú 'giả định đã chấp hành xong hình phạt bổ sung và quyết định khác của bản án — cần xác nhận'.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 2, điểm a",
+      "node": "BLHS.70.k2.a",
+      "nguyen_van": "01 năm trong trường hợp bị phạt cảnh cáo, phạt tiền, cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Không cần thủ tục xin Tòa án xóa án tích: đó là cơ chế 'đương nhiên'. Cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp cập nhật và cấp phiếu xác nhận không có án tích khi có yêu cầu.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 4",
+      "node": "BLHS.70.k4",
+      "nguyen_van": "Cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp có trách nhiệm cập nhật thông tin về tình hình án tích của người bị kết án và khi có yêu cầu thì cấp phiếu lý lịch tư pháp xác nhận không có án tích, nếu có đủ điều kiện quy định tại khoản 2 hoặc khoản 3 Điều này."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu 'được 1 năm' là chưa tròn 12 tháng, thì chưa đủ thời hạn; cần kiểm ngày chấp hành xong chính xác.",
+    "loai": "nhan_dinh",
+    "trich_dan": []
+   }
+  ],
+  "thieu": [
+   "Ngày chấp hành xong hình phạt chính chính xác (đã tròn 12 tháng chưa)",
+   "Bản án có phạt tiền bổ sung, án phí, quyết định khác không, đã nộp xong chưa",
+   "Có phạm tội mới trong thời gian đó không",
+   "Ngoài đồ thị: thủ tục xin cấp phiếu lý lịch tư pháp (Luật Lý lịch tư pháp)"
+  ]
+ },
+ {
+  "ma": "Q05",
+  "ket_luan_ngan": "Nếu hành vi đủ yếu tố tội đánh bạc thì vì đánh bạc qua mạng (online), khung áp dụng là khoản 2 Điều 321 (điểm c; nếu cộng dồn 148 triệu thì thêm điểm b), phạt tù từ 03 năm đến 07 năm; khung này chỉ có hình phạt tù. Muốn không phải chấp hành tù (án treo) thì mức tù phải không quá 03 năm, chỉ có được khi Tòa xử dưới mức thấp nhất (Điều 54). Cách tính tiền đánh bạc (từng lần hay cộng dồn) là ngoài đồ thị. Cần xác nhận.",
+  "muc_do": "mot_phan",
+  "khang_dinh": [
+   {
+    "noi_dung": "Người hỏi đánh bạc online (tài xỉu); công an tra được dòng tiền nạp 148 triệu trong 4–5 tháng, mỗi lần nạp 2, 3, 5 hoặc 10 triệu.",
+    "loai": "su_kien",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Đánh bạc thành tội ở khoản 1 khi tiền/hiện vật đánh bạc từ 5.000.000 đồng, hoặc dưới mức đó nhưng đã bị xử phạt hành chính/kết án về hành vi này.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 321, khoản 1",
+      "node": "BLHS.321.k1",
+      "nguyen_van": "Người nào đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá từ 5.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 5.000.000 đồng nhưng đã bị xử phạt vi phạm hành chính về hành vi này …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Sử dụng mạng internet, phương tiện điện tử để phạm tội là tình tiết của khoản 2, phạt tù từ 03 năm đến 07 năm (chay.py: BLHS.321.k2.c ĐÚNG ở cả 3 phiếu → khung áp dụng BLHS.321.k2).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 321, khoản 2",
+      "node": "BLHS.321.k2",
+      "nguyen_van": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 03 năm đến 07 năm:"
+     },
+     {
+      "vi_tri": "BLHS, Điều 321, khoản 2, điểm c",
+      "node": "BLHS.321.k2.c",
+      "nguyen_van": "Sử dụng mạng internet, mạng máy tính, mạng viễn thông, phương tiện điện tử để phạm tội;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu tiền đánh bạc được tính cộng dồn 148 triệu thì còn thuộc điểm b khoản 2 (≥ 50 triệu) (chay.py biến thể B: BLHS.321.k2.b ĐÚNG). Nếu tính từng lần (tối đa 10 triệu) thì khoản 1 đúng về số tiền (biến thể A), và khoản 2 vẫn đúng qua điểm c.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 321, khoản 2, điểm b",
+      "node": "BLHS.321.k2.b",
+      "nguyen_van": "Tiền hoặc hiện vật dùng đánh bạc trị giá 50.000.000 đồng trở lên;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Đồ thị không có quy định cách tính tiền đánh bạc (từng lần hay cộng dồn). Ngoài ra, chay.py cho khoản 2 ĐÚNG ngay cả khi chưa biết số tiền (phiếu chính), vì biểu thức khoản 2 không đòi phải đạt ngưỡng của khoản 1. Tôi nhận định: khoản 2 điểm c chỉ áp dụng khi hành vi đã đủ yếu tố tội đánh bạc; với các lần nạp 5–10 triệu thì nhiều khả năng đã đủ. Cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Khung 03–07 năm có mức cao nhất 07 năm nên là tội nghiêm trọng (chay.py: KN:toi_nghiem_trong).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 9, khoản 1, điểm b",
+      "node": "BLHS.9.k1.b",
+      "nguyen_van": "Tội phạm nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 03 năm tù đến 07 năm tù;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Có đi tù không: khoản 2 chỉ quy định phạt tù. Án treo chỉ xét khi xử phạt tù không quá 03 năm, nên chỉ khi Tòa quyết định dưới mức thấp nhất của khung (cần ít nhất hai tình tiết giảm nhẹ khoản 1 Điều 51) xuống khung liền kề nhẹ hơn. chay.py: 54.k1 và 65.k1 CHƯA RÕ vì chưa biết tình tiết giảm nhẹ, nhân thân.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 54, khoản 1",
+      "node": "BLHS.54.k1",
+      "nguyen_van": "Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong khung hình phạt liền kề nhẹ hơn của điều luật khi người phạm tội có ít nhất hai tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật này."
+     },
+     {
+      "vi_tri": "BLHS, Điều 65, khoản 1",
+      "node": "BLHS.65.k1",
+      "nguyen_van": "Khi xử phạt tù không quá 03 năm, căn cứ vào nhân thân của người phạm tội và các tình tiết giảm nhẹ, nếu xét thấy không cần phải bắt chấp hành hình phạt tù, thì Tòa án cho hưởng án treo …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu thực hiện từ 05 lần trở lên và lấy tiền thắng bạc làm nguồn thu nhập thì có thể bị coi là 'có tính chất chuyên nghiệp' (điểm a khoản 2); câu hỏi không đủ để đánh giá.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "NQ 04/2025/NQ-HĐTP, Điều 4, khoản 2",
+      "node": "NQ04.4.k2",
+      "nguyen_van": "… là trường hợp người phạm tội thực hiện hành vi phạm tội từ 05 lần trở lên … và người phạm tội lấy khoản lợi bất chính thu được từ việc phạm tội làm nguồn thu nhập."
+     }
+    ]
+   }
+  ],
+  "thieu": [
+   "Số tiền dùng đánh bạc mỗi lần chơi (không phải mỗi lần nạp) và cách tính",
+   "Số lần đánh bạc, có lấy tiền thắng làm nguồn thu nhập không",
+   "Tiền án, tiền sự về đánh bạc",
+   "Tình tiết giảm nhẹ (thành khẩn, lần đầu, nộp lại tiền…), nhân thân",
+   "Ngoài đồ thị: hướng dẫn cách xác định tiền dùng đánh bạc (theo từng lần hay cộng dồn)"
+  ]
+ },
+ {
+  "ma": "Q06",
+  "ket_luan_ngan": "Nếu cạn rựa được coi là hung khí nguy hiểm: khởi tố theo điểm c khoản 3 Điều 134 (ông C bị 31% + dùng hung khí nguy hiểm), phạt tù từ 05 năm đến 10 năm. Nếu không coi là hung khí nguy hiểm: điểm a khoản 2 Điều 134 (2–6 năm). Cần xác nhận.",
+  "muc_do": "tra_loi_duoc",
+  "khang_dinh": [
+   {
+    "noi_dung": "A dùng cạn rựa (loại dùng làm rừng) đánh vào vùng đầu, vùng mặt ông B và ông C; giám định: B 6%, C 31%.",
+    "loai": "su_kien",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Cạn rựa (dao lớn, lưỡi sắc, chém vào đầu, mặt) được tôi nhận định là hung khí nguy hiểm. Đồ thị không có định nghĩa 'hung khí nguy hiểm'. Cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 134, khoản 1, điểm a",
+      "node": "BLHS.134.k1.a",
+      "nguyen_van": "Dùng vũ khí, vật liệu nổ, hung khí nguy hiểm hoặc thủ đoạn có khả năng gây nguy hại cho nhiều người;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Ông C bị tổn thương 31% (trong khoảng 31–60%) và có tình tiết dùng hung khí nguy hiểm (điểm a khoản 1) → điểm c khoản 3, phạt tù từ 05 năm đến 10 năm (chay.py: BLHS.134.k3.c ĐÚNG, khung áp dụng BLHS.134.k3).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 134, khoản 3",
+      "node": "BLHS.134.k3",
+      "nguyen_van": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 05 năm đến 10 năm:"
+     },
+     {
+      "vi_tri": "BLHS, Điều 134, khoản 3, điểm c",
+      "node": "BLHS.134.k3.c",
+      "nguyen_van": "Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 31% đến 60% nhưng thuộc một trong các trường hợp quy định tại các điểm từ điểm a đến điểm k khoản 1 Điều này;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Khung 05–10 năm có mức cao nhất 10 năm nên là tội rất nghiêm trọng.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 9, khoản 1, điểm c",
+      "node": "BLHS.9.k1.c",
+      "nguyen_van": "Tội phạm rất nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội rất lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 07 năm tù đến 15 năm tù;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Ông B bị 6% (dưới 11%) nhưng có dùng hung khí nguy hiểm nên hành vi với B cũng đủ khoản 1 (chay.py: BLHS.134.k1 ĐÚNG). Bộ chạy không tách riêng từng người bị hại; khung cao nhất đúng là khoản 3.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 134, khoản 1",
+      "node": "BLHS.134.k1",
+      "nguyen_van": "… tỷ lệ tổn thương cơ thể từ 11% đến 30% hoặc dưới 11% nhưng thuộc một trong các trường hợp sau đây …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu không coi cạn rựa là hung khí nguy hiểm: ông C 31% thuộc điểm a khoản 2, phạt tù từ 02 năm đến 06 năm (chay.py biến thể: khung BLHS.134.k2, nhánh k3 CHƯA RÕ).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 134, khoản 2",
+      "node": "BLHS.134.k2",
+      "nguyen_van": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 06 năm:"
+     },
+     {
+      "vi_tri": "BLHS, Điều 134, khoản 2, điểm a",
+      "node": "BLHS.134.k2.a",
+      "nguyen_van": "Gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 31% đến 60%;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Đánh vào vùng mặt không làm thay đổi khung ở đây, vì tình tiết biến dạng vùng mặt chỉ có ở khoản 4 khi tổn thương từ 61%.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 134, khoản 4, điểm b",
+      "node": "BLHS.134.k4.b",
+      "nguyen_van": "Gây thương tích làm biến dạng vùng mặt của người khác mà tỷ lệ tổn thương cơ thể 61% trở lên;"
+     }
+    ]
+   }
+  ],
+  "thieu": [
+   "Cạn rựa có được cơ quan tiến hành tố tụng coi là hung khí nguy hiểm không",
+   "Đánh hai người trong cùng một lần hay hai lần riêng (điểm c khoản 2: phạm tội 02 lần trở lên)",
+   "Có tính chất côn đồ, nạn nhân có già yếu không (các điểm khác của khoản 1)",
+   "Tuổi của A, tiền án"
+  ]
+ },
+ {
+  "ma": "Q07",
+  "ket_luan_ngan": "Tội cưỡng đoạt tài sản 10 triệu thuộc khoản 1 Điều 170 (tù 01–05 năm). Có các tình tiết giảm nhẹ: tự nguyện khắc phục hậu quả, thành khẩn khai báo ăn năn (khoản 1 Điều 51), bị hại xin giảm nhẹ (có thể coi theo khoản 2 Điều 51). Có thể được hưởng án treo nếu Tòa xử tù không quá 03 năm và xét nhân thân tốt, không cần bắt chấp hành; đồ thị không quyết định được vì phụ thuộc nhân thân và đánh giá của Tòa. Cần xác nhận.",
+  "muc_do": "mot_phan",
+  "khang_dinh": [
+   {
+    "noi_dung": "Người hỏi cưỡng đoạt 10 triệu bằng cách uy hiếp tinh thần nạn nhân; khi bị khởi tố đã khắc phục đủ 10 triệu, thành khẩn khai báo, ăn năn; bị hại nói sẽ xin giảm nhẹ.",
+    "loai": "su_kien",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Khung áp dụng là khoản 1 Điều 170, phạt tù từ 01 năm đến 05 năm (chay.py: BLHS.170.k1 ĐÚNG; khoản 2–4 CHƯA RÕ chỉ vì phiếu không ghi các tình tiết câu hỏi không nhắc tới).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 170, khoản 1",
+      "node": "BLHS.170.k1",
+      "nguyen_van": "Người nào đe dọa sẽ dùng vũ lực hoặc có thủ đoạn khác uy hiếp tinh thần người khác nhằm chiếm đoạt tài sản, thì bị phạt tù từ 01 năm đến 05 năm."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Mức cao nhất 05 năm nên là tội nghiêm trọng.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 9, khoản 1, điểm b",
+      "node": "BLHS.9.k1.b",
+      "nguyen_van": "Tội phạm nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 03 năm tù đến 07 năm tù;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Tình tiết giảm nhẹ khoản 1 Điều 51 đúng: điểm b (khắc phục hậu quả) và điểm s (thành khẩn khai báo, ăn năn hối cải) (chay.py: cả hai ĐÚNG).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 51, khoản 1, điểm b",
+      "node": "BLHS.51.k1.b",
+      "nguyen_van": "Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả;"
+     },
+     {
+      "vi_tri": "BLHS, Điều 51, khoản 1, điểm s",
+      "node": "BLHS.51.k1.s",
+      "nguyen_van": "Người phạm tội thành khẩn khai báo, ăn năn hối cải;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Bị hại xin giảm nhẹ khi chỉ gây thiệt hại về tài sản có thể được Tòa coi là tình tiết giảm nhẹ theo khoản 2 Điều 51 (chay.py: NQ04.3.k7 ĐÚNG, giả định bị hại thực sự làm đơn).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "NQ 04/2025/NQ-HĐTP, Điều 3, khoản 7",
+      "node": "NQ04.3.k7",
+      "nguyen_van": "Người bị hại hoặc người đại diện của bị hại xin giảm nhẹ hình phạt cho người phạm tội trong trường hợp chỉ gây tổn hại về sức khoẻ của người bị hại hoặc gây thiệt hại về tài sản."
+     },
+     {
+      "vi_tri": "BLHS, Điều 51, khoản 2",
+      "node": "BLHS.51.k2",
+      "nguyen_van": "Khi quyết định hình phạt, Tòa án có thể coi đầu thú hoặc tình tiết khác là tình tiết giảm nhẹ, nhưng phải ghi rõ lý do giảm nhẹ trong bản án."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Án treo: chỉ khi xử phạt tù không quá 03 năm, căn cứ nhân thân và tình tiết giảm nhẹ, xét thấy không cần bắt chấp hành hình phạt tù. chay.py: BLHS.65.k1 CHƯA RÕ – thiếu mức tù sẽ tuyên và đánh giá nhân thân (định tính). Khung 01–05 năm cho phép mức tù ≤ 03 năm.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 65, khoản 1",
+      "node": "BLHS.65.k1",
+      "nguyen_van": "Khi xử phạt tù không quá 03 năm, căn cứ vào nhân thân của người phạm tội và các tình tiết giảm nhẹ, nếu xét thấy không cần phải bắt chấp hành hình phạt tù, thì Tòa án cho hưởng án treo và ấn định thời gian thử thách từ 01 năm đến 05 năm …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Có ít nhất hai tình tiết giảm nhẹ khoản 1 Điều 51 và khoản 1 là khung nhẹ nhất của Điều 170, nên Tòa có thể xử dưới 01 năm hoặc chuyển sang hình phạt nhẹ hơn (chay.py: hàm khung_duy_nhat_hoac_nhe_nhat ĐÚNG; 54.k1, 54.k3 vẫn CHƯA RÕ vì chưa biết tình tiết tăng nặng để so sánh theo NQ04 Điều 5 khoản 1).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 54, khoản 1",
+      "node": "BLHS.54.k1",
+      "nguyen_van": "Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong khung hình phạt liền kề nhẹ hơn của điều luật khi người phạm tội có ít nhất hai tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật này."
+     },
+     {
+      "vi_tri": "BLHS, Điều 54, khoản 3",
+      "node": "BLHS.54.k3",
+      "nguyen_van": "… nhưng điều luật chỉ có một khung hình phạt hoặc khung hình phạt đó là khung hình phạt nhẹ nhất, thì Tòa án có thể quyết định hình phạt dưới mức thấp nhất của khung hình phạt hoặc chuyển sang một hình phạt khác thuộc loại nhẹ hơn. …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nhận định: với các tình tiết nêu, khả năng được hưởng án treo là có, nếu người hỏi chưa có tiền án, tiền sự và nhân thân tốt; nhưng đây là quyền xem xét của Tòa ('nếu xét thấy'). Cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": []
+   }
+  ],
+  "thieu": [
+   "Tiền án, tiền sự, nhân thân",
+   "Bị hại đã chính thức làm đơn xin giảm nhẹ chưa",
+   "Có tình tiết tăng nặng nào không",
+   "Tuổi, ngày phạm tội",
+   "Ngoài đồ thị: hướng dẫn chi tiết điều kiện hưởng án treo"
+  ]
+ },
+ {
+  "ma": "Q08",
+  "ket_luan_ngan": "Trộm 29 triệu thuộc khoản 1 Điều 173 (cải tạo không giam giữ đến 03 năm hoặc tù 06 tháng–03 năm), tội ít nghiêm trọng. Người thân rút đơn không làm dừng vụ án vì trộm cắp không phải tội chỉ khởi tố theo yêu cầu bị hại. Cháu đã có hai tình tiết giảm nhẹ khoản 1 Điều 51 (khắc phục hậu quả; phạm tội lần đầu và ít nghiêm trọng); gia đình bị hại có thể làm đơn xin giảm nhẹ, cháu nên thành khẩn khai báo. Có thể xin hình phạt dưới mức thấp nhất, hình phạt nhẹ hơn hoặc án treo. Nếu bị kết án thì có án tích (lỗi cố ý), sẽ được xóa sau thời hạn theo Điều 70. Các con đường không bị kết án (miễn trách nhiệm hình sự, miễn hình phạt) là ngoài đồ thị. Cần xác nhận.",
+  "muc_do": "mot_phan",
+  "khang_dinh": [
+   {
+    "noi_dung": "Cháu 22 tuổi, chưa phạm tội lần nào, trộm 29 triệu của người thân vì mắc nợ do bị lừa; đã đền bù; người thân đã báo công an, nay muốn rút đơn nhưng công an vẫn chuyển hồ sơ sang viện kiểm sát.",
+    "loai": "su_kien",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Trị giá 29 triệu thuộc khoản 1 Điều 173 (chay.py: BLHS.173.k1 ĐÚNG; 22 tuổi chịu trách nhiệm hình sự: BLHS.12.k1 ĐÚNG).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 173, khoản 1",
+      "node": "BLHS.173.k1",
+      "nguyen_van": "Người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm:"
+     },
+     {
+      "vi_tri": "BLHS, Điều 12, khoản 1",
+      "node": "BLHS.12.k1",
+      "nguyen_van": "Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm, trừ những tội phạm mà Bộ luật này có quy định khác."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Mức cao nhất 03 năm nên là tội ít nghiêm trọng.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 9, khoản 1, điểm a",
+      "node": "BLHS.9.k1.a",
+      "nguyen_van": "Tội phạm ít nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội không lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Rút đơn không làm đình chỉ vụ án: Điều 173 không nằm trong danh sách tội chỉ khởi tố theo yêu cầu bị hại (chay.py: BLTTHS.155.k1 SAI). Khoản 2 Điều 155 (rút yêu cầu thì đình chỉ) tôi nhận định chỉ áp dụng cho các tội ở khoản 1. Cần xác nhận.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLTTHS, Điều 155, khoản 1",
+      "node": "BLTTHS.155.k1",
+      "nguyen_van": "Chỉ được khởi tố vụ án hình sự về tội phạm quy định tại khoản 1 các điều 134, 135, 136, 138, 139, 141, 143, 155 và 156 của Bộ luật Hình sự khi có yêu cầu của bị hại …"
+     },
+     {
+      "vi_tri": "BLTTHS, Điều 155, khoản 2",
+      "node": "BLTTHS.155.k2",
+      "nguyen_van": "Trường hợp người đã yêu cầu khởi tố rút yêu cầu thì vụ án phải được đình chỉ …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Tình tiết giảm nhẹ đã có: điểm b (tự nguyện bồi thường, khắc phục hậu quả) và điểm i (phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng) khoản 1 Điều 51 (chay.py: cả hai ĐÚNG; điểm i qua NQ04.2.k9.a và NQ04.2.k9.b).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 51, khoản 1, điểm b",
+      "node": "BLHS.51.k1.b",
+      "nguyen_van": "Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả;"
+     },
+     {
+      "vi_tri": "BLHS, Điều 51, khoản 1, điểm i",
+      "node": "BLHS.51.k1.i",
+      "nguyen_van": "Phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng;"
+     },
+     {
+      "vi_tri": "NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm a",
+      "node": "NQ04.2.k9.a",
+      "nguyen_van": "Phạm tội lần đầu là trường hợp từ trước đến nay chưa phạm tội lần nào …"
+     },
+     {
+      "vi_tri": "NQ 04/2025/NQ-HĐTP, Điều 2, khoản 9, điểm b",
+      "node": "NQ04.2.k9.b",
+      "nguyen_van": "Phạm tội thuộc trường hợp ít nghiêm trọng là trường hợp người phạm tội thực hiện hành vi phạm tội có tính chất, mức độ nguy hiểm cho xã hội không lớn mà mức cao nhất của khung hình phạt đối với tội phạm là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Việc gia đình có thể làm: người bị hại (người thân) làm đơn xin giảm nhẹ hình phạt – Tòa có thể coi là tình tiết giảm nhẹ; cháu thành khẩn khai báo, ăn năn hối cải là một tình tiết giảm nhẹ nữa (hiện chưa biết, chay.py CHƯA RÕ).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "NQ 04/2025/NQ-HĐTP, Điều 3, khoản 7",
+      "node": "NQ04.3.k7",
+      "nguyen_van": "Người bị hại hoặc người đại diện của bị hại xin giảm nhẹ hình phạt cho người phạm tội trong trường hợp chỉ gây tổn hại về sức khoẻ của người bị hại hoặc gây thiệt hại về tài sản."
+     },
+     {
+      "vi_tri": "BLHS, Điều 51, khoản 1, điểm s",
+      "node": "BLHS.51.k1.s",
+      "nguyen_van": "Người phạm tội thành khẩn khai báo, ăn năn hối cải;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Có ít nhất hai tình tiết giảm nhẹ khoản 1 Điều 51 và khoản 1 là khung nhẹ nhất của Điều 173, nên Tòa có thể xử dưới mức thấp nhất hoặc chuyển sang hình phạt nhẹ hơn (chay.py: 'ít nhất 2 node đúng' ĐÚNG, hàm khung_duy_nhat_hoac_nhe_nhat ĐÚNG; kết quả cuối 54.k3 CHƯA RÕ vì chưa biết tình tiết tăng nặng).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 54, khoản 3",
+      "node": "BLHS.54.k3",
+      "nguyen_van": "… thì Tòa án có thể quyết định hình phạt dưới mức thấp nhất của khung hình phạt hoặc chuyển sang một hình phạt khác thuộc loại nhẹ hơn. …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu bị phạt tù không quá 03 năm, có thể được xem xét án treo (chay.py: BLHS.65.k1 CHƯA RÕ – thiếu mức tù và đánh giá nhân thân).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 65, khoản 1",
+      "node": "BLHS.65.k1",
+      "nguyen_van": "Khi xử phạt tù không quá 03 năm, căn cứ vào nhân thân của người phạm tội và các tình tiết giảm nhẹ, nếu xét thấy không cần phải bắt chấp hành hình phạt tù, thì Tòa án cho hưởng án treo …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Về án tích: chỉ người bị kết án do lỗi vô ý về tội ít nghiêm trọng, nghiêm trọng hoặc người được miễn hình phạt mới không bị coi là có án tích. Trộm cắp là lỗi cố ý, nên nếu bị kết án (kể cả án treo) thì có án tích.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 69, khoản 2",
+      "node": "BLHS.69.k2",
+      "nguyen_van": "Người bị kết án do lỗi vô ý về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và người được miễn hình phạt không bị coi là có án tích."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu có án tích, đương nhiên được xóa sau 01 năm (cải tạo không giam giữ, án treo) hoặc 02 năm (tù đến 05 năm) kể từ khi chấp hành xong hình phạt chính hoặc hết thời gian thử thách án treo, và không phạm tội mới.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 2, điểm a",
+      "node": "BLHS.70.k2.a",
+      "nguyen_van": "01 năm trong trường hợp bị phạt cảnh cáo, phạt tiền, cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;"
+     },
+     {
+      "vi_tri": "BLHS, Điều 70, khoản 2, điểm b",
+      "node": "BLHS.70.k2.b",
+      "nguyen_van": "02 năm trong trong trường hợp bị phạt tù đến 05 năm;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Đồ thị không có các quy định về miễn trách nhiệm hình sự hoặc miễn hình phạt (con đường duy nhất để không có án tích với tội cố ý); không thể nói cháu có được miễn hay không. Ngoài đồ thị.",
+    "loai": "nhan_dinh",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "'Bị lừa nên mắc nợ' có thể được xem xét là 'hoàn cảnh đặc biệt khó khăn mà không phải do mình tự gây ra' hay không: không đánh giá được từ câu hỏi (vay nợ có phần do chính cháu). Cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 51, khoản 1, điểm g",
+      "node": "BLHS.51.k1.g",
+      "nguyen_van": "Phạm tội vì hoàn cảnh đặc biệt khó khăn mà không phải do mình tự gây ra;"
+     }
+    ]
+   }
+  ],
+  "thieu": [
+   "Cháu có thành khẩn khai báo, ăn năn không",
+   "Người thân đã làm đơn xin giảm nhẹ chưa",
+   "Có từng bị xử phạt hành chính về hành vi chiếm đoạt không",
+   "Hoàn cảnh bị lừa, mắc nợ cụ thể",
+   "Ngoài đồ thị: điều kiện miễn trách nhiệm hình sự, miễn hình phạt; quan hệ gia đình giữa cháu và người bị hại có làm thay đổi gì không"
+  ]
+ },
+ {
+  "ma": "Q09",
+  "ket_luan_ngan": "Không trả lời được con số cuối cùng. (1) Loại ma túy chưa rõ: nếu 30g thuộc nhóm Heroine/Methamphetamine… thì tội mua bán trái phép chất ma túy ở khoản 3 Điều 251 (15–20 năm, với người đã thành niên); nếu là chất khác thể rắn: khoản 2 (7–15 năm); nếu là lá/hoa cần sa: khoản 1 (3–7 năm). (2) Em 17 tuổi phải chịu trách nhiệm hình sự, nhưng quy định về mức hình phạt cho người dưới 18 tuổi (BLHS Chương XII) không có trong đồ thị (đã bị bãi bỏ từ 01/01/2026, chuyển sang Luật Tư pháp người chưa thành niên) – ngoài đồ thị. Cần xác nhận.",
+  "muc_do": "mot_phan",
+  "khang_dinh": [
+   {
+    "noi_dung": "Em trai 17 tuổi bị bắt về 'tổ chức mua bán, sử dụng, tàng trữ ma túy' 30g; câu hỏi không nói loại ma túy.",
+    "loai": "su_kien",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Người 17 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm (chay.py: BLHS.12.k1 ĐÚNG).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 12, khoản 1",
+      "node": "BLHS.12.k1",
+      "nguyen_van": "Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm, trừ những tội phạm mà Bộ luật này có quy định khác."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Mua bán trái phép chất ma túy, không kể khối lượng, đã thuộc khoản 1 Điều 251: tù 03–07 năm (chay.py: khung tối thiểu BLHS.251.k1 ĐÚNG).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 251, khoản 1",
+      "node": "BLHS.251.k1",
+      "nguyen_van": "Người nào mua bán trái phép chất ma túy, thì bị phạt tù từ 03 năm đến 07 năm."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu 30g là Heroine, Methamphetamine… (biến thể A): điểm b khoản 3 Điều 251, tù 15–20 năm, tội đặc biệt nghiêm trọng; mức cao nhất của khung là 20 năm.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 251, khoản 3",
+      "node": "BLHS.251.k3",
+      "nguyen_van": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 15 năm đến 20 năm:"
+     },
+     {
+      "vi_tri": "BLHS, Điều 251, khoản 3, điểm b",
+      "node": "BLHS.251.k3.b",
+      "nguyen_van": "Heroine, Cocaine, Methamphetamine, Amphetamine, Ketamine, Fentanyl, MDMA hoặc XLR-11 có khối lượng từ 30 gam đến dưới 100 gam;"
+     },
+     {
+      "vi_tri": "BLHS, Điều 9, khoản 1, điểm d",
+      "node": "BLHS.9.k1.d",
+      "nguyen_van": "Tội phạm đặc biệt nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội đặc biệt lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 15 năm tù đến 20 năm tù …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu là chất ma túy khác ở thể rắn (biến thể B): điểm n khoản 2 Điều 251, tù 07–15 năm.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 251, khoản 2",
+      "node": "BLHS.251.k2",
+      "nguyen_van": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 07 năm đến 15 năm:"
+     },
+     {
+      "vi_tri": "BLHS, Điều 251, khoản 2, điểm n",
+      "node": "BLHS.251.k2.n",
+      "nguyen_van": "Các chất ma túy khác ở thể rắn có khối lượng từ 20 gam đến dưới 100 gam;"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu là lá, hoa… cây cần sa (biến thể C): 30g dưới ngưỡng 10 kg của điểm k khoản 2, nên ở khoản 1 (03–07 năm), trừ khi có tình tiết khác của khoản 2 (có tổ chức, 02 lần trở lên, bán cho 02 người trở lên…).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 251, khoản 2, điểm k",
+      "node": "BLHS.251.k2.k",
+      "nguyen_van": "Lá cây côca; lá khát (lá cây Catha edulis); lá, rễ, thân, cành, hoa, quả của cây cần sa hoặc bộ phận của cây khác có chứa chất ma túy do Chính phủ quy định có khối lượng từ 10 kilôgam đến dưới 25 kilôgam;"
+     },
+     {
+      "vi_tri": "BLHS, Điều 251, khoản 1",
+      "node": "BLHS.251.k1",
+      "nguyen_van": "Người nào mua bán trái phép chất ma túy, thì bị phạt tù từ 03 năm đến 07 năm."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Tàng trữ ma túy chỉ là tội riêng (Điều 249) khi không nhằm mục đích mua bán; nếu tàng trữ để bán thì chỉ xét theo Điều 251 (chay.py: BLHS.249 CHƯA RÕ vì không biết mục đích).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 249, khoản 1",
+      "node": "BLHS.249.k1",
+      "nguyen_van": "Người nào tàng trữ trái phép chất ma túy mà không nhằm mục đích mua bán, vận chuyển, sản xuất trái phép chất ma túy …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu thực sự có hành vi tổ chức cho người khác sử dụng ma túy thì là tội riêng ở Điều 255, khoản 1 tù 03–07 năm (chay.py: BLHS.255 CHƯA RÕ vì câu hỏi không rõ).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 255, khoản 1",
+      "node": "BLHS.255.k1",
+      "nguyen_van": "Người nào tổ chức sử dụng trái phép chất ma túy dưới bất kỳ hình thức nào, thì bị phạt tù từ 03 năm đến 07 năm."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Mức hình phạt cụ thể cho người phạm tội 17 tuổi: các điều về người dưới 18 tuổi phạm tội (BLHS Điều 90, 91, 101–103) không có nguyên văn trong đồ thị (node khong_co_trong_bo_nguon; Chương XII bị bãi bỏ theo Luật Tư pháp người chưa thành niên 59/2024/QH15, hiệu lực 01/01/2026). Vì vậy không thể nói 'kịch khung' với em là bao nhiêu năm. Ngoài đồ thị.",
+    "loai": "nhan_dinh",
+    "trich_dan": []
+   }
+  ],
+  "thieu": [
+   "Loại chất ma túy (và kết quả giám định khối lượng, hàm lượng)",
+   "Hành vi cụ thể: bán cho ai, bao nhiêu lần, có tổ chức cho người khác sử dụng không",
+   "Ngày phạm tội (trước hay sau 01/01/2026, trước hay sau 01/07/2025 khi Điều 251 được sửa)",
+   "Tiền án, tiền sự",
+   "Ngoài đồ thị: Luật Tư pháp người chưa thành niên 59/2024/QH15 (thay Chương XII BLHS) – mức hình phạt tối đa cho người từ đủ 16 đến dưới 18 tuổi"
+  ]
+ },
+ {
+  "ma": "Q10",
+  "ket_luan_ngan": "Phụ thuộc tuổi của A, câu hỏi không nói. Nếu A đủ 18 tuổi trở lên: tội giao cấu với người từ đủ 13 đến dưới 16 tuổi (Điều 145), dù B tự nguyện; khoản 1 phạt tù 01–05 năm, nặng hơn (03–10 năm, 07–15 năm) nếu có tình tiết như phạm tội 02 lần trở lên, làm B có thai… Nếu A dưới 18 tuổi: Điều 145 không áp dụng (đồ thị không có quy định nào khác cho trường hợp này). Khởi tố không phụ thuộc đơn của gia đình. Cần xác nhận.",
+  "muc_do": "mot_phan",
+  "khang_dinh": [
+   {
+    "noi_dung": "A quan hệ tình dục với B 14 tuổi; B tự nguyện, không bị ép buộc; gia đình B muốn kiện. Tuổi của A không được nêu.",
+    "loai": "su_kien",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "'Quan hệ tình dục' được hiểu là giao cấu (HV:giao_cau). Nhận định, cần xác nhận.",
+    "loai": "nhan_dinh",
+    "trich_dan": []
+   },
+   {
+    "noi_dung": "Nếu A đủ 18 tuổi trở lên: giao cấu với người từ đủ 13 đến dưới 16 tuổi, không thuộc Điều 142, 144, bị phạt tù 01–05 năm (chay.py biến thể A 20 tuổi: cấu thành ĐÚNG, khung BLHS.145.k1, tội nghiêm trọng). Sự tự nguyện của B không loại trừ tội này.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 145, khoản 1",
+      "node": "BLHS.145.k1",
+      "nguyen_van": "Người nào đủ 18 tuổi trở lên mà giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi, nếu không thuộc trường hợp quy định tại Điều 142 và Điều 144 của Bộ luật này, thì bị phạt tù từ 01 năm đến 05 năm."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Không phải hiếp dâm người dưới 16 tuổi: B 14 tuổi (không dưới 13) và không trái ý muốn, không dùng vũ lực (chay.py: BLHS.142 SAI).",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 142, khoản 1, điểm a",
+      "node": "BLHS.142.k1.a",
+      "nguyen_van": "… trái với ý muốn của họ;"
+     },
+     {
+      "vi_tri": "BLHS, Điều 142, khoản 1, điểm b",
+      "node": "BLHS.142.k1.b",
+      "nguyen_van": "Giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người dưới 13 tuổi."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Không phải cưỡng dâm (Điều 144) vì B không bị ép miễn cưỡng (phiếu ghi HV:cuong_ep_mien_cuong_giao_cau = false theo 'không bị ép buộc').",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 144, khoản 1",
+      "node": "BLHS.144.k1",
+      "nguyen_van": "… phải miễn cưỡng giao cấu hoặc miễn cưỡng thực hiện hành vi quan hệ tình dục khác …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Khung nặng hơn nếu có tình tiết khoản 2 (phạm tội 02 lần trở lên, làm nạn nhân có thai…): tù 03–10 năm; chay.py để CHƯA RÕ vì câu hỏi không nêu. Có thể bị cấm hành nghề, công việc nhất định 01–05 năm.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 145, khoản 2",
+      "node": "BLHS.145.k2",
+      "nguyen_van": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 03 năm đến 10 năm:"
+     },
+     {
+      "vi_tri": "BLHS, Điều 145, khoản 4",
+      "node": "BLHS.145.k4",
+      "nguyen_van": "Người phạm tội còn có thể bị cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định từ 01 năm đến 05 năm."
+     }
+    ]
+   },
+   {
+    "noi_dung": "Nếu A dưới 18 tuổi (biến thể 17 tuổi): cấu thành Điều 145 SAI vì đòi người phạm tội đủ 18 tuổi trở lên.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLHS, Điều 145, khoản 1",
+      "node": "BLHS.145.k1",
+      "nguyen_van": "Người nào đủ 18 tuổi trở lên mà giao cấu …"
+     }
+    ]
+   },
+   {
+    "noi_dung": "Tội ở Điều 145 không nằm trong danh sách chỉ khởi tố theo yêu cầu bị hại (chay.py: BLTTHS.155.k1 SAI), nên việc gia đình 'kiện' hay rút đơn không quyết định việc khởi tố.",
+    "loai": "phap_ly",
+    "trich_dan": [
+     {
+      "vi_tri": "BLTTHS, Điều 155, khoản 1",
+      "node": "BLTTHS.155.k1",
+      "nguyen_van": "Chỉ được khởi tố vụ án hình sự về tội phạm quy định tại khoản 1 các điều 134, 135, 136, 138, 139, 141, 143, 155 và 156 của Bộ luật Hình sự khi có yêu cầu của bị hại …"
+     }
+    ]
+   }
+  ],
+  "thieu": [
+   "Tuổi của A tại thời điểm quan hệ",
+   "Số lần quan hệ, B có thai không, A có trách nhiệm chăm sóc, giáo dục B không",
+   "B có ở trong tình trạng lệ thuộc A hoặc quẫn bách không (Điều 144)",
+   "Ngày xảy ra",
+   "Ngoài đồ thị: quy định áp dụng khi người thực hiện dưới 18 tuổi (Luật Tư pháp người chưa thành niên) và các tội khác ngoài phạm vi"
+  ]
+ }
+]

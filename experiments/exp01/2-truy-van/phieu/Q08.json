@@ -1,0 +1,12 @@
+{
+  "_mo_ta": "Q08. Cháu 22 tuổi trộm 29 triệu của người thân (vì bị lừa, mắc nợ). Người thân báo công an, sau muốn rút đơn nhưng công an vẫn chuyển hồ sơ sang viện kiểm sát. Cháu chưa phạm tội lần nào (ghi SK:da_bi_ket_an = [] và so_lan_pham_toi = 1), đã đền bù lại tiền. Hỏi làm gì để không có án tích / giảm nhẹ tối đa. Không biết: ngày phạm tội, có thành khẩn khai báo không, đã bị xử phạt hành chính về chiếm đoạt chưa (câu 'chưa phạm tội lần nào' không nói rõ – để trống), người thân đã chính thức làm đơn xin giảm nhẹ chưa (để trống). 'Bị lừa nên mắc nợ' có phải 'hoàn cảnh đặc biệt khó khăn không do mình tự gây ra' không: không đánh giá được, để trống.",
+  "su_kien": {
+    "HV:trom_cap": true,
+    "DT:tai_san_cua_nguoi_khac": true,
+    "SK:da_bi_ket_an": [],
+    "TC:tu_nguyen_boi_thuong_khac_phuc": true,
+    "SK:yeu_cau_khoi_to_cua_bi_hai": true,
+    "SK:rut_yeu_cau_khoi_to": true
+  },
+  "so_lieu": {"gia_tri_tai_san": 29000000, "tuoi": 22, "so_lan_pham_toi": 1}
+}

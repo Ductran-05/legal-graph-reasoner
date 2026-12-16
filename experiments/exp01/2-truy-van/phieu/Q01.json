@@ -1,0 +1,9 @@
+{
+  "_mo_ta": "Q01. Con người hỏi bị tuyên phạt tù 3 tháng 10 ngày, bằng thời gian đã tạm giam, được thả tại tòa. Hỏi bao lâu thì được xóa án tích. Không biết tội gì (chương nào), lỗi cố ý hay vô ý, có hình phạt bổ sung/quyết định khác của bản án không. 3 tháng 10 ngày ghi xấp xỉ 3.33 tháng. Mốc chấp hành xong: suy ra là ngày tuyên án (thả tại tòa) – nhận định, vì việc trừ thời gian tạm giam vào thời hạn tù là quy định ngoài đồ thị. Không có tội mới: không ghi ngay_pham_toi thực; dùng thang_tu_khi_chap_hanh_xong = 0 (vừa ra tòa).",
+  "su_kien": {
+    "SK:da_bi_ket_an": [
+      {"hinh_phat": {"loai": "tu", "thang": 3.33}, "thang_tu_khi_chap_hanh_xong": 0}
+    ]
+  },
+  "so_lieu": {}
+}

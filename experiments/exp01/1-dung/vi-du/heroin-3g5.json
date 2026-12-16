@@ -1,0 +1,10 @@
+{
+  "_mo_ta": "Tàng trữ 3,5 gam Heroine, không nhằm mua bán. Kỳ vọng: Điều 249 khoản 1 điểm c.",
+  "ngay_pham_toi": "2025-08-01",
+  "su_kien": {
+    "HV:tang_tru_trai_phep_ma_tuy": true,
+    "TC:nham_ban_van_chuyen_san_xuat_ma_tuy": false,
+    "DT:mt_heroine_cocaine_nhom": {"khoi_luong_gam": 3.5}
+  },
+  "so_lieu": {"tuoi": 25}
+}

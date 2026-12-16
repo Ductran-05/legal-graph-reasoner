@@ -1,0 +1,18 @@
+{
+  "finish": "stop",
+  "sources": [
+    "172.5"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 7.2,
+  "usage": {
+    "prompt_tokens": 1081,
+    "completion_tokens": 843,
+    "total_tokens": 1924,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{\"penalties\":[\"phạt tiền từ 10.000.000 đồng đến 100.000.000 đồng\"]}}"
+}

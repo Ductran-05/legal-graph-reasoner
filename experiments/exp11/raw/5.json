@@ -1,0 +1,22 @@
+{
+  "keys": [
+    "7-0",
+    "7-1",
+    "7-2",
+    "7-3",
+    "7-4",
+    "8-0"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 1894,
+    "completion_tokens": 4800,
+    "total_tokens": 6694,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "finish": "length",
+  "content": null
+}

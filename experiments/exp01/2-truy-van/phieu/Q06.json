@@ -1,0 +1,15 @@
+{
+  "_mo_ta": "Q06. A dùng cạn rựa (loại dùng làm rừng) đánh vào vùng đầu, vùng mặt ông B và ông C. Giám định: B 6%, C 31%. Hỏi khởi tố khoản nào Điều 134. TC:dung_hung_khi_nguy_hiem = true là NHẬN ĐỊNH (đồ thị không có định nghĩa hung khí nguy hiểm; cạn rựa là dao lớn có lưỡi sắc, dùng chém vào đầu, mặt). Không biết: biến dạng vùng mặt (không ghi, chỉ quan trọng khi ≥61%), động cơ (côn đồ?), tuổi, ngày, tiền án. Mơ hồ: một lần đánh hai người hay hai lần.",
+  "su_kien": {
+    "HV:co_y_gay_thuong_tich": true,
+    "TC:dung_hung_khi_nguy_hiem": true,
+    "SK:hau_qua_chet_nguoi": false
+  },
+  "so_lieu": {
+    "ty_le_ton_thuong": [
+      6,
+      31
+    ],
+    "so_nguoi_bi_hai": 2
+  }
+}

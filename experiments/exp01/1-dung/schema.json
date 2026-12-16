@@ -1,0 +1,94 @@
+{
+  "phien_ban": "exp01-0.1",
+  "ngay": "2026-12-15",
+  "mo_ta": "Ontology nhẹ cho đồ thị 3 lớp exp01. Danh sách ĐÓNG: loại node, loại thực thể, quan hệ, biến số, dạng biểu thức. dung.py kiểm mọi node/cạnh/biểu thức theo file này.",
+  "loai_node": {
+    "VanBan": "văn bản (BLHS, BLTTHS, NQ04)",
+    "Dieu": "điều luật; cờ ap_dung_chung, ngoai_pham_vi, khong_co_trong_bo_nguon",
+    "Khoan": "khoản; điều không đánh số khoản thì mỗi đoạn là một Khoan id .pN (khong_danh_so)",
+    "Diem": "điểm",
+    "HuongDan": "khoản của Nghị quyết 04/2025 (hướng dẫn Điều 51, 52, 54 BLHS)",
+    "Toi": "tội danh (tên tội, cách gọi khác)",
+    "ThucThe": "thực thể dùng chung lớp 2; nguon = input (phiếu sự kiện ghi) | derived (code suy ra); suy_ra_duoc = true nếu đồ thị có cách suy ra khi phiếu không ghi"
+  },
+  "loai_thuc_the": {
+    "HV": "hành vi",
+    "DT": "đối tượng tác động",
+    "CT": "chủ thể (người bị hại hoặc người phạm tội; phân biệt bằng quan hệ nan_nhan_la / chu_the_la)",
+    "SK": "sự kiện (quá khứ hoặc hậu quả)",
+    "TT": "trạng thái",
+    "TC": "tính chất, tình tiết",
+    "KN": "khái niệm pháp lý"
+  },
+  "vai_tro": ["CAU_THANH", "KHUNG_HP", "HP_BO_SUNG", "DIEU_KIEN", "TINH_TIET_DINH_KHUNG", "TINH_TIET",
+              "DINH_NGHIA", "DIEU_KIEN_AP_DUNG", "LOAI_TRU", "THU_TUC", "THAM_QUYEN", "NGUYEN_TAC"],
+  "canh_lop1": {
+    "THUOC": {"tu": ["Diem", "Khoan", "HuongDan", "Dieu"], "den": ["Khoan", "HuongDan", "Dieu", "VanBan"]},
+    "LA_TOI": {"tu": ["Dieu"], "den": ["Toi"]},
+    "CO_KHUNG": {"tu": ["Dieu"], "den": ["Khoan"]},
+    "DAN_CHIEU": {"tu": ["Dieu", "Khoan", "Diem", "HuongDan"], "den": ["Dieu", "Khoan", "Diem", "HuongDan", "VanBan"]},
+    "HUONG_DAN": {"tu": ["HuongDan", "Dieu", "Diem"], "den": ["Dieu", "Khoan", "Diem"]}
+  },
+  "quan_he_lop2": {
+    "co_hanh_vi": {"tu": ["Khoan", "Diem", "HuongDan", "Dieu"], "den": ["HV"]},
+    "doi_tuong": {"tu": ["Khoan", "Diem", "HuongDan", "Dieu"], "den": ["DT"]},
+    "yeu_cau": {"tu": ["Khoan", "Diem", "HuongDan", "Dieu"], "den": ["SK", "TT", "TC"]},
+    "dung_khai_niem": {"tu": ["Khoan", "Diem", "HuongDan", "Dieu"], "den": ["KN"]},
+    "nan_nhan_la": {"tu": ["Khoan", "Diem", "HuongDan", "Dieu"], "den": ["CT"], "moi": true,
+                    "ly_do": "Thiết kế nháp không có quan hệ Khoản→CT; cần để nối các tình tiết 'đối với người dưới 16 tuổi…' giữa các điều."},
+    "chu_the_la": {"tu": ["Khoan", "Diem", "HuongDan", "Dieu"], "den": ["CT"], "moi": true,
+                   "ly_do": "Cùng một CT (phụ nữ có thai, người đủ 70 tuổi) có thể là người phạm tội (51 k1 n, o) hoặc người bị hại (52 k1 i)."},
+    "la_dang_cua": {"tu": ["HV"], "den": ["HV"]},
+    "ve_hanh_vi": {"tu": ["SK"], "den": ["HV"]},
+    "la_trang_thai_cua": {"tu": ["TT"], "den": ["SK"]},
+    "thuoc_ve": {"tu": ["DT"], "den": ["CT"]},
+    "dinh_nghia_tai": {"tu": ["KN", "TC", "TT", "CT", "HV", "DT", "SK"], "den": ["Dieu", "Khoan", "Diem", "HuongDan", "VanBan"]},
+    "la_loai_cua": {"tu": ["DT", "CT", "KN"], "den": ["DT", "CT", "KN"], "moi": true,
+                    "ly_do": "Nhóm chất ma túy là loại của 'chất ma túy'; 'người dưới 13 tuổi' là loại của 'người dưới 16 tuổi'; tái phạm nguy hiểm là loại của tái phạm. Dùng để khớp và đi ngược."}
+  },
+  "canh_lop3": {
+    "LOAI_TRU": {"tu": ["Dieu", "Khoan", "Diem", "HuongDan"], "den": ["Dieu", "Khoan", "Diem"],
+                 "loai": ["khong_dung_trung", "ngoai_le", "khong_giao_nhau", "uu_tien"]},
+    "SUY_RA": {"tu": ["Khoan"], "den": ["ThucThe"], "mo_ta": "quan hệ do code tính (khung → loại tội theo Điều 9)"}
+  },
+  "bien_so": {
+    "gia_tri_tai_san": "đồng; trị giá tài sản bị chiếm đoạt / chiếm giữ / sử dụng trái phép",
+    "gia_tri_thiet_hai": "đồng; giá trị tài sản bị hủy hoại, hư hỏng, thiệt hại (Điều 178–180)",
+    "tien_danh_bac": "đồng; tiền hoặc hiện vật dùng đánh bạc (Điều 321)",
+    "tong_tien_danh_bac_mot_lan": "đồng; tổng tiền, hiện vật dùng đánh bạc trong cùng 01 lần (Điều 322)",
+    "so_nguoi_danh_bac": "số người đánh bạc cùng một lúc",
+    "so_chieu_bac": "số chiếu bạc cùng một lúc",
+    "thu_loi_bat_chinh": "đồng",
+    "ty_le_ton_thuong": "DANH SÁCH % tổn thương cơ thể, mỗi phần tử là một nạn nhân",
+    "so_nguoi_chet": "số người chết",
+    "so_nguoi_bi_hai": "số người bị hại",
+    "tuoi": "tuổi tròn của người phạm tội tại ngày phạm tội (hoặc tính từ ngay_sinh)",
+    "tuoi_bi_hai": "tuổi tròn của người bị hại (hoặc tính từ ngay_sinh_bi_hai)",
+    "so_lan_pham_toi": "số lần thực hiện hành vi phạm tội",
+    "so_nguoi_cung_thuc_hien": "số người cố ý cùng thực hiện",
+    "hinh_phat_tu_thang": "mức tù (tháng) đang được xét cho án treo",
+    "ty_le_thoi_gian_thu_thach_da_qua": "0–1",
+    "toi_moi_pham_truoc_ban_an": "true nếu tội đang xét phạm trước khi có bản án đang chấp hành",
+    "toi_lien_quan": "{chuong: số chương La Mã đổi ra số, hang_loai_toi} của tội bị che giấu / không tố giác",
+    "ngay_pham_toi": "YYYY-MM-DD",
+    "ngay_sinh": "YYYY-MM-DD",
+    "ngay_sinh_bi_hai": "YYYY-MM-DD",
+    "hang_loai_toi": "SUY RA: 1..4 theo Điều 9 từ khung đang xét (có thể ghi đè trong so_lieu)",
+    "muc_cao_nhat_khung_nam": "SUY RA: mức cao nhất của khung (năm; chung thân = 99, tử hình = 100)",
+    "toi_dang_xet": "SUY RA: id Điều đang chạy",
+    "khoan_dang_xet": "SUY RA: id khoản (khung) đang xét"
+  },
+  "dang_bieu_thuc": ["VA", "HOAC", "MOT_TRONG", "KHONG", "co", "so", "dem", "bang", "thuoc", "la", "la_dang", "ton_tai", "goi", "ham", "dem_dung"],
+  "ham": {
+    "chua_xoa_an_tich": "TT:chua_xoa_an_tich trên một bản ghi SK:da_bi_ket_an (Điều 69 k2, 70, 71, 73)",
+    "khung_duy_nhat_hoac_nhe_nhat": "Điều 54 k3",
+    "tong_hop_cung_loai": "Điều 55 k1 a", "tong_hop_ctkgg_va_tu": "Điều 55 k1 b", "nang_nhat_la": "Điều 55 k1 c, d",
+    "hieu_giam_nhe_tang_nang": "NQ04 Điều 5 k1"
+  },
+  "he_qua": {
+    "khung_hinh_phat": "lua_chon: [{hinh_phat: tu|cai_tao_khong_giam_giu|tien|canh_cao|tu_chung_than|tu_hinh, min_thang, max_thang, min_dong, max_dong}]; tinh_chat bat_buoc",
+    "hinh_phat_bo_sung": "tinh_chat tuy_nghi",
+    "khac": "tinh_tiet_giam_nhe, tinh_tiet_tang_nang, khai_niem, phan_loai_toi, chiu_tnhs, khong_chiu_tnhs, mien_tnhs, duoi_muc_thap_nhat, tong_hop_hinh_phat, an_treo, thoi_han_xoa_an_tich, khong_co_an_tich, thu_tuc, loai_tru_dung_trung, …"
+  },
+  "gia_tri_logic": ["dung", "sai", "chua_ro"]
+}

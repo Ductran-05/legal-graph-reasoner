@@ -1,0 +1,22 @@
+{
+  "keys": [
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2229,
+    "total_tokens": 2231,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1543
+  },
+  "finish": "stop",
+  "content": "```json\n{\n  \"D3\": {\n    \"term\": [\"Tài sản\"]\n  },\n  \"D4\": {\n    \"term\": [\"Vi phạm hành chính\"],\n    \"action\": [\"vi phạm\"],\n    \"mental\": [\"có lỗi\"],\n    \"sanction\": [\"xử phạt vi phạm hành chính\"]\n  },\n  \"D5\": {\n    \"holder\": [\"Hội đồng định giá tài sản\"],\n    \"right\": [\"Yêu cầu cơ quan có thẩm quyền tiến hành tố tụng cung cấp đầy đủ thông tin, tài liệu, hàng mẫu cần thiết cho việc định giá\"],\n    \"authority\": [\"cơ quan có thẩm quyền\"],\n    \"condition\": [\"trong quá trình thực hiện định giá tài sản\"]\n  },\n  \"D6\": {\n    \"sanction\": [\"Phạt tiền\"],\n    \"category\": [\"Các hình thức xử phạt chính\"],\n    \"member\": [\"Phạt tiền\"]\n  },\n  \"D7\": {\n    \"term\": [\"Ngăn chặn tác hại của tội phạm\"],\n    \"condition\": [\"khi tội phạm đã được thực hiện và người phạm tội tự mình hoặc có sự tác động khách quan\"]\n  },\n  \"D8\": {\n    \"term\": [\"Doanh nghiệp, tổ chức ngoài nhà nước\"],\n    \"ref\": [\"quy định tại các điều 353, 354, 364 và 365 của Bộ luật Hình sự\"],\n    \"condition\": [\"không thuộc trường hợp hướng dẫn tại khoản 2 Điều này\"]\n  }\n}\n```"
+}

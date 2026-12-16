@@ -1,0 +1,22 @@
+{
+  "keys": [
+    "5-4",
+    "6-0",
+    "6-1",
+    "6-2",
+    "6-3",
+    "6-4"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 1708,
+    "completion_tokens": 4797,
+    "total_tokens": 6505,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "finish": "stop",
+  "content": "{\"5-4\":{\"category\":[\"lập kế hoạch định giá tài sản\"],\"member\":[\"Xác định các chính sách, văn bản pháp luật, phương pháp định giá áp dụng cho việc định giá tài sản\"]},\"6-0\":{\"category\":[\"Vi phạm các quy định về xuất cảnh, nhập cảnh, quá cảnh, cư trú và đi lại\"],\"sanction\":[\"Phạt tiền từ 20.000.000 đồng đến 25.000.000 đồng\"]},\"6-1\":{\"category\":[\"Các hình thức xử phạt bổ sung\"],\"member\":[\"Đình chỉ hoạt động có thời hạn\"],\"duration\":[\"có thời hạn\"]},\"6-2\":{\"ref\":[\"điểm đ khoản 3 Điều này\"],\"action\":[\"Buộc nộp lại giấy phép về pháo\"]},\"6-3\":{\"ref\":[\"các Điều 25, 26 và 27 Nghị định này\"],\"holder\":[\"Lực lượng Công an nhân dân\"],\"right\":[\"có quyền xử phạt đối với các vi phạm hành chính trong lĩnh vực hàng không dân dụng\"]},\"6-4\":{\"ref\":[\"các điểm a, c và e khoản 1 Điều 28 Luật Xử lý vi phạm hành chính\"],\"holder\":[\"Thủ trưởng đơn vị Cảnh sát cơ động cấp đại đội\"],\"right\":[\"Áp dụng biện pháp khắc phục hậu quả\"]}}"
+}

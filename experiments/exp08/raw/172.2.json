@@ -1,0 +1,22 @@
+{
+  "finish": "stop",
+  "sources": [
+    "172.2",
+    "172.2.a",
+    "172.2.b",
+    "172.2.c",
+    "172.2.d"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 22.7,
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 885,
+    "total_tokens": 887,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1088
+  },
+  "content": "```json\n{\n  \"0\": {\n    \"penalties\": [\"phạt tù từ 02 năm đến 07 năm\"]\n  },\n  \"1\": {\n    \"action\": \"chiếm đoạt\",\n    \"object\": \"tài sản\",\n    \"values\": [\"trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng\"]\n  },\n  \"2\": {\n    \"action\": \"hành hung\",\n    \"purpose\": \"tẩu thoát\"\n  },\n  \"3\": {\n    \"legal\": \"tái phạm\",\n    \"traits\": [\"nguy hiểm\"]\n  },\n  \"4\": {\n    \"action\": \"chiếm đoạt\",\n    \"object\": \"tài sản\",\n    \"object_state\": \"hàng cứu trợ\"\n  }\n}\n```"
+}

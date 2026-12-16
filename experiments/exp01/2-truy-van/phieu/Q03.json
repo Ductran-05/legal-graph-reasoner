@@ -1,0 +1,11 @@
+{
+  "_mo_ta": "Q03. Có ý định trộm tài sản nhà hàng xóm; đã vào nhà tìm tài sản nhưng chưa lấy được gì; nghe tiếng động, sợ bị phát hiện nên bỏ đi; con gái chủ nhà thấy nhà bị lục lọi, đòi báo công an. Mơ hồ: 'sợ bị phát hiện nên bỏ đi' là nguyên nhân ngoài ý muốn (Điều 15) hay tự ý dừng (Điều 16) – để null, chạy 2 biến thể Q03-A, Q03-B. Không biết: tuổi, ngày, giá trị tài sản định lấy, tiền án/tiền sự.",
+  "su_kien": {
+    "HV:trom_cap": true,
+    "DT:tai_san_cua_nguoi_khac": true,
+    "TC:loi_co_y": true,
+    "TC:khong_thuc_hien_duoc_den_cung_ngoai_y_muon": null,
+    "TC:tu_y_cham_dut": null
+  },
+  "so_lieu": {}
+}

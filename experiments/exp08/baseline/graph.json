@@ -1,0 +1,1442 @@
+{
+  "edges": [
+    [
+      "172",
+      "172",
+      "MENTIONS",
+      "P-1-172"
+    ],
+    [
+      "172.1",
+      "172.1",
+      "THUOC",
+      "172"
+    ],
+    [
+      "172.1",
+      "172.1",
+      "DESCRIBES",
+      "172.1/e"
+    ],
+    [
+      "172.1",
+      "172.1/e",
+      "HAS_ACTION",
+      "draft/174014263cf4"
+    ],
+    [
+      "172.1",
+      "172.1/e",
+      "HAS_ACTOR",
+      "172.1/p"
+    ],
+    [
+      "172.1",
+      "172.1/e",
+      "HAS_OBJECT",
+      "172.1/x"
+    ],
+    [
+      "172.1",
+      "172.1/x",
+      "INSTANCE_OF",
+      "C0006"
+    ],
+    [
+      "172.1",
+      "172.1/q",
+      "OWNS",
+      "172.1/x"
+    ],
+    [
+      "172.1",
+      "172.1/e",
+      "HAS_CHARACTERISTIC",
+      "draft/917d0db8fafd"
+    ],
+    [
+      "172.1",
+      "172.1/x",
+      "HAS_VALUE",
+      [
+        2000000,
+        50000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "172.1",
+      "172.1/x",
+      "HAS_VALUE",
+      [
+        null,
+        2000000,
+        false,
+        false
+      ]
+    ],
+    [
+      "172.1",
+      "172.1",
+      "HAS_SANCTION",
+      "172.1/s1"
+    ],
+    [
+      "172.1",
+      "172.1/s1",
+      "INSTANCE_OF",
+      "draft/273491329730"
+    ],
+    [
+      "172.1",
+      "172.1/s1",
+      "HAS_TIME",
+      [
+        null,
+        36
+      ]
+    ],
+    [
+      "172.1",
+      "172.1",
+      "HAS_SANCTION",
+      "172.1/s2"
+    ],
+    [
+      "172.1",
+      "172.1/s2",
+      "INSTANCE_OF",
+      "draft/dc61fad8ab0b"
+    ],
+    [
+      "172.1",
+      "172.1/s2",
+      "HAS_TIME",
+      [
+        6,
+        36
+      ]
+    ],
+    [
+      "172.1.a",
+      "172.1.a",
+      "THUOC",
+      "172.1"
+    ],
+    [
+      "172.1.a",
+      "172.1.a",
+      "REQUIRES",
+      "draft/9c47cb5e2944"
+    ],
+    [
+      "172.1.a",
+      "172.1.a",
+      "REQUIRES",
+      "draft/59dd9231775a"
+    ],
+    [
+      "172.1.a",
+      "172.1.a",
+      "MENTIONS",
+      "draft/174014263cf4"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "THUOC",
+      "172.1"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "MENTIONS",
+      "P-1-172"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "DAN_CHIEU",
+      "168"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "DAN_CHIEU",
+      "169"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "DAN_CHIEU",
+      "170"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "DAN_CHIEU",
+      "171"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "DAN_CHIEU",
+      "173"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "DAN_CHIEU",
+      "174"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "DAN_CHIEU",
+      "175"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "DAN_CHIEU",
+      "290"
+    ],
+    [
+      "172.1.b",
+      "172.1/p",
+      "HAS_STATE",
+      "draft/eba14d0cf8af"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "REQUIRES",
+      "draft/59dd9231775a"
+    ],
+    [
+      "172.1.c",
+      "172.1.c",
+      "THUOC",
+      "172.1"
+    ],
+    [
+      "172.1.d",
+      "172.1.d",
+      "THUOC",
+      "172.1"
+    ],
+    [
+      "172.1.d",
+      "172.1.d",
+      "REQUIRES",
+      "draft/3387fe106cb5"
+    ],
+    [
+      "172.1.d",
+      "172.1/x",
+      "HAS_STATE",
+      "draft/3387fe106cb5"
+    ],
+    [
+      "172.2",
+      "172.2",
+      "THUOC",
+      "172"
+    ],
+    [
+      "172.2",
+      "172.2",
+      "HAS_SANCTION",
+      "172.2/s1"
+    ],
+    [
+      "172.2",
+      "172.2/s1",
+      "INSTANCE_OF",
+      "draft/dc61fad8ab0b"
+    ],
+    [
+      "172.2",
+      "172.2/s1",
+      "HAS_TIME",
+      [
+        24,
+        84
+      ]
+    ],
+    [
+      "172.2.a",
+      "172.2.a",
+      "THUOC",
+      "172.2"
+    ],
+    [
+      "172.2.a",
+      "172.1/x",
+      "HAS_VALUE",
+      [
+        50000000,
+        200000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "172.2.b",
+      "172.2.b",
+      "THUOC",
+      "172.2"
+    ],
+    [
+      "172.2.c",
+      "172.2.c",
+      "THUOC",
+      "172.2"
+    ],
+    [
+      "172.2.c",
+      "172.2.c",
+      "REQUIRES",
+      "draft/854ceb1be24e"
+    ],
+    [
+      "172.2.c",
+      "172.1/e",
+      "HAS_CHARACTERISTIC",
+      "draft/854ceb1be24e"
+    ],
+    [
+      "172.2.c",
+      "172.2.c",
+      "REQUIRES",
+      "draft/8442d30d8dad"
+    ],
+    [
+      "172.2.d",
+      "172.2.d",
+      "THUOC",
+      "172.2"
+    ],
+    [
+      "172.2.d",
+      "172.2.d",
+      "REQUIRES",
+      "draft/c74e433036cf"
+    ],
+    [
+      "172.2.d",
+      "172.1/x",
+      "HAS_STATE",
+      "draft/c74e433036cf"
+    ],
+    [
+      "172.2.đ",
+      "172.2.đ",
+      "THUOC",
+      "172.2"
+    ],
+    [
+      "172.3",
+      "172.3",
+      "THUOC",
+      "172"
+    ],
+    [
+      "172.3",
+      "172.3",
+      "HAS_SANCTION",
+      "172.3/s1"
+    ],
+    [
+      "172.3",
+      "172.3/s1",
+      "INSTANCE_OF",
+      "draft/dc61fad8ab0b"
+    ],
+    [
+      "172.3",
+      "172.3/s1",
+      "HAS_TIME",
+      [
+        84,
+        180
+      ]
+    ],
+    [
+      "172.3.a",
+      "172.3.a",
+      "THUOC",
+      "172.3"
+    ],
+    [
+      "172.3.a",
+      "172.1/x",
+      "HAS_VALUE",
+      [
+        200000000,
+        500000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "172.3.b",
+      "172.3.b",
+      "THUOC",
+      "172.3"
+    ],
+    [
+      "172.3.c",
+      "172.3.c",
+      "THUOC",
+      "172.3"
+    ],
+    [
+      "172.3.c",
+      "172.3.c",
+      "REQUIRES",
+      "draft/891c779fc9f7"
+    ],
+    [
+      "172.3.c",
+      "172.1/e",
+      "HAS_METHOD",
+      "draft/891c779fc9f7"
+    ],
+    [
+      "172.3.c",
+      "172.3.c",
+      "REQUIRES",
+      "draft/9236ae8d486d"
+    ],
+    [
+      "172.3.c",
+      "172.1/e",
+      "HAS_METHOD",
+      "draft/9236ae8d486d"
+    ],
+    [
+      "172.4",
+      "172.4",
+      "THUOC",
+      "172"
+    ],
+    [
+      "172.4",
+      "172.4",
+      "HAS_SANCTION",
+      "172.4/s1"
+    ],
+    [
+      "172.4",
+      "172.4/s1",
+      "INSTANCE_OF",
+      "draft/dc61fad8ab0b"
+    ],
+    [
+      "172.4",
+      "172.4/s1",
+      "HAS_TIME",
+      [
+        144,
+        240
+      ]
+    ],
+    [
+      "172.4.a",
+      "172.4.a",
+      "THUOC",
+      "172.4"
+    ],
+    [
+      "172.4.a",
+      "172.1/x",
+      "HAS_VALUE",
+      [
+        500000000,
+        null,
+        true,
+        false
+      ]
+    ],
+    [
+      "172.4.b",
+      "172.4.b",
+      "THUOC",
+      "172.4"
+    ],
+    [
+      "172.4.c",
+      "172.4.c",
+      "THUOC",
+      "172.4"
+    ],
+    [
+      "172.4.c",
+      "172.4.c",
+      "REQUIRES",
+      "draft/87d401fd0cbe"
+    ],
+    [
+      "172.4.c",
+      "172.1/e",
+      "HAS_METHOD",
+      "draft/87d401fd0cbe"
+    ],
+    [
+      "172.5",
+      "172.5",
+      "THUOC",
+      "172"
+    ],
+    [
+      "172.5",
+      "172.5",
+      "HAS_SANCTION",
+      "172.5/s1"
+    ],
+    [
+      "172.5",
+      "172.5/s1",
+      "INSTANCE_OF",
+      "C0001"
+    ],
+    [
+      "172.5",
+      "172.5/s1",
+      "HAS_VALUE",
+      [
+        10000000,
+        100000000,
+        true,
+        true
+      ]
+    ],
+    [
+      "174",
+      "174",
+      "MENTIONS",
+      "P-1-174"
+    ],
+    [
+      "174.1",
+      "174.1",
+      "THUOC",
+      "174"
+    ],
+    [
+      "174.1",
+      "174.1",
+      "DESCRIBES",
+      "174.1/e"
+    ],
+    [
+      "174.1",
+      "174.1/e",
+      "HAS_ACTION",
+      "draft/174014263cf4"
+    ],
+    [
+      "174.1",
+      "174.1/e",
+      "HAS_ACTOR",
+      "174.1/p"
+    ],
+    [
+      "174.1",
+      "174.1/e",
+      "HAS_OBJECT",
+      "174.1/x"
+    ],
+    [
+      "174.1",
+      "174.1/x",
+      "INSTANCE_OF",
+      "C0006"
+    ],
+    [
+      "174.1",
+      "174.1/q",
+      "OWNS",
+      "174.1/x"
+    ],
+    [
+      "174.1",
+      "174.1/e",
+      "HAS_METHOD",
+      "draft/ce7c6455f86d"
+    ],
+    [
+      "174.1",
+      "174.1/x",
+      "HAS_VALUE",
+      [
+        2000000,
+        50000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "174.1",
+      "174.1/x",
+      "HAS_VALUE",
+      [
+        null,
+        2000000,
+        false,
+        false
+      ]
+    ],
+    [
+      "174.1",
+      "174.1",
+      "HAS_SANCTION",
+      "174.1/s1"
+    ],
+    [
+      "174.1",
+      "174.1/s1",
+      "INSTANCE_OF",
+      "draft/273491329730"
+    ],
+    [
+      "174.1",
+      "174.1/s1",
+      "HAS_TIME",
+      [
+        null,
+        36
+      ]
+    ],
+    [
+      "174.1",
+      "174.1",
+      "HAS_SANCTION",
+      "174.1/s2"
+    ],
+    [
+      "174.1",
+      "174.1/s2",
+      "INSTANCE_OF",
+      "draft/dc61fad8ab0b"
+    ],
+    [
+      "174.1",
+      "174.1/s2",
+      "HAS_TIME",
+      [
+        6,
+        36
+      ]
+    ],
+    [
+      "174.1.a",
+      "174.1.a",
+      "THUOC",
+      "174.1"
+    ],
+    [
+      "174.1.a",
+      "174.1.a",
+      "REQUIRES",
+      "draft/59dd9231775a"
+    ],
+    [
+      "174.1.a",
+      "174.1.a",
+      "REQUIRES",
+      "174.1.a/past"
+    ],
+    [
+      "174.1.a",
+      "174.1.a/past",
+      "BEFORE",
+      "174.1/e"
+    ],
+    [
+      "174.1.a",
+      "174.1.a/past",
+      "HAS_ACTION",
+      "draft/5e3617e99e37"
+    ],
+    [
+      "174.1.a",
+      "174.1.a/past",
+      "HAS_OBJECT",
+      "174.1/p"
+    ],
+    [
+      "174.1.a",
+      "174.1.a",
+      "MENTIONS",
+      "draft/174014263cf4"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "THUOC",
+      "174.1"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "MENTIONS",
+      "P-1-174"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "DAN_CHIEU",
+      "168"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "DAN_CHIEU",
+      "169"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "DAN_CHIEU",
+      "170"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "DAN_CHIEU",
+      "171"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "DAN_CHIEU",
+      "172"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "DAN_CHIEU",
+      "173"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "DAN_CHIEU",
+      "175"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "DAN_CHIEU",
+      "290"
+    ],
+    [
+      "174.1.b",
+      "174.1/p",
+      "HAS_STATE",
+      "draft/eba14d0cf8af"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "REQUIRES",
+      "draft/59dd9231775a"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "REQUIRES",
+      "174.1.b/past"
+    ],
+    [
+      "174.1.b",
+      "174.1.b/past",
+      "BEFORE",
+      "174.1/e"
+    ],
+    [
+      "174.1.b",
+      "174.1.b/past",
+      "HAS_ACTION",
+      "draft/665c84b8283d"
+    ],
+    [
+      "174.1.b",
+      "174.1.b/past",
+      "HAS_OBJECT",
+      "174.1/p"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "MENTIONS",
+      "draft/0eb86743cc0d"
+    ],
+    [
+      "174.1.c",
+      "174.1.c",
+      "THUOC",
+      "174.1"
+    ],
+    [
+      "174.1.c",
+      "174.1.c",
+      "REQUIRES",
+      "draft/d7f6df2a4228"
+    ],
+    [
+      "174.1.c",
+      "174.1/e",
+      "CAUSES",
+      "draft/d7f6df2a4228"
+    ],
+    [
+      "174.1.d",
+      "174.1.d",
+      "THUOC",
+      "174.1"
+    ],
+    [
+      "174.1.d",
+      "174.1.d",
+      "REQUIRES",
+      "draft/5db13ba50872"
+    ],
+    [
+      "174.1.d",
+      "174.1/x",
+      "HAS_STATE",
+      "draft/5db13ba50872"
+    ],
+    [
+      "174.2",
+      "174.2",
+      "THUOC",
+      "174"
+    ],
+    [
+      "174.2",
+      "174.2",
+      "HAS_SANCTION",
+      "174.2/s1"
+    ],
+    [
+      "174.2",
+      "174.2/s1",
+      "INSTANCE_OF",
+      "draft/dc61fad8ab0b"
+    ],
+    [
+      "174.2",
+      "174.2/s1",
+      "HAS_TIME",
+      [
+        24,
+        84
+      ]
+    ],
+    [
+      "174.2.a",
+      "174.2.a",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.a",
+      "174.2.a",
+      "REQUIRES",
+      "draft/0b7b160a5f6a"
+    ],
+    [
+      "174.2.a",
+      "174.1/e",
+      "HAS_CHARACTERISTIC",
+      "draft/0b7b160a5f6a"
+    ],
+    [
+      "174.2.b",
+      "174.2.b",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.b",
+      "174.2.b",
+      "REQUIRES",
+      "draft/42143360a236"
+    ],
+    [
+      "174.2.b",
+      "174.1/e",
+      "HAS_CHARACTERISTIC",
+      "draft/42143360a236"
+    ],
+    [
+      "174.2.c",
+      "174.2.c",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.c",
+      "174.1/x",
+      "HAS_VALUE",
+      [
+        50000000,
+        200000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "174.2.d",
+      "174.2.d",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.d",
+      "174.2.d",
+      "REQUIRES",
+      "draft/171824c91162"
+    ],
+    [
+      "174.2.đ",
+      "174.2.đ",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.đ",
+      "174.2.đ",
+      "REQUIRES",
+      "draft/2df2041472ae"
+    ],
+    [
+      "174.2.đ",
+      "174.1/e",
+      "HAS_METHOD",
+      "draft/2df2041472ae"
+    ],
+    [
+      "174.2.đ",
+      "174.2.đ",
+      "REQUIRES",
+      "draft/89f151561378"
+    ],
+    [
+      "174.2.đ",
+      "174.1/e",
+      "HAS_METHOD",
+      "draft/89f151561378"
+    ],
+    [
+      "174.2.e",
+      "174.2.e",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.e",
+      "174.2.e",
+      "REQUIRES",
+      "draft/1990c2e34cdd"
+    ],
+    [
+      "174.2.e",
+      "174.1/e",
+      "HAS_METHOD",
+      "draft/1990c2e34cdd"
+    ],
+    [
+      "174.2.g",
+      "174.2.g",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.3",
+      "174.3",
+      "THUOC",
+      "174"
+    ],
+    [
+      "174.3",
+      "174.3",
+      "HAS_SANCTION",
+      "174.3/s1"
+    ],
+    [
+      "174.3",
+      "174.3/s1",
+      "INSTANCE_OF",
+      "draft/dc61fad8ab0b"
+    ],
+    [
+      "174.3",
+      "174.3/s1",
+      "HAS_TIME",
+      [
+        84,
+        180
+      ]
+    ],
+    [
+      "174.3.a",
+      "174.3.a",
+      "THUOC",
+      "174.3"
+    ],
+    [
+      "174.3.a",
+      "174.1/x",
+      "HAS_VALUE",
+      [
+        200000000,
+        500000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "174.3.b",
+      "174.3.b",
+      "THUOC",
+      "174.3"
+    ],
+    [
+      "174.3.c",
+      "174.3.c",
+      "THUOC",
+      "174.3"
+    ],
+    [
+      "174.3.c",
+      "174.3.c",
+      "REQUIRES",
+      "draft/891c779fc9f7"
+    ],
+    [
+      "174.3.c",
+      "174.1/e",
+      "HAS_METHOD",
+      "draft/891c779fc9f7"
+    ],
+    [
+      "174.3.c",
+      "174.3.c",
+      "REQUIRES",
+      "draft/9236ae8d486d"
+    ],
+    [
+      "174.3.c",
+      "174.1/e",
+      "HAS_METHOD",
+      "draft/9236ae8d486d"
+    ],
+    [
+      "174.4",
+      "174.4",
+      "THUOC",
+      "174"
+    ],
+    [
+      "174.4",
+      "174.4",
+      "HAS_SANCTION",
+      "174.4/s1"
+    ],
+    [
+      "174.4",
+      "174.4/s1",
+      "INSTANCE_OF",
+      "draft/dc61fad8ab0b"
+    ],
+    [
+      "174.4",
+      "174.4/s1",
+      "HAS_TIME",
+      [
+        144,
+        240
+      ]
+    ],
+    [
+      "174.4.a",
+      "174.4.a",
+      "THUOC",
+      "174.4"
+    ],
+    [
+      "174.4.a",
+      "174.1/x",
+      "HAS_VALUE",
+      [
+        500000000,
+        null,
+        true,
+        false
+      ]
+    ],
+    [
+      "174.4.b",
+      "174.4.b",
+      "THUOC",
+      "174.4"
+    ],
+    [
+      "174.4.c",
+      "174.4.c",
+      "THUOC",
+      "174.4"
+    ],
+    [
+      "174.4.c",
+      "174.4.c",
+      "REQUIRES",
+      "draft/c9208b4989c2"
+    ],
+    [
+      "174.4.c",
+      "174.1/e",
+      "HAS_METHOD",
+      "draft/c9208b4989c2"
+    ],
+    [
+      "174.5",
+      "174.5",
+      "THUOC",
+      "174"
+    ],
+    [
+      "174.5",
+      "174.5",
+      "HAS_SANCTION",
+      "174.5/s1"
+    ],
+    [
+      "174.5",
+      "174.5/s1",
+      "INSTANCE_OF",
+      "C0001"
+    ],
+    [
+      "174.5",
+      "174.5/s1",
+      "HAS_VALUE",
+      [
+        10000000,
+        100000000,
+        true,
+        true
+      ]
+    ],
+    [
+      "174.5",
+      "174.5",
+      "HAS_SANCTION",
+      "174.5/s2"
+    ],
+    [
+      "174.5",
+      "174.5/s2",
+      "INSTANCE_OF",
+      "draft/e15cd10e7862"
+    ],
+    [
+      "174.5",
+      "174.5/s2",
+      "HAS_TIME",
+      [
+        12,
+        60
+      ]
+    ],
+    [
+      "174.5",
+      "174.5",
+      "HAS_SANCTION",
+      "174.5/s3"
+    ],
+    [
+      "174.5",
+      "174.5/s3",
+      "INSTANCE_OF",
+      "draft/e4ae8f9d5d60"
+    ]
+  ],
+  "registry": {
+    "P-1-172": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Tội công nhiên chiếm đoạt tài sản",
+      "status": "seed"
+    },
+    "draft/174014263cf4": {
+      "type": "ACTION",
+      "name": "chiếm đoạt",
+      "status": "candidate"
+    },
+    "C0006": {
+      "type": "OBJECT",
+      "name": "Tài sản",
+      "status": "seed"
+    },
+    "draft/917d0db8fafd": {
+      "type": "CHARACTERISTIC",
+      "name": "công nhiên",
+      "status": "candidate"
+    },
+    "draft/273491329730": {
+      "type": "SANCTION",
+      "name": "cải tạo không giam giữ",
+      "status": "candidate"
+    },
+    "draft/dc61fad8ab0b": {
+      "type": "SANCTION",
+      "name": "phạt tù",
+      "status": "candidate"
+    },
+    "draft/9c47cb5e2944": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Đã bị xử phạt vi phạm hành chính",
+      "status": "candidate"
+    },
+    "draft/59dd9231775a": {
+      "type": "CHARACTERISTIC",
+      "name": "còn vi phạm",
+      "status": "candidate"
+    },
+    "draft/eba14d0cf8af": {
+      "type": "STATE",
+      "name": "chưa được xóa án tích",
+      "status": "candidate"
+    },
+    "draft/3387fe106cb5": {
+      "type": "STATE",
+      "name": "phương tiện kiếm sống chính",
+      "status": "candidate"
+    },
+    "draft/854ceb1be24e": {
+      "type": "CHARACTERISTIC",
+      "name": "nguy hiểm",
+      "status": "candidate"
+    },
+    "draft/8442d30d8dad": {
+      "type": "LEGAL_CONCEPT",
+      "name": "tái phạm",
+      "status": "candidate"
+    },
+    "draft/c74e433036cf": {
+      "type": "STATE",
+      "name": "hàng cứu trợ",
+      "status": "candidate"
+    },
+    "draft/891c779fc9f7": {
+      "type": "METHOD",
+      "name": "thiên tai",
+      "status": "candidate"
+    },
+    "draft/9236ae8d486d": {
+      "type": "METHOD",
+      "name": "dịch bệnh",
+      "status": "candidate"
+    },
+    "draft/87d401fd0cbe": {
+      "type": "METHOD",
+      "name": "lợi dụng hoàn cảnh chiến tranh",
+      "status": "candidate"
+    },
+    "C0001": {
+      "type": "SANCTION",
+      "name": "Phạt tiền",
+      "status": "seed"
+    },
+    "P-1-174": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Tội lừa đảo chiếm đoạt tài sản",
+      "status": "seed"
+    },
+    "draft/ce7c6455f86d": {
+      "type": "METHOD",
+      "name": "thủ đoạn gian dối",
+      "status": "candidate"
+    },
+    "draft/5e3617e99e37": {
+      "type": "ACTION",
+      "name": "xử phạt vi phạm hành chính về hành vi chiếm đoạt tài sản",
+      "status": "candidate"
+    },
+    "draft/665c84b8283d": {
+      "type": "ACTION",
+      "name": "kết án về tội này hoặc về một trong các tội quy định tại các điều 168, 169, 170, 171, 172, 173, 175 và 290 của Bộ luật này",
+      "status": "candidate"
+    },
+    "draft/0eb86743cc0d": {
+      "type": "ACTION",
+      "name": "kết án",
+      "status": "candidate"
+    },
+    "draft/d7f6df2a4228": {
+      "type": "CONSEQUENCE",
+      "name": "ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội",
+      "status": "candidate"
+    },
+    "draft/5db13ba50872": {
+      "type": "STATE",
+      "name": "phương tiện kiếm sống chính của người bị hại và gia đình họ",
+      "status": "candidate"
+    },
+    "draft/0b7b160a5f6a": {
+      "type": "CHARACTERISTIC",
+      "name": "Có tổ chức",
+      "status": "candidate"
+    },
+    "draft/42143360a236": {
+      "type": "CHARACTERISTIC",
+      "name": "Có tính chất chuyên nghiệp",
+      "status": "candidate"
+    },
+    "draft/171824c91162": {
+      "type": "LEGAL_CONCEPT",
+      "name": "Tái phạm nguy hiểm",
+      "status": "candidate"
+    },
+    "draft/2df2041472ae": {
+      "type": "METHOD",
+      "name": "Lợi dụng chức vụ, quyền hạn",
+      "status": "candidate"
+    },
+    "draft/89f151561378": {
+      "type": "METHOD",
+      "name": "lợi dụng danh nghĩa cơ quan, tổ chức",
+      "status": "candidate"
+    },
+    "draft/1990c2e34cdd": {
+      "type": "METHOD",
+      "name": "Dùng thủ đoạn xảo quyệt",
+      "status": "candidate"
+    },
+    "draft/c9208b4989c2": {
+      "type": "METHOD",
+      "name": "Lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp",
+      "status": "candidate"
+    },
+    "draft/e15cd10e7862": {
+      "type": "SANCTION",
+      "name": "cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định",
+      "status": "candidate"
+    },
+    "draft/e4ae8f9d5d60": {
+      "type": "SANCTION",
+      "name": "tịch thu một phần hoặc toàn bộ tài sản",
+      "status": "candidate"
+    }
+  },
+  "types": {
+    "172": "UNIT",
+    "172.1": "UNIT",
+    "172.1.a": "UNIT",
+    "172.1.b": "UNIT",
+    "172.1.c": "UNIT",
+    "172.1.d": "UNIT",
+    "172.2": "UNIT",
+    "172.2.a": "UNIT",
+    "172.2.b": "UNIT",
+    "172.2.c": "UNIT",
+    "172.2.d": "UNIT",
+    "172.2.đ": "UNIT",
+    "172.3": "UNIT",
+    "172.3.a": "UNIT",
+    "172.3.b": "UNIT",
+    "172.3.c": "UNIT",
+    "172.4": "UNIT",
+    "172.4.a": "UNIT",
+    "172.4.b": "UNIT",
+    "172.4.c": "UNIT",
+    "172.5": "UNIT",
+    "174": "UNIT",
+    "174.1": "UNIT",
+    "174.1.a": "UNIT",
+    "174.1.b": "UNIT",
+    "174.1.c": "UNIT",
+    "174.1.d": "UNIT",
+    "174.2": "UNIT",
+    "174.2.a": "UNIT",
+    "174.2.b": "UNIT",
+    "174.2.c": "UNIT",
+    "174.2.d": "UNIT",
+    "174.2.đ": "UNIT",
+    "174.2.e": "UNIT",
+    "174.2.g": "UNIT",
+    "174.3": "UNIT",
+    "174.3.a": "UNIT",
+    "174.3.b": "UNIT",
+    "174.3.c": "UNIT",
+    "174.4": "UNIT",
+    "174.4.a": "UNIT",
+    "174.4.b": "UNIT",
+    "174.4.c": "UNIT",
+    "174.5": "UNIT",
+    "172.1/e": "EVENT",
+    "172.1/p": "PERSON",
+    "172.1/q": "PERSON",
+    "172.1/x": "OBJECT",
+    "172.1/s1": "SANCTION",
+    "172.1/s2": "SANCTION",
+    "168": "UNIT",
+    "169": "UNIT",
+    "170": "UNIT",
+    "171": "UNIT",
+    "173": "UNIT",
+    "175": "UNIT",
+    "290": "UNIT",
+    "172.2/s1": "SANCTION",
+    "172.3/s1": "SANCTION",
+    "172.4/s1": "SANCTION",
+    "172.5/s1": "SANCTION",
+    "174.1/e": "EVENT",
+    "174.1/p": "PERSON",
+    "174.1/q": "PERSON",
+    "174.1/x": "OBJECT",
+    "174.1/s1": "SANCTION",
+    "174.1/s2": "SANCTION",
+    "174.1.a/past": "EVENT",
+    "174.1.b/past": "EVENT",
+    "174.2/s1": "SANCTION",
+    "174.3/s1": "SANCTION",
+    "174.4/s1": "SANCTION",
+    "174.5/s1": "SANCTION",
+    "174.5/s2": "SANCTION",
+    "174.5/s3": "SANCTION"
+  },
+  "issues": [
+    [
+      "172.1.b",
+      "legal",
+      "Đã bị kết án, chưa được xóa án tích"
+    ],
+    [
+      "172.1.c",
+      "consequence",
+      "Gây ảnh hưởng xấu đến an ninh trật tự an toàn xã hội"
+    ],
+    [
+      "172.4.c",
+      "methods",
+      "lợi dụng tình trạng khẩn cấp"
+    ],
+    [
+      "174.1.a",
+      "legal",
+      "tái phạm"
+    ],
+    [
+      "174.1.b",
+      "legal",
+      "tái phạm"
+    ]
+  ]
+}

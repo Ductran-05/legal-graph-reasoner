@@ -1,0 +1,800 @@
+{
+  "registry": {
+    "draft/32b1faf677a8": {
+      "name": "[18] Người phạm tội",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/1be5340378cb": {
+      "name": "Cấm hình thành quỹ tín thác bất động sản",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/0f73141f3c03": {
+      "name": "Các hình thức cấm huy động vốn",
+      "type": "CATEGORY"
+    },
+    "draft/cb2a03840ba1": {
+      "name": "Người có chức vụ",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/7a099348e3ad": {
+      "name": "Cơ quan điều tra Công an tỉnh, thành phố[4] sau đây gọi",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/39b126e67ea9": {
+      "name": "Cơ quan điều tra Công an tỉnh, thành phố[4] sau đây gọi là Cơ quan điều tra cấp tỉnh",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/cbdb15d4851b": {
+      "name": "Trong Bộ luật này, những từ ngữ dưới đây được gọi như sau",
+      "type": "CATEGORY"
+    },
+    "draft/b12cfceb6581": {
+      "name": "Nhận xét và đề nghị của cơ quan lập hồ sơ",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/c945470e056a": {
+      "name": "Văn bản đề nghị tha tù trước thời hạn của cơ quan lập hồ sơ gồm các nội dung chính",
+      "type": "CATEGORY"
+    },
+    "draft/652d9276d55b": {
+      "name": "Người bị tố giác, người bị kiến nghị khởi tố",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/51e8e2a96063": {
+      "name": "Tự bảo vệ hoặc nhờ người bảo vệ quyền và lợi ích hợp pháp cho mình",
+      "type": "RIGHT"
+    },
+    "draft/c7b42d5aefab": {
+      "name": "Vật chia được",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/3b149971969c": {
+      "name": "Tài sản khác theo quy định của pháp luật",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/9ecda21b5bbc": {
+      "name": "Bất động sản",
+      "type": "CATEGORY"
+    },
+    "draft/6fd923cd240c": {
+      "name": "Giao dịch dân sự do người không",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/2a4ad59320cd": {
+      "name": "Người được đại diện biết mà không phản đối trong một thời hạn hợp lý",
+      "type": "RIGHT"
+    },
+    "draft/97f76ec41bb8": {
+      "name": "Đối tượng bị áp dụng biện pháp xử lý hành chính",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/8c2134854f0a": {
+      "name": "Buộc khôi phục lại tình trạng ban đầu",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/84807a6139e4": {
+      "name": "Các biện pháp khắc phục hậu quả",
+      "type": "CATEGORY"
+    },
+    "draft/e6134ea81f21": {
+      "name": "Hồ sơ đề nghị áp dụng biện pháp đưa vào trường giáo dưỡng quy định tại Điều 99 của Luật này",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/3e105c64781a": {
+      "name": "Hồ sơ đề nghị Tòa án nhân dân khu vực xem xét, quyết định áp dụng biện pháp đưa vào trường giáo dưỡng",
+      "type": "CATEGORY"
+    },
+    "draft/7d0253fe1f61": {
+      "name": "[226] Trong trường hợp quy định tại khoản 1 Điều 122 của Luật này, thì những người có thẩm quyền xử phạt vi phạm hành chính sau đây",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/022669a6275a": {
+      "name": "Hải đội trưởng, Hải đoàn trưởng, Tư lệnh Vùng, Đoàn trưởng thuộc lực lượng Cảnh sát biển",
+      "type": "RIGHT"
+    },
+    "draft/d1f9a66c08c3": {
+      "name": "Việc áp dụng các biện pháp xử lý hành chính phải được tiến hành theo quy định tại điểm b khoản 1 Điều này",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/1ca2e72eb8f9": {
+      "name": "Nguyên tắc áp dụng các biện pháp xử lý hành chính",
+      "type": "CATEGORY"
+    },
+    "draft/fffe48438796": {
+      "name": "Đã tham gia với tư cách",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/f090e0c1e60d": {
+      "name": "Xác định nội dung yêu cầu định giá tài sản",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/c5f7af19d993": {
+      "name": "Trước khi tiến hành định giá tài sản, Hội đồng định giá tài sản tiến hành lập kế hoạch định giá tài sản gồm các nội dung cơ bản sau",
+      "type": "CATEGORY"
+    },
+    "draft/36f5e73c9663": {
+      "name": "Thành viên của Hội đồng định giá tài sản",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/8eee63cda447": {
+      "name": "Được nghiên cứu hồ sơ, tài liệu có liên quan đến tài sản cần định giá",
+      "type": "RIGHT"
+    },
+    "draft/8428cc8f51a5": {
+      "name": "Xác định các chính sách, văn bản pháp luật, phương pháp định giá áp dụng cho việc định giá tài sản",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/e0a08f237ede": {
+      "name": "Đình chỉ hoạt động có thời hạn",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/343480814397": {
+      "name": "Các hình thức xử phạt bổ sung",
+      "type": "CATEGORY"
+    },
+    "draft/77430465b6e0": {
+      "name": "Lực lượng Công an nhân dân",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/b82eb98092a3": {
+      "name": "Các hành vi vi phạm quy định tại các Điều 25, 26 và 27 Nghị định này.”",
+      "type": "RIGHT"
+    },
+    "draft/7ca7155b881b": {
+      "name": "Thủ trưởng đơn vị Cảnh sát cơ động cấp đại đội",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/a3a9610f3915": {
+      "name": "Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c và e khoản 1 Điều 28 Luật Xử lý vi phạm hành chính",
+      "type": "RIGHT"
+    },
+    "draft/822cb99cdb89": {
+      "name": "Người phạm tội biết rõ người bị xúi giục",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/2739380d2164": {
+      "name": "Người phạm tội",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/dd18664e78eb": {
+      "name": "Người khuyết tật nặng hoặc khuyết tật đặc biệt nặng",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/dab91e6d8704": {
+      "name": "Thiệt hại do hành vi phạm tội gây ra",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/c4669c341bc6": {
+      "name": "Tòa án xem xét, quyết định tịch thu sung vào ngân sách nhà nước, tịch thu tiêu hủy hoặc buộc trả lại, bồi thường cho chủ sở hữu, người quản lý hợp pháp theo đúng quy định của pháp luật đối với tài sản liên quan trực tiếp đến tội phạm tham nhũng, tội phạm khác về chức vụ,",
+      "type": "CATEGORY"
+    },
+    "draft/7612b46b2a90": {
+      "name": "Thiệt hại phải được bồi thường toàn bộ",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/25ea07cee0db": {
+      "name": "Có thiệt hại xảy ra là thiệt hại về vật chất, thiệt hại về tinh thần",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/3773510a9c70": {
+      "name": "Trách nhiệm bồi thường thiệt hại đối với trường hợp",
+      "type": "CATEGORY"
+    },
+    "draft/0dc4848d2262": {
+      "name": "Viện kiểm sát các cấp",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/a43a7680e01d": {
+      "name": "Các cơ quan, tổ chức có trách nhiệm tiếp nhận tố giác, tin báo về tội phạm",
+      "type": "CATEGORY"
+    }
+  },
+  "edges": [
+    {
+      "source": "1-0",
+      "doc": "1",
+      "unit": "51.1.x",
+      "subject": "draft/32b1faf677a8",
+      "predicate": "DEFINED_IN",
+      "object": "1-0",
+      "definition": "người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ"
+    },
+    {
+      "source": "1-1",
+      "doc": "1",
+      "unit": "81.2.đ",
+      "subject": "draft/1be5340378cb",
+      "predicate": "MEMBER_OF",
+      "object": "draft/0f73141f3c03",
+      "condition": null
+    },
+    {
+      "source": "1-2",
+      "doc": "1",
+      "unit": "35.4",
+      "subject": "1-2",
+      "predicate": "DAN_CHIEU",
+      "object": "77",
+      "context": "main",
+      "scope_text": " của Bộ luật này"
+    },
+    {
+      "source": "1-3",
+      "doc": "1",
+      "unit": "352.2",
+      "subject": "draft/cb2a03840ba1",
+      "predicate": "DEFINED_IN",
+      "object": "1-3",
+      "definition": "người do bổ nhiệm, do bầu cử, do hợp đồng hoặc do một hình thức khác, có hưởng lương hoặc không hưởng lương, được giao thực hiện một nhiệm vụ nhất định và có quyền hạn nhất định trong khi thực hiện công vụ, nhiệm vụ"
+    },
+    {
+      "source": "2-0",
+      "doc": "2",
+      "unit": "4.2.b",
+      "subject": "draft/7a099348e3ad",
+      "predicate": "DEFINED_IN",
+      "object": "2-0",
+      "definition": "Cơ quan điều tra cấp tỉnh"
+    },
+    {
+      "source": "2-0",
+      "doc": "2",
+      "unit": "4.2.b",
+      "subject": "draft/39b126e67ea9",
+      "predicate": "MEMBER_OF",
+      "object": "draft/cbdb15d4851b",
+      "condition": null
+    },
+    {
+      "source": "2-1",
+      "doc": "2",
+      "unit": "368.2.đ",
+      "subject": "draft/b12cfceb6581",
+      "predicate": "MEMBER_OF",
+      "object": "draft/c945470e056a",
+      "condition": null
+    },
+    {
+      "source": "2-2",
+      "doc": "2",
+      "unit": "78.7.a",
+      "subject": "2-2",
+      "predicate": "DAN_CHIEU",
+      "object": "72.4",
+      "context": "main",
+      "scope_text": " của Bộ luật này"
+    },
+    {
+      "source": "2-3",
+      "doc": "2",
+      "unit": "57.1.e",
+      "subject": "draft/652d9276d55b",
+      "predicate": "HAS_RIGHT",
+      "object": "draft/51e8e2a96063"
+    },
+    {
+      "source": "3-0",
+      "doc": "3",
+      "unit": "111.1",
+      "subject": "draft/c7b42d5aefab",
+      "predicate": "DEFINED_IN",
+      "object": "3-0",
+      "definition": "vật khi bị phân chia vẫn giữ nguyên tính chất và tính năng sử dụng ban đầu"
+    },
+    {
+      "source": "3-1",
+      "doc": "3",
+      "unit": "107.1.d",
+      "subject": "draft/3b149971969c",
+      "predicate": "MEMBER_OF",
+      "object": "draft/9ecda21b5bbc",
+      "condition": null
+    },
+    {
+      "source": "3-2",
+      "doc": "3",
+      "unit": "623.1.a",
+      "subject": "3-2",
+      "predicate": "DAN_CHIEU",
+      "object": "236",
+      "context": "main",
+      "scope_text": " của Bộ luật này"
+    },
+    {
+      "source": "3-3",
+      "doc": "3",
+      "unit": "142.1.b",
+      "subject": "draft/6fd923cd240c",
+      "predicate": "HAS_RIGHT",
+      "object": "draft/2a4ad59320cd"
+    },
+    {
+      "source": "4-0",
+      "doc": "4",
+      "unit": "5.2",
+      "subject": "draft/97f76ec41bb8",
+      "predicate": "DEFINED_IN",
+      "object": "4-0",
+      "definition": "cá nhân được quy định tại các điều 90, 92, 94 và 96 của Luật này"
+    },
+    {
+      "source": "4-0",
+      "doc": "4",
+      "unit": "5.2",
+      "subject": "4-0",
+      "predicate": "DAN_CHIEU",
+      "object": "90",
+      "scope_text": "Luật này",
+      "context": "main"
+    },
+    {
+      "source": "4-0",
+      "doc": "4",
+      "unit": "5.2",
+      "subject": "4-0",
+      "predicate": "DAN_CHIEU",
+      "object": "92",
+      "scope_text": "Luật này",
+      "context": "main"
+    },
+    {
+      "source": "4-0",
+      "doc": "4",
+      "unit": "5.2",
+      "subject": "4-0",
+      "predicate": "DAN_CHIEU",
+      "object": "94",
+      "scope_text": "Luật này",
+      "context": "main"
+    },
+    {
+      "source": "4-0",
+      "doc": "4",
+      "unit": "5.2",
+      "subject": "4-0",
+      "predicate": "DAN_CHIEU",
+      "object": "96",
+      "scope_text": "Luật này",
+      "context": "main"
+    },
+    {
+      "source": "4-1",
+      "doc": "4",
+      "unit": "28.1.a",
+      "subject": "draft/8c2134854f0a",
+      "predicate": "MEMBER_OF",
+      "object": "draft/84807a6139e4",
+      "condition": null
+    },
+    {
+      "source": "4-2",
+      "doc": "4",
+      "unit": "100.2.a",
+      "subject": "draft/e6134ea81f21",
+      "predicate": "MEMBER_OF",
+      "object": "draft/3e105c64781a",
+      "condition": null
+    },
+    {
+      "source": "4-2",
+      "doc": "4",
+      "unit": "100.2.a",
+      "subject": "4-2",
+      "predicate": "DAN_CHIEU",
+      "object": "99",
+      "context": "main",
+      "scope_text": " của Luật này"
+    },
+    {
+      "source": "4-3",
+      "doc": "4",
+      "unit": "123.1.d",
+      "subject": "draft/7d0253fe1f61",
+      "predicate": "HAS_RIGHT",
+      "object": "draft/022669a6275a"
+    },
+    {
+      "source": "4-4",
+      "doc": "4",
+      "unit": "3.2.b",
+      "subject": "draft/d1f9a66c08c3",
+      "predicate": "MEMBER_OF",
+      "object": "draft/1ca2e72eb8f9",
+      "condition": null
+    },
+    {
+      "source": "4-4",
+      "doc": "4",
+      "unit": "3.2.b",
+      "subject": "4-4",
+      "predicate": "DAN_CHIEU",
+      "object": "3.1",
+      "context": "main",
+      "scope_text": ""
+    },
+    {
+      "source": "5-0",
+      "doc": "5",
+      "unit": "5.4",
+      "subject": "draft/fffe48438796",
+      "predicate": "DEFINED_IN",
+      "object": "5-0",
+      "definition": "người tiến hành tố tụng trong vụ án đang yêu cầu định giá tài sản"
+    },
+    {
+      "source": "5-1",
+      "doc": "5",
+      "unit": "21.1.a",
+      "subject": "draft/f090e0c1e60d",
+      "predicate": "MEMBER_OF",
+      "object": "draft/c5f7af19d993",
+      "condition": null
+    },
+    {
+      "source": "5-2",
+      "doc": "5",
+      "unit": "8.3",
+      "subject": "5-2",
+      "predicate": "DAN_CHIEU",
+      "object": "8.2",
+      "context": "main",
+      "scope_text": " bao gồm"
+    },
+    {
+      "source": "5-3",
+      "doc": "5",
+      "unit": "14.1.b",
+      "subject": "draft/36f5e73c9663",
+      "predicate": "HAS_RIGHT",
+      "object": "draft/8eee63cda447"
+    },
+    {
+      "source": "5-4",
+      "doc": "5",
+      "unit": "21.1.b",
+      "subject": "draft/8428cc8f51a5",
+      "predicate": "MEMBER_OF",
+      "object": "draft/c5f7af19d993",
+      "condition": null
+    },
+    {
+      "source": "6-1",
+      "doc": "6",
+      "unit": "3.2.b",
+      "subject": "draft/e0a08f237ede",
+      "predicate": "MEMBER_OF",
+      "object": "draft/343480814397",
+      "condition": null
+    },
+    {
+      "source": "6-2",
+      "doc": "6",
+      "unit": "13.8.c",
+      "subject": "6-2",
+      "predicate": "DAN_CHIEU",
+      "object": "13.3",
+      "context": "main",
+      "scope_text": ""
+    },
+    {
+      "source": "6-3",
+      "doc": "6",
+      "unit": "67.10.c",
+      "subject": "6-3",
+      "predicate": "DAN_CHIEU",
+      "object": "25",
+      "context": "main",
+      "scope_text": ", 26 và 27 Nghị định này.”"
+    },
+    {
+      "source": "6-3",
+      "doc": "6",
+      "unit": "67.10.c",
+      "subject": "draft/77430465b6e0",
+      "predicate": "HAS_RIGHT",
+      "object": "draft/b82eb98092a3"
+    },
+    {
+      "source": "6-4",
+      "doc": "6",
+      "unit": "55.2.d",
+      "subject": "6-4",
+      "predicate": "DAN_CHIEU",
+      "object": "28.1",
+      "context": "main",
+      "scope_text": " Luật Xử lý vi phạm hành chính"
+    },
+    {
+      "source": "6-4",
+      "doc": "6",
+      "unit": "55.2.d",
+      "subject": "draft/7ca7155b881b",
+      "predicate": "HAS_RIGHT",
+      "object": "draft/a3a9610f3915"
+    },
+    {
+      "source": "7-0",
+      "doc": "7",
+      "unit": "4.14.b",
+      "subject": "draft/822cb99cdb89",
+      "predicate": "DEFINED_IN",
+      "object": "7-0",
+      "definition": "người dưới 18 tuổi"
+    },
+    {
+      "source": "7-1",
+      "doc": "7",
+      "unit": "4.14.a",
+      "subject": "draft/2739380d2164",
+      "predicate": "DEFINED_IN",
+      "object": "7-1",
+      "definition": "người đã thành niên"
+    },
+    {
+      "source": "7-2",
+      "doc": "7",
+      "unit": "4.10.b",
+      "subject": "draft/dd18664e78eb",
+      "predicate": "DEFINED_IN",
+      "object": "7-2",
+      "definition": "người được hướng dẫn tại điểm a và điểm b khoản 14 Điều 2 Nghị quyết này"
+    },
+    {
+      "source": "7-2",
+      "doc": "7",
+      "unit": "4.10.b",
+      "subject": "7-2",
+      "predicate": "DAN_CHIEU",
+      "object": "2.14",
+      "context": "main",
+      "scope_text": " Nghị quyết này"
+    },
+    {
+      "source": "7-3",
+      "doc": "7",
+      "unit": "2.21.b",
+      "subject": "draft/2739380d2164",
+      "predicate": "DEFINED_IN",
+      "object": "7-3",
+      "definition": "cha, mẹ, vợ, chồng, con của liệt sĩ"
+    },
+    {
+      "source": "8-0",
+      "doc": "8",
+      "unit": "2.4",
+      "subject": "draft/cb2a03840ba1",
+      "predicate": "DEFINED_IN",
+      "object": "8-0",
+      "definition": "những người quy định tại khoản 2 Điều 3 của Luật Phòng, chống tham nhũng"
+    },
+    {
+      "source": "8-0",
+      "doc": "8",
+      "unit": "2.4",
+      "subject": "8-0",
+      "predicate": "DAN_CHIEU",
+      "object": "352.2",
+      "context": "main",
+      "scope_text": " của Bộ luật Hình sự là những người quy định tại khoản 2 Điề"
+    },
+    {
+      "source": "8-0",
+      "doc": "8",
+      "unit": "2.4",
+      "subject": "8-0",
+      "predicate": "DAN_CHIEU",
+      "object": "3.2",
+      "context": "main",
+      "scope_text": " của Luật Phòng, chống tham nhũng"
+    },
+    {
+      "source": "8-1",
+      "doc": "8",
+      "unit": "11.2.d",
+      "subject": "draft/dab91e6d8704",
+      "predicate": "MEMBER_OF",
+      "object": "draft/c4669c341bc6",
+      "condition": null
+    },
+    {
+      "source": "8-2",
+      "doc": "8",
+      "unit": "2.1",
+      "subject": "8-2",
+      "predicate": "DAN_CHIEU",
+      "object": "352.1",
+      "context": "main",
+      "scope_text": " của Bộ luật Hình sự bao gồm cơ quan, tổ chức, đơn vị nhà nư"
+    },
+    {
+      "source": "9-0",
+      "doc": "9",
+      "unit": "3.1.b",
+      "subject": "draft/7612b46b2a90",
+      "predicate": "DEFINED_IN",
+      "object": "9-0",
+      "definition": "tất cả các thiệt hại thực tế xảy ra đều phải được bồi thường"
+    },
+    {
+      "source": "9-1",
+      "doc": "9",
+      "unit": "2.1.b",
+      "subject": "draft/25ea07cee0db",
+      "predicate": "MEMBER_OF",
+      "object": "draft/3773510a9c70",
+      "condition": null
+    },
+    {
+      "source": "9-1",
+      "doc": "9",
+      "unit": "2.1.b",
+      "subject": "9-1",
+      "predicate": "REQUIRES",
+      "object": "draft/25ea07cee0db",
+      "context": "Trách nhiệm bồi thường thiệt hại đối với trường hợp quy định tại khoản 1 Điều 584 của Bộ luật Dân sự phát sinh khi có đầy đủ các yếu tố sau đây"
+    },
+    {
+      "source": "10-1",
+      "doc": "10",
+      "unit": "5.1.c",
+      "subject": "draft/0dc4848d2262",
+      "predicate": "MEMBER_OF",
+      "object": "draft/a43a7680e01d",
+      "condition": null
+    },
+    {
+      "source": "10-2",
+      "doc": "10",
+      "unit": "12.5",
+      "subject": "10-2",
+      "predicate": "DAN_CHIEU",
+      "object": "150",
+      "context": "main",
+      "scope_text": " Bộ luật Tố tụng hình sự năm 2015"
+    },
+    {
+      "source": "10-3",
+      "doc": "10",
+      "unit": "15.2",
+      "subject": "10-3",
+      "predicate": "DAN_CHIEU",
+      "object": "Chương XXXIII",
+      "context": "main",
+      "scope_text": " của Bộ luật Tố tụng hình sự năm 2015"
+    }
+  ],
+  "issues": [
+    [
+      [
+        "1-0"
+      ],
+      "invalid_json"
+    ],
+    [
+      "1-0",
+      "missing"
+    ],
+    [
+      [
+        "1-1"
+      ],
+      "invalid_json"
+    ],
+    [
+      "1-1",
+      "missing"
+    ],
+    [
+      "4-2",
+      "recipient",
+      "Tòa án nhân dân khu vực"
+    ],
+    [
+      "4-3",
+      "right",
+      "quyết định tạm giữ người theo thủ tục hành chính"
+    ],
+    [
+      "6-3",
+      "right",
+      "có quyền xử phạt đối với các vi phạm hành chính trong lĩnh vực hàng không dân dụng"
+    ],
+    [
+      "8-3",
+      "ref",
+      "khoản 2 Điều 352 Bộ luật Hình sự"
+    ],
+    [
+      "8-3",
+      "holder",
+      "người được giao thực hiện nhiệm vụ"
+    ],
+    [
+      "10-3",
+      "ref",
+      "Điều 15"
+    ],
+    [
+      "10-4",
+      "ref",
+      "Điều 6"
+    ],
+    [
+      "10-4",
+      "step",
+      "chuyển đến Cơ quan điều tra có thẩm quyền để giải quyết"
+    ],
+    [
+      "10-0",
+      "missing"
+    ],
+    [
+      "10-1",
+      "missing"
+    ],
+    [
+      "10-2",
+      "missing"
+    ],
+    [
+      "2-1",
+      "missing"
+    ],
+    [
+      "2-2",
+      "missing"
+    ],
+    [
+      "2-3",
+      "missing"
+    ],
+    [
+      "2-4",
+      "missing"
+    ],
+    [
+      "3-0",
+      "missing"
+    ],
+    [
+      "3-1",
+      "missing"
+    ],
+    [
+      "7-0",
+      "missing"
+    ],
+    [
+      "7-1",
+      "missing"
+    ],
+    [
+      "7-2",
+      "missing"
+    ],
+    [
+      "7-3",
+      "missing"
+    ],
+    [
+      "7-4",
+      "missing"
+    ],
+    [
+      "8-0",
+      "missing"
+    ],
+    [
+      "9-2",
+      "missing"
+    ],
+    [
+      "9-3",
+      "missing"
+    ],
+    [
+      "9-4",
+      "missing"
+    ]
+  ]
+}

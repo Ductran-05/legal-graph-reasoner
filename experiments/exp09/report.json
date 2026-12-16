@@ -1,0 +1,792 @@
+{
+  "checks": {
+    "Định nghĩa": {
+      "hits": [],
+      "missed": [
+        [
+          "30.body",
+          "DEFINED_IN",
+          "Hình phạt",
+          "30.body"
+        ]
+      ]
+    },
+    "Liệt kê": {
+      "hits": [],
+      "missed": [
+        [
+          "33.1.a",
+          "MEMBER_OF",
+          "Phạt tiền",
+          "Hình phạt chính"
+        ],
+        [
+          "33.1.b",
+          "MEMBER_OF",
+          "Đình chỉ hoạt động có thời hạn",
+          "Hình phạt chính"
+        ],
+        [
+          "33.1.c",
+          "MEMBER_OF",
+          "Đình chỉ hoạt động vĩnh viễn",
+          "Hình phạt chính"
+        ],
+        [
+          "33.2.a",
+          "MEMBER_OF",
+          "Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định",
+          "Hình phạt bổ sung"
+        ],
+        [
+          "33.2.b",
+          "MEMBER_OF",
+          "Cấm huy động vốn",
+          "Hình phạt bổ sung"
+        ],
+        [
+          "33.2.c",
+          "MEMBER_OF",
+          "Phạt tiền",
+          "Hình phạt bổ sung"
+        ]
+      ]
+    },
+    "Nguyên tắc": {
+      "hits": [],
+      "missed": [
+        [
+          "6.1",
+          "MENTIONS",
+          "6.1",
+          "Công dân Việt Nam"
+        ],
+        [
+          "6.1",
+          "MENTIONS",
+          "6.1",
+          "Pháp nhân thương mại Việt Nam"
+        ],
+        [
+          "6.1",
+          "MENTIONS",
+          "6.1",
+          "Người không quốc tịch thường trú ở Việt Nam"
+        ],
+        [
+          "33.3",
+          "MENTIONS",
+          "33.3",
+          "Hình phạt chính"
+        ],
+        [
+          "33.3",
+          "MENTIONS",
+          "33.3",
+          "Hình phạt bổ sung"
+        ]
+      ]
+    },
+    "Dẫn chiếu và ngoại lệ": {
+      "hits": [
+        [
+          "19.3",
+          "REQUIRES",
+          "19.3",
+          "Tội phạm đặc biệt nghiêm trọng"
+        ]
+      ],
+      "missed": [
+        [
+          "19.1",
+          "DAN_CHIEU",
+          "19.1",
+          "390"
+        ],
+        [
+          "19.2",
+          "DAN_CHIEU",
+          "19.2",
+          "19.1"
+        ],
+        [
+          "19.3",
+          "DAN_CHIEU",
+          "19.3",
+          "19.1"
+        ],
+        [
+          "19.2",
+          "DAN_CHIEU",
+          "19.2",
+          "Chương XIII"
+        ],
+        [
+          "19.3",
+          "DAN_CHIEU",
+          "19.3",
+          "Chương XIII"
+        ],
+        [
+          "19.2",
+          "REQUIRES",
+          "19.2",
+          "Tội phạm đặc biệt nghiêm trọng"
+        ]
+      ]
+    },
+    "Tội và hình phạt": {
+      "hits": [
+        [
+          "180.1",
+          "DESCRIBES",
+          "180.1",
+          "180.1/e"
+        ],
+        [
+          "180.1",
+          "HAS_ACTOR",
+          "180.1/e",
+          "180.1/p"
+        ],
+        [
+          "180.1",
+          "HAS_ACTION",
+          "180.1/e",
+          "Gây thiệt hại"
+        ],
+        [
+          "180.1",
+          "HAS_OBJECT",
+          "180.1/e",
+          "180.1/x"
+        ],
+        [
+          "180.1",
+          "OWNS",
+          "180.1/q",
+          "180.1/x"
+        ],
+        [
+          "180.1",
+          "INSTANCE_OF",
+          "180.1/x",
+          "Tài sản"
+        ],
+        [
+          "180.1",
+          "HAS_VALUE",
+          "180.1/x",
+          [
+            100000000,
+            500000000,
+            true,
+            false
+          ]
+        ],
+        [
+          "180.2",
+          "HAS_VALUE",
+          "180.1/x",
+          [
+            500000000,
+            null,
+            true,
+            false
+          ]
+        ],
+        [
+          "180.1",
+          "HAS_SANCTION",
+          "180.1",
+          "180.1/s1"
+        ],
+        [
+          "180.1",
+          "HAS_SANCTION",
+          "180.1",
+          "180.1/s2"
+        ],
+        [
+          "180.1",
+          "INSTANCE_OF",
+          "180.1/s2",
+          "Cải tạo không giam giữ"
+        ],
+        [
+          "180.1",
+          "HAS_TIME",
+          "180.1/s2",
+          [
+            null,
+            24
+          ]
+        ],
+        [
+          "180.2",
+          "HAS_SANCTION",
+          "180.2",
+          "180.2/s1"
+        ],
+        [
+          "180.2",
+          "INSTANCE_OF",
+          "180.2/s1",
+          "Cải tạo không giam giữ"
+        ],
+        [
+          "180.2",
+          "HAS_TIME",
+          "180.2/s1",
+          [
+            24,
+            36
+          ]
+        ],
+        [
+          "180.2",
+          "HAS_SANCTION",
+          "180.2",
+          "180.2/s2"
+        ],
+        [
+          "180.2",
+          "INSTANCE_OF",
+          "180.2/s2",
+          "Phạt tù"
+        ],
+        [
+          "180.2",
+          "HAS_TIME",
+          "180.2/s2",
+          [
+            3,
+            24
+          ]
+        ]
+      ],
+      "missed": [
+        [
+          "180.1",
+          "HAS_STATE",
+          "180.1/p",
+          "Vô ý"
+        ],
+        [
+          "180.1",
+          "INSTANCE_OF",
+          "180.1/s1",
+          "Cảnh cáo"
+        ]
+      ]
+    }
+  },
+  "issues": [],
+  "total_edges": 78,
+  "relations": {
+    "MENTIONS": 5,
+    "THUOC": 16,
+    "DESCRIBES": 7,
+    "HAS_ACTION": 7,
+    "HAS_ACTOR": 6,
+    "CAUSES": 4,
+    "REQUIRES": 2,
+    "HAS_STATE": 1,
+    "HAS_SANCTION": 8,
+    "INSTANCE_OF": 11,
+    "HAS_OBJECT": 3,
+    "OWNS": 2,
+    "HAS_CHARACTERISTIC": 1,
+    "HAS_VALUE": 2,
+    "HAS_TIME": 3
+  },
+  "edges_labeled": [
+    [
+      "6",
+      "MENTIONS",
+      "6",
+      "Hiệu lực của Bộ luật Hình sự đối với những hành vi phạm tội ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam"
+    ],
+    [
+      "6.1",
+      "THUOC",
+      "6.1",
+      "6"
+    ],
+    [
+      "6.1",
+      "DESCRIBES",
+      "6.1",
+      "6.1/e"
+    ],
+    [
+      "6.1",
+      "HAS_ACTION",
+      "6.1/e",
+      "phạm tội"
+    ],
+    [
+      "6.1",
+      "HAS_ACTOR",
+      "6.1/e",
+      "6.1/p"
+    ],
+    [
+      "6.1",
+      "CAUSES",
+      "6.1/e",
+      "có thể bị truy cứu trách nhiệm hình sự tại Việt Nam"
+    ],
+    [
+      "19",
+      "MENTIONS",
+      "19",
+      "Không tố giác tội phạm[8]"
+    ],
+    [
+      "19.1",
+      "THUOC",
+      "19.1",
+      "19"
+    ],
+    [
+      "19.1",
+      "DESCRIBES",
+      "19.1",
+      "19.1/e"
+    ],
+    [
+      "19.1",
+      "HAS_ACTION",
+      "19.1/e",
+      "không tố giác"
+    ],
+    [
+      "19.1",
+      "HAS_ACTOR",
+      "19.1/e",
+      "19.1/p"
+    ],
+    [
+      "19.1",
+      "CAUSES",
+      "19.1/e",
+      "phải chịu trách nhiệm hình sự"
+    ],
+    [
+      "19.1",
+      "REQUIRES",
+      "19.1",
+      "Tội không tố giác tội phạm"
+    ],
+    [
+      "19.2",
+      "THUOC",
+      "19.2",
+      "19"
+    ],
+    [
+      "19.2",
+      "DESCRIBES",
+      "19.2",
+      "19.1/e"
+    ],
+    [
+      "19.2",
+      "HAS_ACTION",
+      "19.1/e",
+      "không tố giác"
+    ],
+    [
+      "19.2",
+      "HAS_ACTOR",
+      "19.1/e",
+      "19.1/p"
+    ],
+    [
+      "19.2",
+      "CAUSES",
+      "19.1/e",
+      "không phải chịu trách nhiệm hình sự"
+    ],
+    [
+      "19.3",
+      "THUOC",
+      "19.3",
+      "19"
+    ],
+    [
+      "19.3",
+      "DESCRIBES",
+      "19.3",
+      "19.1/e"
+    ],
+    [
+      "19.3",
+      "HAS_ACTION",
+      "19.1/e",
+      "không tố giác"
+    ],
+    [
+      "19.3",
+      "HAS_ACTOR",
+      "19.1/e",
+      "19.1/p"
+    ],
+    [
+      "19.3",
+      "CAUSES",
+      "19.1/e",
+      "không phải chịu trách nhiệm hình sự"
+    ],
+    [
+      "19.3",
+      "REQUIRES",
+      "19.3",
+      "Tội phạm đặc biệt nghiêm trọng"
+    ],
+    [
+      "30",
+      "MENTIONS",
+      "30",
+      "Khái niệm hình phạt"
+    ],
+    [
+      "30.body",
+      "THUOC",
+      "30.body",
+      "30"
+    ],
+    [
+      "30.body",
+      "HAS_STATE",
+      "30.1/x",
+      "biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước được quy định trong Bộ luật này"
+    ],
+    [
+      "33",
+      "MENTIONS",
+      "33",
+      "Các hình phạt đối với pháp nhân thương mại phạm tội"
+    ],
+    [
+      "33.1",
+      "THUOC",
+      "33.1",
+      "33"
+    ],
+    [
+      "33.1.a",
+      "THUOC",
+      "33.1.a",
+      "33.1"
+    ],
+    [
+      "33.1.b",
+      "THUOC",
+      "33.1.b",
+      "33.1"
+    ],
+    [
+      "33.1.c",
+      "THUOC",
+      "33.1.c",
+      "33.1"
+    ],
+    [
+      "33.2",
+      "THUOC",
+      "33.2",
+      "33"
+    ],
+    [
+      "33.2.a",
+      "THUOC",
+      "33.2.a",
+      "33.2"
+    ],
+    [
+      "33.2.a",
+      "HAS_SANCTION",
+      "33.2.a",
+      "33.2.a/s1"
+    ],
+    [
+      "33.2.a",
+      "INSTANCE_OF",
+      "33.2.a/s1",
+      "cấm kinh doanh"
+    ],
+    [
+      "33.2.a",
+      "HAS_SANCTION",
+      "33.2.a",
+      "33.2.a/s2"
+    ],
+    [
+      "33.2.a",
+      "INSTANCE_OF",
+      "33.2.a/s2",
+      "cấm hoạt động trong một số lĩnh vực nhất định"
+    ],
+    [
+      "33.2.b",
+      "THUOC",
+      "33.2.b",
+      "33.2"
+    ],
+    [
+      "33.2.b",
+      "HAS_SANCTION",
+      "33.2.b",
+      "33.2.b/s1"
+    ],
+    [
+      "33.2.b",
+      "INSTANCE_OF",
+      "33.2.b/s1",
+      "cấm huy động vốn"
+    ],
+    [
+      "33.2.c",
+      "THUOC",
+      "33.2.c",
+      "33.2"
+    ],
+    [
+      "33.2.c",
+      "HAS_SANCTION",
+      "33.2.c",
+      "33.2.c/s1"
+    ],
+    [
+      "33.2.c",
+      "INSTANCE_OF",
+      "33.2.c/s1",
+      "Phạt tiền"
+    ],
+    [
+      "33.3",
+      "THUOC",
+      "33.3",
+      "33"
+    ],
+    [
+      "33.3",
+      "DESCRIBES",
+      "33.3",
+      "33.1/e"
+    ],
+    [
+      "33.3",
+      "HAS_ACTION",
+      "33.1/e",
+      "áp dụng"
+    ],
+    [
+      "33.3",
+      "HAS_ACTOR",
+      "33.1/e",
+      "33.1/p"
+    ],
+    [
+      "33.3",
+      "HAS_OBJECT",
+      "33.1/e",
+      "33.1/x"
+    ],
+    [
+      "33.3",
+      "INSTANCE_OF",
+      "33.1/x",
+      "hình phạt"
+    ],
+    [
+      "180",
+      "MENTIONS",
+      "180",
+      "Tội vô ý gây thiệt hại nghiêm trọng đến tài sản"
+    ],
+    [
+      "180.1",
+      "THUOC",
+      "180.1",
+      "180"
+    ],
+    [
+      "180.1",
+      "DESCRIBES",
+      "180.1",
+      "180.1/e"
+    ],
+    [
+      "180.1",
+      "HAS_ACTION",
+      "180.1/e",
+      "gây thiệt hại"
+    ],
+    [
+      "180.1",
+      "HAS_ACTOR",
+      "180.1/e",
+      "180.1/p"
+    ],
+    [
+      "180.1",
+      "HAS_OBJECT",
+      "180.1/e",
+      "180.1/x"
+    ],
+    [
+      "180.1",
+      "INSTANCE_OF",
+      "180.1/x",
+      "Tài sản"
+    ],
+    [
+      "180.1",
+      "OWNS",
+      "180.1/q",
+      "180.1/x"
+    ],
+    [
+      "180.1",
+      "HAS_CHARACTERISTIC",
+      "180.1/e",
+      "vô ý"
+    ],
+    [
+      "180.1",
+      "HAS_VALUE",
+      "180.1/x",
+      [
+        100000000,
+        500000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "180.1",
+      "HAS_SANCTION",
+      "180.1",
+      "180.1/s1"
+    ],
+    [
+      "180.1",
+      "INSTANCE_OF",
+      "180.1/s1",
+      "phạt cảnh cáo"
+    ],
+    [
+      "180.1",
+      "HAS_SANCTION",
+      "180.1",
+      "180.1/s2"
+    ],
+    [
+      "180.1",
+      "INSTANCE_OF",
+      "180.1/s2",
+      "cải tạo không giam giữ"
+    ],
+    [
+      "180.1",
+      "HAS_TIME",
+      "180.1/s2",
+      [
+        null,
+        24
+      ]
+    ],
+    [
+      "180.2",
+      "THUOC",
+      "180.2",
+      "180"
+    ],
+    [
+      "180.2",
+      "DESCRIBES",
+      "180.2",
+      "180.1/e"
+    ],
+    [
+      "180.2",
+      "HAS_ACTION",
+      "180.1/e",
+      "gây thiệt hại"
+    ],
+    [
+      "180.2",
+      "HAS_OBJECT",
+      "180.1/e",
+      "180.1/x"
+    ],
+    [
+      "180.2",
+      "INSTANCE_OF",
+      "180.1/x",
+      "Tài sản"
+    ],
+    [
+      "180.2",
+      "OWNS",
+      "180.1/q",
+      "180.1/x"
+    ],
+    [
+      "180.2",
+      "HAS_VALUE",
+      "180.1/x",
+      [
+        500000000,
+        null,
+        true,
+        false
+      ]
+    ],
+    [
+      "180.2",
+      "HAS_SANCTION",
+      "180.2",
+      "180.2/s1"
+    ],
+    [
+      "180.2",
+      "INSTANCE_OF",
+      "180.2/s1",
+      "cải tạo không giam giữ"
+    ],
+    [
+      "180.2",
+      "HAS_TIME",
+      "180.2/s1",
+      [
+        24,
+        36
+      ]
+    ],
+    [
+      "180.2",
+      "HAS_SANCTION",
+      "180.2",
+      "180.2/s2"
+    ],
+    [
+      "180.2",
+      "INSTANCE_OF",
+      "180.2/s2",
+      "phạt tù"
+    ],
+    [
+      "180.2",
+      "HAS_TIME",
+      "180.2/s2",
+      [
+        3,
+        24
+      ]
+    ]
+  ]
+}

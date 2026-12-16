@@ -1,0 +1,18 @@
+{
+  "_mo_ta": "Thăm dò Q01: giả định tội cũ BLHS.113 (Chương XIII, node ngoài phạm vi), 25 tháng – để kiểm cách chọn Điều 70/71.",
+  "su_kien": {
+    "SK:da_bi_ket_an": [
+      {
+        "toi": "BLHS.113",
+        "khoan": "BLHS.113.k1",
+        "loi": "co_y",
+        "hinh_phat": {
+          "loai": "tu",
+          "thang": 3.33
+        },
+        "thang_tu_khi_chap_hanh_xong": 25
+      }
+    ]
+  },
+  "so_lieu": {}
+}

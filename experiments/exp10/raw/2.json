@@ -1,0 +1,22 @@
+{
+  "keys": [
+    "33.2.c",
+    "33.3",
+    "180.1",
+    "180.2",
+    "D1",
+    "D2"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 1611,
+    "completion_tokens": 1662,
+    "total_tokens": 3273,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "finish": "stop",
+  "content": "{\"33.2.c\":{\"category\":[\"Hình phạt bổ sung\"],\"member\":[\"Phạt tiền\"],\"condition\":[\"khi không áp dụng là hình phạt chính\"]},\"33.3\":{\"subjects\":[\"pháp nhân thương mại phạm tội\"],\"groups\":[\"hình phạt chính\",\"hình phạt bổ sung\"],\"condition\":[\"Đối với mỗi tội phạm\"]},\"180.1\":{\"sanction\":[\"phạt cảnh cáo hoặc phạt cải tạo không giam giữ đến 02 năm\"],\"action\":[\"gây thiệt hại cho tài sản của người khác\"],\"mental\":[\"vô ý\"]},\"180.2\":{\"sanction\":[\"phạt cải tạo không giam giữ từ 02 năm đến 03 năm hoặc phạt tù từ 03 tháng đến 02 năm\"],\"action\":[\"gây thiệt hại cho tài sản của người khác\"]},\"D1\":{\"category\":[\"Hình phạt chính\"],\"member\":[\"Phạt tiền\"]},\"D2\":{\"term\":[\"Người tham gia tố tụng\"]}}"
+}

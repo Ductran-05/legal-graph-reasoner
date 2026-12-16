@@ -1,0 +1,117 @@
+$ python3 chay.py --su-kien ../2-truy-van/phieu/Q01.json --node BLHS.69.k2 --node BLHS.70.k1 --node BLHS.71.k1 --node BLHS.70.k2 --node BLHS.71.k2 --node BLHS.70.k3 --node BLHS.73 --ban-ghi 0
+=== BLHS.69.k2: CHƯA RÕ
+    BLHS, Điều 69, khoản 2 — Người bị kết án do lỗi vô ý về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và người được miễn hình phạt kh…
+      [CHƯA RÕ] @loi = vo_y  — bản ghi thiếu 'loi'
+      [CHƯA RÕ] @hang_loai_toi ≤ 2 («tội phạm ít nghiêm trọng, tội phạm nghiêm trọng»)  — bản ghi thiếu loại tội (hang_loai_toi / khoan)
+      [SAI] @mien_hinh_phat là đúng  — giá trị = False
+    [CHƯA RÕ] ⇒ BLHS.69.k2
+=== BLHS.70.k1: CHƯA RÕ
+    BLHS, Điều 70, khoản 1 — Đương nhiên được xóa án tích được áp dụng đối với người bị kết án không phải về các tội quy định tại Chương XI…
+      [CHƯA RÕ] @chuong thuộc [13, 26]  — bản ghi thiếu 'toi'
+    [CHƯA RÕ] ⇒ BLHS.70.k1
+=== BLHS.71.k1: CHƯA RÕ
+    BLHS, Điều 71, khoản 1 — Xóa án tích theo quyết định của Tòa án được áp dụng đối với người bị kết án về một trong các tội quy định tại …
+      [CHƯA RÕ] @chuong thuộc [13, 26]  — bản ghi thiếu 'toi'
+    [CHƯA RÕ] ⇒ BLHS.71.k1
+=== BLHS.70.k2: ĐÚNG
+    BLHS, Điều 70, khoản 2 — Người bị kết án đương nhiên được xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc hết thời gian thử…
+      BLHS, Điều 70, khoản 2, điểm a — 01 năm trong trường hợp bị phạt cảnh cáo, phạt tiền, cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;
+        [SAI] @hinh_phat.loai thuộc ['canh_cao', 'tien', 'cai_tao_khong_giam_giu', 'an_treo']  — giá trị = ['tu']
+      [SAI] ⇒ BLHS.70.k2.a
+      BLHS, Điều 70, khoản 2, điểm b — 02 năm trong trong trường hợp bị phạt tù đến 05 năm;
+        [ĐÚNG] @hinh_phat.loai = tu  — giá trị = tu
+        [ĐÚNG] @hinh_phat.thang ≤ 60 («phạt tù đến 05 năm»)  — giá trị = 3.33 (bản ghi)
+      [ĐÚNG] ⇒ BLHS.70.k2.b
+      BLHS, Điều 70, khoản 2, điểm c — 03 năm trong trường hợp bị phạt tù từ trên 05 năm đến 15 năm;
+        [ĐÚNG] @hinh_phat.loai = tu  — giá trị = tu
+        [SAI] @hinh_phat.thang > 60 và ≤ 180 («từ trên 05 năm đến 15 năm»)  — giá trị = 3.33 (bản ghi)
+      [SAI] ⇒ BLHS.70.k2.c
+      BLHS, Điều 70, khoản 2, điểm d — 05 năm trong trường hợp bị phạt tù từ trên 15 năm, tù chung thân hoặc tử hình nhưng đã được giảm án.
+        [ĐÚNG] @hinh_phat.loai = tu  — giá trị = tu
+        [SAI] @hinh_phat.thang > 180 («từ trên 15 năm»)  — giá trị = 3.33 (bản ghi)
+        [SAI] @hinh_phat.loai thuộc ['tu_chung_than', 'tu_hinh']  — giá trị = ['tu']
+      [SAI] ⇒ BLHS.70.k2.d
+    [ĐÚNG] ⇒ BLHS.70.k2
+=== BLHS.71.k2: ĐÚNG
+    BLHS, Điều 71, khoản 2 — Người bị kết án được Tòa án quyết định việc xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc hết th…
+      BLHS, Điều 71, khoản 2, điểm a — 01 năm trong trường hợp bị phạt cảnh cáo, phạt cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;
+        [SAI] @hinh_phat.loai thuộc ['canh_cao', 'cai_tao_khong_giam_giu', 'an_treo']  — giá trị = ['tu']
+      [SAI] ⇒ BLHS.71.k2.a
+      BLHS, Điều 71, khoản 2, điểm b — 03 năm trong trường hợp bị phạt tù đến 05 năm;
+        [ĐÚNG] @hinh_phat.loai = tu  — giá trị = tu
+        [ĐÚNG] @hinh_phat.thang ≤ 60 («phạt tù đến 05 năm»)  — giá trị = 3.33 (bản ghi)
+      [ĐÚNG] ⇒ BLHS.71.k2.b
+      BLHS, Điều 71, khoản 2, điểm c — 05 năm trong trường hợp bị phạt tù từ trên 05 năm đến 15 năm;
+        [ĐÚNG] @hinh_phat.loai = tu  — giá trị = tu
+        [SAI] @hinh_phat.thang > 60 và ≤ 180 («từ trên 05 năm đến 15 năm»)  — giá trị = 3.33 (bản ghi)
+      [SAI] ⇒ BLHS.71.k2.c
+      BLHS, Điều 71, khoản 2, điểm d — 07 năm trong trường hợp bị phạt tù trên 15 năm, tù chung thân hoặc tử hình nhưng đã được giảm án.
+        [ĐÚNG] @hinh_phat.loai = tu  — giá trị = tu
+        [SAI] @hinh_phat.thang > 180 («trên 15 năm»)  — giá trị = 3.33 (bản ghi)
+        [SAI] @hinh_phat.loai thuộc ['tu_chung_than', 'tu_hinh']  — giá trị = ['tu']
+      [SAI] ⇒ BLHS.71.k2.d
+    [ĐÚNG] ⇒ BLHS.71.k2
+=== BLHS.70.k3: ĐÚNG
+    BLHS, Điều 70, khoản 3 — Người bị kết án đương nhiên được xóa án tích, nếu từ khi hết thời hiệu thi hành bản án, người đó không thực hi…
+        BLHS, Điều 69, khoản 2 — Người bị kết án do lỗi vô ý về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và người được miễn hình phạt kh…
+          [CHƯA RÕ] @loi = vo_y  — bản ghi thiếu 'loi'
+          [CHƯA RÕ] @hang_loai_toi ≤ 2 («tội phạm ít nghiêm trọng, tội phạm nghiêm trọng»)  — bản ghi thiếu loại tội (hang_loai_toi / khoan)
+          [SAI] @mien_hinh_phat là đúng  — giá trị = False
+        [CHƯA RÕ] ⇒ BLHS.69.k2
+        BLHS, Điều 70, khoản 2, điểm a — 01 năm trong trường hợp bị phạt cảnh cáo, phạt tiền, cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;
+          [SAI] @hinh_phat.loai thuộc ['canh_cao', 'tien', 'cai_tao_khong_giam_giu', 'an_treo']  — giá trị = ['tu']
+        [SAI] ⇒ BLHS.70.k2.a
+        BLHS, Điều 70, khoản 2, điểm b — 02 năm trong trong trường hợp bị phạt tù đến 05 năm;
+          [ĐÚNG] @hinh_phat.loai = tu  — giá trị = tu
+          [ĐÚNG] @hinh_phat.thang ≤ 60 («phạt tù đến 05 năm»)  — giá trị = 3.33 (bản ghi)
+        [ĐÚNG] ⇒ BLHS.70.k2.b
+      [ĐÚNG] hàm chua_xoa_an_tich  — chưa đủ thời hạn: 0 tháng từ khi chấp hành xong, thời hạn 2 năm (BLHS.70.k2.b)
+    [ĐÚNG] ⇒ BLHS.70.k3
+=== BLHS.73: CHƯA RÕ
+    [CHƯA RÕ] node không có biểu thức điều kiện
+
+# Thăm dò (phiếu phieu/Q01-tham-do-25thang.json): thang_tu_khi_chap_hanh_xong = 25
+$ python3 chay.py --su-kien ../2-truy-van/phieu/Q01-tham-do-25thang.json --node BLHS.70.k3 --ban-ghi 0
+=== BLHS.70.k3: SAI
+    BLHS, Điều 70, khoản 3 — Người bị kết án đương nhiên được xóa án tích, nếu từ khi hết thời hiệu thi hành bản án, người đó không thực hi…
+        BLHS, Điều 69, khoản 2 — Người bị kết án do lỗi vô ý về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và người được miễn hình phạt kh…
+          [CHƯA RÕ] @loi = vo_y  — bản ghi thiếu 'loi'
+          [CHƯA RÕ] @hang_loai_toi ≤ 2 («tội phạm ít nghiêm trọng, tội phạm nghiêm trọng»)  — bản ghi thiếu loại tội (hang_loai_toi / khoan)
+          [SAI] @mien_hinh_phat là đúng  — giá trị = False
+        [CHƯA RÕ] ⇒ BLHS.69.k2
+        BLHS, Điều 70, khoản 2, điểm a — 01 năm trong trường hợp bị phạt cảnh cáo, phạt tiền, cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;
+          [SAI] @hinh_phat.loai thuộc ['canh_cao', 'tien', 'cai_tao_khong_giam_giu', 'an_treo']  — giá trị = ['tu']
+        [SAI] ⇒ BLHS.70.k2.a
+        BLHS, Điều 70, khoản 2, điểm b — 02 năm trong trong trường hợp bị phạt tù đến 05 năm;
+          [ĐÚNG] @hinh_phat.loai = tu  — giá trị = tu
+          [ĐÚNG] @hinh_phat.thang ≤ 60 («phạt tù đến 05 năm»)  — giá trị = 3.33 (bản ghi)
+        [ĐÚNG] ⇒ BLHS.70.k2.b
+      [SAI] hàm chua_xoa_an_tich  — đã đủ thời hạn: 25 tháng từ khi chấp hành xong, thời hạn 2 năm (BLHS.70.k2.b) (giả định đã chấp hành xong hình phạt bổ sung và quyết định khác của bản án — cần xác nhận)
+    [SAI] ⇒ BLHS.70.k3
+
+# Thăm dò: giả định tội cũ là BLHS.113 (Chương XIII, node ngoài phạm vi), 25 tháng
+$ python3 chay.py --su-kien ../2-truy-van/phieu/Q01-tham-do-chuong13.json --node BLHS.70.k1 --node BLHS.71.k1 --node BLHS.70.k3 --ban-ghi 0
+=== BLHS.70.k1: ĐÚNG
+    BLHS, Điều 70, khoản 1 — Đương nhiên được xóa án tích được áp dụng đối với người bị kết án không phải về các tội quy định tại Chương XI…
+      [SAI] @chuong thuộc [13, 26]  — giá trị = [13]
+    [ĐÚNG] ⇒ BLHS.70.k1
+=== BLHS.71.k1: SAI
+    BLHS, Điều 71, khoản 1 — Xóa án tích theo quyết định của Tòa án được áp dụng đối với người bị kết án về một trong các tội quy định tại …
+      [SAI] @chuong thuộc [13, 26]  — giá trị = [13]
+    [SAI] ⇒ BLHS.71.k1
+=== BLHS.70.k3: ĐÚNG
+    BLHS, Điều 70, khoản 3 — Người bị kết án đương nhiên được xóa án tích, nếu từ khi hết thời hiệu thi hành bản án, người đó không thực hi…
+        BLHS, Điều 69, khoản 2 — Người bị kết án do lỗi vô ý về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và người được miễn hình phạt kh…
+          [SAI] @loi = vo_y  — giá trị = co_y
+          [CHƯA RÕ] @hang_loai_toi ≤ 2 («tội phạm ít nghiêm trọng, tội phạm nghiêm trọng»)  — bản ghi thiếu loại tội (hang_loai_toi / khoan)
+          [SAI] @mien_hinh_phat là đúng  — giá trị = False
+        [SAI] ⇒ BLHS.69.k2
+        BLHS, Điều 71, khoản 2, điểm a — 01 năm trong trường hợp bị phạt cảnh cáo, phạt cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;
+          [SAI] @hinh_phat.loai thuộc ['canh_cao', 'cai_tao_khong_giam_giu', 'an_treo']  — giá trị = ['tu']
+        [SAI] ⇒ BLHS.71.k2.a
+        BLHS, Điều 71, khoản 2, điểm b — 03 năm trong trường hợp bị phạt tù đến 05 năm;
+          [ĐÚNG] @hinh_phat.loai = tu  — giá trị = tu
+          [ĐÚNG] @hinh_phat.thang ≤ 60 («phạt tù đến 05 năm»)  — giá trị = 3.33 (bản ghi)
+        [ĐÚNG] ⇒ BLHS.71.k2.b
+      [ĐÚNG] hàm chua_xoa_an_tich  — chưa đủ thời hạn: 25 tháng từ khi chấp hành xong, thời hạn 3 năm (BLHS.71.k2.b)
+    [ĐÚNG] ⇒ BLHS.70.k3

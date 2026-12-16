@@ -1,0 +1,11 @@
+{
+  "_mo_ta": "Biến thể A của Q05: tien_danh_bac = mỗi lần tối đa 10 triệu (lần nạp lớn nhất nêu trong câu hỏi). Nhận định, cần xác nhận cách tính.",
+  "su_kien": {
+    "HV:danh_bac_trai_phep": true,
+    "DT:tien_hien_vat_danh_bac": true,
+    "TC:su_dung_mang_internet_dien_tu": true
+  },
+  "so_lieu": {
+    "tien_danh_bac": 10000000
+  }
+}

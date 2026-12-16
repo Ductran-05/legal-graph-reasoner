@@ -1,0 +1,15 @@
+{
+  "seconds": 27.3,
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1154,
+    "total_tokens": 1156,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 7434
+  },
+  "finish": "stop",
+  "content": "Tài liệu này là một đặc tả chi tiết cho ontology luật hình sự Việt Nam, bao gồm quy tắc biểu diễn, cấu trúc đồ thị, và dữ liệu khái niệm từ Điều 172 (Tội công nhiên chiếm đoạt tài sản) và Điều 174 (Tội lừa đảo chiếm đoạt tài sản).\n\nĐể tôi giúp bạn được tốt nhất, bạn cần làm rõ mục tiêu:\n\n1. **Xây dựng công cụ**: Bạn muốn code để tạo ontology theo đặc tả này (tách câu từ văn bản pháp luật, tạo đồ thị RDF/N3, lưu vào cơ sở dữ liệu)?\n\n2. **Kiểm thử schema**: Bạn muốn xác thực các quy tắc serialization (HAS_VALUE, HAS_SANCTION, HAS_TIME, v.v.) với dữ liệu Điều 172 và 174 bạn cung cấp?\n\n3. **Trích xuất dữ liệu**: Bạn muốn parse văn bản điều luật để tạo ra JSON theo format `{\"new\":{...},\"edges\":[...]}`?\n\n4. **Mở rộng danh mục**: Bạn muốn thêm các quy tắc mới hoặc loại quan hệ cho các điều luật khác?\n\n5. **Khác**: Cần giúp gì khác?\n\nCho biết ý định chính của bạn, tôi sẽ tập trung vào đó."
+}

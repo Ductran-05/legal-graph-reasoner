@@ -1,0 +1,30 @@
+﻿ID,Tên,Kiểu,Trạng thái,Nguồn BLHS
+tmp/take,Chiếm đoạt,ACTION,NEW,"172.1, 172.1.a, 174.1, 174.1.a"
+P-1-172,Tội công nhiên chiếm đoạt tài sản,LEGAL_CONCEPT,REVIEW_EXISTING,"172, 172.1.b"
+C0006,Tài sản,OBJECT,REVIEW_EXISTING,"172.1, 174.1"
+tmp/open,Công nhiên,CHARACTERISTIC,NEW,172.1
+tmp/reform,Cải tạo không giam giữ,SANCTION,NEW,"172.1, 174.1"
+tmp/prison,Phạt tù,SANCTION,NEW,"172.1, 172.2, 172.3, 172.4, 174.1, 174.2, 174.3, 174.4"
+C0012,Xử phạt vi phạm hành chính,ACTION,REVIEW_EXISTING,"172.1.a, 174.1.a"
+tmp/repeat,Còn vi phạm,CHARACTERISTIC,NEW,"172.1.a, 172.1.b, 174.1.a, 174.1.b"
+tmp/convict,Kết án,ACTION,NEW,"172.1.b, 174.1.b"
+tmp/record,Chưa được xóa án tích,STATE,NEW,"172.1.b, 174.1.b"
+tmp/impact,"Ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội",CONSEQUENCE,NEW,"172.1.c, 174.1.c"
+tmp/livelihood,Phương tiện kiếm sống chính của người bị hại và gia đình họ,STATE,NEW,"172.1.d, 174.1.d"
+tmp/attack,Hành hung,ACTION,NEW,172.2.b
+tmp/escape,Tẩu thoát,PURPOSE,NEW,172.2.b
+tmp/danger,Tái phạm nguy hiểm,LEGAL_CONCEPT,NEW,"172.2.c, 174.2.d"
+tmp/aid,Hàng cứu trợ,STATE,NEW,172.2.d
+"tmp/lợi dụng thiên tai, dịch bệnh","Lợi dụng thiên tai, dịch bệnh",METHOD,NEW,"172.3.c, 174.3.c"
+"tmp/lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp","Lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp",METHOD,NEW,"172.4.c, 174.4.c"
+C0001,Phạt tiền,SANCTION,REVIEW_EXISTING,"172.5, 174.5"
+P-1-174,Tội lừa đảo chiếm đoạt tài sản,LEGAL_CONCEPT,REVIEW_EXISTING,"174, 174.1.b"
+tmp/fraud,Thủ đoạn gian dối,METHOD,NEW,174.1
+tmp/có tổ chức,Có tổ chức,CHARACTERISTIC,NEW,174.2.a
+tmp/có tính chất chuyên nghiệp,Có tính chất chuyên nghiệp,CHARACTERISTIC,NEW,174.2.b
+"tmp/lợi dụng chức vụ, quyền hạn","Lợi dụng chức vụ, quyền hạn",METHOD,NEW,174.2.đ
+"tmp/lợi dụng danh nghĩa cơ quan, tổ chức","lợi dụng danh nghĩa cơ quan, tổ chức",METHOD,NEW,174.2.đ
+tmp/dùng thủ đoạn xảo quyệt,Dùng thủ đoạn xảo quyệt,METHOD,NEW,174.2.e
+tmp/life,Tù chung thân,SANCTION,NEW,174.4
+tmp/ban,"Cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định",SANCTION,NEW,174.5
+tmp/confiscate,Tịch thu một phần hoặc toàn bộ tài sản,SANCTION,NEW,174.5

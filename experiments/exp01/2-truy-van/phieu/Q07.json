@@ -1,0 +1,11 @@
+{
+  "_mo_ta": "Q07. Người hỏi phạm tội cưỡng đoạt tài sản bằng cách uy hiếp tinh thần nạn nhân, số tiền 10 triệu; khi bị khởi tố đã khắc phục đủ 10 triệu; thành khẩn khai báo, ăn năn; bị hại 'nói là sẽ xin giảm nhẹ' (ghi true là nhận định/giả định bị hại thực sự làm đơn). Hỏi có được hưởng án treo không. Không biết: tiền án/tiền sự, nhân thân, tuổi, ngày phạm tội, mức tù Tòa sẽ tuyên (hinh_phat_tu_thang). Các tình tiết định khung khác (có tổ chức, người dưới 16...) không được nêu: để trống.",
+  "su_kien": {
+    "HV:de_doa_se_dung_vu_luc_uy_hiep_tinh_than": true,
+    "DT:tai_san_cua_nguoi_khac": true,
+    "TC:tu_nguyen_boi_thuong_khac_phuc": true,
+    "TC:thanh_khan_khai_bao_an_nan": true,
+    "SK:bi_hai_xin_giam_nhe": true
+  },
+  "so_lieu": {"gia_tri_tai_san": 10000000}
+}

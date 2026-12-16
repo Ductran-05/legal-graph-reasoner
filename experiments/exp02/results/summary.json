@@ -1,0 +1,100 @@
+{
+  "documents": 10,
+  "units": 12322,
+  "names": 1091,
+  "mentions": 3047,
+  "repeated_names": 185,
+  "seed_names": 23,
+  "seed_matched_names": 15,
+  "seed_ids": [
+    "C0001",
+    "C0002",
+    "C0003",
+    "C0004",
+    "C0005",
+    "C0006",
+    "C0007",
+    "C0008",
+    "C0011",
+    "C0012",
+    "C0015",
+    "C0017",
+    "C0018",
+    "C0019",
+    "C0020",
+    "C0023"
+  ],
+  "literal_seed_names": 23,
+  "literal_lines": 5592,
+  "flags": {
+    "gần chữ": 77,
+    "nhiều tệp": 81,
+    "nhiều ID": 1
+  },
+  "flagged": 151,
+  "per_doc": {
+    "1": [
+      428,
+      800
+    ],
+    "2": [
+      150,
+      842
+    ],
+    "3": [
+      298,
+      616
+    ],
+    "4": [
+      114,
+      217
+    ],
+    "5": [
+      30,
+      36
+    ],
+    "6": [
+      92,
+      331
+    ],
+    "7": [
+      55,
+      93
+    ],
+    "8": [
+      30,
+      42
+    ],
+    "9": [
+      14,
+      21
+    ],
+    "10": [
+      12,
+      49
+    ]
+  },
+  "estimates": {
+    "all": {
+      "requests": 110,
+      "input": 87272,
+      "max_input": 1426,
+      "output_budget": 87280,
+      "total": 174552
+    },
+    "single": {
+      "requests": 151,
+      "input": 33309,
+      "max_input": 396,
+      "output_budget": 12080,
+      "total": 45389
+    },
+    "batch": {
+      "requests": 16,
+      "input": 19937,
+      "max_input": 1998,
+      "output_budget": 12080,
+      "total": 32017
+    }
+  }
+}

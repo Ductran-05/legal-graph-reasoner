@@ -1,0 +1,365 @@
+﻿ID,Tên,Kiểu,Trạng thái,Căn cứ,Tệp,Đơn vị,Dòng LF
+C0001,Phạt tiền,SANCTION,proposed,seed,1,32.1.b,166
+C0001,Phạt tiền,SANCTION,proposed,seed,1,32.2.e,178
+C0002,Hình phạt chính,CATEGORY,proposed,seed,1,32.1,164
+C0003,Hình phạt bổ sung,CATEGORY,proposed,seed,1,32.2,172
+C0004,Người tham gia tố tụng,LEGAL_CONCEPT,proposed,seed,2,4.1.c,37
+C0005,Nguồn tin về tội phạm,LEGAL_CONCEPT,proposed,seed,2,4.1.d,38
+C0006,Tài sản,OBJECT,proposed,seed,3,105.1,534
+C0007,Quyền sở hữu,RIGHT,proposed,seed,3,158,812
+C0008,Quyền chiếm hữu,RIGHT,proposed,seed,3,158,812
+C0009,Quyền sử dụng,RIGHT,proposed,seed,3,158,812
+C0010,Quyền định đoạt,RIGHT,proposed,seed,3,158,812
+C0011,Vi phạm hành chính,ACTION,proposed,seed,4,2.1,28
+C0012,Xử phạt vi phạm hành chính,ACTION,proposed,seed,4,2.2,29
+C0013,Hội đồng định giá tài sản,ORGANIZATION,proposed,seed,5,13.1,107
+C0014,Văn bản yêu cầu định giá tài sản,OBJECT,proposed,seed,5,18.1,163
+C0015,Phạt tiền,SANCTION,proposed,seed,6,3.1.b,38
+C0016,Các hình thức xử phạt chính,CATEGORY,proposed,seed,6,3.1,36
+C0017,Ngăn chặn tác hại của tội phạm,ACTION,proposed,seed,7,2.1.a,16
+C0018,Làm giảm bớt tác hại của tội phạm,ACTION,proposed,seed,7,2.1.b,17
+C0019,"Cơ quan, tổ chức",LEGAL_CONCEPT,proposed,seed,8,2.1,16
+C0020,"Doanh nghiệp, tổ chức ngoài nhà nước",LEGAL_CONCEPT,proposed,seed,8,2.3,18
+C0021,Hành vi xâm phạm,ACTION,proposed,seed,9,2.1.a,17
+C0021,Hành vi xâm phạm,ACTION,proposed,seed,9,2.1.c,21
+C0022,Thiệt hại,CONSEQUENCE,proposed,seed,9,2.1.c,21
+C0023,Cơ quan điều tra,ORGANIZATION,proposed,seed,10,5.1.a,29
+C0024,"Giải quyết tố giác, tin báo về tội phạm",ACTION,proposed,seed,10,5.2.a,34
+P-1-8.1,Tội phạm,LEGAL_CONCEPT,proposed,definition,1,8.1,60
+P-1-9.1.a,Tội phạm ít nghiêm trọng,LEGAL_CONCEPT,proposed,definition,1,9.1.a,64
+P-1-9.1.b,Tội phạm nghiêm trọng,LEGAL_CONCEPT,proposed,definition,1,9.1.b,65
+P-1-9.1.c,Tội phạm rất nghiêm trọng,LEGAL_CONCEPT,proposed,definition,1,9.1.c,66
+P-1-9.1.d,Tội phạm đặc biệt nghiêm trọng,LEGAL_CONCEPT,proposed,definition,1,9.1.d,67
+P-1-17.1,Đồng phạm,LEGAL_CONCEPT,proposed,definition,1,17.1,93
+P-1-17.2,Phạm tội có tổ chức,CHARACTERISTIC,proposed,definition,1,17.2,94
+P-1-108,Tội phản bội Tổ quốc,LEGAL_CONCEPT,proposed,heading,1,108,556
+P-1-109,Tội hoạt động nhằm lật đổ chính quyền nhân dân,LEGAL_CONCEPT,proposed,heading,1,109,560
+P-1-110,Tội gián điệp,LEGAL_CONCEPT,proposed,heading,1,110,565
+P-1-111,Tội xâm phạm an ninh lãnh thổ,LEGAL_CONCEPT,proposed,heading,1,111,573
+P-1-112,Tội bạo loạn,LEGAL_CONCEPT,proposed,heading,1,112,578
+P-1-113,Tội khủng bố nhằm chống chính quyền nhân dân,LEGAL_CONCEPT,proposed,heading,1,113,583
+P-1-114,Tội phá hoại cơ sở vật chất - kỹ thuật của nước Cộng hòa xã hội chủ nghĩa Việt Nam,LEGAL_CONCEPT,proposed,heading,1,114,593
+P-1-115,Tội phá hoại việc thực hiện các chính sách kinh tế - xã hội,LEGAL_CONCEPT,proposed,heading,1,115,597
+P-1-116,Tội phá hoại chính sách đoàn kết,LEGAL_CONCEPT,proposed,heading,1,116,601
+P-1-117,"Tội làm, tàng trữ, phát tán hoặc tuyên truyền thông tin, tài liệu, vật phẩm nhằm chống Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam",LEGAL_CONCEPT,proposed,heading,1,117,609
+P-1-118,Tội phá rối an ninh,LEGAL_CONCEPT,proposed,heading,1,118,616
+P-1-119,Tội chống phá cơ sở giam giữ,LEGAL_CONCEPT,proposed,heading,1,119,620
+P-1-120,"Tội tổ chức, cưỡng ép, xúi giục người khác trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân",LEGAL_CONCEPT,proposed,heading,1,120,624
+P-1-121,Tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân,LEGAL_CONCEPT,proposed,heading,1,121,628
+P-1-123,Tội giết người,LEGAL_CONCEPT,proposed,heading,1,123,636
+P-1-124,Tội giết hoặc vứt bỏ con mới đẻ,LEGAL_CONCEPT,proposed,heading,1,124,657
+P-1-125,Tội giết người trong trạng thái tinh thần bị kích động mạnh,LEGAL_CONCEPT,proposed,heading,1,125,660
+P-1-126,Tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội,LEGAL_CONCEPT,proposed,heading,1,126,663
+P-1-127,Tội làm chết người trong khi thi hành công vụ,LEGAL_CONCEPT,proposed,heading,1,127,666
+P-1-128,Tội vô ý làm chết người,LEGAL_CONCEPT,proposed,heading,1,128,672
+P-1-129,Tội vô ý làm chết người do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,LEGAL_CONCEPT,proposed,heading,1,129,675
+P-1-130,Tội bức tử,LEGAL_CONCEPT,proposed,heading,1,130,679
+P-1-131,Tội xúi giục hoặc giúp người khác tự sát,LEGAL_CONCEPT,proposed,heading,1,131,684
+P-1-132,Tội không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng,LEGAL_CONCEPT,proposed,heading,1,132,689
+P-1-133,Tội đe dọa giết người,LEGAL_CONCEPT,proposed,heading,1,133,696
+P-1-134,Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,LEGAL_CONCEPT,proposed,heading,1,134,704
+P-1-135,Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong trạng thái tinh thần bị kích động mạnh,LEGAL_CONCEPT,proposed,heading,1,135,737
+P-1-136,Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội,LEGAL_CONCEPT,proposed,heading,1,136,742
+P-1-137,Tội gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong khi thi hành công vụ,LEGAL_CONCEPT,proposed,heading,1,137,748
+P-1-138,Tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,LEGAL_CONCEPT,proposed,heading,1,138,755
+P-1-139,Tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,LEGAL_CONCEPT,proposed,heading,1,139,761
+P-1-140,Tội hành hạ người khác,LEGAL_CONCEPT,proposed,heading,1,140,768
+P-1-141,Tội hiếp dâm,LEGAL_CONCEPT,proposed,heading,1,141,774
+P-1-142,Tội hiếp dâm người dưới 16 tuổi,LEGAL_CONCEPT,proposed,heading,1,142,793
+P-1-143,Tội cưỡng dâm,LEGAL_CONCEPT,proposed,heading,1,143,813
+P-1-144,Tội cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi,LEGAL_CONCEPT,proposed,heading,1,144,829
+P-1-145,Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi,LEGAL_CONCEPT,proposed,heading,1,145,844
+P-1-146,Tội dâm ô đối với người dưới 16 tuổi,LEGAL_CONCEPT,proposed,heading,1,146,857
+P-1-147,Tội sử dụng người dưới 16 tuổi vào mục đích khiêu dâm,LEGAL_CONCEPT,proposed,heading,1,147,870
+P-1-148,Tội lây truyền HIV cho người khác,LEGAL_CONCEPT,proposed,heading,1,148,884
+P-1-149,Tội cố ý truyền HIV cho người khác,LEGAL_CONCEPT,proposed,heading,1,149,892
+P-1-150,Tội mua bán người,LEGAL_CONCEPT,proposed,heading,1,150,907
+P-1-151,Tội mua bán người dưới 16 tuổi,LEGAL_CONCEPT,proposed,heading,1,151,927
+P-1-152,Tội đánh tráo người dưới 01 tuổi,LEGAL_CONCEPT,proposed,heading,1,152,950
+P-1-153,Tội chiếm đoạt người dưới 16 tuổi,LEGAL_CONCEPT,proposed,heading,1,153,961
+P-1-154,"Tội mua bán, chiếm đoạt mô hoặc bộ phận cơ thể người",LEGAL_CONCEPT,proposed,heading,1,154,977
+P-1-155,Tội làm nhục người khác,LEGAL_CONCEPT,proposed,heading,1,155,993
+P-1-156,Tội vu khống,LEGAL_CONCEPT,proposed,heading,1,156,1007
+P-1-157,"Tội bắt, giữ hoặc giam người trái pháp luật",LEGAL_CONCEPT,proposed,heading,1,157,1027
+P-1-158,Tội xâm phạm chỗ ở của người khác,LEGAL_CONCEPT,proposed,heading,1,158,1043
+P-1-159,"Tội xâm phạm bí mật hoặc an toàn thư tín, điện thoại, điện tín hoặc hình thức trao đổi thông tin riêng tư khác của người khác",LEGAL_CONCEPT,proposed,heading,1,159,1056
+P-1-160,"Tội xâm phạm quyền của công dân về bầu cử, ứng cử hoặc biểu quyết khi Nhà nước trưng cầu ý dân",LEGAL_CONCEPT,proposed,heading,1,160,1070
+P-1-161,"Tội làm sai lệch kết quả bầu cử, kết quả trưng cầu ý dân",LEGAL_CONCEPT,proposed,heading,1,161,1077
+P-1-162,"Tội buộc công chức, viên chức thôi việc hoặc sa thải người lao động trái pháp luật",LEGAL_CONCEPT,proposed,heading,1,162,1083
+P-1-163,"Tội xâm phạm quyền hội họp, lập hội của công dân",LEGAL_CONCEPT,proposed,heading,1,163,1095
+P-1-164,"Tội xâm phạm quyền tự do tín ngưỡng, tôn giáo của người khác",LEGAL_CONCEPT,proposed,heading,1,164,1104
+P-1-165,Tội xâm phạm quyền bình đẳng giới,LEGAL_CONCEPT,proposed,heading,1,165,1113
+P-1-166,"Tội xâm phạm quyền khiếu nại, tố cáo",LEGAL_CONCEPT,proposed,heading,1,166,1120
+P-1-167,"Tội xâm phạm quyền tự do ngôn luận, tự do báo chí, tiếp cận thông tin, quyền biểu tình của công dân",LEGAL_CONCEPT,proposed,heading,1,167,1131
+P-1-168,Tội cướp tài sản,LEGAL_CONCEPT,proposed,heading,1,168,1140
+P-1-169,Tội bắt cóc nhằm chiếm đoạt tài sản,LEGAL_CONCEPT,proposed,heading,1,169,1162
+P-1-170,Tội cưỡng đoạt tài sản,LEGAL_CONCEPT,proposed,heading,1,170,1183
+P-1-171,Tội cướp giật tài sản,LEGAL_CONCEPT,proposed,heading,1,171,1199
+P-1-172,Tội công nhiên chiếm đoạt tài sản,LEGAL_CONCEPT,proposed,heading,1,172,1221
+P-1-173,Tội trộm cắp tài sản,LEGAL_CONCEPT,proposed,heading,1,173,1242
+P-1-174,Tội lừa đảo chiếm đoạt tài sản,LEGAL_CONCEPT,proposed,heading,1,174,1264
+P-1-175,Tội lạm dụng tín nhiệm chiếm đoạt tài sản,LEGAL_CONCEPT,proposed,heading,1,175,1287
+P-1-176,Tội chiếm giữ trái phép tài sản,LEGAL_CONCEPT,proposed,heading,1,176,1300
+P-1-177,Tội sử dụng trái phép tài sản,LEGAL_CONCEPT,proposed,heading,1,177,1303
+P-1-178,Tội hủy hoại hoặc cố ý làm hư hỏng tài sản,LEGAL_CONCEPT,proposed,heading,1,178,1313
+P-1-179,"Tội thiếu trách nhiệm gây thiệt hại đến tài sản của Nhà nước, cơ quan, tổ chức, doanh nghiệp",LEGAL_CONCEPT,proposed,heading,1,179,1331
+P-1-180,Tội vô ý gây thiệt hại nghiêm trọng đến tài sản,LEGAL_CONCEPT,proposed,heading,1,180,1336
+P-1-181,"Tội cưỡng ép kết hôn, ly hôn hoặc cản trở hôn nhân tự nguyện, tiến bộ, cản trở ly hôn tự nguyện",LEGAL_CONCEPT,proposed,heading,1,181,1341
+P-1-182,"Tội vi phạm chế độ một vợ, một chồng",LEGAL_CONCEPT,proposed,heading,1,182,1343
+P-1-183,Tội tổ chức tảo hôn,LEGAL_CONCEPT,proposed,heading,1,183,1350
+P-1-184,Tội loạn luân,LEGAL_CONCEPT,proposed,heading,1,184,1352
+P-1-185,"Tội ngược đãi hoặc hành hạ ông bà, cha mẹ, vợ chồng, con, cháu hoặc người có công nuôi dưỡng mình",LEGAL_CONCEPT,proposed,heading,1,185,1354
+P-1-186,Tội từ chối hoặc trốn tránh nghĩa vụ cấp dưỡng,LEGAL_CONCEPT,proposed,heading,1,186,1361
+P-1-187,Tội tổ chức mang thai hộ vì mục đích thương mại,LEGAL_CONCEPT,proposed,heading,1,187,1363
+P-1-188,Tội buôn lậu,LEGAL_CONCEPT,proposed,heading,1,188,1374
+P-1-189,"Tội vận chuyển trái phép hàng hóa, tiền tệ qua biên giới",LEGAL_CONCEPT,proposed,heading,1,189,1403
+P-1-190,"Tội sản xuất, buôn bán hàng cấm",LEGAL_CONCEPT,proposed,heading,1,190,1423
+P-1-191,"Tội tàng trữ, vận chuyển hàng cấm",LEGAL_CONCEPT,proposed,heading,1,191,1456
+P-1-192,"Tội sản xuất, buôn bán hàng giả",LEGAL_CONCEPT,proposed,heading,1,192,1489
+P-1-193,"Tội sản xuất, buôn bán hàng giả là lương thực, thực phẩm, phụ gia thực phẩm",LEGAL_CONCEPT,proposed,heading,1,193,1521
+P-1-194,"Tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh",LEGAL_CONCEPT,proposed,heading,1,194,1554
+P-1-195,"Tội sản xuất, buôn bán hàng giả là thức ăn dùng để chăn nuôi, phân bón, thuốc thú y, thuốc bảo vệ thực vật, giống cây trồng, giống vật nuôi",LEGAL_CONCEPT,proposed,heading,1,195,1587
+P-1-196,Tội đầu cơ,LEGAL_CONCEPT,proposed,heading,1,196,1617
+P-1-197,Tội quảng cáo gian dối,LEGAL_CONCEPT,proposed,heading,1,197,1638
+P-1-198,Tội lừa dối khách hàng,LEGAL_CONCEPT,proposed,heading,1,198,1641
+P-1-199,Tội vi phạm quy định về cung ứng điện,LEGAL_CONCEPT,proposed,heading,1,199,1651
+P-1-200,Tội trốn thuế,LEGAL_CONCEPT,proposed,heading,1,200,1667
+P-1-201,Tội cho vay lãi nặng trong giao dịch dân sự,LEGAL_CONCEPT,proposed,heading,1,201,1692
+P-1-202,"Tội làm, buôn bán tem giả, vé giả",LEGAL_CONCEPT,proposed,heading,1,202,1696
+P-1-203,"Tội in, phát hành, mua bán trái phép hóa đơn, chứng từ thu nộp ngân sách nhà nước",LEGAL_CONCEPT,proposed,heading,1,203,1710
+P-1-204,"Tội vi phạm quy định về bảo quản, quản lý hóa đơn, chứng từ thu nộp ngân sách nhà nước",LEGAL_CONCEPT,proposed,heading,1,204,1726
+P-1-205,Tội lập quỹ trái phép,LEGAL_CONCEPT,proposed,heading,1,205,1732
+P-1-206,"Tội vi phạm quy định về hoạt động ngân hàng, hoạt động khác liên quan đến hoạt động ngân hàng",LEGAL_CONCEPT,proposed,heading,1,206,1740
+P-1-207,"Tội làm, tàng trữ, vận chuyển, lưu hành tiền giả",LEGAL_CONCEPT,proposed,heading,1,207,1756
+P-1-208,"Tội làm, tàng trữ, vận chuyển, lưu hành công cụ chuyển nhượng giả hoặc các giấy tờ có giá giả khác",LEGAL_CONCEPT,proposed,heading,1,208,1762
+P-1-209,Tội cố ý công bố thông tin sai lệch hoặc che giấu thông tin trong hoạt động chứng khoán,LEGAL_CONCEPT,proposed,heading,1,209,1768
+P-1-210,Tội sử dụng thông tin nội bộ để mua bán chứng khoán,LEGAL_CONCEPT,proposed,heading,1,210,1783
+P-1-211,Tội thao túng thị trường chứng khoán,LEGAL_CONCEPT,proposed,heading,1,211,1795
+P-1-212,"Tội làm giả tài liệu trong hồ sơ chào bán, niêm yết chứng khoán",LEGAL_CONCEPT,proposed,heading,1,212,1814
+P-1-213,Tội gian lận trong kinh doanh bảo hiểm,LEGAL_CONCEPT,proposed,heading,1,213,1822
+P-1-214,"Tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp",LEGAL_CONCEPT,proposed,heading,1,214,1843
+P-1-215,Tội gian lận bảo hiểm y tế,LEGAL_CONCEPT,proposed,heading,1,215,1858
+P-1-216,"Tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động",LEGAL_CONCEPT,proposed,heading,1,216,1873
+P-1-217,Tội vi phạm quy định về cạnh tranh,LEGAL_CONCEPT,proposed,heading,1,217,1892
+P-1-217a,Tội vi phạm quy định về kinh doanh theo phương thức đa cấp,LEGAL_CONCEPT,proposed,heading,1,217a,1908
+P-1-218,Tội vi phạm quy định về hoạt động bán đấu giá tài sản,LEGAL_CONCEPT,proposed,heading,1,218,1918
+P-1-219,"Tội vi phạm quy định về quản lý, sử dụng tài sản Nhà nước gây thất thoát, lãng phí",LEGAL_CONCEPT,proposed,heading,1,219,1930
+P-1-220,Tội vi phạm quy định về quản lý và sử dụng vốn đầu tư công gây hậu quả nghiêm trọng,LEGAL_CONCEPT,proposed,heading,1,220,1939
+P-1-221,Tội vi phạm quy định về kế toán gây hậu quả nghiêm trọng,LEGAL_CONCEPT,proposed,heading,1,221,1952
+P-1-222,Tội vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng,LEGAL_CONCEPT,proposed,heading,1,222,1966
+P-1-223,"Tội thông đồng, bao che cho người nộp thuế gây hậu quả nghiêm trọng",LEGAL_CONCEPT,proposed,heading,1,223,1983
+P-1-224,Tội vi phạm quy định về đầu tư công trình xây dựng gây hậu quả nghiêm trọng,LEGAL_CONCEPT,proposed,heading,1,224,1994
+P-1-225,"Tội xâm phạm quyền tác giả, quyền liên quan",LEGAL_CONCEPT,proposed,heading,1,225,2007
+P-1-226,Tội xâm phạm quyền sở hữu công nghiệp,LEGAL_CONCEPT,proposed,heading,1,226,2022
+P-1-227,"Tội vi phạm quy định về nghiên cứu, thăm dò, khai thác tài nguyên",LEGAL_CONCEPT,proposed,heading,1,227,2035
+P-1-228,Tội vi phạm các quy định về sử dụng đất đai,LEGAL_CONCEPT,proposed,heading,1,228,2054
+P-1-229,Tội vi phạm các quy định về quản lý đất đai,LEGAL_CONCEPT,proposed,heading,1,229,2061
+P-1-230,"Tội vi phạm quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất",LEGAL_CONCEPT,proposed,heading,1,230,2075
+P-1-231,"Tội cố ý làm trái quy định về phân phối tiền, hàng cứu trợ",LEGAL_CONCEPT,proposed,heading,1,231,2087
+P-1-232,"Tội vi phạm quy định về khai thác, bảo vệ rừng và lâm sản",LEGAL_CONCEPT,proposed,heading,1,232,2095
+P-1-233,Tội vi phạm quy định về quản lý rừng,LEGAL_CONCEPT,proposed,heading,1,233,2142
+P-1-234,Tội vi phạm quy định về bảo vệ động vật hoang dã,LEGAL_CONCEPT,proposed,heading,1,234,2159
+P-1-235,Tội gây ô nhiễm môi trường,LEGAL_CONCEPT,proposed,heading,1,235,2186
+P-1-236,Tội vi phạm quy định về quản lý chất thải nguy hại,LEGAL_CONCEPT,proposed,heading,1,236,2217
+P-1-237,"Tội vi phạm quy định về phòng ngừa, ứng phó, khắc phục sự cố môi trường",LEGAL_CONCEPT,proposed,heading,1,237,2226
+P-1-239,Tội đưa chất thải vào lãnh thổ Việt Nam,LEGAL_CONCEPT,proposed,heading,1,239,2270
+P-1-240,Tội làm lây lan dịch bệnh truyền nhiễm nguy hiểm cho người,LEGAL_CONCEPT,proposed,heading,1,240,2288
+P-1-241,"Tội làm lây lan dịch bệnh nguy hiểm cho động vật, thực vật",LEGAL_CONCEPT,proposed,heading,1,241,2300
+P-1-242,Tội hủy hoại nguồn lợi thủy sản,LEGAL_CONCEPT,proposed,heading,1,242,2312
+P-1-243,Tội hủy hoại rừng,LEGAL_CONCEPT,proposed,heading,1,243,2335
+P-1-244,"Tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm",LEGAL_CONCEPT,proposed,heading,1,244,2366
+P-1-245,Tội vi phạm quy định về quản lý khu bảo tồn thiên nhiên,LEGAL_CONCEPT,proposed,heading,1,245,2397
+P-1-246,"Tội nhập khẩu, phát tán các loài ngoại lai xâm hại",LEGAL_CONCEPT,proposed,heading,1,246,2414
+P-1-247,"Tội trồng cây thuốc phiện, cây côca, cây cần sa hoặc các loại cây khác có chứa chất ma túy",LEGAL_CONCEPT,proposed,heading,1,247,2430
+P-1-248,Tội sản xuất trái phép chất ma túy,LEGAL_CONCEPT,proposed,heading,1,248,2441
+P-1-249,Tội tàng trữ trái phép chất ma túy,LEGAL_CONCEPT,proposed,heading,1,249,2474
+P-1-250,Tội vận chuyển trái phép chất ma túy,LEGAL_CONCEPT,proposed,heading,1,250,2519
+P-1-251,Tội mua bán trái phép chất ma túy,LEGAL_CONCEPT,proposed,heading,1,251,2565
+P-1-252,Tội chiếm đoạt chất ma túy,LEGAL_CONCEPT,proposed,heading,1,252,2612
+P-1-253,"Tội tàng trữ, vận chuyển, mua bán hoặc chiếm đoạt tiền chất dùng vào việc sản xuất trái phép chất ma túy",LEGAL_CONCEPT,proposed,heading,1,253,2657
+P-1-254,"Tội sản xuất, tàng trữ, vận chuyển hoặc mua bán phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy",LEGAL_CONCEPT,proposed,heading,1,254,2680
+P-1-255,Tội tổ chức sử dụng trái phép chất ma túy,LEGAL_CONCEPT,proposed,heading,1,255,2694
+P-1-256,Tội chứa chấp việc sử dụng trái phép chất ma túy,LEGAL_CONCEPT,proposed,heading,1,256,2714
+P-1-256a,Tội sử dụng trái phép chất ma túy,LEGAL_CONCEPT,proposed,heading,1,256a,2723
+P-1-257,Tội cưỡng bức người khác sử dụng trái phép chất ma túy,LEGAL_CONCEPT,proposed,heading,1,257,2730
+P-1-258,Tội lôi kéo người khác sử dụng trái phép chất ma túy,LEGAL_CONCEPT,proposed,heading,1,258,2749
+P-1-259,"Tội vi phạm quy định về quản lý chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần",LEGAL_CONCEPT,proposed,heading,1,259,2768
+P-1-260,Tội vi phạm quy định về tham gia giao thông đường bộ,LEGAL_CONCEPT,proposed,heading,1,260,2784
+P-1-261,Tội cản trở giao thông đường bộ,LEGAL_CONCEPT,proposed,heading,1,261,2804
+P-1-262,"Tội đưa vào sử dụng phương tiện giao thông cơ giới đường bộ, xe máy chuyên dùng không bảo đảm an toàn",LEGAL_CONCEPT,proposed,heading,1,262,2820
+P-1-263,Tội điều động người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,LEGAL_CONCEPT,proposed,heading,1,263,2835
+P-1-264,Tội giao cho người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,LEGAL_CONCEPT,proposed,heading,1,264,2850
+P-1-265,Tội tổ chức đua xe trái phép,LEGAL_CONCEPT,proposed,heading,1,265,2865
+P-1-266,Tội đua xe trái phép,LEGAL_CONCEPT,proposed,heading,1,266,2888
+P-1-267,Tội vi phạm quy định về điều khiển phương tiện giao thông đường sắt,LEGAL_CONCEPT,proposed,heading,1,267,2912
+P-1-268,Tội cản trở giao thông đường sắt,LEGAL_CONCEPT,proposed,heading,1,268,2932
+P-1-269,"Tội đưa vào sử dụng phương tiện, thiết bị giao thông đường sắt không bảo đảm an toàn",LEGAL_CONCEPT,proposed,heading,1,269,2947
+P-1-270,Tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,LEGAL_CONCEPT,proposed,heading,1,270,2962
+P-1-271,Tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,LEGAL_CONCEPT,proposed,heading,1,271,2977
+P-1-272,Tội vi phạm quy định về điều khiển phương tiện giao thông đường thủy,LEGAL_CONCEPT,proposed,heading,1,272,2992
+P-1-273,Tội cản trở giao thông đường thủy,LEGAL_CONCEPT,proposed,heading,1,273,3012
+P-1-274,Tội đưa vào sử dụng phương tiện giao thông đường thủy không bảo đảm an toàn,LEGAL_CONCEPT,proposed,heading,1,274,3027
+P-1-275,Tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,LEGAL_CONCEPT,proposed,heading,1,275,3042
+P-1-276,Tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,LEGAL_CONCEPT,proposed,heading,1,276,3057
+P-1-277,Tội vi phạm quy định về điều khiển tàu bay,LEGAL_CONCEPT,proposed,heading,1,277,3072
+P-1-278,Tội cản trở giao thông đường không,LEGAL_CONCEPT,proposed,heading,1,278,3088
+P-1-279,"Tội đưa vào sử dụng tàu bay, thiết bị bảo đảm hoạt động bay không bảo đảm an toàn",LEGAL_CONCEPT,proposed,heading,1,279,3105
+P-1-280,Tội điều động hoặc giao cho người không đủ điều kiện điều khiển tàu bay,LEGAL_CONCEPT,proposed,heading,1,280,3121
+P-1-281,"Tội vi phạm quy định về duy tu, sửa chữa, quản lý công trình giao thông",LEGAL_CONCEPT,proposed,heading,1,281,3137
+P-1-282,"Tội chiếm đoạt tàu bay, tàu thủy",LEGAL_CONCEPT,proposed,heading,1,282,3156
+P-1-283,Tội điều khiển tàu bay vi phạm quy định về hàng không của nước Cộng hòa xã hội chủ nghĩa Việt Nam,LEGAL_CONCEPT,proposed,heading,1,283,3170
+P-1-284,Tội điều khiển phương tiện hàng hải vi phạm quy định về hàng hải của nước Cộng hòa xã hội chủ nghĩa Việt Nam,LEGAL_CONCEPT,proposed,heading,1,284,3174
+P-1-285,"Tội sản xuất, mua bán, trao đổi hoặc tặng cho công cụ, thiết bị, phần mềm để sử dụng vào mục đích trái pháp luật",LEGAL_CONCEPT,proposed,heading,1,285,3184
+P-1-286,"Tội phát tán chương trình tin học gây hại cho hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử",LEGAL_CONCEPT,proposed,heading,1,286,3197
+P-1-287,"Tội cản trở hoặc gây rối loạn hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử",LEGAL_CONCEPT,proposed,heading,1,287,3216
+P-1-288,"Tội đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông",LEGAL_CONCEPT,proposed,heading,1,288,3239
+P-1-289,"Tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác",LEGAL_CONCEPT,proposed,heading,1,289,3253
+P-1-290,"Tội sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản",LEGAL_CONCEPT,proposed,heading,1,290,3268
+P-1-293,"Tội sử dụng trái phép tần số vô tuyến điện dành riêng cho mục đích cấp cứu, an toàn, tìm kiếm, cứu hộ, cứu nạn, quốc phòng, an ninh",LEGAL_CONCEPT,proposed,heading,1,293,3305
+P-1-294,Tội cố ý gây nhiễu có hại,LEGAL_CONCEPT,proposed,heading,1,294,3311
+P-1-295,"Tội vi phạm quy định về an toàn lao động, vệ sinh lao động, về an toàn ở nơi đông người",LEGAL_CONCEPT,proposed,heading,1,295,3318
+P-1-296,Tội vi phạm quy định về sử dụng người lao động dưới 16 tuổi,LEGAL_CONCEPT,proposed,heading,1,296,3335
+P-1-297,Tội cưỡng bức lao động,LEGAL_CONCEPT,proposed,heading,1,297,3349
+P-1-298,Tội vi phạm quy định về xây dựng gây hậu quả nghiêm trọng,LEGAL_CONCEPT,proposed,heading,1,298,3365
+P-1-299,Tội khủng bố,LEGAL_CONCEPT,proposed,heading,1,299,3380
+P-1-300,Tội tài trợ khủng bố,LEGAL_CONCEPT,proposed,heading,1,300,3390
+P-1-301,Tội bắt cóc con tin,LEGAL_CONCEPT,proposed,heading,1,301,3398
+P-1-302,Tội cướp biển,LEGAL_CONCEPT,proposed,heading,1,302,3409
+P-1-303,"Tội phá hủy công trình, cơ sở, phương tiện quan trọng về an ninh quốc gia",LEGAL_CONCEPT,proposed,heading,1,303,3430
+P-1-304,"Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự",LEGAL_CONCEPT,proposed,heading,1,304,3442
+P-1-305,"Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vật liệu nổ",LEGAL_CONCEPT,proposed,heading,1,305,3464
+P-1-306,"Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ",LEGAL_CONCEPT,proposed,heading,1,306,3489
+P-1-307,"Tội vi phạm quy định về quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ",LEGAL_CONCEPT,proposed,heading,1,307,3506
+P-1-308,"Tội thiếu trách nhiệm trong việc giữ vũ khí, vật liệu nổ, công cụ hỗ trợ gây hậu quả nghiêm trọng",LEGAL_CONCEPT,proposed,heading,1,308,3522
+P-1-309,"Tội sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân",LEGAL_CONCEPT,proposed,heading,1,309,3537
+P-1-310,"Tội vi phạm quy định về quản lý chất phóng xạ, vật liệu hạt nhân",LEGAL_CONCEPT,proposed,heading,1,310,3556
+P-1-311,"Tội sản xuất, tàng trữ, vận chuyển, sử dụng hoặc mua bán trái phép chất cháy, chất độc",LEGAL_CONCEPT,proposed,heading,1,311,3572
+P-1-312,"Tội vi phạm quy định về quản lý chất cháy, chất độc",LEGAL_CONCEPT,proposed,heading,1,312,3594
+P-1-313,"Tội vi phạm quy định về phòng cháy, chữa cháy",LEGAL_CONCEPT,proposed,heading,1,313,3609
+P-1-314,Tội vi phạm quy định về an toàn vận hành công trình điện lực,LEGAL_CONCEPT,proposed,heading,1,314,3625
+P-1-315,"Tội vi phạm quy định về khám bệnh, chữa bệnh, sản xuất, pha chế, cấp phát, bán thuốc hoặc dịch vụ y tế khác",LEGAL_CONCEPT,proposed,heading,1,315,3641
+P-1-316,Tội phá thai trái phép,LEGAL_CONCEPT,proposed,heading,1,316,3656
+P-1-317,Tội vi phạm quy định về an toàn thực phẩm,LEGAL_CONCEPT,proposed,heading,1,317,3669
+P-1-318,Tội gây rối trật tự công cộng,LEGAL_CONCEPT,proposed,heading,1,318,3703
+P-1-319,"Tội xâm phạm thi thể, mồ mả, hài cốt",LEGAL_CONCEPT,proposed,heading,1,319,3712
+P-1-320,"Tội hành nghề mê tín, dị đoan",LEGAL_CONCEPT,proposed,heading,1,320,3719
+P-1-321,Tội đánh bạc,LEGAL_CONCEPT,proposed,heading,1,321,3726
+P-1-322,Tội tổ chức đánh bạc hoặc gá bạc,LEGAL_CONCEPT,proposed,heading,1,322,3734
+P-1-323,Tội chứa chấp hoặc tiêu thụ tài sản do người khác phạm tội mà có,LEGAL_CONCEPT,proposed,heading,1,323,3747
+P-1-324,Tội rửa tiền,LEGAL_CONCEPT,proposed,heading,1,324,3762
+P-1-325,"Tội dụ dỗ, ép buộc hoặc chứa chấp người dưới 18 tuổi phạm pháp",LEGAL_CONCEPT,proposed,heading,1,325,3789
+P-1-326,Tội truyền bá văn hóa phẩm đồi trụy,LEGAL_CONCEPT,proposed,heading,1,326,3801
+P-1-327,Tội chứa mại dâm,LEGAL_CONCEPT,proposed,heading,1,327,3823
+P-1-328,Tội môi giới mại dâm,LEGAL_CONCEPT,proposed,heading,1,328,3843
+P-1-329,Tội mua dâm người dưới 18 tuổi,LEGAL_CONCEPT,proposed,heading,1,329,3857
+P-1-330,Tội chống người thi hành công vụ,LEGAL_CONCEPT,proposed,heading,1,330,3869
+P-1-331,"Tội lợi dụng các quyền tự do dân chủ xâm phạm lợi ích của Nhà nước, quyền, lợi ích hợp pháp của tổ chức, cá nhân",LEGAL_CONCEPT,proposed,heading,1,331,3877
+P-1-332,Tội trốn tránh nghĩa vụ quân sự,LEGAL_CONCEPT,proposed,heading,1,332,3880
+P-1-333,Tội không chấp hành lệnh gọi quân nhân dự bị nhập ngũ,LEGAL_CONCEPT,proposed,heading,1,333,3886
+P-1-334,Tội làm trái quy định về việc thực hiện nghĩa vụ quân sự,LEGAL_CONCEPT,proposed,heading,1,334,3891
+P-1-335,Tội cản trở việc thực hiện nghĩa vụ quân sự,LEGAL_CONCEPT,proposed,heading,1,335,3895
+P-1-336,Tội đăng ký hộ tịch trái pháp luật,LEGAL_CONCEPT,proposed,heading,1,336,3898
+P-1-339,"Tội giả mạo chức vụ, cấp bậc, vị trí công tác",LEGAL_CONCEPT,proposed,heading,1,339,3922
+P-1-340,"Tội sửa chữa và sử dụng giấy chứng nhận, các tài liệu của cơ quan, tổ chức",LEGAL_CONCEPT,proposed,heading,1,340,3924
+P-1-342,"Tội chiếm đoạt, mua bán, tiêu hủy con dấu, tài liệu của cơ quan, tổ chức",LEGAL_CONCEPT,proposed,heading,1,342,3944
+P-1-343,Tội vi phạm các quy định về quản lý nhà ở,LEGAL_CONCEPT,proposed,heading,1,343,3952
+P-1-344,Tội vi phạm quy định về hoạt động xuất bản,LEGAL_CONCEPT,proposed,heading,1,344,3956
+P-1-345,"Tội vi phạm các quy định về bảo vệ và sử dụng di tích lịch sử - văn hóa, danh lam, thắng cảnh gây hậu quả nghiêm trọng",LEGAL_CONCEPT,proposed,heading,1,345,3966
+P-1-346,Tội vi phạm quy chế về khu vực biên giới,LEGAL_CONCEPT,proposed,heading,1,346,3969
+P-1-348,"Tội tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại Việt Nam trái phép",LEGAL_CONCEPT,proposed,heading,1,348,3975
+P-1-349,"Tội tổ chức, môi giới cho người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép",LEGAL_CONCEPT,proposed,heading,1,349,3989
+P-1-350,Tội cưỡng ép người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép,LEGAL_CONCEPT,proposed,heading,1,350,4003
+P-1-351,"Tội xúc phạm Quốc kỳ, Quốc huy, Quốc ca",LEGAL_CONCEPT,proposed,heading,1,351,4014
+P-1-353,Tội tham ô tài sản,LEGAL_CONCEPT,proposed,heading,1,353,4022
+P-1-354,Tội nhận hối lộ,LEGAL_CONCEPT,proposed,heading,1,354,4042
+P-1-355,"Tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản",LEGAL_CONCEPT,proposed,heading,1,355,4062
+P-1-356,"Tội lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ",LEGAL_CONCEPT,proposed,heading,1,356,4082
+P-1-357,Tội lạm quyền trong khi thi hành công vụ,LEGAL_CONCEPT,proposed,heading,1,357,4090
+P-1-358,"Tội lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi",LEGAL_CONCEPT,proposed,heading,1,358,4099
+P-1-359,Tội giả mạo trong công tác,LEGAL_CONCEPT,proposed,heading,1,359,4115
+P-1-360,Tội thiếu trách nhiệm gây hậu quả nghiêm trọng,LEGAL_CONCEPT,proposed,heading,1,360,4132
+P-1-363,Tội đào nhiệm,LEGAL_CONCEPT,proposed,heading,1,363,4166
+P-1-364,Tội đưa hối lộ,LEGAL_CONCEPT,proposed,heading,1,364,4173
+P-1-365,Tội môi giới hối lộ,LEGAL_CONCEPT,proposed,heading,1,365,4190
+P-1-366,"Tội lợi dụng ảnh hưởng đối với người có chức vụ, quyền hạn để trục lợi",LEGAL_CONCEPT,proposed,heading,1,366,4207
+P-1-368,Tội truy cứu trách nhiệm hình sự người không có tội,LEGAL_CONCEPT,proposed,heading,1,368,4221
+P-1-369,Tội không truy cứu trách nhiệm hình sự người có tội,LEGAL_CONCEPT,proposed,heading,1,369,4236
+P-1-370,Tội ra bản án trái pháp luật,LEGAL_CONCEPT,proposed,heading,1,370,4250
+P-1-371,Tội ra quyết định trái pháp luật,LEGAL_CONCEPT,proposed,heading,1,371,4267
+P-1-372,Tội ép buộc người có thẩm quyền trong hoạt động tư pháp làm trái pháp luật,LEGAL_CONCEPT,proposed,heading,1,372,4281
+P-1-373,Tội dùng nhục hình,LEGAL_CONCEPT,proposed,heading,1,373,4291
+P-1-374,Tội bức cung,LEGAL_CONCEPT,proposed,heading,1,374,4304
+P-1-375,"Tội làm sai lệch hồ sơ vụ án, vụ việc",LEGAL_CONCEPT,proposed,heading,1,375,4322
+P-1-376,"Tội thiếu trách nhiệm để người bị bắt, người bị tạm giữ, tạm giam, người đang chấp hành án phạt tù trốn",LEGAL_CONCEPT,proposed,heading,1,376,4333
+P-1-377,"Tội lợi dụng chức vụ, quyền hạn bắt, giữ, giam người trái pháp luật",LEGAL_CONCEPT,proposed,heading,1,377,4349
+P-1-378,"Tội tha trái pháp luật người bị bắt, người đang bị tạm giữ, tạm giam, người đang chấp hành án phạt tù",LEGAL_CONCEPT,proposed,heading,1,378,4367
+P-1-379,Tội không thi hành án,LEGAL_CONCEPT,proposed,heading,1,379,4378
+P-1-380,Tội không chấp hành án,LEGAL_CONCEPT,proposed,heading,1,380,4392
+P-1-381,Tội cản trở việc thi hành án,LEGAL_CONCEPT,proposed,heading,1,381,4399
+P-1-382,Tội cung cấp tài liệu sai sự thật hoặc khai báo gian dối,LEGAL_CONCEPT,proposed,heading,1,382,4411
+P-1-383,"Tội từ chối khai báo, từ chối kết luận giám định, định giá tài sản hoặc từ chối cung cấp tài liệu",LEGAL_CONCEPT,proposed,heading,1,383,4420
+P-1-384,"Tội mua chuộc hoặc cưỡng ép người khác trong việc khai báo, cung cấp tài liệu",LEGAL_CONCEPT,proposed,heading,1,384,4423
+P-1-386,"Tội trốn khỏi nơi giam, giữ hoặc trốn khi đang bị áp giải, đang bị xét xử",LEGAL_CONCEPT,proposed,heading,1,386,4437
+P-1-387,"Tội đánh tháo người bị bắt, bị tạm giữ, tạm giam, người đang bị áp giải, xét xử, chấp hành án phạt tù",LEGAL_CONCEPT,proposed,heading,1,387,4442
+P-1-388,Tội vi phạm quy định về giam giữ,LEGAL_CONCEPT,proposed,heading,1,388,4450
+P-1-389,Tội che giấu tội phạm,LEGAL_CONCEPT,proposed,heading,1,389,4460
+P-1-390,Tội không tố giác tội phạm,LEGAL_CONCEPT,proposed,heading,1,390,4473
+P-1-391,"Tội gây rối trật tự phiên tòa, phiên họp",LEGAL_CONCEPT,proposed,heading,1,391,4476
+P-1-393,Tội ra mệnh lệnh trái pháp luật,LEGAL_CONCEPT,proposed,heading,1,393,4488
+P-1-394,Tội chống mệnh lệnh,LEGAL_CONCEPT,proposed,heading,1,394,4497
+P-1-395,Tội chấp hành không nghiêm chỉnh mệnh lệnh,LEGAL_CONCEPT,proposed,heading,1,395,4511
+P-1-396,Tội cản trở đồng đội thực hiện nhiệm vụ,LEGAL_CONCEPT,proposed,heading,1,396,4519
+P-1-397,Tội làm nhục đồng đội,LEGAL_CONCEPT,proposed,heading,1,397,4532
+P-1-398,Tội hành hung đồng đội,LEGAL_CONCEPT,proposed,heading,1,398,4543
+P-1-399,Tội đầu hàng địch,LEGAL_CONCEPT,proposed,heading,1,399,4551
+P-1-400,Tội khai báo hoặc tự nguyện làm việc cho địch khi bị bắt làm tù binh,LEGAL_CONCEPT,proposed,heading,1,400,4562
+P-1-401,Tội bỏ vị trí chiến đấu hoặc không làm nhiệm vụ trong chiến đấu,LEGAL_CONCEPT,proposed,heading,1,401,4572
+P-1-402,Tội đào ngũ,LEGAL_CONCEPT,proposed,heading,1,402,4580
+P-1-403,Tội trốn tránh nhiệm vụ,LEGAL_CONCEPT,proposed,heading,1,403,4593
+P-1-404,Tội cố ý làm lộ bí mật công tác quân sự,LEGAL_CONCEPT,proposed,heading,1,404,4603
+P-1-405,"Tội chiếm đoạt, mua bán hoặc tiêu hủy tài liệu bí mật công tác quân sự",LEGAL_CONCEPT,proposed,heading,1,405,4610
+P-1-406,Tội vô ý làm lộ bí mật công tác quân sự,LEGAL_CONCEPT,proposed,heading,1,406,4617
+P-1-407,Tội làm mất tài liệu bí mật công tác quân sự,LEGAL_CONCEPT,proposed,heading,1,407,4624
+P-1-408,Tội báo cáo sai,LEGAL_CONCEPT,proposed,heading,1,408,4631
+P-1-409,"Tội vi phạm quy định về trực ban, trực chiến, trực chỉ huy",LEGAL_CONCEPT,proposed,heading,1,409,4638
+P-1-410,Tội vi phạm quy định về bảo vệ,LEGAL_CONCEPT,proposed,heading,1,410,4646
+P-1-411,Tội vi phạm các quy định về bảo đảm an toàn trong chiến đấu hoặc trong huấn luyện,LEGAL_CONCEPT,proposed,heading,1,411,4660
+P-1-412,"Tội vi phạm quy định về sử dụng vũ khí quân dụng, trang bị kỹ thuật quân sự",LEGAL_CONCEPT,proposed,heading,1,412,4663
+P-1-413,"Tội hủy hoại hoặc cố ý làm hư hỏng vũ khí quân dụng, trang bị kỹ thuật quân sự",LEGAL_CONCEPT,proposed,heading,1,413,4669
+P-1-414,"Tội làm mất hoặc vô ý làm hư hỏng vũ khí quân dụng, phương tiện kỹ thuật quân sự",LEGAL_CONCEPT,proposed,heading,1,414,4677
+P-1-415,Tội quấy nhiễu nhân dân,LEGAL_CONCEPT,proposed,heading,1,415,4680
+P-1-416,Tội lạm dụng nhu cầu quân sự trong khi thực hiện nhiệm vụ,LEGAL_CONCEPT,proposed,heading,1,416,4688
+P-1-417,"Tội cố ý bỏ thương binh, tử sĩ hoặc không chăm sóc, cứu chữa thương binh",LEGAL_CONCEPT,proposed,heading,1,417,4691
+P-1-418,Tội chiếm đoạt hoặc hủy hoại di vật của tử sĩ,LEGAL_CONCEPT,proposed,heading,1,418,4696
+P-1-419,Tội chiếm đoạt hoặc hủy hoại chiến lợi phẩm,LEGAL_CONCEPT,proposed,heading,1,419,4701
+P-1-420,"Tội ngược đãi tù binh, hàng binh",LEGAL_CONCEPT,proposed,heading,1,420,4713
+P-1-421,"Tội phá hoại hòa bình, gây chiến tranh xâm lược",LEGAL_CONCEPT,proposed,heading,1,421,4717
+P-1-422,Tội chống loài người,LEGAL_CONCEPT,proposed,heading,1,422,4720
+P-1-423,Tội phạm chiến tranh,LEGAL_CONCEPT,proposed,heading,1,423,4723
+P-1-424,"Tội tuyển mộ, huấn luyện hoặc sử dụng lính đánh thuê",LEGAL_CONCEPT,proposed,heading,1,424,4726
+P-1-425,Tội làm lính đánh thuê,LEGAL_CONCEPT,proposed,heading,1,425,4728
+P-2-4.1.a,Cơ quan có thẩm quyền tiến hành tố tụng,ORGANIZATION,proposed,definition,2,4.1.a,35
+P-2-4.1.b,Người có thẩm quyền tiến hành tố tụng,PERSON,proposed,definition,2,4.1.b,36
+P-2-4.1.đ,Người bị buộc tội,PERSON,proposed,definition,2,4.1.đ,39
+P-2-4.1.g,Đương sự,LEGAL_CONCEPT,proposed,definition,2,4.1.g,41
+P-2-4.1.h,Tự thú,LEGAL_CONCEPT,proposed,definition,2,4.1.h,42
+P-2-4.1.i,Đầu thú,LEGAL_CONCEPT,proposed,definition,2,4.1.i,43
+P-2-4.1.k,Áp giải,LEGAL_CONCEPT,proposed,definition,2,4.1.k,44
+P-2-4.1.l,Dẫn giải,LEGAL_CONCEPT,proposed,definition,2,4.1.l,45
+P-2-4.1.m,Danh bản,OBJECT,proposed,definition,2,4.1.m,46
+P-2-4.1.n,Chỉ bản,OBJECT,proposed,definition,2,4.1.n,47
+P-2-4.1.o,Vi phạm nghiêm trọng thủ tục tố tụng,LEGAL_CONCEPT,proposed,definition,2,4.1.o,48
+P-2-4.1.p,Viện kiểm sát có thẩm quyền,ORGANIZATION,proposed,definition,2,4.1.p,49
+P-3-20.1,Người thành niên,PERSON,proposed,definition,3,20.1,95
+P-3-21.1,Người chưa thành niên,PERSON,proposed,definition,3,21.1,98
+P-4-2.3,Biện pháp xử lý hành chính,LEGAL_CONCEPT,proposed,definition,4,2.3,30
+P-4-2.4,Biện pháp thay thế xử lý vi phạm hành chính,CATEGORY,proposed,definition,4,2.4,31
+P-4-2.6,Vi phạm hành chính nhiều lần,LEGAL_CONCEPT,proposed,definition,4,2.6,33
+P-4-2.7,Vi phạm hành chính có tổ chức,LEGAL_CONCEPT,proposed,definition,4,2.7,34
+P-4-2.9,Chỗ ở,OBJECT,proposed,definition,4,2.9,36
+P-4-2.10,Tổ chức,ORGANIZATION,proposed,definition,4,2.10,37
+P-4-2.11,Tình thế cấp thiết,LEGAL_CONCEPT,proposed,definition,4,2.11,38
+P-4-2.12,Phòng vệ chính đáng,LEGAL_CONCEPT,proposed,definition,4,2.12,39
+P-4-2.13,Sự kiện bất ngờ,LEGAL_CONCEPT,proposed,definition,4,2.13,40
+P-4-2.14,Sự kiện bất khả kháng,LEGAL_CONCEPT,proposed,definition,4,2.14,41
+P-4-2.17,Người đại diện hợp pháp,PERSON,proposed,definition,4,2.17,44

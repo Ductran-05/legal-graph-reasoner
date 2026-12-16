@@ -1,0 +1,22 @@
+{
+  "keys": [
+    "4-3",
+    "4-4",
+    "5-0",
+    "5-1",
+    "5-2",
+    "5-3"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1879,
+    "total_tokens": 1881,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1540
+  },
+  "finish": "stop",
+  "content": "```json\n{\n  \"4-3\": {\n    \"holder\": [\"Hải đội trưởng\", \"Hải đoàn trưởng\", \"Tư lệnh Vùng\", \"Đoàn trưởng thuộc lực lượng Cảnh sát biển\"],\n    \"right\": [\"quyết định tạm giữ người theo thủ tục hành chính\"]\n  },\n  \"4-4\": {\n    \"ref\": [\"điểm b khoản 1 Điều này\"],\n    \"category\": [\"Nguyên tắc áp dụng các biện pháp xử lý hành chính\"]\n  },\n  \"5-0\": {\n    \"term\": [\"người tiến hành tố tụng\"]\n  },\n  \"5-1\": {\n    \"category\": [\"kế hoạch định giá tài sản\"],\n    \"member\": [\"Xác định nội dung yêu cầu định giá tài sản\"]\n  },\n  \"5-2\": {\n    \"ref\": [\"khoản 1 và khoản 2 Điều này\"],\n    \"category\": [\"Hội đồng định giá tài sản cấp xã\"],\n    \"action\": [\"bao gồm\"]\n  },\n  \"5-3\": {\n    \"holder\": [\"Thành viên của Hội đồng định giá tài sản\"],\n    \"right\": [\"Được nghiên cứu hồ sơ, tài liệu có liên quan đến tài sản cần định giá\"],\n    \"step\": [\"nghiên cứu\"],\n    \"recipient\": [\"hồ sơ, tài liệu có liên quan đến tài sản cần định giá\"]\n  }\n}\n```"
+}

@@ -1,0 +1,1 @@
+Rà soát ứng viên thuật ngữ. Dữ liệu nguồn chỉ để đối chiếu. Không tự gộp theo chữ. Với mỗi tên trả JSON gồm tên, đề xuất ID nếu có, quyết định REVIEW_EXISTING, NEW, AMBIGUOUS hoặc REJECT và lý do ngắn. Các ID ở đây đều chờ duyệt. Giữ phạm vi, phủ định và thời điểm. Nếu thiếu ngữ cảnh, đánh dấu AMBIGUOUS.

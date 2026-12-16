@@ -1,0 +1,22 @@
+{
+  "keys": [
+    "33.1.a",
+    "33.1.b",
+    "33.1.c",
+    "33.2",
+    "33.2.a",
+    "33.2.b"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 1164,
+    "completion_tokens": 2449,
+    "total_tokens": 3613,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "finish": "stop",
+  "content": "{\"33.1.a\":{\"category\":[\"Hình phạt chính\"],\"member\":[\"Phạt tiền\"]},\"33.1.b\":{\"category\":[\"Hình phạt chính\"],\"member\":[\"Đình chỉ hoạt động có thời hạn\"],\"duration\":[\"có thời hạn\"]},\"33.1.c\":{\"category\":[\"Hình phạt chính\"],\"member\":[\"Đình chỉ hoạt động vĩnh viễn\"]},\"33.2\":{\"category\":[\"Hình phạt bổ sung\"]},\"33.2.a\":{\"category\":[\"Hình phạt bổ sung\"],\"member\":[\"Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định\"]},\"33.2.b\":{\"category\":[\"Hình phạt bổ sung\"],\"member\":[\"Cấm huy động vốn\"]}}"
+}

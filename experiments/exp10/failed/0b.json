@@ -1,0 +1,19 @@
+{
+  "keys": [
+    "6.1",
+    "19.1",
+    "19.2"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 1419,
+    "completion_tokens": 4800,
+    "total_tokens": 6219,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "finish": "length",
+  "content": null
+}

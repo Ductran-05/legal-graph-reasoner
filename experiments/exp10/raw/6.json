@@ -1,0 +1,17 @@
+{
+  "keys": [
+    "19.1"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1058,
+    "total_tokens": 1060,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 666
+  },
+  "finish": "stop",
+  "content": "I am GPT-6-luna, developed by OpenAI."
+}

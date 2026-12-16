@@ -1,0 +1,964 @@
+{
+  "new": {
+    "N172-e": [
+      "EVENT",
+      "Công nhiên chiếm đoạt tài sản"
+    ],
+    "N172-p": [
+      "PERSON",
+      "Người phạm tội"
+    ],
+    "N172-q": [
+      "PERSON",
+      "Người bị hại"
+    ],
+    "N172-x": [
+      "OBJECT",
+      "Tài sản chiếm đoạt"
+    ],
+    "N172.1-s1": [
+      "SANCTION",
+      "Cải tạo không giam giữ đến 03 năm"
+    ],
+    "N172.1-s2": [
+      "SANCTION",
+      "Phạt tù từ 06 tháng đến 03 năm"
+    ],
+    "N172.1-cond-a": [
+      "CHARACTERISTIC",
+      "Đã bị xử phạt vi phạm hành chính chiếm đoạt tài sản"
+    ],
+    "N172.1-cond-b": [
+      "CHARACTERISTIC",
+      "Đã bị kết án tội larceny hoặc related"
+    ],
+    "N172.1-cond-c": [
+      "CONSEQUENCE",
+      "Gây ảnh hưởng xấu an ninh trật tự an toàn xã hội"
+    ],
+    "N172.1-cond-d": [
+      "CHARACTERISTIC",
+      "Tài sản là phương tiện kiếm sống chính"
+    ],
+    "N172.1-past": [
+      "EVENT",
+      "Xử phạt vi phạm hành chính chiếm đoạt tài sản"
+    ],
+    "N172.1-b-past": [
+      "EVENT",
+      "Kết án tội chiếm đoạt tài sản trước đó"
+    ],
+    "N172.2-s1": [
+      "SANCTION",
+      "Phạt tù từ 02 năm đến 07 năm"
+    ],
+    "N172.2-cond-a": [
+      "QUANTITY",
+      "Giá trị tài sản 50-200 triệu đồng"
+    ],
+    "N172.2-cond-b": [
+      "ACTION",
+      "Hành hung để tẩu thoát"
+    ],
+    "N172.2-cond-c": [
+      "LEGAL_CONCEPT",
+      "Tái phạm nguy hiểm"
+    ],
+    "N172.2-cond-d": [
+      "CHARACTERISTIC",
+      "Tài sản là hàng cứu trợ"
+    ],
+    "N172.3-s1": [
+      "SANCTION",
+      "Phạt tù từ 07 năm đến 15 năm"
+    ],
+    "N172.3-cond-a": [
+      "QUANTITY",
+      "Giá trị tài sản 200-500 triệu đồng"
+    ],
+    "N172.3-cond-c": [
+      "ACTION",
+      "Lợi dụng thiên tai dịch bệnh"
+    ],
+    "N172.4-s1": [
+      "SANCTION",
+      "Phạt tù từ 12 năm đến 20 năm"
+    ],
+    "N172.4-cond-a": [
+      "QUANTITY",
+      "Giá trị tài sản 500 triệu đồng trở lên"
+    ],
+    "N172.4-cond-c": [
+      "ACTION",
+      "Lợi dụng hoàn cảnh chiến tranh tình trạng khẩn cấp"
+    ],
+    "N172.5-s1": [
+      "SANCTION",
+      "Phạt tiền 10-100 triệu đồng"
+    ],
+    "N174-e": [
+      "EVENT",
+      "Lừa đảo chiếm đoạt tài sản"
+    ],
+    "N174-p": [
+      "PERSON",
+      "Người phạm tội"
+    ],
+    "N174-q": [
+      "PERSON",
+      "Người bị hại"
+    ],
+    "N174-x": [
+      "OBJECT",
+      "Tài sản chiếm đoạt"
+    ],
+    "N174.1-s1": [
+      "SANCTION",
+      "Cải tạo không giam giữ đến 03 năm"
+    ],
+    "N174.1-s2": [
+      "SANCTION",
+      "Phạt tù từ 06 tháng đến 03 năm"
+    ],
+    "N174.1-cond-a": [
+      "CHARACTERISTIC",
+      "Đã bị xử phạt vi phạm hành chính chiếm đoạt"
+    ],
+    "N174.1-cond-b": [
+      "CHARACTERISTIC",
+      "Đã bị kết án tội lừa đảo hoặc related"
+    ],
+    "N174.1-cond-c": [
+      "CONSEQUENCE",
+      "Gây ảnh hưởng xấu an ninh trật tự"
+    ],
+    "N174.1-cond-d": [
+      "CHARACTERISTIC",
+      "Tài sản là phương tiện kiếm sống chính"
+    ],
+    "N174.2-s1": [
+      "SANCTION",
+      "Phạt tù từ 02 năm đến 07 năm"
+    ],
+    "N174.2-cond-a": [
+      "CHARACTERISTIC",
+      "Có tổ chức"
+    ],
+    "N174.2-cond-b": [
+      "CHARACTERISTIC",
+      "Có tính chất chuyên nghiệp"
+    ],
+    "N174.2-cond-c": [
+      "QUANTITY",
+      "Giá trị tài sản 50-200 triệu đồng"
+    ],
+    "N174.2-cond-d": [
+      "LEGAL_CONCEPT",
+      "Tái phạm nguy hiểm"
+    ],
+    "N174.2-cond-e": [
+      "ACTION",
+      "Lợi dụng chức vụ quyền hạn"
+    ],
+    "N174.2-cond-f": [
+      "ACTION",
+      "Dùng thủ đoạn xảo quyệt"
+    ],
+    "N174.3-s1": [
+      "SANCTION",
+      "Phạt tù từ 07 năm đến 15 năm"
+    ],
+    "N174.3-cond-a": [
+      "QUANTITY",
+      "Giá trị tài sản 200-500 triệu đồng"
+    ],
+    "N174.3-cond-c": [
+      "ACTION",
+      "Lợi dụng thiên tai dịch bệnh"
+    ],
+    "N174.4-s1": [
+      "SANCTION",
+      "Phạt tù từ 12 năm đến 20 năm"
+    ],
+    "N174.4-s2": [
+      "SANCTION",
+      "Tù chung thân"
+    ],
+    "N174.4-cond-a": [
+      "QUANTITY",
+      "Giá trị tài sản 500 triệu đồng trở lên"
+    ],
+    "N174.4-cond-c": [
+      "ACTION",
+      "Lợi dụng hoàn cảnh chiến tranh"
+    ],
+    "N174.5-s1": [
+      "SANCTION",
+      "Phạt tiền 10-100 triệu đồng"
+    ],
+    "N174.5-s2": [
+      "SANCTION",
+      "Cấm đảm nhiệm chức vụ 1-5 năm"
+    ],
+    "N174.5-s3": [
+      "SANCTION",
+      "Cấm hành nghề 1-5 năm"
+    ],
+    "N174.5-s4": [
+      "SANCTION",
+      "Tịch thu một phần toàn bộ tài sản"
+    ]
+  },
+  "edges": [
+    [
+      "172",
+      "172",
+      "MENTIONS",
+      "P-1-172"
+    ],
+    [
+      "172.1",
+      "172.1",
+      "THUOC",
+      "172"
+    ],
+    [
+      "172.1",
+      "172.1",
+      "DESCRIBES",
+      "N172-e"
+    ],
+    [
+      "172.1",
+      "172.1",
+      "HAS_SANCTION",
+      "N172.1-s1"
+    ],
+    [
+      "172.1",
+      "172.1",
+      "HAS_SANCTION",
+      "N172.1-s2"
+    ],
+    [
+      "172.1",
+      "N172-x",
+      "HAS_VALUE",
+      [
+        2000000,
+        50000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "172.1",
+      "N172.1",
+      "REQUIRES",
+      "N172.1-cond-a"
+    ],
+    [
+      "172.1",
+      "N172.1",
+      "REQUIRES",
+      "N172.1-cond-b"
+    ],
+    [
+      "172.1",
+      "N172.1",
+      "REQUIRES",
+      "N172.1-cond-c"
+    ],
+    [
+      "172.1",
+      "N172.1",
+      "REQUIRES",
+      "N172.1-cond-d"
+    ],
+    [
+      "172.1.a",
+      "172.1.a",
+      "THUOC",
+      "172.1"
+    ],
+    [
+      "172.1.a",
+      "N172.1-cond-a",
+      "INSTANCE_OF",
+      "C0011"
+    ],
+    [
+      "172.1.a",
+      "N172.1-past",
+      "HAS_ACTION",
+      "C0012"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "THUOC",
+      "172.1"
+    ],
+    [
+      "172.1.b",
+      "N172.1-b-past",
+      "BEFORE",
+      "N172-e"
+    ],
+    [
+      "172.1.c",
+      "172.1.c",
+      "THUOC",
+      "172.1"
+    ],
+    [
+      "172.1.c",
+      "N172.1-cond-c",
+      "CAUSES",
+      "N172-e"
+    ],
+    [
+      "172.1.d",
+      "172.1.d",
+      "THUOC",
+      "172.1"
+    ],
+    [
+      "172.1.d",
+      "N172-q",
+      "POSSESSES",
+      "N172-x"
+    ],
+    [
+      "172.1.d",
+      "N172-x",
+      "HAS_STATE",
+      "N172.1-cond-d"
+    ],
+    [
+      "172.2",
+      "172.2",
+      "THUOC",
+      "172"
+    ],
+    [
+      "172.2",
+      "172.2",
+      "HAS_SANCTION",
+      "N172.2-s1"
+    ],
+    [
+      "172.2",
+      "N172.2-s1",
+      "HAS_TIME",
+      [
+        24,
+        84,
+        true,
+        true
+      ]
+    ],
+    [
+      "172.2.a",
+      "172.2.a",
+      "THUOC",
+      "172.2"
+    ],
+    [
+      "172.2.a",
+      "N172-x",
+      "HAS_VALUE",
+      [
+        50000000,
+        200000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "172.2.b",
+      "172.2.b",
+      "THUOC",
+      "172.2"
+    ],
+    [
+      "172.2.b",
+      "N172-e",
+      "HAS_ACTION",
+      "N172.2-cond-b"
+    ],
+    [
+      "172.2.c",
+      "172.2.c",
+      "THUOC",
+      "172.2"
+    ],
+    [
+      "172.2.c",
+      "172.2.c",
+      "REQUIRES",
+      "N172.2-cond-c"
+    ],
+    [
+      "172.2.d",
+      "172.2.d",
+      "THUOC",
+      "172.2"
+    ],
+    [
+      "172.2.d",
+      "N172-x",
+      "HAS_CHARACTERISTIC",
+      "N172.2-cond-d"
+    ],
+    [
+      "172.2.đ",
+      "172.2.đ",
+      "THUOC",
+      "172.2"
+    ],
+    [
+      "172.3",
+      "172.3",
+      "THUOC",
+      "172"
+    ],
+    [
+      "172.3",
+      "172.3",
+      "HAS_SANCTION",
+      "N172.3-s1"
+    ],
+    [
+      "172.3",
+      "N172.3-s1",
+      "HAS_TIME",
+      [
+        84,
+        180,
+        true,
+        true
+      ]
+    ],
+    [
+      "172.3.a",
+      "172.3.a",
+      "THUOC",
+      "172.3"
+    ],
+    [
+      "172.3.a",
+      "N172-x",
+      "HAS_VALUE",
+      [
+        200000000,
+        500000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "172.3.b",
+      "172.3.b",
+      "THUOC",
+      "172.3"
+    ],
+    [
+      "172.3.c",
+      "172.3.c",
+      "THUOC",
+      "172.3"
+    ],
+    [
+      "172.3.c",
+      "172.3.c",
+      "REQUIRES",
+      "N172.3-cond-c"
+    ],
+    [
+      "172.4",
+      "172.4",
+      "THUOC",
+      "172"
+    ],
+    [
+      "172.4",
+      "172.4",
+      "HAS_SANCTION",
+      "N172.4-s1"
+    ],
+    [
+      "172.4",
+      "N172.4-s1",
+      "HAS_TIME",
+      [
+        144,
+        240,
+        true,
+        true
+      ]
+    ],
+    [
+      "172.4.a",
+      "172.4.a",
+      "THUOC",
+      "172.4"
+    ],
+    [
+      "172.4.a",
+      "N172-x",
+      "HAS_VALUE",
+      [
+        500000000,
+        null,
+        true,
+        false
+      ]
+    ],
+    [
+      "172.4.b",
+      "172.4.b",
+      "THUOC",
+      "172.4"
+    ],
+    [
+      "172.4.c",
+      "172.4.c",
+      "THUOC",
+      "172.4"
+    ],
+    [
+      "172.4.c",
+      "172.4.c",
+      "REQUIRES",
+      "N172.4-cond-c"
+    ],
+    [
+      "172.5",
+      "172.5",
+      "THUOC",
+      "172"
+    ],
+    [
+      "172.5",
+      "172.5",
+      "HAS_SANCTION",
+      "N172.5-s1"
+    ],
+    [
+      "172.5",
+      "N172.5-s1",
+      "HAS_VALUE",
+      [
+        10000000,
+        100000000,
+        true,
+        true
+      ]
+    ],
+    [
+      "174",
+      "174",
+      "MENTIONS",
+      "P-1-174"
+    ],
+    [
+      "174.1",
+      "174.1",
+      "THUOC",
+      "174"
+    ],
+    [
+      "174.1",
+      "174.1",
+      "DESCRIBES",
+      "N174-e"
+    ],
+    [
+      "174.1",
+      "174.1",
+      "HAS_SANCTION",
+      "N174.1-s1"
+    ],
+    [
+      "174.1",
+      "174.1",
+      "HAS_SANCTION",
+      "N174.1-s2"
+    ],
+    [
+      "174.1",
+      "N174-e",
+      "HAS_METHOD",
+      "C0021"
+    ],
+    [
+      "174.1",
+      "N174-x",
+      "HAS_VALUE",
+      [
+        2000000,
+        50000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "174.1",
+      "174.1",
+      "REQUIRES",
+      "N174.1-cond-a"
+    ],
+    [
+      "174.1",
+      "174.1",
+      "REQUIRES",
+      "N174.1-cond-b"
+    ],
+    [
+      "174.1",
+      "174.1",
+      "REQUIRES",
+      "N174.1-cond-c"
+    ],
+    [
+      "174.1",
+      "174.1",
+      "REQUIRES",
+      "N174.1-cond-d"
+    ],
+    [
+      "174.1.a",
+      "174.1.a",
+      "THUOC",
+      "174.1"
+    ],
+    [
+      "174.1.a",
+      "N174.1-cond-a",
+      "INSTANCE_OF",
+      "C0011"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "THUOC",
+      "174.1"
+    ],
+    [
+      "174.1.c",
+      "174.1.c",
+      "THUOC",
+      "174.1"
+    ],
+    [
+      "174.1.c",
+      "N174.1-cond-c",
+      "CAUSES",
+      "N174-e"
+    ],
+    [
+      "174.1.d",
+      "174.1.d",
+      "THUOC",
+      "174.1"
+    ],
+    [
+      "174.1.d",
+      "N174-q",
+      "POSSESSES",
+      "N174-x"
+    ],
+    [
+      "174.2",
+      "174.2",
+      "THUOC",
+      "174"
+    ],
+    [
+      "174.2",
+      "174.2",
+      "HAS_SANCTION",
+      "N174.2-s1"
+    ],
+    [
+      "174.2",
+      "N174.2-s1",
+      "HAS_TIME",
+      [
+        24,
+        84,
+        true,
+        true
+      ]
+    ],
+    [
+      "174.2.a",
+      "174.2.a",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.a",
+      "174.2.a",
+      "REQUIRES",
+      "N174.2-cond-a"
+    ],
+    [
+      "174.2.b",
+      "174.2.b",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.b",
+      "174.2.b",
+      "REQUIRES",
+      "N174.2-cond-b"
+    ],
+    [
+      "174.2.c",
+      "174.2.c",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.c",
+      "N174-x",
+      "HAS_VALUE",
+      [
+        50000000,
+        200000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "174.2.d",
+      "174.2.d",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.d",
+      "174.2.d",
+      "REQUIRES",
+      "N174.2-cond-d"
+    ],
+    [
+      "174.2.đ",
+      "174.2.đ",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.đ",
+      "N174-p",
+      "HAS_CHARACTERISTIC",
+      "N174.2-cond-e"
+    ],
+    [
+      "174.2.e",
+      "174.2.e",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.2.e",
+      "N174-e",
+      "HAS_METHOD",
+      "N174.2-cond-f"
+    ],
+    [
+      "174.2.g",
+      "174.2.g",
+      "THUOC",
+      "174.2"
+    ],
+    [
+      "174.3",
+      "174.3",
+      "THUOC",
+      "174"
+    ],
+    [
+      "174.3",
+      "174.3",
+      "HAS_SANCTION",
+      "N174.3-s1"
+    ],
+    [
+      "174.3",
+      "N174.3-s1",
+      "HAS_TIME",
+      [
+        84,
+        180,
+        true,
+        true
+      ]
+    ],
+    [
+      "174.3.a",
+      "174.3.a",
+      "THUOC",
+      "174.3"
+    ],
+    [
+      "174.3.a",
+      "N174-x",
+      "HAS_VALUE",
+      [
+        200000000,
+        500000000,
+        true,
+        false
+      ]
+    ],
+    [
+      "174.3.b",
+      "174.3.b",
+      "THUOC",
+      "174.3"
+    ],
+    [
+      "174.3.c",
+      "174.3.c",
+      "THUOC",
+      "174.3"
+    ],
+    [
+      "174.3.c",
+      "174.3.c",
+      "REQUIRES",
+      "N174.3-cond-c"
+    ],
+    [
+      "174.4",
+      "174.4",
+      "THUOC",
+      "174"
+    ],
+    [
+      "174.4",
+      "174.4",
+      "HAS_SANCTION",
+      "N174.4-s1"
+    ],
+    [
+      "174.4",
+      "174.4",
+      "HAS_SANCTION",
+      "N174.4-s2"
+    ],
+    [
+      "174.4",
+      "N174.4-s1",
+      "HAS_TIME",
+      [
+        144,
+        240,
+        true,
+        true
+      ]
+    ],
+    [
+      "174.4.a",
+      "174.4.a",
+      "THUOC",
+      "174.4"
+    ],
+    [
+      "174.4.a",
+      "N174-x",
+      "HAS_VALUE",
+      [
+        500000000,
+        null,
+        true,
+        false
+      ]
+    ],
+    [
+      "174.4.b",
+      "174.4.b",
+      "THUOC",
+      "174.4"
+    ],
+    [
+      "174.4.c",
+      "174.4.c",
+      "THUOC",
+      "174.4"
+    ],
+    [
+      "174.4.c",
+      "174.4.c",
+      "REQUIRES",
+      "N174.4-cond-c"
+    ],
+    [
+      "174.5",
+      "174.5",
+      "THUOC",
+      "174"
+    ],
+    [
+      "174.5",
+      "174.5",
+      "HAS_SANCTION",
+      "N174.5-s1"
+    ],
+    [
+      "174.5",
+      "174.5",
+      "HAS_SANCTION",
+      "N174.5-s2"
+    ],
+    [
+      "174.5",
+      "174.5",
+      "HAS_SANCTION",
+      "N174.5-s3"
+    ],
+    [
+      "174.5",
+      "174.5",
+      "HAS_SANCTION",
+      "N174.5-s4"
+    ],
+    [
+      "174.5",
+      "N174.5-s1",
+      "HAS_VALUE",
+      [
+        10000000,
+        100000000,
+        true,
+        true
+      ]
+    ],
+    [
+      "174.5",
+      "N174.5-s2",
+      "HAS_TIME",
+      [
+        12,
+        60,
+        true,
+        true
+      ]
+    ],
+    [
+      "174.5",
+      "N174.5-s3",
+      "HAS_TIME",
+      [
+        12,
+        60,
+        true,
+        true
+      ]
+    ]
+  ]
+}

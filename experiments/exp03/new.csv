@@ -1,0 +1,932 @@
+﻿A,B,cosine,B trong A,A trong B,Gần chữ cũ,Đã xét vòng 4,Loại A,Loại B,Tệp A,Đơn vị A,Dòng A,Tệp B,Đơn vị B,Dòng B
+thời hạn kháng cáo đối với bản án sơ thẩm,thời hạn kháng cáo đối với quyết định sơ thẩm,0.976668,1,1,0,0,TIME,TIME,2,333.1,2381,2,333.2,2382
+người phiên dịch,người dịch thuật,0.974058,1,1,0,0,PERSON,PERSON,1,382.1,4412,1,382.1,4412
+người tố cáo,người tố giác,0.969852,1,1,0,0,PERSON,PERSON,2,479.1,3120,1,369.2.d,4242
+quyền chiếm hữu,quyền sở hữu,0.964334,1,1,0,0,RIGHT,RIGHT,3,158,812,3,106.1,537
+hội đồng xét xử phúc thẩm,hội đồng phúc thẩm,0.960290,1,1,0,0,ORGANIZATION,ORGANIZATION,2,254.2,1943,2,361.1,2539
+tội cướp giật tài sản,tội cướp tài sản,0.958785,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,171,1199,1,168,1140
+hành vi vi phạm hành chính,hành vi vi phạm pháp luật,0.949481,1,1,0,0,ACTION,ACTION,4,10.1.c,111,1,361.2.e,4155
+tội vi phạm các quy định về quản lý đất đai,tội vi phạm các quy định về sử dụng đất đai,0.949129,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,229,2061,1,228,2054
+tội ra bản án trái pháp luật,tội ra quyết định trái pháp luật,0.942362,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,370,4250,1,371,4267
+tội cưỡng dâm,tội hiếp dâm,0.940881,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,143,813,1,141,774
+cơ quan có thẩm quyền tiến hành tố tụng,người có thẩm quyền tiến hành tố tụng,0.937147,1,1,0,0,ORGANIZATION,PERSON,2,4.1.a,35,2,4.1.b,36
+hành vi vi phạm,hành vi xâm phạm,0.934915,1,1,0,0,ACTION,ACTION,3,169,855,9,2.1.c,21
+hành vi vi phạm hành chính,vi phạm hành chính,0.934281,2,1,0,0,ACTION,ACTION,4,10.1.c,111,4,2.1,28
+người bị tố cáo,người bị buộc tội,0.933887,2,1,0,0,PERSON,PERSON,2,480.1,3130,2,4.1.đ,39
+thời hiệu thi hành quyết định xử phạt vi phạm hành chính,thời hiệu xử phạt vi phạm hành chính,0.932314,1,1,0,0,TIME,TIME,4,74.1,501,4,6.1.a,77
+người đại diện,đại diện,0.932125,1,1,0,0,PERSON,LEGAL_CONCEPT,2,260.2.đ,1989,3,134.1,656
+hành vi vi phạm pháp luật,hành vi trái pháp luật,0.931838,2,1,0,0,ACTION,ACTION,1,361.2.e,4155,1,330.1,3870
+người khuyết tật nặng,người khuyết tật đặc biệt nặng,0.931638,1,1,0,0,PERSON,PERSON,7,2.14.a,64,7,2.14.b,65
+tội phạm rất nghiêm trọng,tội phạm đặc biệt nghiêm trọng,0.931477,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,9.1.c,66,1,9.1.d,67
+sở hữu chung của cộng đồng,tài sản chung của cộng đồng,0.925920,1,1,0,0,LEGAL_CONCEPT,OBJECT,3,211.1,990,3,211.3,992
+tội cướp tài sản,tội trộm cắp tài sản,0.925884,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,168,1140,1,173,1242
+hành vi vi phạm pháp luật,hành vi vi phạm,0.922997,3,2,0,0,ACTION,ACTION,1,361.2.e,4155,3,169,855
+"tội lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi","tội lợi dụng ảnh hưởng đối với người có chức vụ, quyền hạn để trục lợi",0.922787,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,358,4099,1,366,4207
+tội nhận hối lộ,tội đưa hối lộ,0.921304,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,354,4042,1,364,4173
+tội cướp giật tài sản,tội trộm cắp tài sản,0.920928,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,171,1199,1,173,1242
+người giám hộ,người được giám hộ,0.920423,1,1,0,0,PERSON,CATEGORY,3,42.1,225,3,47.1,242
+đồng phạm,người đồng phạm,0.919170,1,1,0,0,LEGAL_CONCEPT,PERSON,1,17.1,93,1,17.3,95
+người khiếu nại,người kháng cáo,0.917847,2,1,0,0,PERSON,PERSON,1,166.1.b,1123,2,255.2,1956
+người tham gia tố tụng,người tham gia phiên tòa,0.916890,1,1,0,0,LEGAL_CONCEPT,PERSON,1,376.1.b,4336,1,391.1,4477
+người đang chiếm hữu,người chiếm hữu,0.915603,1,1,0,0,PERSON,PERSON,3,314.1,1418,3,166.1,848
+người bị tố cáo,người tố giác,0.912561,3,2,0,0,PERSON,PERSON,2,480.1,3130,1,369.2.d,4242
+"tội tổ chức, môi giới cho người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép","tội tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại việt nam trái phép",0.912560,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,349,3989,1,348,3975
+người chưa thành niên,người thành niên,0.911587,1,1,0,0,PERSON,PERSON,2,330.2,2361,3,20.1,95
+hành vi vi phạm hành chính,hành vi vi phạm,0.911306,3,3,0,0,ACTION,ACTION,4,10.1.c,111,3,169,855
+người vi phạm,người vi phạm hành chính,0.911023,1,1,0,0,PERSON,PERSON,2,160.3.d,1321,4,9.5,103
+người tố giác,người khiếu nại,0.910320,3,3,0,0,PERSON,PERSON,1,369.2.d,4242,1,166.1.b,1123
+tội tổ chức đua xe trái phép,tội đua xe trái phép,0.909248,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,265,2865,1,266,2888
+tội dâm ô đối với người dưới 16 tuổi,tội hiếp dâm người dưới 16 tuổi,0.908221,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,146,857,1,142,793
+dùng thủ đoạn tinh vi để phạm tội,dùng thủ đoạn xảo quyệt để phạm tội,0.906830,1,1,0,0,METHOD,METHOD,7,4.12.a,140,7,4.12.b,141
+việc định giá tài sản,việc định đoạt tài sản,0.905442,1,1,0,0,ACTION,ACTION,5,20.2,185,3,506.2,2179
+tội phạm nghiêm trọng,tội phạm đặc biệt nghiêm trọng,0.904445,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,9.1.b,65,1,9.1.d,67
+người tố giác,người tố giác tội phạm,0.902751,4,1,0,0,PERSON,PERSON,1,369.2.d,4242,2,484.1.a,3167
+tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,0.899889,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,138,755,1,139,761
+hành vi vi phạm pháp luật,vi phạm hành chính,0.898826,4,2,0,0,ACTION,ACTION,1,361.2.e,4155,4,2.1,28
+làm giảm bớt tác hại của tội phạm,ngăn chặn tác hại của tội phạm,0.898449,1,1,0,0,ACTION,ACTION,7,2.1.b,17,7,2.1.a,16
+phạt vi phạm,xử phạt vi phạm hành chính,0.898160,1,1,0,0,LEGAL_CONCEPT,ACTION,3,418.1,1827,4,2.2,29
+chậm thực hiện nghĩa vụ,chậm tiếp nhận việc thực hiện nghĩa vụ,0.897653,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,353.1,1589,3,355.1,1596
+người làm chứng,người chứng kiến,0.897545,1,1,0,0,PERSON,PERSON,1,382.1,4412,2,128.4.c,1105
+giám hộ,người giám hộ,0.896352,1,2,0,0,LEGAL_CONCEPT,PERSON,3,46.1,237,3,42.1,225
+dùng thủ đoạn tàn ác để phạm tội,dùng thủ đoạn xảo quyệt để phạm tội,0.895254,1,2,0,0,METHOD,METHOD,7,4.12.c,142,7,4.12.b,141
+thành khẩn khai báo,người phạm tội thành khẩn khai báo,0.894617,1,1,0,0,ACTION,PERSON,7,5.4,158,7,2.17.a,77
+tội cưỡng đoạt tài sản,tội tham ô tài sản,0.894600,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,170,1183,1,353,4022
+sở hữu chung,sở hữu chung hợp nhất,0.893472,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,207.1,978,3,210.1,986
+tội vi phạm quy định về xây dựng gây hậu quả nghiêm trọng,tội vi phạm quy định về đầu tư công trình xây dựng gây hậu quả nghiêm trọng,0.893303,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,298,3365,1,224,1994
+người tố cáo,người tố giác tội phạm,0.892976,3,2,0,0,PERSON,PERSON,2,479.1,3120,2,484.1.a,3167
+tội chiếm giữ trái phép tài sản,tội sử dụng trái phép tài sản,0.892326,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,176,1300,1,177,1303
+người tố giác,người kháng cáo,0.892142,5,2,0,0,PERSON,PERSON,1,369.2.d,4242,2,255.2,1956
+người tố cáo,người kháng cáo,0.892084,4,3,0,0,PERSON,PERSON,2,479.1,3120,2,255.2,1956
+người giám hộ,người giám sát việc giám hộ,0.891873,3,1,0,0,PERSON,PERSON,3,42.1,225,3,51.1,263
+động sản,bất động sản,0.891596,1,1,0,0,OBJECT,CATEGORY,3,107.2,546,3,107.1,541
+hành vi phạm tội,hành vi vi phạm,0.891519,1,4,0,0,ACTION,ACTION,1,1,18,3,169,855
+động sản,tài sản,0.891181,2,1,0,0,OBJECT,OBJECT,3,107.2,546,1,172.1.d,1226
+tội hiếp dâm người dưới 16 tuổi,tội sử dụng người dưới 16 tuổi vào mục đích khiêu dâm,0.890915,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,142,793,1,147,870
+tội lạm quyền trong khi thi hành công vụ,"tội lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ",0.890491,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,357,4090,1,356,4082
+tội trốn tránh nghĩa vụ quân sự,tội trốn tránh nhiệm vụ,0.890284,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,332,3880,1,403,4593
+người tố cáo,người khiếu nại,0.889327,5,4,0,0,PERSON,PERSON,2,479.1,3120,1,166.1.b,1123
+quyền công dân,quyền dân sự,0.889312,1,1,0,0,RIGHT,RIGHT,1,1,18,3,10,55
+người phạm tội,người phạm tội gây ra,0.888261,1,1,0,0,PERSON,PERSON,1,126,663,7,2.11,57
+thời hạn kháng cáo,thời hiệu khiếu nại,0.887439,1,1,0,0,TIME,TIME,2,333,2380,2,471.1,3064
+thời hiệu,thời hạn,0.887387,1,1,0,0,TIME,TIME,3,149.1,763,3,144.1,727
+"tội hủy hoại hoặc cố ý làm hư hỏng vũ khí quân dụng, trang bị kỹ thuật quân sự","tội làm mất hoặc vô ý làm hư hỏng vũ khí quân dụng, phương tiện kỹ thuật quân sự",0.886373,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,413,4669,1,414,4677
+quyền dân sự,quyền nhân dân,0.885806,2,1,0,0,RIGHT,RIGHT,3,10,55,1,109,560
+tội hành hung đồng đội,tội làm nhục đồng đội,0.884639,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,398,4543,1,397,4532
+chiếm hữu,quyền chiếm hữu,0.882886,1,2,0,0,LEGAL_CONCEPT,RIGHT,3,179.1,893,3,158,812
+thời hiệu áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc,thời hiệu áp dụng biện pháp đưa vào trường giáo dưỡng,0.881648,1,1,0,0,TIME,TIME,4,6.2.c,88,4,6.2.b,87
+quyền con người,quyền nhân dân,0.881605,1,2,0,0,RIGHT,RIGHT,1,1,18,1,109,560
+tội sử dụng trái phép chất ma túy,tội sử dụng trái phép tài sản,0.881488,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,256a,2723,1,177,1303
+người có thẩm quyền thuộc viện kiểm sát nhân dân,người có thẩm quyền thuộc tòa án nhân dân,0.880405,1,1,0,0,PERSON,PERSON,4,37a.1.n,304,4,37a.1.m,303
+tội hành hạ người khác,tội làm nhục người khác,0.880074,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,140,768,1,155,993
+tội vi phạm quy định về điều khiển tàu bay,tội điều khiển tàu bay vi phạm quy định về hàng không của nước cộng hòa xã hội chủ nghĩa việt nam,0.880014,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,277,3072,1,283,3170
+sở hữu chung hỗn hợp,sở hữu chung hợp nhất,0.879542,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,215.1,1008,3,210.1,986
+thời điểm giao kết hợp đồng bằng lời nói,thời điểm giao kết hợp đồng bằng văn bản,0.879463,1,1,0,0,TIME,TIME,3,400.3,1760,3,400.4,1761
+cấm huy động vốn,thời hạn cấm huy động vốn,0.879394,1,1,0,0,SANCTION,TIME,1,33.2.b,188,1,81.4,497
+quyền công dân,quyền nhân dân,0.878443,2,3,0,0,RIGHT,RIGHT,1,1,18,1,109,560
+tội buôn lậu,tội mua bán người,0.878165,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,188,1374,1,150,907
+tội môi giới hối lộ,tội môi giới mại dâm,0.878089,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,365,4190,1,328,3843
+thiệt hại do sức khỏe bị xâm phạm,thiệt hại do tính mạng bị xâm phạm,0.877795,1,1,0,0,CATEGORY,CATEGORY,3,590.1,2523,3,591.1,2530
+tội chiếm đoạt người dưới 16 tuổi,tội hiếp dâm người dưới 16 tuổi,0.877635,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,153,961,1,142,793
+cấm huy động vốn,các hình thức cấm huy động vốn,0.877406,2,1,0,0,SANCTION,CATEGORY,1,33.2.b,188,1,81.2,490
+quyền sử dụng giấy phép,quyền sử dụng,0.876352,1,1,0,0,RIGHT,RIGHT,4,125.7,846,3,158,812
+tội gây rối trật tự công cộng,tội phá rối an ninh,0.875949,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,318,3703,1,118,616
+tội ra bản án trái pháp luật,tội ra mệnh lệnh trái pháp luật,0.875917,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,370,4250,1,393,4488
+tội lạm dụng tín nhiệm chiếm đoạt tài sản,tội lừa đảo chiếm đoạt tài sản,0.875888,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,175,1287,1,174,1264
+hành vi vi phạm pháp luật,hành vi phạm tội,0.875869,5,2,0,0,ACTION,ACTION,1,361.2.e,4155,1,1,18
+người giám sát việc giám hộ,người được giám hộ,0.874075,2,2,0,0,PERSON,CATEGORY,3,51.1,263,3,47.1,242
+"tội bắt, giữ hoặc giam người trái pháp luật","tội lợi dụng chức vụ, quyền hạn bắt, giữ, giam người trái pháp luật",0.873528,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,157,1027,1,377,4349
+quyền yêu cầu,quyền khiếu nại,0.873264,1,1,0,0,RIGHT,RIGHT,2,267.8,2038,1,166,1120
+"tội làm lây lan dịch bệnh nguy hiểm cho động vật, thực vật",tội làm lây lan dịch bệnh truyền nhiễm nguy hiểm cho người,0.872721,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,241,2300,1,240,2288
+tịch thu tang vật,tịch thu tài sản,0.872692,1,1,0,0,SANCTION,SANCTION,6,29.4.b,710,1,32.2.đ,177
+quyền sử dụng đất,quyền sở hữu,0.872315,1,2,0,0,RIGHT,RIGHT,3,115,576,3,106.1,537
+tội cướp tài sản,tội cưỡng đoạt tài sản,0.872263,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,168,1140,1,170,1183
+tội gian lận bảo hiểm y tế,tội gian lận trong kinh doanh bảo hiểm,0.872120,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,215,1858,1,213,1822
+người chưa thành niên,người chưa đủ 18 tuổi,0.871262,2,1,0,0,PERSON,PERSON,2,330.2,2361,4,94.2.b,640
+người phạm tội,người bị buộc tội,0.870771,2,3,0,0,PERSON,PERSON,1,126,663,2,4.1.đ,39
+hành vi vi phạm hành chính,hành vi trái pháp luật,0.869777,4,2,0,0,ACTION,ACTION,4,10.1.c,111,1,330.1,3870
+người bào chữa,người được bảo vệ,0.869526,1,1,0,0,PERSON,PERSON,1,375.1,4323,2,484.2,3171
+giữa năm,giữa tháng,0.869480,1,1,0,0,TIME,TIME,3,146.3.b,748,3,146.2.b,744
+người che giấu tội phạm,tội che giấu tội phạm,0.869411,1,1,0,0,PERSON,LEGAL_CONCEPT,1,18.2,103,1,389,4460
+người bị khiếu nại,người bị tố cáo,0.868687,2,4,0,0,PERSON,PERSON,2,473.1,3077,2,480.1,3130
+tội cưỡng đoạt tài sản,tội lừa đảo chiếm đoạt tài sản,0.868143,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,170,1183,1,174,1264
+sở hữu chung,sở hữu chung hỗn hợp,0.867850,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,207.1,978,3,215.1,1008
+quyền hưởng dụng,quyền sử dụng,0.867586,1,2,0,0,RIGHT,RIGHT,3,159.2.b,817,3,158,812
+tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,tội vô ý làm chết người do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,0.866577,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,139,761,1,129,675
+người được bảo vệ,người được giám hộ,0.866105,2,3,0,0,PERSON,CATEGORY,2,484.2,3171,3,47.1,242
+người phạm tội,tội phạm,0.865799,3,1,0,0,PERSON,LEGAL_CONCEPT,1,126,663,1,8.1,60
+sở hữu chung,sở hữu chung của cộng đồng,0.865756,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,207.1,978,3,211.1,990
+viện kiểm sát,viện kiểm sát có thẩm quyền,0.864633,1,1,0,0,ORGANIZATION,ORGANIZATION,2,34.1.b,162,2,4.1.p,49
+quyền sở hữu trí tuệ,quyền sở hữu,0.864284,1,3,0,0,RIGHT,RIGHT,1,82.3.c,507,3,106.1,537
+thời hiệu khiếu nại,thời hiệu khởi kiện,0.864198,2,1,0,0,TIME,TIME,2,471.1,3064,3,150.3,770
+tội dâm ô đối với người dưới 16 tuổi,tội sử dụng người dưới 16 tuổi vào mục đích khiêu dâm,0.863705,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,146,857,1,147,870
+tội ra mệnh lệnh trái pháp luật,tội ra quyết định trái pháp luật,0.863268,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,393,4488,1,371,4267
+nguồn tin về tội phạm,tin báo về tội phạm,0.862630,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,2,4.1.d,38,2,144.2,1214
+người bị khiếu nại,người kháng cáo,0.861672,3,4,0,0,PERSON,PERSON,2,473.1,3077,2,255.2,1956
+người vi phạm,người phạm tội,0.861344,2,4,0,0,PERSON,PERSON,2,160.3.d,1321,1,126,663
+"cơ quan, tổ chức, đơn vị nhà nước","cơ quan, tổ chức",0.860965,1,1,0,0,CATEGORY,LEGAL_CONCEPT,8,2.2,17,8,2.1,16
+"tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản",tội lạm dụng tín nhiệm chiếm đoạt tài sản,0.860804,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,355,4062,1,175,1287
+hành vi phạm tội,hành vi xâm phạm,0.860611,3,2,0,0,ACTION,ACTION,1,1,18,9,2.1.c,21
+tội chiếm đoạt người dưới 16 tuổi,tội mua bán người dưới 16 tuổi,0.860203,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,153,961,1,151,927
+"tội làm, tàng trữ, vận chuyển, lưu hành công cụ chuyển nhượng giả hoặc các giấy tờ có giá giả khác","tội làm, tàng trữ, vận chuyển, lưu hành tiền giả",0.860121,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,208,1762,1,207,1756
+cuối năm,cuối tháng,0.859791,1,1,0,0,TIME,TIME,3,146.3.c,749,3,146.2.c,745
+"tội đưa vào sử dụng phương tiện, thiết bị giao thông đường sắt không bảo đảm an toàn","tội đưa vào sử dụng phương tiện giao thông cơ giới đường bộ, xe máy chuyên dùng không bảo đảm an toàn",0.859210,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,269,2947,1,262,2820
+người bị tố cáo,người tố giác tội phạm,0.858596,5,3,0,0,PERSON,PERSON,2,480.1,3130,2,484.1.a,3167
+tội sử dụng trái phép chất ma túy,tội mua bán trái phép chất ma túy,0.858450,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,256a,2723,1,251,2565
+tài sản,bất động sản,0.857935,2,2,0,0,OBJECT,CATEGORY,1,172.1.d,1226,3,107.1,541
+cơ quan đại diện ngoại giao,cơ quan lãnh sự,0.857354,1,1,0,0,ORGANIZATION,ORGANIZATION,4,37a.1.k,301,3,638.5,2738
+tội bức cung,tội bức tử,0.857094,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,374,4304,1,130,679
+"tội sản xuất, tàng trữ, vận chuyển hoặc mua bán phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy","tội tàng trữ, vận chuyển, mua bán hoặc chiếm đoạt tiền chất dùng vào việc sản xuất trái phép chất ma túy",0.856710,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,254,2680,1,253,2657
+thiệt hại do tính mạng bị xâm phạm,thiệt hại do xâm phạm thi thể,0.856587,2,1,0,0,CATEGORY,CONSEQUENCE,3,591.1,2530,3,606.2,2591
+"tội vi phạm quy định về phòng cháy, chữa cháy","tội vi phạm quy định về quản lý chất cháy, chất độc",0.856440,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,313,3609,1,312,3594
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong trạng thái tinh thần bị kích động mạnh,0.856099,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,134,704,1,135,737
+thời hạn ra quyết định xử phạt vi phạm hành chính,thời hiệu xử phạt vi phạm hành chính,0.855818,1,2,0,0,TIME,TIME,4,63.3,421,4,6.1.a,77
+dùng thủ đoạn nguy hiểm,dùng thủ đoạn xảo quyệt,0.855616,1,1,0,0,METHOD,METHOD,8,4.1,50,8,4.1,50
+chiếm hữu,quyền sở hữu,0.855410,2,4,0,0,LEGAL_CONCEPT,RIGHT,3,179.1,893,3,106.1,537
+quyền sử dụng đất,quyền chiếm hữu,0.855340,2,3,0,0,RIGHT,RIGHT,3,115,576,3,158,812
+chế độ áp dụng các biện pháp xử lý hành chính,nguyên tắc áp dụng các biện pháp xử lý hành chính,0.854981,1,1,0,0,LEGAL_CONCEPT,CATEGORY,4,4.1.b,64,4,3.2,56
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự","tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vật liệu nổ",0.854615,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,304,3442,1,305,3464
+người giám định,người giám hộ,0.854252,1,4,0,0,PERSON,PERSON,1,382.1,4412,3,42.1,225
+người vô tội,người phạm tội,0.853615,1,5,0,0,PERSON,PERSON,1,374.4.b,4319,1,126,663
+thiệt hại do xâm phạm mồ mả,thiệt hại do xâm phạm thi thể,0.853461,1,2,0,0,CONSEQUENCE,CONSEQUENCE,3,607.2,2595,3,606.2,2591
+tội cướp giật tài sản,tội cưỡng đoạt tài sản,0.853435,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,171,1199,1,170,1183
+thời hạn ra quyết định thi hành án,thời hạn thi hành quyết định,0.853223,1,1,0,0,TIME,TIME,2,364.2,2559,4,68.2,472
+thiệt hại,thiệt hại về vật chất,0.852942,1,1,0,0,CONSEQUENCE,CONSEQUENCE,9,2.1.b,18,3,361.2,1615
+phương pháp định giá tài sản,việc định giá tài sản,0.852822,1,2,0,0,METHOD,ACTION,5,3.3,23,5,20.2,185
+tội cướp tài sản,tội tham ô tài sản,0.852754,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,168,1140,1,353,4022
+tội cản trở việc thực hiện nghĩa vụ quân sự,tội cản trở đồng đội thực hiện nhiệm vụ,0.852677,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,335,3895,1,396,4519
+người có thẩm quyền xử phạt vi phạm hành chính,xử phạt vi phạm hành chính,0.852631,1,2,0,0,PERSON,ACTION,4,54.1,341,4,2.2,29
+quyền sử dụng đất,đất đai,0.850940,3,1,0,0,RIGHT,OBJECT,3,115,576,3,107.1.a,542
+"tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp","tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động",0.850422,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,214,1843,1,216,1873
+bảo lãnh,nghĩa vụ bảo lãnh,0.850056,1,1,0,0,LEGAL_CONCEPT,OBLIGATION,3,335.1,1519,3,335.2,1520
+tội giết người,tội phạm,0.850049,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,123,636,1,8.1,60
+dùng thủ đoạn xảo quyệt,dùng thủ đoạn xảo quyệt để phạm tội,0.850015,2,3,0,0,METHOD,METHOD,8,4.1,50,7,4.12.b,141
+chiếm hữu,người chiếm hữu,0.849942,3,2,0,0,LEGAL_CONCEPT,PERSON,3,179.1,893,3,166.1,848
+tội chiếm đoạt người dưới 16 tuổi,tội dâm ô đối với người dưới 16 tuổi,0.849911,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,153,961,1,146,857
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vật liệu nổ","tội sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân",0.849881,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,305,3464,1,309,3537
+quyền khiếu nại,quyền công tố,0.849636,2,1,0,0,RIGHT,RIGHT,1,166,1120,10,10,63
+các hình thức xử phạt chính,các hình thức xử phạt vi phạm hành chính,0.849624,1,1,0,0,CATEGORY,CATEGORY,6,3.1,36,4,21.1,204
+biên bản ghi lời khai của người bị giữ trong trường hợp khẩn cấp,biên bản giữ người trong trường hợp khẩn cấp,0.849594,1,1,0,0,OBJECT,OBJECT,2,110.5.d,964,2,110.5.c,963
+tội lừa đảo chiếm đoạt tài sản,tội tham ô tài sản,0.849438,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,174,1264,1,353,4022
+tội sử dụng trái phép chất ma túy,tội tàng trữ trái phép chất ma túy,0.849394,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,256a,2723,1,249,2474
+thời hiệu thi hành bản án hình sự,thời hiệu truy cứu trách nhiệm hình sự,0.848897,1,1,0,0,TIME,TIME,1,60.1,364,1,27.1,135
+giám hộ,người giám sát việc giám hộ,0.848495,2,3,0,0,LEGAL_CONCEPT,PERSON,3,46.1,237,3,51.1,263
+quyền con người,quyền công dân,0.848226,2,3,0,0,RIGHT,RIGHT,1,1,18,1,1,18
+hành vi vi phạm,hành vi trái pháp luật,0.848065,5,3,0,0,ACTION,ACTION,3,169,855,1,330.1,3870
+thời hiệu thi hành quyết định xử phạt vi phạm hành chính,thời hạn ra quyết định xử phạt vi phạm hành chính,0.847908,2,2,0,0,TIME,TIME,4,74.1,501,4,63.3,421
+chiếm đoạt tài sản,tội cướp tài sản,0.847855,1,5,0,0,ACTION,LEGAL_CONCEPT,1,172.2.d,1231,1,168,1140
+tội chống mệnh lệnh,tội ra mệnh lệnh trái pháp luật,0.846933,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,394,4497,1,393,4488
+thành phần của hội đồng định giá tài sản,hội đồng định giá tài sản,0.846739,2,1,0,0,CATEGORY,ORGANIZATION,5,8.2.a,56,5,13.1,107
+việc định giá tài sản,người định giá tài sản,0.846611,3,1,0,0,ACTION,PERSON,5,20.2,185,1,382.1,4412
+đầu năm,đầu tháng,0.846575,1,1,0,0,TIME,TIME,3,146.3.a,747,3,146.2.a,743
+tội môi giới hối lộ,tội đưa hối lộ,0.846369,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,365,4190,1,364,4173
+chiếm đoạt tài sản,tội cưỡng đoạt tài sản,0.846234,2,5,0,0,ACTION,LEGAL_CONCEPT,1,172.2.d,1231,1,170,1183
+cưỡng ép thành viên gia đình học tập quá sức,cưỡng ép thành viên gia đình lao động quá sức,0.845919,1,1,0,0,ACTION,ACTION,6,40.1.d,859,6,44.1.c,887
+khai thác trái phép rừng phòng hộ,khai thác trái phép rừng đặc dụng,0.845838,1,1,0,0,ACTION,ACTION,1,232.1.c,2099,1,232.1.e,2102
+bị cáo,người bị buộc tội,0.845293,3,4,0,0,PERSON,PERSON,2,61.1,506,2,4.1.đ,39
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vật liệu nổ","tội sản xuất, tàng trữ, vận chuyển, sử dụng hoặc mua bán trái phép chất cháy, chất độc",0.845243,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,305,3464,1,311,3572
+người tố giác tội phạm,tố giác về tội phạm,0.845200,4,1,0,0,PERSON,ACTION,2,484.1.a,3167,2,144.1,1213
+quyền con người,quyền dân sự,0.844931,3,3,0,0,RIGHT,RIGHT,1,1,18,3,10,55
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ","tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự",0.844763,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,306,3489,1,304,3442
+tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,tội gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong khi thi hành công vụ,0.844552,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,138,755,1,137,748
+xét xử phúc thẩm,hội đồng phúc thẩm,0.844530,1,2,0,0,LEGAL_CONCEPT,ORGANIZATION,2,330.1,2360,2,361.1,2539
+hành vi vi phạm hành chính,hành vi phạm tội,0.844123,5,4,0,0,ACTION,ACTION,4,10.1.c,111,1,1,18
+các hình thức xử phạt vi phạm hành chính,xử phạt vi phạm hành chính,0.843803,2,3,0,0,CATEGORY,ACTION,4,21.1,204,4,2.2,29
+thời hiệu thi hành bản án hình sự đối với pháp nhân thương mại,thời hiệu thi hành bản án hình sự,0.843672,1,2,0,0,TIME,TIME,1,60.3,370,1,60.1,364
+đối tượng của hợp đồng,đối tượng của nghĩa vụ,0.843546,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,398.2.a,1748,3,276.1,1258
+tội cưỡng bức người khác sử dụng trái phép chất ma túy,tội lôi kéo người khác sử dụng trái phép chất ma túy,0.843009,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,257,2730,1,258,2749
+tước một số quyền công dân,thời hạn tước một số quyền công dân,0.842975,1,1,0,0,SANCTION,TIME,1,32.2.d,176,1,44.2,243
+"tội sản xuất, buôn bán hàng giả","tội sản xuất, buôn bán hàng giả là lương thực, thực phẩm, phụ gia thực phẩm",0.842768,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,192,1489,1,193,1521
+tội chấp hành không nghiêm chỉnh mệnh lệnh,tội chống mệnh lệnh,0.842730,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,395,4511,1,394,4497
+phạm tội có tổ chức,vi phạm hành chính có tổ chức,0.842660,1,1,0,0,CHARACTERISTIC,LEGAL_CONCEPT,1,17.2,94,4,2.7,34
+tù có thời hạn,thời hạn tạm giam,0.842528,1,1,0,0,SANCTION,TIME,1,32.1.đ,169,2,118.4,1013
+"tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản","tội lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ",0.841729,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,355,4062,1,356,4082
+các hình thức xử phạt bổ sung,các hình thức xử phạt vi phạm hành chính,0.841596,1,3,0,0,CATEGORY,CATEGORY,6,3.2,39,4,21.1,204
+người bào chữa,người đại diện,0.839612,3,2,0,0,PERSON,PERSON,1,375.1,4323,2,260.2.đ,1989
+hành vi trái pháp luật,vi phạm hành chính,0.839426,4,4,0,0,ACTION,ACTION,1,330.1,3870,4,2.1,28
+tin báo về tội phạm,tố giác về tội phạm,0.839239,2,2,0,0,LEGAL_CONCEPT,ACTION,2,144.2,1214,2,144.1,1213
+tội mua bán trái phép chất ma túy,tội vận chuyển trái phép chất ma túy,0.839124,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,251,2565,1,250,2519
+thời hạn bảo hành,thời hạn,0.838867,1,2,0,0,TIME,TIME,3,446,1962,3,144.1,727
+bị hại,thiệt hại,0.838568,1,2,0,0,PERSON,CONSEQUENCE,2,484.1.c,3169,9,2.1.b,18
+người nước ngoài,người nước ngoài nhập cảnh,0.838169,1,1,0,0,PERSON,PERSON,1,6.2,51,6,21.1,511
+giám hộ,người được giám hộ,0.838158,3,4,0,0,LEGAL_CONCEPT,CATEGORY,3,46.1,237,3,47.1,242
+tội sử dụng trái phép chất ma túy,tội sản xuất trái phép chất ma túy,0.838118,5,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,256a,2723,1,248,2441
+tội bạo loạn,tội khủng bố,0.838004,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,112,578,1,299,3380
+"tội chiếm đoạt, mua bán hoặc tiêu hủy tài liệu bí mật công tác quân sự",tội làm mất tài liệu bí mật công tác quân sự,0.837767,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,405,4610,1,407,4624
+tội môi giới hối lộ,tội nhận hối lộ,0.837685,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,365,4190,1,354,4042
+tội hủy hoại rừng,tội vi phạm quy định về quản lý rừng,0.837669,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,243,2335,1,233,2142
+tội vi phạm quy định về quản lý khu bảo tồn thiên nhiên,tội vi phạm quy định về quản lý rừng,0.837305,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,245,2397,1,233,2142
+tội đào ngũ,tội đào nhiệm,0.835596,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,402,4580,1,363,4166
+"tội sản xuất, tàng trữ, vận chuyển, sử dụng hoặc mua bán trái phép chất cháy, chất độc","tội sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân",0.835436,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,311,3572,1,309,3537
+tội trốn thuế,tội trốn tránh nhiệm vụ,0.835132,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,200,1667,1,403,4593
+quyền sử dụng đất,quyền sử dụng,0.833629,4,3,0,0,RIGHT,RIGHT,3,115,576,3,158,812
+người vi phạm hành chính,vi phạm hành chính,0.832808,2,5,0,0,PERSON,ACTION,4,9.5,103,4,2.1,28
+"tội tổ chức, cưỡng ép, xúi giục người khác trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân","tội tổ chức, môi giới cho người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép",0.832530,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,120,624,1,349,3989
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vật liệu nổ","tội tàng trữ, vận chuyển, mua bán hoặc chiếm đoạt tiền chất dùng vào việc sản xuất trái phép chất ma túy",0.831826,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,305,3464,1,253,2657
+việc định giá tài sản,tài sản cần định giá,0.831682,4,1,0,0,ACTION,OBJECT,5,20.2,185,5,3.1,21
+sở hữu chung,sở hữu chung theo phần,0.831564,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,207.1,978,3,209.1,983
+tội thiếu trách nhiệm gây hậu quả nghiêm trọng,tội vô ý gây thiệt hại nghiêm trọng đến tài sản,0.831531,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,360,4132,1,180,1336
+người tổ chức,tổ chức,0.831407,1,1,0,0,PERSON,ORGANIZATION,1,109.1,562,4,2.10,37
+tội chiếm đoạt người dưới 16 tuổi,tội sử dụng người dưới 16 tuổi vào mục đích khiêu dâm,0.831385,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,153,961,1,147,870
+người đại diện,người đại diện hợp pháp,0.831091,3,1,0,0,PERSON,PERSON,2,260.2.đ,1989,4,2.17,44
+tội cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi,tội hiếp dâm người dưới 16 tuổi,0.831067,1,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,144,829,1,142,793
+xét xử phúc thẩm,hội đồng xét xử phúc thẩm,0.831024,2,2,0,0,LEGAL_CONCEPT,ORGANIZATION,2,330.1,2360,2,254.2,1943
+cơ quan điều tra,cơ quan điều tra của công an nhân dân,0.830924,1,1,0,0,ORGANIZATION,ORGANIZATION,10,10.2,65,2,485.1.a,3182
+quyền sở hữu,quyền sử dụng,0.830806,5,4,0,0,RIGHT,RIGHT,3,106.1,537,3,158,812
+"tội sản xuất, buôn bán hàng giả","tội làm, buôn bán tem giả, vé giả",0.830419,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,192,1489,1,202,1696
+tổ chức,"cơ quan, tổ chức",0.829894,2,2,0,0,ORGANIZATION,LEGAL_CONCEPT,4,2.10,37,8,2.1,16
+quyền chiếm hữu,quyền sử dụng,0.829553,4,5,0,0,RIGHT,RIGHT,3,158,812,3,158,812
+hội đồng xét xử phúc thẩm,hội đồng xét xử sơ thẩm,0.828896,3,1,0,0,ORGANIZATION,ORGANIZATION,2,254.2,1943,2,254.1,1941
+tội cản trở việc thi hành án,tội cản trở việc thực hiện nghĩa vụ quân sự,0.828677,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,381,4399,1,335,3895
+hình phạt bổ sung,các hình thức xử phạt bổ sung,0.828657,1,2,0,0,CATEGORY,CATEGORY,1,32.2,172,6,3.2,39
+tội chứa chấp việc sử dụng trái phép chất ma túy,tội tàng trữ trái phép chất ma túy,0.828535,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,256,2714,1,249,2474
+tội khủng bố,tội tài trợ khủng bố,0.828410,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,299,3380,1,300,3390
+tội hiếp dâm người dưới 16 tuổi,tội mua bán người dưới 16 tuổi,0.828245,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,142,793,1,151,927
+tội tàng trữ trái phép chất ma túy,tội vận chuyển trái phép chất ma túy,0.828229,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,249,2474,1,250,2519
+các hình thức cấm huy động vốn,thời hạn cấm huy động vốn,0.828193,2,2,0,0,CATEGORY,TIME,1,81.2,490,1,81.4,497
+tội vi phạm quy định về quản lý và sử dụng vốn đầu tư công gây hậu quả nghiêm trọng,tội vi phạm quy định về đầu tư công trình xây dựng gây hậu quả nghiêm trọng,0.827815,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,220,1939,1,224,1994
+tội mua bán người dưới 16 tuổi,tội mua dâm người dưới 18 tuổi,0.827690,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,151,927,1,329,3857
+tội đưa vào sử dụng phương tiện giao thông đường thủy không bảo đảm an toàn,"tội đưa vào sử dụng phương tiện giao thông cơ giới đường bộ, xe máy chuyên dùng không bảo đảm an toàn",0.827495,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,274,3027,1,262,2820
+người chiếm hữu,người thừa kế,0.827469,3,1,0,0,PERSON,PERSON,3,166.1,848,3,613,2613
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,0.827313,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,134,704,1,139,761
+tội chiếm giữ trái phép tài sản,tội lừa đảo chiếm đoạt tài sản,0.826966,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,176,1300,1,174,1264
+bị can,bị cáo,0.826605,1,4,0,0,PERSON,PERSON,2,60.1,489,2,61.1,506
+cấm cư trú,cấm đi khỏi nơi cư trú,0.826576,1,1,0,0,SANCTION,LEGAL_CONCEPT,1,32.2.b,174,2,123.1,1059
+tội vi phạm quy định về bảo vệ động vật hoang dã,"tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm",0.826474,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,234,2159,1,244,2366
+tội bức tử,tội giết người,0.826300,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,130,679,1,123,636
+tội sử dụng người dưới 16 tuổi vào mục đích khiêu dâm,tội vi phạm quy định về sử dụng người lao động dưới 16 tuổi,0.825787,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,147,870,1,296,3335
+tội vi phạm quy định về điều khiển phương tiện giao thông đường thủy,tội điều khiển phương tiện hàng hải vi phạm quy định về hàng hải của nước cộng hòa xã hội chủ nghĩa việt nam,0.825273,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,272,2992,1,284,3174
+tội vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng,tội vi phạm quy định về đầu tư công trình xây dựng gây hậu quả nghiêm trọng,0.825131,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,222,1966,1,224,1994
+tội cưỡng dâm,tội dùng nhục hình,0.825021,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,143,813,1,373,4291
+người chứng kiến,người giám hộ,0.824860,2,5,0,0,PERSON,PERSON,2,128.4.c,1105,3,42.1,225
+chấp nhận đề nghị giao kết hợp đồng,đề nghị giao kết hợp đồng,0.824246,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,393.1,1732,3,386.1,1700
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,tội gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong khi thi hành công vụ,0.824244,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,134,704,1,137,748
+tội làm trái quy định về việc thực hiện nghĩa vụ quân sự,tội trốn tránh nghĩa vụ quân sự,0.824135,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,334,3891,1,332,3880
+tội vi phạm quy định về xây dựng gây hậu quả nghiêm trọng,tội thiếu trách nhiệm gây hậu quả nghiêm trọng,0.823627,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,298,3365,1,360,4132
+tội chiếm giữ trái phép tài sản,tội lạm dụng tín nhiệm chiếm đoạt tài sản,0.823232,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,176,1300,1,175,1287
+cơ quan điều tra,cơ quan nhà nước,0.822777,2,1,0,0,ORGANIZATION,ORGANIZATION,10,10.2,65,2,143.4,1209
+tội hiếp dâm,tội vu khống,0.822712,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,141,774,1,156,1007
+"tội sản xuất, buôn bán hàng giả","tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh",0.822410,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,192,1489,1,194,1554
+thời hạn kháng cáo đối với bản án sơ thẩm,thời hạn kháng cáo,0.822389,2,2,0,0,TIME,TIME,2,333.1,2381,2,333,2380
+quyền sở hữu trí tuệ,quyền chiếm hữu,0.822141,2,5,0,0,RIGHT,RIGHT,1,82.3.c,507,3,158,812
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự","tội sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân",0.821699,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,304,3442,1,309,3537
+thiệt hại về tinh thần,thiệt hại về vật chất,0.821392,1,2,0,0,CONSEQUENCE,CONSEQUENCE,3,361.3,1616,3,361.2,1615
+"tội vi phạm quy định về khai thác, bảo vệ rừng và lâm sản",tội vi phạm quy định về quản lý rừng,0.821345,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,232,2095,1,233,2142
+việc định đoạt tài sản,quyền định đoạt,0.820926,2,1,0,0,ACTION,RIGHT,3,506.2,2179,3,158,812
+thời hạn kháng cáo,thời hiệu khởi kiện,0.820718,3,2,0,0,TIME,TIME,2,333,2380,3,150.3,770
+tội làm lính đánh thuê,"tội tuyển mộ, huấn luyện hoặc sử dụng lính đánh thuê",0.820261,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,425,4728,1,424,4726
+tội cưỡng bức lao động,tội cưỡng dâm,0.820260,1,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,297,3349,1,143,813
+tội bạo loạn,tội bức tử,0.819830,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,112,578,1,130,679
+tội mua bán người,tội môi giới mại dâm,0.819649,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,150,907,1,328,3843
+tội không chấp hành án,tội chấp hành không nghiêm chỉnh mệnh lệnh,0.819609,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,380,4392,1,395,4511
+tội mua bán trái phép chất ma túy,tội sản xuất trái phép chất ma túy,0.819592,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,251,2565,1,248,2441
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ","tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vật liệu nổ",0.819360,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,306,3489,1,305,3464
+tội mua bán người,tội mua bán người dưới 16 tuổi,0.819148,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,150,907,1,151,927
+đình chỉ hoạt động có thời hạn,đình chỉ hoạt động vĩnh viễn,0.819136,1,1,0,0,SANCTION,SANCTION,1,33.1.b,184,1,33.1.c,185
+tội cưỡng dâm,tội vu khống,0.818044,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,143,813,1,156,1007
+tội vi phạm quy định về an toàn vận hành công trình điện lực,tội vi phạm quy định về cung ứng điện,0.818034,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,314,3625,1,199,1651
+các cơ quan của kiểm lâm,các cơ quan của kiểm ngư,0.818022,1,1,0,0,CATEGORY,CATEGORY,2,35.1.c,172,2,35.1.đ,174
+biện pháp tư pháp đối với pháp nhân thương mại phạm tội,biện pháp tư pháp đối với người phạm tội,0.817905,1,1,0,0,CATEGORY,CATEGORY,1,46.2,255,1,46.1,251
+"tội sản xuất, tàng trữ, vận chuyển hoặc mua bán phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy","tội sản xuất, tàng trữ, vận chuyển, sử dụng hoặc mua bán trái phép chất cháy, chất độc",0.817823,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,254,2680,1,311,3572
+tội bạo loạn,tội phá rối an ninh,0.817680,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,112,578,1,118,616
+"tội làm sai lệch hồ sơ vụ án, vụ việc","tội làm sai lệch kết quả bầu cử, kết quả trưng cầu ý dân",0.817404,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,375,4322,1,161,1077
+tội vi phạm quy định về kế toán gây hậu quả nghiêm trọng,tội thiếu trách nhiệm gây hậu quả nghiêm trọng,0.817403,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,221,1952,1,360,4132
+"tội vi phạm quy định về quản lý chất phóng xạ, vật liệu hạt nhân","tội vi phạm quy định về quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ",0.817322,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,310,3556,1,307,3506
+tội vi phạm quy định về xây dựng gây hậu quả nghiêm trọng,tội vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng,0.816840,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,298,3365,1,222,1966
+tội giết người,tội khủng bố,0.816802,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,123,636,1,299,3380
+tội lừa dối khách hàng,tội quảng cáo gian dối,0.816250,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,198,1641,1,197,1638
+người được giám hộ,người được giám hộ chết,0.816182,5,1,0,0,CATEGORY,PERSON,3,47.1,242,3,62.1.b,331
+tội tổ chức đánh bạc hoặc gá bạc,tội đánh bạc,0.815822,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,322,3734,1,321,3726
+nghĩa vụ bảo lãnh,nghĩa vụ trả tiền,0.815740,2,1,0,0,OBLIGATION,OBLIGATION,3,335.2,1520,3,280,1276
+tội cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi,tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi,0.815271,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,144,829,1,145,844
+"tội vi phạm quy định về quản lý chất cháy, chất độc","tội vi phạm quy định về quản lý chất phóng xạ, vật liệu hạt nhân",0.815069,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,312,3594,1,310,3556
+hình phạt chính,các hình thức xử phạt chính,0.814911,1,2,0,0,CATEGORY,CATEGORY,1,32.1,164,6,3.1,36
+tội bức tử,tội hiếp dâm,0.814757,5,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,130,679,1,141,774
+tội mua bán trái phép chất ma túy,tội tàng trữ trái phép chất ma túy,0.814621,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,251,2565,1,249,2474
+tội vi phạm quy định về điều khiển phương tiện giao thông đường thủy,tội vi phạm quy định về điều khiển tàu bay,0.814523,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,272,2992,1,277,3072
+tội gian lận trong kinh doanh bảo hiểm,tội lừa dối khách hàng,0.814144,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,213,1822,1,198,1641
+tội tham ô tài sản,tội đầu cơ,0.814008,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,353,4022,1,196,1617
+tội thiếu trách nhiệm gây hậu quả nghiêm trọng,"tội thiếu trách nhiệm trong việc giữ vũ khí, vật liệu nổ, công cụ hỗ trợ gây hậu quả nghiêm trọng",0.813888,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,360,4132,1,308,3522
+tội cản trở giao thông đường không,tội cản trở giao thông đường sắt,0.813871,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,278,3088,1,268,2932
+vật chính,vật phụ,0.813831,1,1,0,0,OBJECT,OBJECT,3,110.1,556,3,110.2,557
+"tội sản xuất, buôn bán hàng giả là lương thực, thực phẩm, phụ gia thực phẩm","tội sản xuất, buôn bán hàng giả là thức ăn dùng để chăn nuôi, phân bón, thuốc thú y, thuốc bảo vệ thực vật, giống cây trồng, giống vật nuôi",0.813629,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,193,1521,1,195,1587
+các đối tượng bị xử phạt vi phạm hành chính,xử phạt vi phạm hành chính,0.813628,1,5,0,0,CATEGORY,ACTION,4,5.1,68,4,2.2,29
+"cơ quan, tổ chức, đơn vị nhà nước",cơ quan nhà nước,0.813348,2,2,0,0,CATEGORY,ORGANIZATION,8,2.2,17,2,143.4,1209
+quyền yêu cầu,quyền công tố,0.813241,2,2,0,0,RIGHT,RIGHT,2,267.8,2038,10,10,63
+"tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản",tội lừa đảo chiếm đoạt tài sản,0.813108,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,355,4062,1,174,1264
+bị hại,bị cáo,0.812639,2,5,0,0,PERSON,PERSON,2,484.1.c,3169,2,61.1,506
+tội gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong khi thi hành công vụ,tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,0.812476,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,137,748,1,139,761
+"tội đưa vào sử dụng phương tiện, thiết bị giao thông đường sắt không bảo đảm an toàn","tội đưa vào sử dụng tàu bay, thiết bị bảo đảm hoạt động bay không bảo đảm an toàn",0.812454,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,269,2947,1,279,3105
+ký cược,ký quỹ,0.812283,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,329.1,1496,3,330.1,1499
+tội vi phạm quy định về bảo vệ,tội vi phạm quy định về giam giữ,0.811863,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,410,4646,1,388,4450
+thế chấp tài sản,tài sản,0.811712,1,4,0,0,LEGAL_CONCEPT,OBJECT,3,317.1,1432,1,172.1.d,1226
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự","tội vi phạm quy định về sử dụng vũ khí quân dụng, trang bị kỹ thuật quân sự",0.811693,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,304,3442,1,412,4663
+chiếm đoạt tài sản,tội cướp giật tài sản,0.811232,4,5,0,0,ACTION,LEGAL_CONCEPT,1,172.2.d,1231,1,171,1199
+thiệt hại,thiệt hại thực tế,0.811194,3,1,0,0,CONSEQUENCE,CONSEQUENCE,9,2.1.b,18,9,3.1.a,38
+chiếm đoạt tài sản,tội tham ô tài sản,0.810944,5,5,0,0,ACTION,LEGAL_CONCEPT,1,172.2.d,1231,1,353,4022
+thiệt hại do sức khỏe bị xâm phạm,thiệt hại do xâm phạm thi thể,0.810749,2,3,0,0,CATEGORY,CONSEQUENCE,3,590.1,2523,3,606.2,2591
+"tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp",tội gian lận bảo hiểm y tế,0.810593,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,214,1843,1,215,1858
+tội báo cáo sai,tội vu khống,0.810073,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,408,4631,1,156,1007
+người lập di chúc,di chúc,0.809925,1,1,0,0,PERSON,LEGAL_CONCEPT,3,625,2673,3,631.1,2703
+tội khủng bố,tội phạm,0.809393,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,299,3380,1,8.1,60
+hành vi trốn tránh,hành vi xâm phạm,0.809252,2,5,0,0,ACTION,ACTION,4,10.1.k,118,9,2.1.c,21
+tội cưỡng ép người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép,"tội tổ chức, cưỡng ép, xúi giục người khác trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân",0.809071,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,350,4003,1,120,624
+tội không truy cứu trách nhiệm hình sự người có tội,tội không tố giác tội phạm,0.808867,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,369,4236,1,390,4473
+tội gây ô nhiễm môi trường,"tội vi phạm quy định về phòng ngừa, ứng phó, khắc phục sự cố môi trường",0.808656,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,235,2186,1,237,2226
+viện kiểm sát,viện kiểm sát nhân dân tối cao,0.808041,2,1,0,0,ORGANIZATION,ORGANIZATION,2,34.1.b,162,2,493.2,3247
+tội sản xuất trái phép chất ma túy,tội tàng trữ trái phép chất ma túy,0.807977,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,248,2441,1,249,2474
+tội trốn thuế,tội trốn tránh nghĩa vụ quân sự,0.807647,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,200,1667,1,332,3880
+tội mua bán người,tội mua bán trái phép chất ma túy,0.807180,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,150,907,1,251,2565
+tội nhận hối lộ,tội đầu cơ,0.806928,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,354,4042,1,196,1617
+"tội làm sai lệch kết quả bầu cử, kết quả trưng cầu ý dân","tội xâm phạm quyền của công dân về bầu cử, ứng cử hoặc biểu quyết khi nhà nước trưng cầu ý dân",0.806838,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,161,1077,1,160,1070
+tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,tội vô ý làm chết người,0.806788,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,138,755,1,128,672
+tội vận chuyển trái phép chất ma túy,"tội vận chuyển trái phép hàng hóa, tiền tệ qua biên giới",0.806776,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,250,2519,1,189,1403
+tội gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong khi thi hành công vụ,tội làm chết người trong khi thi hành công vụ,0.806681,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,137,748,1,127,666
+tội vu khống,tội đầu cơ,0.805405,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,156,1007,1,196,1617
+người đại diện,người thừa kế,0.805376,4,2,0,0,PERSON,PERSON,2,260.2.đ,1989,3,613,2613
+cơ quan điều tra của công an nhân dân,cơ quan điều tra trong quân đội nhân dân,0.804801,2,1,0,0,ORGANIZATION,ORGANIZATION,2,485.1.a,3182,2,485.1.b,3183
+tội vi phạm quy định về bảo vệ động vật hoang dã,tội vi phạm quy định về quản lý khu bảo tồn thiên nhiên,0.804769,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,234,2159,1,245,2397
+"tội vi phạm quy định về quản lý chất cháy, chất độc",tội vi phạm quy định về quản lý chất thải nguy hại,0.804442,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,312,3594,1,236,2217
+tội dùng nhục hình,tội hiếp dâm,0.804376,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,373,4291,1,141,774
+quyền hưởng dụng,quyền hưởng di sản,0.804366,2,1,0,0,RIGHT,RIGHT,3,159.2.b,817,3,621.1,2655
+giám hộ,quản chế,0.804297,4,1,0,0,LEGAL_CONCEPT,SANCTION,3,46.1,237,1,32.2.c,175
+tội buôn lậu,tội môi giới mại dâm,0.804289,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,188,1374,1,328,3843
+tái phạm,tái phạm nguy hiểm,0.804245,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,53.1,326,7,5.3,157
+tội bức cung,tội dùng nhục hình,0.804221,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,374,4304,1,373,4291
+thiệt hại thực tế,thiệt hại về vật chất,0.804095,2,3,0,0,CONSEQUENCE,CONSEQUENCE,9,3.1.a,38,3,361.2,1615
+tội môi giới hối lộ,tội đầu cơ,0.804075,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,365,4190,1,196,1617
+thời hạn điều tra,thời hạn tạm giam,0.803885,1,2,0,0,TIME,TIME,2,121.5,1045,2,118.4,1013
+tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân,"tội tổ chức, cưỡng ép, xúi giục người khác trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân",0.803699,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,121,628,1,120,624
+hội đồng phúc thẩm,hội đồng xét xử sơ thẩm,0.803694,3,2,0,0,ORGANIZATION,ORGANIZATION,2,361.1,2539,2,254.1,1941
+quyền sở hữu trí tuệ,quyền tác giả,0.803349,3,2,0,0,RIGHT,RIGHT,1,82.3.c,507,1,225,2007
+"tội hủy hoại hoặc cố ý làm hư hỏng vũ khí quân dụng, trang bị kỹ thuật quân sự","tội vi phạm quy định về sử dụng vũ khí quân dụng, trang bị kỹ thuật quân sự",0.803225,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,413,4669,1,412,4663
+tội làm nhục người khác,tội làm nhục đồng đội,0.802985,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,155,993,1,397,4532
+tội khủng bố,tội phá rối an ninh,0.802696,5,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,299,3380,1,118,616
+"tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác","tội đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông",0.802187,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,289,3253,1,288,3239
+tội cản trở giao thông đường bộ,tội vi phạm quy định về tham gia giao thông đường bộ,0.802057,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,261,2804,1,260,2784
+tội làm lính đánh thuê,tội đào ngũ,0.802050,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,425,4728,1,402,4580
+thời hiệu thi hành bản án hình sự,thời hạn thi hành quyết định,0.802035,3,2,0,0,TIME,TIME,1,60.1,364,4,68.2,472
+tội gián điệp,tội vu khống,0.801919,1,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,110,565,1,156,1007
+tội bắt cóc con tin,tội bắt cóc nhằm chiếm đoạt tài sản,0.801810,1,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,301,3398,1,169,1162
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự","tội sản xuất, tàng trữ, vận chuyển hoặc mua bán phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy",0.801755,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,304,3442,1,254,2680
+tội buôn lậu,tội trốn thuế,0.801613,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,188,1374,1,200,1667
+tội chống người thi hành công vụ,tội lạm quyền trong khi thi hành công vụ,0.801386,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,330,3869,1,357,4090
+người có thẩm quyền thuộc viện kiểm sát nhân dân,viện kiểm sát có thẩm quyền,0.800725,2,2,0,0,PERSON,ORGANIZATION,4,37a.1.n,304,2,4.1.p,49
+"tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác","tội xâm phạm bí mật hoặc an toàn thư tín, điện thoại, điện tín hoặc hình thức trao đổi thông tin riêng tư khác của người khác",0.800594,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,289,3253,1,159,1056
+"tội sản xuất, tàng trữ, vận chuyển, sử dụng hoặc mua bán trái phép chất cháy, chất độc","tội tàng trữ, vận chuyển, mua bán hoặc chiếm đoạt tiền chất dùng vào việc sản xuất trái phép chất ma túy",0.800547,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,311,3572,1,253,2657
+cơ quan nhà nước,"cơ quan, tổ chức",0.800489,3,3,0,0,ORGANIZATION,LEGAL_CONCEPT,2,143.4,1209,8,2.1,16
+đất đai,bất động sản,0.800473,2,3,0,0,OBJECT,CATEGORY,3,107.1.a,542,3,107.1,541
+thiệt hại do hành vi phạm tội gây ra,thiệt hại do tính mạng bị xâm phạm,0.800102,1,3,0,0,CONSEQUENCE,CATEGORY,8,11.2.d,103,3,591.1,2530
+kết luận định giá tài sản,việc định giá tài sản,0.800089,1,5,0,0,OBJECT,ACTION,2,101.1,906,5,20.2,185
+bị hại,bị can,0.799981,3,2,0,0,PERSON,PERSON,2,484.1.c,3169,2,60.1,489
+"tội lợi dụng chức vụ, quyền hạn bắt, giữ, giam người trái pháp luật","tội lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ",0.799952,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,377,4349,1,356,4082
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong trạng thái tinh thần bị kích động mạnh,tội giết người trong trạng thái tinh thần bị kích động mạnh,0.799911,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,135,737,1,125,660
+tội gây rối trật tự công cộng,tội quấy nhiễu nhân dân,0.799754,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,318,3703,1,415,4680
+tội đưa hối lộ,tội đầu cơ,0.799394,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,364,4173,1,196,1617
+tội điều khiển phương tiện hàng hải vi phạm quy định về hàng hải của nước cộng hòa xã hội chủ nghĩa việt nam,tội điều khiển tàu bay vi phạm quy định về hàng không của nước cộng hòa xã hội chủ nghĩa việt nam,0.798854,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,284,3174,1,283,3170
+tội cưỡng ép người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép,tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân,0.798840,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,350,4003,1,121,628
+cơ quan nhà nước,cơ quan nhà nước ở trung ương,0.798788,4,1,0,0,ORGANIZATION,ORGANIZATION,2,143.4,1209,3,100,508
+thời hạn kháng cáo đối với quyết định sơ thẩm,thời hạn kháng cáo,0.798594,2,4,0,0,TIME,TIME,2,333.2,2382,2,333,2380
+tội vi phạm quy định về điều khiển phương tiện giao thông đường sắt,tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,0.798421,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,267,2912,1,270,2962
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,tội điều động hoặc giao cho người không đủ điều kiện điều khiển tàu bay,0.798295,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,271,2977,1,280,3121
+lợi ích phi vật chất,lợi ích vật chất khác,0.798151,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,8,3.4,38,8,3.3,36
+tội mua bán người dưới 16 tuổi,tội sử dụng người dưới 16 tuổi vào mục đích khiêu dâm,0.798074,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,151,927,1,147,870
+các hình thức xử phạt bổ sung,các hình thức xử phạt chính,0.797605,3,3,0,0,CATEGORY,CATEGORY,6,3.2,39,6,3.1,36
+tội vi phạm quy định về điều khiển phương tiện giao thông đường thủy,tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,0.797511,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,272,2992,1,275,3042
+quyền sử dụng đất,bất động sản,0.797104,5,4,0,0,RIGHT,CATEGORY,3,115,576,3,107.1,541
+"tội làm, buôn bán tem giả, vé giả","tội làm, tàng trữ, vận chuyển, lưu hành tiền giả",0.796643,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,202,1696,1,207,1756
+lợi tức,vụ lợi,0.796461,1,1,0,0,LEGAL_CONCEPT,PURPOSE,3,109.2,554,8,3.7,44
+nghĩa vụ dân sự,quyền dân sự,0.796371,2,4,0,0,OBLIGATION,RIGHT,1,63.1,387,3,10,55
+"tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp",tội gian lận trong kinh doanh bảo hiểm,0.796316,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,214,1843,1,213,1822
+tội cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi,tội dâm ô đối với người dưới 16 tuổi,0.796119,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,144,829,1,146,857
+"tịch thu tang vật, phương tiện vi phạm hành chính",tịch thu tang vật,0.796102,1,2,0,0,SANCTION,SANCTION,4,135.1.c,946,6,29.4.b,710
+cuối tháng,đầu tháng,0.796095,2,2,0,0,TIME,TIME,3,146.2.c,745,3,146.2.a,743
+tội vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng,tội thiếu trách nhiệm gây hậu quả nghiêm trọng,0.795818,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,222,1966,1,360,4132
+hành vi trốn tránh,tội trốn tránh nhiệm vụ,0.795332,3,3,0,0,ACTION,LEGAL_CONCEPT,4,10.1.k,118,1,403,4593
+thời điểm mở thừa kế,địa điểm mở thừa kế,0.795331,1,1,0,0,TIME,LOCATION,3,611.1,2609,3,611.2,2610
+tội đưa vào sử dụng phương tiện giao thông đường thủy không bảo đảm an toàn,"tội đưa vào sử dụng tàu bay, thiết bị bảo đảm hoạt động bay không bảo đảm an toàn",0.795121,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,274,3027,1,279,3105
+"tội sản xuất, buôn bán hàng giả","tội làm, tàng trữ, vận chuyển, lưu hành tiền giả",0.795058,5,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,192,1489,1,207,1756
+tội cản trở giao thông đường bộ,tội cản trở việc thi hành án,0.795013,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,261,2804,1,381,4399
+sở hữu chung,sở hữu chung của vợ chồng,0.794955,5,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,207.1,978,3,213.1,998
+tội buôn lậu,tội rửa tiền,0.794352,5,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,188,1374,1,324,3762
+"tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ","tội sản xuất, tàng trữ, vận chuyển hoặc mua bán phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy",0.794265,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,306,3489,1,254,2680
+tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,tội điều động hoặc giao cho người không đủ điều kiện điều khiển tàu bay,0.794199,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,270,2962,1,280,3121
+quyền yêu cầu,quyền yêu cầu bồi thường thiệt hại,0.793914,4,1,0,0,RIGHT,RIGHT,2,267.8,2038,3,170,856
+quyền khiếu nại,thời hiệu khiếu nại,0.793887,5,3,0,0,RIGHT,TIME,1,166,1120,2,471.1,3064
+thời hạn bảo hành,thời hiệu,0.793726,2,2,0,0,TIME,TIME,3,446,1962,3,149.1,763
+tội cưỡng ép người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép,"tội tổ chức, môi giới cho người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép",0.793545,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,350,4003,1,349,3989
+người già yếu,người khuyết tật nặng,0.793248,1,2,0,0,PERSON,PERSON,1,134.1.c,708,7,2.14.a,64
+tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,tội điều động hoặc giao cho người không đủ điều kiện điều khiển tàu bay,0.793184,5,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,275,3042,1,280,3121
+tội vô ý làm chết người,tội vô ý làm chết người do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,0.793177,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,128,672,1,129,675
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,tội hủy hoại hoặc cố ý làm hư hỏng tài sản,0.793134,5,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,134,704,1,178,1313
+người đang chiếm hữu,chiếm hữu,0.792541,2,4,0,0,PERSON,LEGAL_CONCEPT,3,314.1,1418,3,179.1,893
+khai thác trái phép rừng phòng hộ,khai thác trái phép rừng sản xuất,0.792539,2,1,0,0,ACTION,ACTION,1,232.1.c,2099,1,232.1.a,2097
+thời hạn tạm giam,thời hạn,0.792438,3,3,0,0,TIME,TIME,2,118.4,1013,3,144.1,727
+"tội in, phát hành, mua bán trái phép hóa đơn, chứng từ thu nộp ngân sách nhà nước","tội vi phạm quy định về bảo quản, quản lý hóa đơn, chứng từ thu nộp ngân sách nhà nước",0.792176,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,203,1710,1,204,1726
+quyền yêu cầu,quyền đồng ý,0.791836,5,2,0,0,RIGHT,RIGHT,2,267.8,2038,3,283,1286
+tội chiếm đoạt người dưới 16 tuổi,tội vi phạm quy định về sử dụng người lao động dưới 16 tuổi,0.791790,5,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,153,961,1,296,3335
+quyền sử dụng giấy phép,quyền hưởng dụng,0.791627,2,3,0,0,RIGHT,RIGHT,4,125.7,846,3,159.2.b,817
+quyết định chấm dứt biện pháp bảo vệ,quyết định áp dụng biện pháp bảo vệ,0.791481,1,1,0,0,OBJECT,OBJECT,2,490.2.i,3232,2,488.1,3208
+tội vi phạm quy định về điều khiển tàu bay,tội điều động hoặc giao cho người không đủ điều kiện điều khiển tàu bay,0.791411,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,277,3072,1,280,3121
+các hình thức xử phạt áp dụng đối với người chưa thành niên,các hình thức xử phạt vi phạm hành chính,0.791383,1,4,0,0,CATEGORY,CATEGORY,4,135.1,943,4,21.1,204
+tội báo cáo sai,tội cung cấp tài liệu sai sự thật hoặc khai báo gian dối,0.791324,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,408,4631,1,382,4411
+khai thác trái phép rừng sản xuất,khai thác trái phép rừng đặc dụng,0.790994,2,2,0,0,ACTION,ACTION,1,232.1.a,2097,1,232.1.e,2102
+tòa án,viện kiểm sát,0.790780,1,3,0,0,ORGANIZATION,ORGANIZATION,2,34.1.c,163,2,34.1.b,162
+"lợi dụng chức vụ, quyền hạn","tội lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ",0.789613,2,4,0,0,ACTION,LEGAL_CONCEPT,8,3.6,42,1,356,4082
+"tội bắt, giữ hoặc giam người trái pháp luật",tội vi phạm quy định về giam giữ,0.789575,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,157,1027,1,388,4450
+tội vô ý làm lộ bí mật công tác quân sự,tội làm mất tài liệu bí mật công tác quân sự,0.789305,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,406,4617,1,407,4624
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,tội điều động hoặc giao cho người không đủ điều kiện điều khiển tàu bay,0.788943,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,276,3057,1,280,3121
+"tội cản trở hoặc gây rối loạn hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử","tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác",0.788916,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,287,3216,1,289,3253
+thời hiệu thi hành quyết định xử phạt vi phạm hành chính,thời hiệu thi hành bản án hình sự,0.788748,3,4,0,0,TIME,TIME,4,74.1,501,1,60.1,364
+tội chống phá cơ sở giam giữ,tội vi phạm quy định về giam giữ,0.788171,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,119,620,1,388,4450
+tội phản bội tổ quốc,tội đầu hàng địch,0.788011,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,108,556,1,399,4551
+tội làm chết người trong khi thi hành công vụ,tội lạm quyền trong khi thi hành công vụ,0.787948,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,127,666,1,357,4090
+quyền đồng ý,quyền định đoạt,0.787842,3,3,0,0,RIGHT,RIGHT,3,283,1286,3,158,812
+"tội vi phạm quy định về quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ","tội vi phạm quy định về sử dụng vũ khí quân dụng, trang bị kỹ thuật quân sự",0.787701,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,307,3506,1,412,4663
+"tội sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân","tội tàng trữ, vận chuyển, mua bán hoặc chiếm đoạt tiền chất dùng vào việc sản xuất trái phép chất ma túy",0.787627,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,309,3537,1,253,2657
+phương pháp định giá tài sản,người định giá tài sản,0.787532,2,2,0,0,METHOD,PERSON,5,3.3,23,1,382.1,4412
+tội phá thai trái phép,tội ra bản án trái pháp luật,0.787331,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,316,3656,1,370,4250
+"tội sản xuất, tàng trữ, vận chuyển, sử dụng hoặc mua bán trái phép chất cháy, chất độc","tội vi phạm quy định về quản lý chất cháy, chất độc",0.787089,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,311,3572,1,312,3594
+thời hiệu hưởng quyền dân sự,thời hiệu miễn trừ nghĩa vụ dân sự,0.786931,1,1,0,0,TIME,TIME,3,150.1,768,3,150.2,769
+tội đua xe trái phép,tội đánh bạc,0.786708,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,266,2888,1,321,3726
+"tội thiếu trách nhiệm gây thiệt hại đến tài sản của nhà nước, cơ quan, tổ chức, doanh nghiệp",tội vô ý gây thiệt hại nghiêm trọng đến tài sản,0.786665,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,179,1331,1,180,1336
+tội cản trở việc thực hiện nghĩa vụ quân sự,tội làm trái quy định về việc thực hiện nghĩa vụ quân sự,0.786628,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,335,3895,1,334,3891
+"tội làm mất hoặc vô ý làm hư hỏng vũ khí quân dụng, phương tiện kỹ thuật quân sự","tội vi phạm quy định về sử dụng vũ khí quân dụng, trang bị kỹ thuật quân sự",0.786541,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,414,4677,1,412,4663
+tội vi phạm quy định về điều khiển phương tiện giao thông đường thủy,tội đưa vào sử dụng phương tiện giao thông đường thủy không bảo đảm an toàn,0.786151,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,272,2992,1,274,3027
+tội vi phạm quy định về điều khiển phương tiện giao thông đường sắt,tội vi phạm quy định về điều khiển tàu bay,0.785363,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,267,2912,1,277,3072
+quyền công tố,quyền định đoạt,0.785201,4,4,0,0,RIGHT,RIGHT,10,10,63,3,158,812
+"tội sản xuất, buôn bán hàng giả là lương thực, thực phẩm, phụ gia thực phẩm","tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh",0.785105,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,193,1521,1,194,1554
+lệ phí,án phí,0.785090,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,2,135.3,1160,2,135.2,1159
+tội phá rối an ninh,tội xâm phạm an ninh lãnh thổ,0.785016,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,118,616,1,111,573
+"tội sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản","tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác",0.784454,1,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,290,3268,1,289,3253
+tội hành hung đồng đội,tội hành hạ người khác,0.784327,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,398,4543,1,140,768
+"tội vi phạm quy định về phòng ngừa, ứng phó, khắc phục sự cố môi trường",tội vi phạm quy định về quản lý chất thải nguy hại,0.783750,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,237,2226,1,236,2217
+thiệt hại,thiệt hại về tinh thần,0.783643,4,2,0,0,CONSEQUENCE,CONSEQUENCE,9,2.1.b,18,3,361.3,1616
+người thừa kế,người lập di chúc,0.783615,4,2,0,0,PERSON,PERSON,3,613,2613,3,625,2673
+tội làm trái quy định về việc thực hiện nghĩa vụ quân sự,tội lạm dụng nhu cầu quân sự trong khi thực hiện nhiệm vụ,0.783449,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,334,3891,1,416,4688
+người đã chết,người được đại diện là cá nhân chết,0.783096,1,1,0,0,PERSON,PERSON,3,25.2,118,3,140.4.b,695
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội,tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội,0.782863,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,136,742,1,126,663
+quyền đồng ý,người được đại diện đồng ý,0.782765,4,1,0,0,RIGHT,PERSON,3,283,1286,3,143.1.a,717
+tội hủy hoại hoặc cố ý làm hư hỏng tài sản,tội vô ý gây thiệt hại nghiêm trọng đến tài sản,0.782555,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,178,1313,1,180,1336
+"tội đưa vào sử dụng phương tiện giao thông cơ giới đường bộ, xe máy chuyên dùng không bảo đảm an toàn","tội đưa vào sử dụng tàu bay, thiết bị bảo đảm hoạt động bay không bảo đảm an toàn",0.782149,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,262,2820,1,279,3105
+sở hữu chung của cộng đồng,sở hữu chung hợp nhất,0.781812,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,211.1,990,3,210.1,986
+đưa vào cơ sở giáo dục bắt buộc,đưa vào trường giáo dưỡng,0.781754,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,4,93.1,632,4,91.1,620
+sở hữu chung của cộng đồng,sở hữu chung hỗn hợp,0.781578,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,211.1,990,3,215.1,1008
+các cơ quan của bộ đội biên phòng,các cơ quan của hải quan,0.781397,1,1,0,0,CATEGORY,CATEGORY,2,35.1.a,170,2,35.1.b,171
+vật chứng,vật chính,0.781066,1,2,0,0,OBJECT,OBJECT,2,106.2.a,922,3,110.1,556
+tội gây rối trật tự công cộng,"tội gây rối trật tự phiên tòa, phiên họp",0.781030,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,318,3703,1,391,4476
+trách nhiệm bồi thường thiệt hại,quyền yêu cầu bồi thường thiệt hại,0.780994,1,2,0,0,OBLIGATION,RIGHT,2,321.3,2301,3,170,856
+tội bạo loạn,tội loạn luân,0.780616,5,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,112,578,1,184,1352
+sở hữu chung hỗn hợp,sở hữu chung theo phần,0.780529,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,215.1,1008,3,209.1,983
+tội vô ý gây thiệt hại nghiêm trọng đến tài sản,tội vô ý làm chết người,0.780458,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,180,1336,1,128,672
+tội chấp hành không nghiêm chỉnh mệnh lệnh,tội ra mệnh lệnh trái pháp luật,0.779940,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,395,4511,1,393,4488
+người đại diện theo pháp luật của pháp nhân,người đại diện hợp pháp,0.779939,1,2,0,0,PERSON,PERSON,2,435.1,2838,4,2.17,44
+nghĩa vụ liên quan đến kháng cáo,nghĩa vụ liên quan đến vụ án,0.779477,1,1,0,0,OBLIGATION,OBLIGATION,2,346.4,2446,2,184.4,1521
+"tội sản xuất, buôn bán hàng cấm","tội tàng trữ, vận chuyển hàng cấm",0.778958,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,190,1423,1,191,1456
+tội cản trở giao thông đường sắt,tội vi phạm quy định về điều khiển phương tiện giao thông đường sắt,0.778772,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,268,2932,1,267,2912
+"tội giả mạo chức vụ, cấp bậc, vị trí công tác","tội lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ",0.778603,1,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,339,3922,1,356,4082
+tội vi phạm quy định về cạnh tranh,tội xâm phạm quyền sở hữu công nghiệp,0.778585,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,217,1892,1,226,2022
+thời hiệu,thời hiệu khởi kiện,0.778568,3,3,0,0,TIME,TIME,3,149.1,763,3,150.3,770
+tội gián điệp,tội đào ngũ,0.778375,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,110,565,1,402,4580
+người đại diện theo pháp luật của pháp nhân,người được pháp nhân chỉ định theo điều lệ,0.778191,2,1,0,0,PERSON,PERSON,2,435.1,2838,3,137.1.a,668
+tài sản chưa hình thành,tài sản vô chủ,0.777314,1,1,0,0,OBJECT,OBJECT,3,108.2.a,550,3,228.1,1074
+đã chấp hành xong hình phạt bổ sung,hình phạt bổ sung,0.776973,1,2,0,0,STATE,CATEGORY,1,66.1.d,409,1,32.2,172
+thời hạn quyết định việc truy tố,thời hiệu truy cứu trách nhiệm hình sự,0.776627,1,2,0,0,TIME,TIME,2,240,1842,1,27.1,135
+tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,tội vô ý gây thiệt hại nghiêm trọng đến tài sản,0.776567,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,138,755,1,180,1336
+đặt tiền để bảo đảm,đặt cọc,0.776490,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,2,122.1,1048,3,328.1,1493
+tội chiếm đoạt hoặc hủy hoại chiến lợi phẩm,tội hủy hoại hoặc cố ý làm hư hỏng tài sản,0.776279,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,419,4701,1,178,1313
+người không có năng lực trách nhiệm hành chính,người mất năng lực hành vi dân sự,0.776142,1,1,0,0,PERSON,PERSON,4,92.5.a,628,3,47.1.c,245
+tội phá rối an ninh,tội quấy nhiễu nhân dân,0.776093,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,118,616,1,415,4680
+tội hoạt động nhằm lật đổ chính quyền nhân dân,tội khủng bố nhằm chống chính quyền nhân dân,0.776010,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,109,560,1,113,583
+đưa vào cơ sở giáo dục bắt buộc,đối tượng bị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc,0.775618,2,1,0,0,LEGAL_CONCEPT,PERSON,4,93.1,632,4,94.1,635
+tội chứa mại dâm,tội môi giới mại dâm,0.775366,1,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,327,3823,1,328,3843
+tội rửa tiền,tội đánh bạc,0.775286,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,324,3762,1,321,3726
+tội phá thai trái phép,tội ra quyết định trái pháp luật,0.775277,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,316,3656,1,371,4267
+nguồn tin về tội phạm,tố giác về tội phạm,0.775102,2,3,0,0,LEGAL_CONCEPT,ACTION,2,4.1.d,38,2,144.1,1213
+người phiên dịch,người giám định,0.774697,3,5,0,0,PERSON,PERSON,1,382.1,4412,1,382.1,4412
+tội phạm rất nghiêm trọng,vi phạm nghiêm trọng,0.774294,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,9.1.c,66,3,423.2,1867
+tội vi phạm quy định về bảo vệ động vật hoang dã,tội vi phạm quy định về quản lý rừng,0.774017,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,234,2159,1,233,2142
+thời hạn điều tra,thời hạn,0.774001,2,4,0,0,TIME,TIME,2,121.5,1045,3,144.1,727
+viện kiểm sát có thẩm quyền,viện kiểm sát nhân dân tối cao,0.773804,3,2,0,0,ORGANIZATION,ORGANIZATION,2,4.1.p,49,2,493.2,3247
+có tính chất chuyên nghiệp,phạm tội có tính chất chuyên nghiệp,0.773515,1,1,0,0,CHARACTERISTIC,CHARACTERISTIC,7,5.3,157,7,4.2,117
+mức tiền phạt cụ thể đối với một hành vi vi phạm hành chính,phạt vi phạm,0.773422,2,3,0,0,QUANTITY,LEGAL_CONCEPT,4,23.4,223,3,418.1,1827
+phương pháp định giá tài sản,việc định đoạt tài sản,0.773406,3,5,0,0,METHOD,ACTION,5,3.3,23,3,506.2,2179
+tội cản trở việc thi hành án,tội cản trở đồng đội thực hiện nhiệm vụ,0.773113,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,381,4399,1,396,4519
+tội chấp hành không nghiêm chỉnh mệnh lệnh,tội không chấp hành lệnh gọi quân nhân dự bị nhập ngũ,0.772670,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,395,4511,1,333,3886
+"tội gây rối trật tự phiên tòa, phiên họp","tội xâm phạm quyền hội họp, lập hội của công dân",0.772421,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,391,4476,1,163,1095
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,tội đưa vào sử dụng phương tiện giao thông đường thủy không bảo đảm an toàn,0.772248,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,276,3057,1,274,3027
+gửi bằng phương thức điện tử,gửi qua dịch vụ bưu chính bằng hình thức bảo đảm,0.772246,1,1,0,0,METHOD,METHOD,4,70.2.c,484,4,70.2.b,483
+các hình thức xử phạt vi phạm hành chính,nguyên tắc xử phạt vi phạm hành chính,0.772133,5,2,0,0,CATEGORY,CATEGORY,4,21.1,204,4,3.1,46
+biện pháp thay thế xử lý vi phạm hành chính,biện pháp xử lý hành chính,0.772032,1,1,0,0,CATEGORY,LEGAL_CONCEPT,4,2.4,31,4,2.3,30
+thời hiệu,thời hiệu khiếu nại,0.772022,4,4,0,0,TIME,TIME,3,149.1,763,2,471.1,3064
+tài sản,tài sản vô chủ,0.771952,5,2,0,0,OBJECT,OBJECT,1,172.1.d,1226,3,228.1,1074
+"tội sản xuất, buôn bán hàng cấm",tội sản xuất trái phép chất ma túy,0.771747,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,190,1423,1,248,2441
+chế độ áp dụng các biện pháp xử lý hành chính,biện pháp xử lý hành chính,0.771623,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,4,4.1.b,64,4,2.3,30
+thời hiệu hưởng quyền dân sự,thời hiệu yêu cầu giải quyết việc dân sự,0.771164,2,1,0,0,TIME,TIME,3,150.1,768,3,150.4,771
+tội hủy hoại hoặc cố ý làm hư hỏng tài sản,"tội hủy hoại hoặc cố ý làm hư hỏng vũ khí quân dụng, trang bị kỹ thuật quân sự",0.771110,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,178,1313,1,413,4669
+tội vi phạm các quy định về quản lý nhà ở,tội xâm phạm chỗ ở của người khác,0.770921,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,343,3952,1,158,1043
+thời hạn bảo hành,thời hiệu khiếu nại,0.770526,3,5,0,0,TIME,TIME,3,446,1962,2,471.1,3064
+đại diện,người đại diện hợp pháp,0.770506,2,3,0,0,LEGAL_CONCEPT,PERSON,3,134.1,656,4,2.17,44
+thời hạn điều tra,thời hạn bảo hành,0.770358,3,4,0,0,TIME,TIME,2,121.5,1045,3,446,1962
+người có thẩm quyền xử phạt vi phạm hành chính,phạt vi phạm,0.770135,2,4,0,0,PERSON,LEGAL_CONCEPT,4,54.1,341,3,418.1,1827
+văn bản yêu cầu định giá tài sản,tài sản cần định giá,0.769950,1,2,0,0,OBJECT,OBJECT,5,18.1,163,5,3.1,21
+cơ quan nhà nước,người đứng đầu cơ quan,0.769889,5,1,0,0,ORGANIZATION,PERSON,2,143.4,1209,2,121.2,1036
+tội không thi hành án,tội chấp hành không nghiêm chỉnh mệnh lệnh,0.769701,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,379,4378,1,395,4511
+người có thẩm quyền xử phạt vi phạm hành chính,nguyên tắc xử phạt vi phạm hành chính,0.769511,3,3,0,0,PERSON,CATEGORY,4,54.1,341,4,3.1,46
+thiệt hại do hành vi phạm tội gây ra,thiệt hại do vi phạm nghĩa vụ,0.769119,2,1,0,0,CONSEQUENCE,CONSEQUENCE,8,11.2.d,103,3,361.1,1614
+tội vi phạm các quy định về quản lý đất đai,tội vi phạm quy định về quản lý rừng,0.769013,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,229,2061,1,233,2142
+thời hiệu thi hành quyết định xử phạt vi phạm hành chính,thời hạn thi hành quyết định,0.768490,4,3,0,0,TIME,TIME,4,74.1,501,4,68.2,472
+sự kiện bất khả kháng,sự kiện bất ngờ,0.768271,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,4,2.14,41,4,2.13,40
+cơ quan điều tra,viện kiểm sát,0.768186,3,4,0,0,ORGANIZATION,ORGANIZATION,10,10.2,65,2,34.1.b,162
+"tội chiếm đoạt tàu bay, tàu thủy",tội cướp biển,0.768141,1,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,282,3156,1,302,3409
+tội cung cấp tài liệu sai sự thật hoặc khai báo gian dối,"tội mua chuộc hoặc cưỡng ép người khác trong việc khai báo, cung cấp tài liệu",0.768035,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,382,4411,1,384,4423
+tội gian lận bảo hiểm y tế,tội lừa dối khách hàng,0.767826,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,215,1858,1,198,1641
+tội hành hạ người khác,tội xâm phạm chỗ ở của người khác,0.767731,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,140,768,1,158,1043
+tội vi phạm quy định về tham gia giao thông đường bộ,tội đua xe trái phép,0.767447,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,260,2784,1,266,2888
+thời hạn tạm giam,thời hiệu truy cứu trách nhiệm hình sự,0.767123,4,3,0,0,TIME,TIME,2,118.4,1013,1,27.1,135
+ký cược,đặt cọc,0.766674,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,329.1,1496,3,328.1,1493
+"tội xâm phạm quyền khiếu nại, tố cáo","tội xâm phạm quyền tác giả, quyền liên quan",0.766661,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,166,1120,1,225,2007
+đối tượng bị áp dụng biện pháp xử lý hành chính,biện pháp xử lý hành chính,0.766600,1,3,0,0,PERSON,LEGAL_CONCEPT,4,5.2,73,4,2.3,30
+bảo lãnh,ký quỹ,0.766593,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,335.1,1519,3,330.1,1499
+người có thẩm quyền xử phạt vi phạm hành chính,các đối tượng bị xử phạt vi phạm hành chính,0.766573,5,2,0,0,PERSON,CATEGORY,4,54.1,341,4,5.1,68
+dùng thủ đoạn tinh vi để phạm tội,dùng thủ đoạn xảo quyệt,0.766435,3,3,0,0,METHOD,METHOD,7,4.12.a,140,8,4.1,50
+các đối tượng bị xử phạt vi phạm hành chính,đối tượng bị áp dụng biện pháp xử lý hành chính,0.766351,3,2,0,0,CATEGORY,PERSON,4,5.1,68,4,5.2,73
+vật chứng,vật phụ,0.766131,3,2,0,0,OBJECT,OBJECT,2,106.2.a,922,3,110.2,557
+cuối tháng,giữa tháng,0.766021,3,2,0,0,TIME,TIME,3,146.2.c,745,3,146.2.b,744
+thiệt hại do hành vi phạm tội gây ra,thiệt hại do xâm phạm thi thể,0.765970,3,4,0,0,CONSEQUENCE,CONSEQUENCE,8,11.2.d,103,3,606.2,2591
+tội làm chết người trong khi thi hành công vụ,tội vô ý làm chết người,0.765598,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,127,666,1,128,672
+"tội vi phạm quy định về quản lý chất cháy, chất độc","tội vi phạm quy định về quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ",0.765585,5,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,312,3594,1,307,3506
+ký quỹ,đặt cọc,0.765439,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,330.1,1499,3,328.1,1493
+tội không thi hành án,tội không truy cứu trách nhiệm hình sự người có tội,0.765359,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,379,4378,1,369,4236
+chỗ ở,nơi cư trú của cá nhân,0.765256,1,1,0,0,OBJECT,LOCATION,4,2.9,36,3,40.1,218
+tài sản tương tự,vật cùng loại,0.764997,1,1,0,0,OBJECT,OBJECT,5,3.4,24,3,113.1,568
+tội che giấu tội phạm,tội không tố giác tội phạm,0.764904,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,389,4460,1,390,4473
+tội vi phạm quy định về điều khiển phương tiện giao thông đường sắt,"tội đưa vào sử dụng phương tiện, thiết bị giao thông đường sắt không bảo đảm an toàn",0.764796,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,267,2912,1,269,2947
+thời hạn bảo hành,thời hạn tạm giam,0.764691,5,5,0,0,TIME,TIME,3,446,1962,2,118.4,1013
+sửa chữa tài sản,thế chấp tài sản,0.764309,1,2,0,0,ACTION,LEGAL_CONCEPT,3,477.2.a,2071,3,317.1,1432
+tội cố ý làm lộ bí mật công tác quân sự,tội làm mất tài liệu bí mật công tác quân sự,0.764077,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,404,4603,1,407,4624
+thành khẩn khai báo,tự thú,0.764067,2,2,0,0,ACTION,LEGAL_CONCEPT,7,5.4,158,2,4.1.h,42
+người đại diện xác lập,người đại diện hợp pháp,0.764006,1,4,0,0,PERSON,PERSON,3,104.1,529,4,2.17,44
+kết luận giám định,kết luận định giá tài sản,0.763815,1,3,0,0,OBJECT,OBJECT,2,100.1,900,2,101.1,906
+tội cưỡng bức người khác sử dụng trái phép chất ma túy,tội cưỡng ép người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép,0.763705,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,257,2730,1,350,4003
+"thiệt hại do danh dự, nhân phẩm, uy tín bị xâm phạm",thiệt hại do tính mạng bị xâm phạm,0.763642,1,4,0,0,CONSEQUENCE,CATEGORY,3,592.1,2537,3,591.1,2530
+vật chứng,vật phạm pháp,0.763618,4,1,0,0,OBJECT,OBJECT,2,106.2.a,922,1,188.1.b,1377
+thiệt hại do vi phạm nghĩa vụ,trách nhiệm do vi phạm hợp đồng,0.763040,2,1,0,0,CONSEQUENCE,LEGAL_CONCEPT,3,361.1,1614,3,398.2.e,1753
+"tội tàng trữ, vận chuyển hàng cấm","tội vận chuyển trái phép hàng hóa, tiền tệ qua biên giới",0.762785,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,191,1456,1,189,1403
+người phiên dịch,người nước ngoài,0.762671,4,2,0,0,PERSON,PERSON,1,382.1,4412,1,6.2,51
+"tội giả mạo chức vụ, cấp bậc, vị trí công tác",tội giả mạo trong công tác,0.762296,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,339,3922,1,359,4115
+tội không chấp hành lệnh gọi quân nhân dự bị nhập ngũ,tội làm trái quy định về việc thực hiện nghĩa vụ quân sự,0.762292,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,333,3886,1,334,3891
+sở hữu chung hợp nhất,sở hữu chung theo phần,0.762048,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,210.1,986,3,209.1,983
+tội lạm dụng nhu cầu quân sự trong khi thực hiện nhiệm vụ,tội lạm quyền trong khi thi hành công vụ,0.762004,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,416,4688,1,357,4090
+sử dụng con dấu giả,sử dụng con dấu hết giá trị sử dụng,0.761832,1,1,0,0,ACTION,ACTION,6,16.4.b,400,6,16.3.d,393
+thiệt hại do tính mạng bị xâm phạm,thiệt hại do xâm phạm mồ mả,0.761610,5,2,0,0,CATEGORY,CONSEQUENCE,3,591.1,2530,3,607.2,2595
+tội báo cáo sai,tội quảng cáo gian dối,0.761293,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,408,4631,1,197,1638
+"tội chiếm đoạt, mua bán hoặc tiêu hủy tài liệu bí mật công tác quân sự","tội chiếm đoạt, mua bán, tiêu hủy con dấu, tài liệu của cơ quan, tổ chức",0.761020,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,405,4610,1,342,3944
+vật phụ,vật tiêu hao,0.760274,3,1,0,0,OBJECT,OBJECT,3,110.2,557,3,112.1,564
+thế chấp tài sản,động sản,0.760063,3,4,0,0,LEGAL_CONCEPT,OBJECT,3,317.1,1432,3,107.2,546
+biện pháp xử lý hành chính,các biện pháp cưỡng chế,0.759993,4,1,0,0,LEGAL_CONCEPT,CATEGORY,4,2.3,30,4,86.2,580
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,"tội đưa vào sử dụng phương tiện, thiết bị giao thông đường sắt không bảo đảm an toàn",0.759926,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,271,2977,1,269,2947
+trụ sở của pháp nhân,đăng ký pháp nhân,0.759923,1,1,0,0,LOCATION,ACTION,3,79.1,428,3,82.2,436
+giữa tháng,đầu tháng,0.759430,3,3,0,0,TIME,TIME,3,146.2.b,744,3,146.2.a,743
+người thứ ba,người nước ngoài,0.759352,1,3,0,0,PERSON,PERSON,3,297,1343,1,6.2,51
+người thứ ba,người nào,0.759302,2,1,0,0,PERSON,PERSON,3,297,1343,1,333.1,3887
+hợp đồng song vụ,hợp đồng đơn vụ,0.759266,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,402.1,1768,3,402.2,1769
+"tội làm, buôn bán tem giả, vé giả","tội làm, tàng trữ, vận chuyển, lưu hành công cụ chuyển nhượng giả hoặc các giấy tờ có giá giả khác",0.758775,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,202,1696,1,208,1762
+hợp đồng hợp tác,hợp đồng phụ,0.758439,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,504.1,2163,3,402.4,1771
+tội cản trở việc thực hiện nghĩa vụ quân sự,tội trốn tránh nghĩa vụ quân sự,0.758254,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,335,3895,1,332,3880
+người đại diện theo pháp luật của pháp nhân,pháp nhân thương mại,0.758247,3,2,0,0,PERSON,ORGANIZATION,2,435.1,2838,3,75.1,401
+tội cố ý gây nhiễu có hại,tội quấy nhiễu nhân dân,0.758123,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,294,3311,1,415,4680
+người có chức vụ,người đứng đầu cơ quan,0.757874,2,2,0,0,PERSON,PERSON,1,352.2,4020,2,121.2,1036
+tội báo cáo sai,"tội làm sai lệch hồ sơ vụ án, vụ việc",0.757690,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,408,4631,1,375,4322
+"tội sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản","tội đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông",0.757620,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,290,3268,1,288,3239
+thời hạn quyết định việc truy tố,thời hiệu khởi kiện,0.757560,2,4,0,0,TIME,TIME,2,240,1842,3,150.3,770
+cơ quan điều tra,"cơ quan, tổ chức",0.757037,4,4,0,0,ORGANIZATION,LEGAL_CONCEPT,10,10.2,65,8,2.1,16
+tội bắt cóc con tin,tội làm lính đánh thuê,0.756635,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,301,3398,1,425,4728
+trách nhiệm tiếp nhận,trách nhiệm chăm sóc,0.756628,1,1,0,0,OBLIGATION,LEGAL_CONCEPT,10,5,27,1,141.2.b,778
+"tội thiếu trách nhiệm gây thiệt hại đến tài sản của nhà nước, cơ quan, tổ chức, doanh nghiệp","tội vi phạm quy định về quản lý, sử dụng tài sản nhà nước gây thất thoát, lãng phí",0.756469,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,179,1331,1,219,1930
+thời hiệu thi hành bản án hình sự,thời hạn ra quyết định thi hành án,0.756422,5,2,0,0,TIME,TIME,1,60.1,364,2,364.2,2559
+dùng thủ đoạn tàn ác để phạm tội,dùng thủ đoạn nguy hiểm,0.756419,3,2,0,0,METHOD,METHOD,7,4.12.c,142,8,4.1,50
+"tội cản trở hoặc gây rối loạn hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử","tội đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông",0.756282,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,287,3216,1,288,3239
+tội chiếm đoạt hoặc hủy hoại chiến lợi phẩm,tội chiếm đoạt hoặc hủy hoại di vật của tử sĩ,0.756152,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,419,4701,1,418,4696
+tội trốn tránh nhiệm vụ,tội đào nhiệm,0.755464,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,403,4593,1,363,4166
+các cơ quan của kiểm ngư,các cơ quan của lực lượng cảnh sát biển,0.755455,2,1,0,0,CATEGORY,CATEGORY,2,35.1.đ,174,2,35.1.d,173
+bộ công an,cơ quan điều tra,0.754983,1,5,0,0,ORGANIZATION,ORGANIZATION,2,493.1,3246,10,10.2,65
+"tội vi phạm quy định về quản lý chất phóng xạ, vật liệu hạt nhân",tội vi phạm quy định về quản lý chất thải nguy hại,0.754647,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,310,3556,1,236,2217
+tội vi phạm các quy định về bảo đảm an toàn trong chiến đấu hoặc trong huấn luyện,tội vi phạm quy định về bảo vệ,0.754609,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,411,4660,1,410,4646
+tội gây ô nhiễm môi trường,tội vi phạm quy định về quản lý chất thải nguy hại,0.754504,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,235,2186,1,236,2217
+người định giá tài sản,người sử dụng tài sản,0.754341,5,2,0,0,PERSON,PERSON,1,382.1,4412,3,166.1,848
+tội không thi hành án,tội cản trở việc thi hành án,0.754272,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,379,4378,1,381,4399
+bán đấu giá tài sản,thế chấp tài sản,0.754116,3,5,0,0,ACTION,LEGAL_CONCEPT,3,303.1.a,1366,3,317.1,1432
+tội không chấp hành án,tội không truy cứu trách nhiệm hình sự người có tội,0.753952,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,380,4392,1,369,4236
+người có thẩm quyền thuộc tòa án nhân dân,người có thẩm quyền tiến hành tố tụng,0.753524,2,3,0,0,PERSON,PERSON,4,37a.1.m,303,2,4.1.b,36
+tội không chấp hành án,tội không tố giác tội phạm,0.753495,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,380,4392,1,390,4473
+tội chiếm đoạt hoặc hủy hoại di vật của tử sĩ,"tội xâm phạm thi thể, mồ mả, hài cốt",0.753436,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,418,4696,1,319,3712
+các biện pháp khắc phục hậu quả áp dụng đối với người chưa thành niên,các hình thức xử phạt áp dụng đối với người chưa thành niên,0.753416,1,2,0,0,CATEGORY,CATEGORY,4,135.2,947,4,135.1,943
+tội tổ chức sử dụng trái phép chất ma túy,tội tổ chức đua xe trái phép,0.753211,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,255,2694,1,265,2865
+người dịch thuật,người nước ngoài,0.753172,4,5,0,0,PERSON,PERSON,1,382.1,4412,1,6.2,51
+thành khẩn khai báo,đầu thú,0.753130,3,2,0,0,ACTION,LEGAL_CONCEPT,7,5.4,158,2,4.1.i,43
+tội vi phạm quy định về điều khiển tàu bay,"tội đưa vào sử dụng tàu bay, thiết bị bảo đảm hoạt động bay không bảo đảm an toàn",0.753056,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,277,3072,1,279,3105
+các cơ quan của hải quan,các cơ quan của lực lượng cảnh sát biển,0.752470,2,2,0,0,CATEGORY,CATEGORY,2,35.1.b,171,2,35.1.d,173
+tội vi phạm quy định về kế toán gây hậu quả nghiêm trọng,tội vi phạm quy định về đầu tư công trình xây dựng gây hậu quả nghiêm trọng,0.752371,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,221,1952,1,224,1994
+"tội cản trở hoặc gây rối loạn hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử","tội sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản",0.752277,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,287,3216,1,290,3268
+tội trốn tránh nghĩa vụ quân sự,tội đầu hàng địch,0.752102,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,332,3880,1,399,4551
+tội cố ý gây nhiễu có hại,tội hủy hoại hoặc cố ý làm hư hỏng tài sản,0.751911,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,294,3311,1,178,1313
+tội vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng,tội vi phạm quy định về quản lý và sử dụng vốn đầu tư công gây hậu quả nghiêm trọng,0.751327,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,222,1966,1,220,1939
+thời hiệu khởi kiện,thời hạn,0.751150,5,5,0,0,TIME,TIME,3,150.3,770,3,144.1,727
+hợp đồng chính,hợp đồng phụ,0.751027,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,402.3,1770,3,402.4,1771
+tù có thời hạn,tù chung thân,0.750953,2,1,0,0,SANCTION,SANCTION,1,32.1.đ,169,1,32.1.e,170
+mức tiền phạt cụ thể đối với một hành vi vi phạm hành chính,tiền thu từ xử phạt vi phạm hành chính,0.750821,5,3,0,0,QUANTITY,OBJECT,4,23.4,223,4,83.1,562
+cưỡng ép thành viên gia đình lao động quá sức,cưỡng ép thành viên gia đình đóng góp tài chính quá khả năng của họ,0.750812,2,1,0,0,ACTION,ACTION,6,44.1.c,887,6,44.1.d,888
+"cơ quan, tổ chức","doanh nghiệp, tổ chức ngoài nhà nước",0.750798,5,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,8,2.1,16,8,2.3,18
+các biện pháp khắc phục hậu quả áp dụng đối với người chưa thành niên,các biện pháp khắc phục hậu quả,0.750756,2,1,0,0,CATEGORY,CATEGORY,4,135.2,947,4,28.1,255
+các cơ quan của bộ đội biên phòng,các cơ quan của lực lượng cảnh sát biển,0.750688,2,3,0,0,CATEGORY,CATEGORY,2,35.1.a,170,2,35.1.d,173
+"tội làm mất hoặc vô ý làm hư hỏng vũ khí quân dụng, phương tiện kỹ thuật quân sự",tội làm mất tài liệu bí mật công tác quân sự,0.750050,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,414,4677,1,407,4624
+bảo lãnh,đặt cọc,0.749627,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,335.1,1519,3,328.1,1493
+vi phạm nghiêm trọng,tội phạm đặc biệt nghiêm trọng,0.749474,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,423.2,1867,1,9.1.d,67
+tội lây truyền hiv cho người khác,tội làm lây lan dịch bệnh truyền nhiễm nguy hiểm cho người,0.749449,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,148,884,1,240,2288
+người ngăn chặn,người được bảo vệ,0.749162,3,5,0,0,PERSON,PERSON,6,46,899,2,484.2,3171
+hợp đồng hợp tác,hợp đồng theo mẫu,0.748931,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,504.1,2163,3,405.1,1785
+tội trốn tránh nhiệm vụ,tội đầu hàng địch,0.748844,5,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,403,4593,1,399,4551
+tội vi phạm quy định về cạnh tranh,tội vi phạm quy định về kinh doanh theo phương thức đa cấp,0.748068,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,217,1892,1,217a,1908
+tội gian lận bảo hiểm y tế,tội quảng cáo gian dối,0.748044,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,215,1858,1,197,1638
+"tội tổ chức, cưỡng ép, xúi giục người khác trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân","tội tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại việt nam trái phép",0.748027,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,120,624,1,348,3975
+"tội cản trở hoặc gây rối loạn hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử","tội phát tán chương trình tin học gây hại cho hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử",0.747989,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,287,3216,1,286,3197
+"tội xâm phạm quyền hội họp, lập hội của công dân","tội xâm phạm quyền tự do ngôn luận, tự do báo chí, tiếp cận thông tin, quyền biểu tình của công dân",0.747806,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,163,1095,1,167,1131
+tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân,"tội tổ chức, môi giới cho người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép",0.747707,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,121,628,1,349,3989
+tội cản trở đồng đội thực hiện nhiệm vụ,tội hành hung đồng đội,0.747586,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,396,4519,1,398,4543
+thời hiệu áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc,đối tượng bị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc,0.747415,2,2,0,0,TIME,PERSON,4,6.2.c,88,4,94.1,635
+"tội xâm phạm quyền của công dân về bầu cử, ứng cử hoặc biểu quyết khi nhà nước trưng cầu ý dân","tội xâm phạm quyền tự do ngôn luận, tự do báo chí, tiếp cận thông tin, quyền biểu tình của công dân",0.747217,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,160,1070,1,167,1131
+dẫn giải,áp giải,0.747046,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,2,4.1.l,45,2,4.1.k,44
+nguyên tắc xử phạt vi phạm hành chính,thời hiệu xử phạt vi phạm hành chính,0.746355,5,5,0,0,CATEGORY,TIME,4,3.1,46,4,6.1.a,77
+quyền khác đối với tài sản,quyền tài sản đối với đối tượng quyền sở hữu trí tuệ,0.746265,1,1,0,0,RIGHT,RIGHT,3,159.1,814,3,115,576
+người có thẩm quyền thuộc tòa án nhân dân,viện kiểm sát có thẩm quyền,0.745944,3,4,0,0,PERSON,ORGANIZATION,4,37a.1.m,303,2,4.1.p,49
+tội chống mệnh lệnh,tội đầu hàng địch,0.745286,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,394,4497,1,399,4551
+tội không chấp hành án,tội không chấp hành lệnh gọi quân nhân dự bị nhập ngũ,0.745125,5,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,380,4392,1,333,3886
+cưỡng ép thành viên gia đình học tập quá sức,cưỡng ép thành viên gia đình đóng góp tài chính quá khả năng của họ,0.745050,2,2,0,0,ACTION,ACTION,6,40.1.d,859,6,44.1.d,888
+tội chống mệnh lệnh,tội không chấp hành lệnh gọi quân nhân dự bị nhập ngũ,0.744877,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,394,4497,1,333,3886
+"cơ quan, tổ chức, đơn vị nhà nước","doanh nghiệp, tổ chức ngoài nhà nước",0.744813,3,2,0,0,CATEGORY,LEGAL_CONCEPT,8,2.2,17,8,2.3,18
+tội vi phạm quy định về bảo vệ,tội vi phạm quy định về bảo vệ động vật hoang dã,0.744794,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,410,4646,1,234,2159
+tội làm trái quy định về việc thực hiện nghĩa vụ quân sự,"tội vi phạm quy định về sử dụng vũ khí quân dụng, trang bị kỹ thuật quân sự",0.744767,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,334,3891,1,412,4663
+tội làm nhục người khác,tội xâm phạm chỗ ở của người khác,0.744710,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,155,993,1,158,1043
+cuối năm,đầu năm,0.743964,2,2,0,0,TIME,TIME,3,146.3.c,749,3,146.3.a,747
+người ngăn chặn,người bị tạm giữ,0.743936,5,4,0,0,PERSON,PERSON,6,46,899,2,59.1,478
+dùng thủ đoạn nguy hiểm,dùng thủ đoạn xảo quyệt để phạm tội,0.743779,3,4,0,0,METHOD,METHOD,8,4.1,50,7,4.12.b,141
+hợp đồng phụ,hợp đồng song vụ,0.743679,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,402.4,1771,3,402.1,1768
+"tội giả mạo chức vụ, cấp bậc, vị trí công tác","tội làm sai lệch hồ sơ vụ án, vụ việc",0.743553,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,339,3922,1,375,4322
+tội cản trở giao thông đường không,tội cản trở việc thi hành án,0.743442,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,278,3088,1,381,4399
+vi phạm nghiêm trọng,vi phạm nghiêm trọng thủ tục tố tụng,0.743432,5,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,423.2,1867,2,4.1.o,48
+tội cưỡng bức lao động,tội giả mạo trong công tác,0.743419,5,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,297,3349,1,359,4115
+"tội vi phạm quy định về phòng cháy, chữa cháy","tội vi phạm quy định về phòng ngừa, ứng phó, khắc phục sự cố môi trường",0.743367,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,313,3609,1,237,2226
+tội chống người thi hành công vụ,tội làm chết người trong khi thi hành công vụ,0.743214,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,330,3869,1,127,666
+tội tổ chức đua xe trái phép,tội tổ chức đánh bạc hoặc gá bạc,0.743066,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,265,2865,1,322,3734
+tội vi phạm quy định về an toàn thực phẩm,"tội vi phạm quy định về phòng cháy, chữa cháy",0.742701,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,317,3669,1,313,3609
+người đại diện theo pháp luật của pháp nhân,trụ sở của pháp nhân,0.742297,4,2,0,0,PERSON,LOCATION,2,435.1,2838,3,79.1,428
+tội cung cấp tài liệu sai sự thật hoặc khai báo gian dối,"tội làm sai lệch hồ sơ vụ án, vụ việc",0.742040,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,382,4411,1,375,4322
+nghĩa vụ trả tiền,địa điểm trả nợ,0.741949,2,1,0,0,OBLIGATION,LOCATION,3,280,1276,3,466.3,2029
+"tịch thu tang vật, phương tiện vi phạm hành chính",tịch thu tài sản,0.741899,2,3,0,0,SANCTION,SANCTION,4,135.1.c,946,1,32.2.đ,177
+tội tổ chức đua xe trái phép,tội vi phạm quy định về tham gia giao thông đường bộ,0.741657,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,265,2865,1,260,2784
+xét xử phúc thẩm,tòa án,0.741317,3,3,0,0,LEGAL_CONCEPT,ORGANIZATION,2,330.1,2360,2,34.1.c,163
+quyền khác đối với tài sản,lợi ích vật chất khác,0.741251,2,2,0,0,RIGHT,LEGAL_CONCEPT,3,159.1,814,8,3.3,36
+tội gian lận trong kinh doanh bảo hiểm,tội quảng cáo gian dối,0.741165,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,213,1822,1,197,1638
+di tặng,di chúc,0.741103,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,646.1,2778,3,631.1,2703
+thiệt hại do xâm phạm thi thể,thiệt hại về vật chất,0.741033,5,5,0,0,CONSEQUENCE,CONSEQUENCE,3,606.2,2591,3,361.2,1615
+cơ quan có thẩm quyền tiến hành tố tụng,viện kiểm sát có thẩm quyền,0.741026,2,5,0,0,ORGANIZATION,ORGANIZATION,2,4.1.a,35,2,4.1.p,49
+tù có thời hạn,thời hiệu truy cứu trách nhiệm hình sự,0.740619,3,4,0,0,SANCTION,TIME,1,32.1.đ,169,1,27.1,135
+tử hình,tù chung thân,0.740269,3,2,0,0,SANCTION,SANCTION,1,32.1.g,171,1,32.1.e,170
+vật đặc định,vật chính,0.740191,1,3,0,0,OBJECT,OBJECT,3,113.2,570,3,110.1,556
+các hình thức xử phạt áp dụng đối với người chưa thành niên,các hình thức xử phạt bổ sung,0.739796,3,4,0,0,CATEGORY,CATEGORY,4,135.1,943,6,3.2,39
+tội vô ý làm lộ bí mật công tác quân sự,"tội làm mất hoặc vô ý làm hư hỏng vũ khí quân dụng, phương tiện kỹ thuật quân sự",0.739513,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,406,4617,1,414,4677
+hành vi phạm tội mới,phạm tội lần đầu,0.739494,4,2,0,0,ACTION,CHARACTERISTIC,1,27.3,141,1,66.1.a,406
+tội vi phạm các quy định về quản lý nhà ở,tội vi phạm các quy định về sử dụng đất đai,0.739207,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,343,3952,1,228,2054
+"tội sản xuất, buôn bán hàng cấm","tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh",0.738889,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,190,1423,1,194,1554
+"tội thiếu trách nhiệm trong việc giữ vũ khí, vật liệu nổ, công cụ hỗ trợ gây hậu quả nghiêm trọng","tội vi phạm quy định về quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ",0.738779,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,308,3522,1,307,3506
+người đại diện theo pháp luật của pháp nhân,điều lệ của pháp nhân,0.738627,5,1,0,0,PERSON,OBJECT,2,435.1,2838,3,141.1.b,701
+dùng thủ đoạn tàn ác để phạm tội,dùng thủ đoạn xảo quyệt,0.738572,4,4,0,0,METHOD,METHOD,7,4.12.c,142,8,4.1,50
+người vắng mặt,người đã chết,0.738506,1,2,0,0,PERSON,PERSON,2,305,2232,3,25.2,118
+phòng vệ chính đáng,vượt quá giới hạn phòng vệ chính đáng,0.738409,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,22.1,115,1,22.2,117
+tội vi phạm quy định về cung ứng điện,"tội vi phạm quy định về phòng cháy, chữa cháy",0.738249,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,199,1651,1,313,3609
+tội giao cho người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,"tội đưa vào sử dụng phương tiện giao thông cơ giới đường bộ, xe máy chuyên dùng không bảo đảm an toàn",0.737902,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,264,2850,1,262,2820
+nghĩa vụ dân sự,nghĩa vụ bảo lãnh,0.737880,3,3,0,0,OBLIGATION,OBLIGATION,1,63.1,387,3,335.2,1520
+thiệt hại do sức khỏe bị xâm phạm,thiệt hại do vi phạm nghĩa vụ,0.737723,4,5,0,0,CATEGORY,CONSEQUENCE,3,590.1,2523,3,361.1,1614
+"tội hành nghề mê tín, dị đoan","tội xâm phạm quyền tự do tín ngưỡng, tôn giáo của người khác",0.737254,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,320,3719,1,164,1104
+tội vi phạm quy định về cạnh tranh,tội vi phạm quy định về hoạt động bán đấu giá tài sản,0.736784,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,217,1892,1,218,1918
+phạm tội có tổ chức,tội tổ chức đua xe trái phép,0.736312,3,5,0,0,CHARACTERISTIC,LEGAL_CONCEPT,1,17.2,94,1,265,2865
+"tội xâm phạm quyền của công dân về bầu cử, ứng cử hoặc biểu quyết khi nhà nước trưng cầu ý dân","tội xâm phạm quyền hội họp, lập hội của công dân",0.736208,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,160,1070,1,163,1095
+người chưa đủ 18 tuổi,người thành niên,0.735113,2,3,0,0,PERSON,PERSON,4,94.2.b,640,3,20.1,95
+đương sự,đại diện,0.734951,2,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,2,4.1.g,41,3,134.1,656
+nghĩa vụ bảo lãnh,nghĩa vụ liên đới,0.734934,4,1,0,0,OBLIGATION,OBLIGATION,3,335.2,1520,3,288.1,1299
+tội vi phạm các quy định về quản lý đất đai,tội vi phạm quy định về quản lý khu bảo tồn thiên nhiên,0.734698,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,229,2061,1,245,2397
+sở hữu chung của cộng đồng,sở hữu chung theo phần,0.734588,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,211.1,990,3,209.1,983
+quyền khác đối với tài sản,quyền đối với bất động sản liền kề,0.734546,4,1,0,0,RIGHT,RIGHT,3,159.1,814,3,159.2.a,816
+"tội vi phạm quy định về quản lý chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần","tội vi phạm quy định về quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ",0.734111,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,259,2768,1,307,3506
+các cơ quan của hải quan,các cơ quan của kiểm lâm,0.733818,3,2,0,0,CATEGORY,CATEGORY,2,35.1.b,171,2,35.1.c,172
+tội chống mệnh lệnh,tội chống người thi hành công vụ,0.733696,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,394,4497,1,330,3869
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội,tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính,0.733191,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,136,742,1,139,761
+người đã chết,người được giám hộ chết,0.733072,4,4,0,0,PERSON,PERSON,3,25.2,118,3,62.1.b,331
+tội xâm phạm quyền sở hữu công nghiệp,"tội xâm phạm quyền tác giả, quyền liên quan",0.732920,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,226,2022,1,225,2007
+tội xâm phạm quyền bình đẳng giới,"tội xâm phạm quyền khiếu nại, tố cáo",0.732904,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,165,1113,1,166,1120
+hợp đồng hợp tác,hợp đồng song vụ,0.732727,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,504.1,2163,3,402.1,1768
+các cơ quan của hải quan,các cơ quan của kiểm ngư,0.732715,4,3,0,0,CATEGORY,CATEGORY,2,35.1.b,171,2,35.1.đ,174
+nghĩa vụ quân sự,nghĩa vụ bảo lãnh,0.732676,3,5,0,0,OBLIGATION,OBLIGATION,1,332,3880,3,335.2,1520
+"tội làm, tàng trữ, vận chuyển, lưu hành tiền giả","tội vận chuyển trái phép hàng hóa, tiền tệ qua biên giới",0.732298,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,207,1756,1,189,1403
+vật đặc định,vật phụ,0.731809,3,4,0,0,OBJECT,OBJECT,3,113.2,570,3,110.2,557
+tội gây ô nhiễm môi trường,tội hủy hoại rừng,0.731104,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,235,2186,1,243,2335
+tội vi phạm quy định về an toàn thực phẩm,tội vi phạm quy định về cạnh tranh,0.730854,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,317,3669,1,217,1892
+thời hạn quyết định việc truy tố,thời hạn thi hành quyết định,0.730834,4,4,0,0,TIME,TIME,2,240,1842,4,68.2,472
+kết luận định giá tài sản,văn bản yêu cầu định giá tài sản,0.730692,5,3,0,0,OBJECT,OBJECT,2,101.1,906,5,18.1,163
+người già yếu,người đã chết,0.730551,2,5,0,0,PERSON,PERSON,1,134.1.c,708,3,25.2,118
+nghĩa vụ trả tiền,nghĩa vụ liên đới,0.730241,3,2,0,0,OBLIGATION,OBLIGATION,3,280,1276,3,288.1,1299
+vật chính,vật tiêu hao,0.730114,4,2,0,0,OBJECT,OBJECT,3,110.1,556,3,112.1,564
+thời hạn quyết định việc truy tố,thời hạn ra quyết định thi hành án,0.730056,5,3,0,0,TIME,TIME,2,240,1842,2,364.2,2559
+hợp đồng phụ,hợp đồng theo mẫu,0.730038,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,402.4,1771,3,405.1,1785
+điều lệ của pháp nhân,người được pháp nhân chỉ định theo điều lệ,0.729677,2,2,0,0,OBJECT,PERSON,3,141.1.b,701,3,137.1.a,668
+thời hiệu miễn trừ nghĩa vụ dân sự,thời hiệu yêu cầu giải quyết việc dân sự,0.729652,2,2,0,0,TIME,TIME,3,150.2,769,3,150.4,771
+trụ sở của pháp nhân,điều lệ của pháp nhân,0.729229,3,3,0,0,LOCATION,OBJECT,3,79.1,428,3,141.1.b,701
+tội làm nhục đồng đội,tội xâm phạm quyền bình đẳng giới,0.728751,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,397,4532,1,165,1113
+tội cản trở đồng đội thực hiện nhiệm vụ,tội làm nhục đồng đội,0.728630,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,396,4519,1,397,4532
+người lập di chúc,người quản lý di sản,0.727971,4,4,0,0,PERSON,PERSON,3,625,2673,3,616,2622
+tội phá hoại chính sách đoàn kết,tội phá hoại việc thực hiện các chính sách kinh tế - xã hội,0.727931,1,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,116,601,1,115,597
+thành phần của hội đồng định giá tài sản cấp bộ,hội đồng định giá tài sản,0.727905,2,4,0,0,CATEGORY,ORGANIZATION,5,10.3,91,5,13.1,107
+thiệt hại do xâm phạm mồ mả,"tội xâm phạm thi thể, mồ mả, hài cốt",0.727690,4,3,0,0,CONSEQUENCE,LEGAL_CONCEPT,3,607.2,2595,1,319,3712
+pháp nhân thương mại,đăng ký pháp nhân,0.727319,3,3,0,0,ORGANIZATION,ACTION,3,75.1,401,3,82.2,436
+"tội vi phạm quy định về quản lý chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần","tội vi phạm quy định về quản lý chất phóng xạ, vật liệu hạt nhân",0.727118,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,259,2768,1,310,3556
+vật phạm pháp,vật phụ,0.726843,5,5,0,0,OBJECT,OBJECT,1,188.1.b,1377,3,110.2,557
+sở hữu chung của vợ chồng,sở hữu chung hợp nhất,0.726793,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,213.1,998,3,210.1,986
+quản chế,quản lý tại gia đình,0.726453,2,1,0,0,SANCTION,LEGAL_CONCEPT,1,32.2.c,175,4,140.1,972
+"tội lợi dụng các quyền tự do dân chủ xâm phạm lợi ích của nhà nước, quyền, lợi ích hợp pháp của tổ chức, cá nhân","tội xâm phạm quyền tự do ngôn luận, tự do báo chí, tiếp cận thông tin, quyền biểu tình của công dân",0.723937,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,331,3877,1,167,1131
+điều lệ của pháp nhân,đăng ký pháp nhân,0.723928,4,4,0,0,OBJECT,ACTION,3,141.1.b,701,3,82.2,436
+người được giám hộ chết,người được đại diện là cá nhân chết,0.723620,5,3,0,0,PERSON,PERSON,3,62.1.b,331,3,140.4.b,695
+"tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh","tội sản xuất, buôn bán hàng giả là thức ăn dùng để chăn nuôi, phân bón, thuốc thú y, thuốc bảo vệ thực vật, giống cây trồng, giống vật nuôi",0.723603,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,194,1554,1,195,1587
+"tội lợi dụng các quyền tự do dân chủ xâm phạm lợi ích của nhà nước, quyền, lợi ích hợp pháp của tổ chức, cá nhân","tội xâm phạm quyền của công dân về bầu cử, ứng cử hoặc biểu quyết khi nhà nước trưng cầu ý dân",0.723468,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,331,3877,1,160,1070
+"tội giả mạo chức vụ, cấp bậc, vị trí công tác","tội làm sai lệch kết quả bầu cử, kết quả trưng cầu ý dân",0.723450,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,339,3922,1,161,1077
+dùng thủ đoạn tinh vi để phạm tội,dùng thủ đoạn nguy hiểm,0.723234,4,4,0,0,METHOD,METHOD,7,4.12.a,140,8,4.1,50
+thời hiệu áp dụng biện pháp đưa vào trường giáo dưỡng,đưa vào trường giáo dưỡng,0.722887,2,2,0,0,TIME,LEGAL_CONCEPT,4,6.2.b,87,4,91.1,620
+"tội thiếu trách nhiệm gây thiệt hại đến tài sản của nhà nước, cơ quan, tổ chức, doanh nghiệp","tội thiếu trách nhiệm để người bị bắt, người bị tạm giữ, tạm giam, người đang chấp hành án phạt tù trốn",0.722576,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,179,1331,1,376,4333
+tội vi phạm quy định về hoạt động bán đấu giá tài sản,tội vi phạm quy định về kinh doanh theo phương thức đa cấp,0.722458,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,218,1918,1,217a,1908
+hợp đồng hợp tác,hợp đồng trao đổi tài sản,0.722361,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,504.1,2163,3,455.1,1994
+tội phá hoại cơ sở vật chất - kỹ thuật của nước cộng hòa xã hội chủ nghĩa việt nam,tội phá hoại việc thực hiện các chính sách kinh tế - xã hội,0.721967,1,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,114,593,1,115,597
+sở hữu chung của vợ chồng,sở hữu chung hỗn hợp,0.721904,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,213.1,998,3,215.1,1008
+"tội vi phạm quy định về khai thác, bảo vệ rừng và lâm sản","tội vi phạm quy định về nghiên cứu, thăm dò, khai thác tài nguyên",0.721436,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,232,2095,1,227,2035
+nghĩa vụ dân sự,nghĩa vụ trả tiền,0.721074,4,4,0,0,OBLIGATION,OBLIGATION,1,63.1,387,3,280,1276
+nghĩa vụ cấp dưỡng,nghĩa vụ liên đới,0.720732,1,3,0,0,OBLIGATION,OBLIGATION,1,186,1362,3,288.1,1299
+tài sản chưa hình thành,tài sản hình thành trong tương lai,0.720663,2,1,0,0,OBJECT,CATEGORY,3,108.2.a,550,3,108.2,549
+người quản lý di sản,người sử dụng tài sản,0.720604,5,5,0,0,PERSON,PERSON,3,616,2622,3,166.1,848
+tội cung cấp tài liệu sai sự thật hoặc khai báo gian dối,"tội từ chối khai báo, từ chối kết luận giám định, định giá tài sản hoặc từ chối cung cấp tài liệu",0.719948,5,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,382,4411,1,383,4420
+tội cố ý làm lộ bí mật công tác quân sự,"tội hủy hoại hoặc cố ý làm hư hỏng vũ khí quân dụng, trang bị kỹ thuật quân sự",0.719754,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,404,4603,1,413,4669
+tội bỏ vị trí chiến đấu hoặc không làm nhiệm vụ trong chiến đấu,tội vi phạm các quy định về bảo đảm an toàn trong chiến đấu hoặc trong huấn luyện,0.719685,3,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,401,4572,1,411,4660
+hợp đồng chính,hợp đồng hợp tác,0.719608,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,402.3,1770,3,504.1,2163
+tội cố ý làm lộ bí mật công tác quân sự,tội lạm dụng nhu cầu quân sự trong khi thực hiện nhiệm vụ,0.718538,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,404,4603,1,416,4688
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội,tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong trạng thái tinh thần bị kích động mạnh,0.718522,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,136,742,1,135,737
+di chúc không hợp pháp,tội đăng ký hộ tịch trái pháp luật,0.717717,1,4,0,0,STATE,LEGAL_CONCEPT,3,650.1.b,2797,1,336,3898
+tội khai báo hoặc tự nguyện làm việc cho địch khi bị bắt làm tù binh,"tội mua chuộc hoặc cưỡng ép người khác trong việc khai báo, cung cấp tài liệu",0.717384,1,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,400,4562,1,384,4423
+tội vi phạm các quy định về sử dụng đất đai,"tội vi phạm quy định về bồi thường, hỗ trợ, tái định cư khi nhà nước thu hồi đất",0.717288,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,228,2054,1,230,2075
+cuối năm,giữa năm,0.716281,3,2,0,0,TIME,TIME,3,146.3.c,749,3,146.3.b,748
+người khuyết tật đặc biệt nặng,tội phạm đặc biệt nghiêm trọng,0.716035,2,4,0,0,PERSON,LEGAL_CONCEPT,7,2.14.b,65,1,9.1.d,67
+"tội xâm phạm quyền tự do ngôn luận, tự do báo chí, tiếp cận thông tin, quyền biểu tình của công dân","tội xâm phạm quyền tự do tín ngưỡng, tôn giáo của người khác",0.715808,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,167,1131,1,164,1104
+"tội phát tán chương trình tin học gây hại cho hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử","tội đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông",0.715772,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,286,3197,1,288,3239
+tội phá hoại cơ sở vật chất - kỹ thuật của nước cộng hòa xã hội chủ nghĩa việt nam,"tội phá hủy công trình, cơ sở, phương tiện quan trọng về an ninh quốc gia",0.715050,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,114,593,1,303,3430
+đối tượng bị áp dụng biện pháp xử lý hành chính,đối tượng bị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc,0.715034,3,3,0,0,PERSON,PERSON,4,5.2,73,4,94.1,635
+nghĩa vụ liên quan đến kháng cáo,nghĩa vụ trả tiền,0.714469,2,5,0,0,OBLIGATION,OBLIGATION,2,346.4,2446,3,280,1276
+"tội làm, buôn bán tem giả, vé giả","tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh",0.714311,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,202,1696,1,194,1554
+nghĩa vụ cấp dưỡng,trách nhiệm chăm sóc,0.714098,3,2,0,0,OBLIGATION,LEGAL_CONCEPT,1,186,1362,1,141.2.b,778
+cơ quan lãnh sự,người đứng đầu cơ quan,0.713764,5,4,0,0,ORGANIZATION,PERSON,3,638.5,2738,2,121.2,1036
+"tội buộc công chức, viên chức thôi việc hoặc sa thải người lao động trái pháp luật",tội ép buộc người có thẩm quyền trong hoạt động tư pháp làm trái pháp luật,0.713517,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,162,1083,1,372,4281
+hội đồng định giá tài sản,hội đồng phúc thẩm,0.713405,5,4,0,0,ORGANIZATION,ORGANIZATION,5,13.1,107,2,361.1,2539
+đại diện,người đại diện xác lập,0.713404,5,3,0,0,LEGAL_CONCEPT,PERSON,3,134.1,656,3,104.1,529
+pháp nhân phi thương mại,lợi ích phi vật chất,0.713357,2,2,0,0,ORGANIZATION,LEGAL_CONCEPT,3,76.1,405,8,3.4,38
+các cơ quan của bộ đội biên phòng,các cơ quan của kiểm lâm,0.712875,3,3,0,0,CATEGORY,CATEGORY,2,35.1.a,170,2,35.1.c,172
+tội gây ô nhiễm môi trường,tội đưa chất thải vào lãnh thổ việt nam,0.712748,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,235,2186,1,239,2270
+tội hủy hoại rừng,"tội vi phạm quy định về khai thác, bảo vệ rừng và lâm sản",0.712515,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,243,2335,1,232,2095
+tội khủng bố nhằm chống chính quyền nhân dân,tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân,0.711574,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,113,583,1,121,628
+tội vi phạm quy định về bảo vệ động vật hoang dã,"tội vi phạm quy định về khai thác, bảo vệ rừng và lâm sản",0.711225,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,234,2159,1,232,2095
+đương sự,đồng phạm,0.710829,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,2,4.1.g,41,1,17.1,93
+hình phạt bổ sung,hình phạt chính,0.710724,3,2,0,0,CATEGORY,CATEGORY,1,32.2,172,1,32.1,164
+"tội phá hoại hòa bình, gây chiến tranh xâm lược",tội xâm phạm an ninh lãnh thổ,0.710528,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,421,4717,1,111,573
+nghĩa vụ liên quan đến vụ án,nghĩa vụ liên đới,0.710487,2,4,0,0,OBLIGATION,OBLIGATION,2,184.4,1521,3,288.1,1299
+"tội mua chuộc hoặc cưỡng ép người khác trong việc khai báo, cung cấp tài liệu","tội từ chối khai báo, từ chối kết luận giám định, định giá tài sản hoặc từ chối cung cấp tài liệu",0.710274,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,384,4423,1,383,4420
+phạm tội có tính chất chuyên nghiệp,phạm tội có tính chất côn đồ,0.709959,3,3,0,0,CHARACTERISTIC,CHARACTERISTIC,7,4.2,117,7,4.4,121
+báo cáo kết quả thực hiện biện pháp bảo vệ,tài liệu phản ánh diễn biến quá trình áp dụng biện pháp bảo vệ,0.709343,1,1,0,0,OBJECT,OBJECT,2,490.2.h,3231,2,490.2.e,3229
+người có thẩm quyền thuộc viện kiểm sát nhân dân,viện kiểm sát nhân dân tối cao,0.709080,3,3,0,0,PERSON,ORGANIZATION,4,37a.1.n,304,2,493.2,3247
+bộ công an,cơ quan điều tra của công an nhân dân,0.709019,3,3,0,0,ORGANIZATION,ORGANIZATION,2,493.1,3246,2,485.1.a,3182
+người đại diện xác lập,người được đại diện đồng ý,0.708302,4,4,0,0,PERSON,PERSON,3,104.1,529,3,143.1.a,717
+các tội phạm về chức vụ,phạm tội có tính chất chuyên nghiệp,0.708264,2,4,0,0,CATEGORY,CHARACTERISTIC,1,352.1,4019,7,4.2,117
+ký quỹ,di chúc,0.708261,4,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,330.1,1499,3,631.1,2703
+các hình thức xử phạt áp dụng đối với người chưa thành niên,các hình thức xử phạt chính,0.708258,4,4,0,0,CATEGORY,CATEGORY,4,135.1,943,6,3.1,36
+"tội tuyển mộ, huấn luyện hoặc sử dụng lính đánh thuê",tội vi phạm các quy định về bảo đảm an toàn trong chiến đấu hoặc trong huấn luyện,0.708098,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,424,4726,1,411,4660
+người già yếu,người khuyết tật đặc biệt nặng,0.706992,3,3,0,0,PERSON,PERSON,1,134.1.c,708,7,2.14.b,65
+đối tượng của nghĩa vụ,nghĩa vụ liên quan đến vụ án,0.706514,2,4,0,0,LEGAL_CONCEPT,OBLIGATION,3,276.1,1258,2,184.4,1521
+cơ quan ngang bộ,cơ quan nhà nước ở trung ương,0.706026,2,2,0,0,ORGANIZATION,ORGANIZATION,4,18.2,179,3,100,508
+giảm hình phạt cho bị cáo,làm giảm bớt tác hại của tội phạm,0.706019,1,2,0,0,ACTION,ACTION,2,357.1.c,2506,7,2.1.b,17
+xét xử phúc thẩm,hội đồng xét xử sơ thẩm,0.705869,4,3,0,0,LEGAL_CONCEPT,ORGANIZATION,2,330.1,2360,2,254.1,1941
+đình chỉ hoạt động có thời hạn,tù có thời hạn,0.705763,2,5,0,0,SANCTION,SANCTION,1,33.1.b,184,1,32.1.đ,169
+tội vi phạm quy định về hoạt động xuất bản,"tội xâm phạm quyền tác giả, quyền liên quan",0.705339,1,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,344,3956,1,225,2007
+mắc bệnh hiểm nghèo,người khuyết tật nặng,0.705181,1,3,0,0,STATE,PERSON,1,62.2.b,379,7,2.14.a,64
+"tội vi phạm quy định về nghiên cứu, thăm dò, khai thác tài nguyên","tội vi phạm quy định về phòng ngừa, ứng phó, khắc phục sự cố môi trường",0.705093,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,227,2035,1,237,2226
+hợp đồng chính,hợp đồng theo mẫu,0.704316,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,402.3,1770,3,405.1,1785
+nghĩa vụ liên quan đến kháng cáo,nghĩa vụ liên đới,0.703355,4,5,0,0,OBLIGATION,OBLIGATION,2,346.4,2446,3,288.1,1299
+trách nhiệm bồi thường thiệt hại,trách nhiệm do vi phạm hợp đồng,0.703288,4,2,0,0,OBLIGATION,LEGAL_CONCEPT,2,321.3,2301,3,398.2.e,1753
+cơ quan ngang bộ,người đứng đầu cơ quan,0.703232,3,5,0,0,ORGANIZATION,PERSON,4,18.2,179,2,121.2,1036
+biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính,biện pháp thay thế xử lý vi phạm hành chính,0.702346,2,2,0,0,CATEGORY,CATEGORY,4,58.3.đ,370,4,2.4,31
+sở hữu chung của vợ chồng,sở hữu chung theo phần,0.702250,4,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,213.1,998,3,209.1,983
+đồng phạm,anh ruột,0.702215,3,1,0,0,LEGAL_CONCEPT,PERSON,1,17.1,93,3,52.1,274
+"tội xâm phạm bí mật hoặc an toàn thư tín, điện thoại, điện tín hoặc hình thức trao đổi thông tin riêng tư khác của người khác","tội xâm phạm quyền tự do tín ngưỡng, tôn giáo của người khác",0.701885,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,159,1056,1,164,1104
+khai thác trái phép rừng phòng hộ,tội hủy hoại rừng,0.701842,4,4,0,0,ACTION,LEGAL_CONCEPT,1,232.1.c,2099,1,243,2335
+điều lệ của pháp nhân,năng lực pháp luật dân sự của pháp nhân,0.700264,5,3,0,0,OBJECT,LEGAL_CONCEPT,3,141.1.b,701,3,86.1,451
+"tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm",tội vi phạm quy định về quản lý khu bảo tồn thiên nhiên,0.700216,3,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,244,2366,1,245,2397
+"tội làm lây lan dịch bệnh nguy hiểm cho động vật, thực vật","tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm",0.699358,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,241,2300,1,244,2366
+"tội trốn khỏi nơi giam, giữ hoặc trốn khi đang bị áp giải, đang bị xét xử",tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân,0.699183,1,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,386,4437,1,121,628
+đề nghị giao kết hợp đồng,thời điểm giao kết hợp đồng bằng văn bản,0.698965,2,2,0,0,LEGAL_CONCEPT,TIME,3,386.1,1700,3,400.4,1761
+trách nhiệm bồi thường thiệt hại,trách nhiệm chăm sóc,0.698575,5,4,0,0,OBLIGATION,LEGAL_CONCEPT,2,321.3,2301,1,141.2.b,778
+tội cố ý truyền hiv cho người khác,tội làm lây lan dịch bệnh truyền nhiễm nguy hiểm cho người,0.698382,3,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,149,892,1,240,2288
+thời điểm chuyển quyền sở hữu đối với quyền tài sản,thời điểm mở thừa kế,0.698201,1,2,0,0,TIME,TIME,3,450.3,1976,3,611.1,2609
+thời hiệu để người thừa kế yêu cầu chia di sản,thời hiệu yêu cầu giải quyết việc dân sự,0.696925,1,5,0,0,TIME,TIME,3,623.1,2664,3,150.4,771
+các cơ quan của bộ đội biên phòng,các cơ quan của kiểm ngư,0.696708,4,4,0,0,CATEGORY,CATEGORY,2,35.1.a,170,2,35.1.đ,174
+pháp nhân thương mại,biện pháp tư pháp đối với pháp nhân thương mại phạm tội,0.695596,4,2,0,0,ORGANIZATION,CATEGORY,3,75.1,401,1,46.2,255
+tội hoạt động nhằm lật đổ chính quyền nhân dân,tội quấy nhiễu nhân dân,0.695292,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,109,560,1,415,4680
+tái phạm nguy hiểm,dùng thủ đoạn nguy hiểm,0.694775,2,5,0,0,LEGAL_CONCEPT,METHOD,7,5.3,157,8,4.1,50
+tội cưỡng ép người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép,tội lôi kéo người khác sử dụng trái phép chất ma túy,0.694294,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,350,4003,1,258,2749
+"tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác","tội xâm phạm quyền tự do tín ngưỡng, tôn giáo của người khác",0.694219,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,289,3253,1,164,1104
+hợp đồng theo mẫu,hợp đồng đơn vụ,0.694150,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,405.1,1785,3,402.2,1769
+"người có khó khăn trong nhận thức, làm chủ hành vi",người mất năng lực hành vi dân sự,0.693113,1,2,0,0,PERSON,PERSON,3,47.1.d,246,3,47.1.c,245
+"tội ngược đãi tù binh, hàng binh","tội tuyển mộ, huấn luyện hoặc sử dụng lính đánh thuê",0.692909,2,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,420,4713,1,424,4726
+hợp đồng theo mẫu,hợp đồng trao đổi tài sản,0.692540,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,405.1,1785,3,455.1,1994
+"tội làm, buôn bán tem giả, vé giả","tội sản xuất, buôn bán hàng giả là lương thực, thực phẩm, phụ gia thực phẩm",0.691819,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,202,1696,1,193,1521
+pháp nhân thương mại,trụ sở của pháp nhân,0.691563,5,4,0,0,ORGANIZATION,LOCATION,3,75.1,401,3,79.1,428
+dùng thủ đoạn tinh vi để phạm tội,phạm tội vì động cơ đê hèn,0.690726,5,2,0,0,METHOD,CHARACTERISTIC,7,4.12.a,140,7,4.5,123
+phương thức giải quyết tranh chấp,các biện pháp cưỡng chế,0.689250,2,2,0,0,METHOD,CATEGORY,3,398.2.g,1754,4,86.2,580
+thời hiệu để người thừa kế yêu cầu chia di sản,thời điểm mở thừa kế,0.688438,2,3,0,0,TIME,TIME,3,623.1,2664,3,611.1,2609
+đối tượng của nghĩa vụ,nghĩa vụ có đối tượng tùy ý lựa chọn,0.687111,5,1,0,0,LEGAL_CONCEPT,OBLIGATION,3,276.1,1258,3,285.1,1291
+cưỡng ép thành viên gia đình lao động quá sức,cưỡng ép thành viên gia đình trình diễn hành vi khiêu dâm,0.687075,3,1,0,0,ACTION,ACTION,6,44.1.c,887,6,41.2.a,870
+dùng thủ đoạn xảo quyệt để phạm tội,phạm tội vì động cơ đê hèn,0.686532,5,4,0,0,METHOD,CHARACTERISTIC,7,4.12.b,141,7,4.5,123
+chỉ bản,danh bản,0.686487,1,1,0,0,OBJECT,OBJECT,2,4.1.n,47,2,4.1.m,46
+hợp đồng chính,hợp đồng đơn vụ,0.686427,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,402.3,1770,3,402.2,1769
+"tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động",tội từ chối hoặc trốn tránh nghĩa vụ cấp dưỡng,0.686101,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,216,1873,1,186,1361
+nghĩa vụ cấp dưỡng,tội từ chối hoặc trốn tránh nghĩa vụ cấp dưỡng,0.685714,5,5,0,0,OBLIGATION,LEGAL_CONCEPT,1,186,1362,1,186,1361
+tội chứa chấp hoặc tiêu thụ tài sản do người khác phạm tội mà có,"tội mua bán, chiếm đoạt mô hoặc bộ phận cơ thể người",0.685109,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,323,3747,1,154,977
+biện pháp tư pháp đối với pháp nhân thương mại phạm tội,thời hiệu thi hành bản án hình sự đối với pháp nhân thương mại,0.683737,3,4,0,0,CATEGORY,TIME,1,46.2,255,1,60.3,370
+thời hiệu áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc,đưa vào cơ sở giáo dục bắt buộc,0.682463,3,3,0,0,TIME,LEGAL_CONCEPT,4,6.2.c,88,4,93.1,632
+cơ quan thi hành án hình sự,cơ quan điều tra của công an nhân dân,0.682190,3,4,0,0,ORGANIZATION,ORGANIZATION,2,365.1,2564,2,485.1.a,3182
+tài sản hiện có,tài sản hình thành trong tương lai,0.682072,3,2,0,0,OBJECT,CATEGORY,3,108.1,548,3,108.2,549
+cơ quan có thẩm quyền tiến hành tố tụng,văn bản tố tụng,0.680664,4,3,0,0,ORGANIZATION,OBJECT,2,4.1.a,35,2,132.1,1136
+thời hiệu để người thừa kế yêu cầu chia di sản,thời điểm chuyển quyền sở hữu đối với quyền tài sản,0.680165,3,3,0,0,TIME,TIME,3,623.1,2664,3,450.3,1976
+giữa năm,đầu năm,0.678518,3,3,0,0,TIME,TIME,3,146.3.b,748,3,146.3.a,747
+cưỡng ép thành viên gia đình trình diễn hành vi khiêu dâm,cưỡng ép thành viên gia đình đóng góp tài chính quá khả năng của họ,0.678001,2,3,0,0,ACTION,ACTION,6,41.2.a,870,6,44.1.d,888
+năng lực pháp luật dân sự của cá nhân,người mất năng lực hành vi dân sự,0.677505,2,3,0,0,LEGAL_CONCEPT,PERSON,3,16.1,83,3,47.1.c,245
+tài sản chưa hình thành,tài sản hiện có,0.676765,4,4,0,0,OBJECT,OBJECT,3,108.2.a,550,3,108.1,548
+cản trở công dân thực hiện quyền tự do cư trú,cấm cư trú,0.676647,1,2,0,0,ACTION,SANCTION,6,10.3.c,174,1,32.2.b,174
+hợp đồng chính,hợp đồng song vụ,0.676044,5,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,402.3,1770,3,402.1,1768
+"cơ quan, tổ chức, đơn vị nhà nước",cơ quan nhà nước ở trung ương,0.675308,4,4,0,0,CATEGORY,ORGANIZATION,8,2.2,17,3,100,508
+mắc bệnh hiểm nghèo,người khuyết tật đặc biệt nặng,0.674419,2,4,0,0,STATE,PERSON,1,62.2.b,379,7,2.14.b,65
+thời hiệu để người thừa kế yêu cầu chia di sản,người phân chia di sản có thể đồng thời,0.673697,4,1,0,0,TIME,PERSON,3,623.1,2664,3,657.1,2829
+tội cố ý công bố thông tin sai lệch hoặc che giấu thông tin trong hoạt động chứng khoán,"tội làm giả tài liệu trong hồ sơ chào bán, niêm yết chứng khoán",0.671066,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,209,1768,1,212,1814
+trách nhiệm tiếp nhận,chậm tiếp nhận việc thực hiện nghĩa vụ,0.671011,3,2,0,0,OBLIGATION,LEGAL_CONCEPT,10,5,27,3,355.1,1596
+tự thú,người phạm tội thành khẩn khai báo,0.670729,5,4,0,0,LEGAL_CONCEPT,PERSON,2,4.1.h,42,7,2.17.a,77
+"tội làm lây lan dịch bệnh nguy hiểm cho động vật, thực vật","tội nhập khẩu, phát tán các loài ngoại lai xâm hại",0.670713,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,241,2300,1,246,2414
+đăng ký pháp nhân,năng lực pháp luật dân sự của pháp nhân,0.669942,5,4,0,0,ACTION,LEGAL_CONCEPT,3,82.2,436,3,86.1,451
+thời hiệu miễn trừ nghĩa vụ dân sự,thời hạn tước một số quyền công dân,0.669909,5,3,0,0,TIME,TIME,3,150.2,769,1,44.2,243
+trụ sở của pháp nhân,nơi cư trú của cá nhân,0.667612,5,2,0,0,LOCATION,LOCATION,3,79.1,428,3,40.1,218
+"tội chiếm đoạt, mua bán, tiêu hủy con dấu, tài liệu của cơ quan, tổ chức","tội sửa chữa và sử dụng giấy chứng nhận, các tài liệu của cơ quan, tổ chức",0.665565,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,342,3944,1,340,3924
+"tội vi phạm quy định về bảo quản, quản lý hóa đơn, chứng từ thu nộp ngân sách nhà nước","tội vi phạm quy định về quản lý, sử dụng tài sản nhà nước gây thất thoát, lãng phí",0.664216,2,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,204,1726,1,219,1930
+cưỡng ép thành viên gia đình học tập quá sức,cưỡng ép thành viên gia đình trình diễn hành vi khiêu dâm,0.664008,3,4,0,0,ACTION,ACTION,6,40.1.d,859,6,41.2.a,870
+đề nghị giao kết hợp đồng,thời điểm giao kết hợp đồng bằng lời nói,0.663911,5,2,0,0,LEGAL_CONCEPT,TIME,3,386.1,1700,3,400.3,1760
+đặt tiền để bảo đảm,ký cược,0.663523,5,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,2,122.1,1048,3,329.1,1496
+thời hiệu áp dụng biện pháp đưa vào trường giáo dưỡng,đối tượng bị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc,0.662739,3,4,0,0,TIME,PERSON,4,6.2.b,87,4,94.1,635
+đối tượng của hợp đồng,hợp đồng vì lợi ích của người thứ ba,0.661470,4,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,398.2.a,1748,3,402.5,1772
+"tội làm lây lan dịch bệnh nguy hiểm cho động vật, thực vật","tội trồng cây thuốc phiện, cây côca, cây cần sa hoặc các loại cây khác có chứa chất ma túy",0.659804,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,241,2300,1,247,2430
+người trở lên,người đủ 75 tuổi trở lên,0.658783,5,1,0,0,PERSON,PERSON,1,123.1.a,638,1,40.3.b,226
+"tội cố ý bỏ thương binh, tử sĩ hoặc không chăm sóc, cứu chữa thương binh","tội cố ý làm trái quy định về phân phối tiền, hàng cứu trợ",0.658496,5,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,417,4691,1,231,2087
+"tội cưỡng ép kết hôn, ly hôn hoặc cản trở hôn nhân tự nguyện, tiến bộ, cản trở ly hôn tự nguyện","tội tổ chức, cưỡng ép, xúi giục người khác trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân",0.655733,1,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,181,1341,1,120,624
+người ở trong tình trạng không thể tự vệ được,người không có năng lực trách nhiệm hành chính,0.655531,2,4,0,0,PERSON,PERSON,7,4.10.a,133,4,92.5.a,628
+người không có năng lực trách nhiệm hành chính,"người có khó khăn trong nhận thức, làm chủ hành vi",0.654016,5,2,0,0,PERSON,PERSON,4,92.5.a,628,3,47.1.d,246
+địa điểm mở thừa kế,địa điểm trả nợ,0.653177,2,2,0,0,LOCATION,LOCATION,3,611.2,2610,3,466.3,2029
+người ở trong tình trạng không thể tự vệ được,sự kiện bất khả kháng,0.652741,3,2,0,0,PERSON,LEGAL_CONCEPT,7,4.10.a,133,4,2.14,41
+cuối năm,đầu tháng,0.651695,4,4,0,0,TIME,TIME,3,146.3.c,749,3,146.2.a,743
+cấm cư trú,cấm huy động vốn,0.651114,3,3,0,0,SANCTION,SANCTION,1,32.2.b,174,1,33.2.b,188
+người ở trong tình trạng không thể tự vệ được,người mất năng lực hành vi dân sự,0.649552,5,5,0,0,PERSON,PERSON,7,4.10.a,133,3,47.1.c,245
+tội cố ý công bố thông tin sai lệch hoặc che giấu thông tin trong hoạt động chứng khoán,tội sử dụng thông tin nội bộ để mua bán chứng khoán,0.648735,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,209,1768,1,210,1783
+biện pháp thay thế xử lý vi phạm hành chính,chế độ áp dụng các biện pháp xử lý hành chính,0.648534,5,4,0,0,CATEGORY,LEGAL_CONCEPT,4,2.4,31,4,4.1.b,64
+vượt quá giới hạn phòng vệ chính đáng,tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội,0.648051,2,2,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,22.2,117,1,126,663
+báo cáo kết quả thực hiện biện pháp bảo vệ,quyết định chấm dứt biện pháp bảo vệ,0.647311,2,2,0,0,OBJECT,OBJECT,2,490.2.h,3231,2,490.2.i,3232
+các cơ quan của bộ đội biên phòng,cơ quan điều tra trong quân đội nhân dân,0.646282,5,3,0,0,CATEGORY,ORGANIZATION,2,35.1.a,170,2,485.1.b,3183
+đưa vào trường giáo dưỡng,đối tượng bị áp dụng biện pháp đưa vào cơ sở giáo dục bắt buộc,0.645727,3,5,0,0,LEGAL_CONCEPT,PERSON,4,91.1,620,4,94.1,635
+các cơ quan của kiểm lâm,các cơ quan của lực lượng cảnh sát biển,0.645446,5,4,0,0,CATEGORY,CATEGORY,2,35.1.c,172,2,35.1.d,173
+tái phạm nguy hiểm,nguồn nguy hiểm cao độ,0.644525,3,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,7,5.3,157,3,601.1,2569
+giảm giá thuê,giảm hình phạt cho bị cáo,0.643138,1,3,0,0,ACTION,ACTION,3,477.2.b,2072,2,357.1.c,2506
+"tội nhập khẩu, phát tán các loài ngoại lai xâm hại",tội đưa chất thải vào lãnh thổ việt nam,0.643099,3,4,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,246,2414,1,239,2270
+cấm đi khỏi nơi cư trú,nơi cư trú của cá nhân,0.641606,2,4,0,0,LEGAL_CONCEPT,LOCATION,2,123.1,1059,3,40.1,218
+"tội tha trái pháp luật người bị bắt, người đang bị tạm giữ, tạm giam, người đang chấp hành án phạt tù","tội đánh tháo người bị bắt, bị tạm giữ, tạm giam, người đang bị áp giải, xét xử, chấp hành án phạt tù",0.637382,4,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,378,4367,1,387,4442
+cuối tháng,giữa năm,0.636944,4,4,0,0,TIME,TIME,3,146.2.c,745,3,146.3.b,748
+chấp nhận đề nghị giao kết hợp đồng,thời điểm giao kết hợp đồng bằng văn bản,0.636680,2,5,0,0,LEGAL_CONCEPT,TIME,3,393.1,1732,3,400.4,1761
+báo cáo kết quả thực hiện biện pháp bảo vệ,quyết định áp dụng biện pháp bảo vệ,0.629112,3,2,0,0,OBJECT,OBJECT,2,490.2.h,3231,2,488.1,3208
+thông báo về tình trạng di sản cho những người thừa kế,giữ bí mật nội dung di chúc,0.628566,4,3,0,0,ACTION,ACTION,3,617.1.c,2630,3,641.3.a,2751
+hình thức của giao dịch dân sự,quan hệ dân sự có yếu tố nước ngoài,0.627900,2,1,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,3,117.2,586,3,663.2,2864
+cuối tháng,đầu năm,0.627216,5,5,0,0,TIME,TIME,3,146.2.c,745,3,146.3.a,747
+giữa năm,đầu tháng,0.626381,5,5,0,0,TIME,TIME,3,146.3.b,748,3,146.2.a,743
+cản trở công dân thực hiện quyền tự do cư trú,cản trở việc xử lý hành vi bạo lực gia đình,0.623761,2,4,0,0,ACTION,ACTION,6,10.3.c,174,6,48.2.a,920
+dùng thủ đoạn xảo quyệt,sử dụng con dấu giả,0.619987,5,4,0,0,METHOD,ACTION,8,4.1,50,6,16.4.b,400
+"tội cưỡng ép kết hôn, ly hôn hoặc cản trở hôn nhân tự nguyện, tiến bộ, cản trở ly hôn tự nguyện","tội ngược đãi hoặc hành hạ ông bà, cha mẹ, vợ chồng, con, cháu hoặc người có công nuôi dưỡng mình",0.619357,5,5,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,1,181,1341,1,185,1354
+đình chỉ hoạt động có thời hạn,tạm hoãn xuất cảnh,0.614682,4,3,0,0,SANCTION,LEGAL_CONCEPT,1,33.1.b,184,2,504.2,3305
+giảm hình phạt cho bị cáo,đã chấp hành xong hình phạt bổ sung,0.614395,4,3,0,0,ACTION,STATE,2,357.1.c,2506,1,66.1.d,409
+nơi tạm giữ người theo thủ tục hành chính,biên bản giữ người trong trường hợp khẩn cấp,0.609929,3,2,0,0,LOCATION,OBJECT,4,122.5,799,2,110.5.c,963
+tạm hoãn xuất cảnh,cấm đi khỏi nơi cư trú,0.605678,4,3,0,0,LEGAL_CONCEPT,LEGAL_CONCEPT,2,504.2,3305,2,123.1,1059
+gửi bằng phương thức điện tử,dữ liệu điện tử,0.590738,2,1,0,0,METHOD,OBJECT,4,70.2.c,484,2,99.1,896
+thời hiệu áp dụng biện pháp đưa vào trường giáo dưỡng,đưa vào cơ sở giáo dục bắt buộc,0.580006,5,5,0,0,TIME,LEGAL_CONCEPT,4,6.2.b,87,4,93.1,632

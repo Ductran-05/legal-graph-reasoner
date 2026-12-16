@@ -1,0 +1,43 @@
+﻿A,B,Đề xuất,Lý do
+thời hạn kháng cáo đối với bản án sơ thẩm,thời hạn kháng cáo đối với quyết định sơ thẩm,KEEP_SEPARATE,Phân biệt đối tượng bản án và quyết định
+người phiên dịch,người dịch thuật,KEEP_SEPARATE,"Hai tên xuất hiện song song, giữ vai riêng"
+người tố cáo,người tố giác,KEEP_SEPARATE,Khác thuật ngữ tố cáo và tố giác
+quyền chiếm hữu,quyền sở hữu,KEEP_SEPARATE,Phân biệt quyền thành phần và tổng thể
+hội đồng xét xử phúc thẩm,hội đồng phúc thẩm,REVIEW,Kiểm tra phạm vi hội đồng trong hai thủ tục phúc thẩm
+tội cướp giật tài sản,tội cướp tài sản,KEEP_SEPARATE,Khác tiêu đề và hành vi
+hành vi vi phạm hành chính,hành vi vi phạm pháp luật,KEEP_SEPARATE,Phạm vi hành chính và phạm vi rộng hơn
+tội vi phạm các quy định về quản lý đất đai,tội vi phạm các quy định về sử dụng đất đai,KEEP_SEPARATE,Quản lý và sử dụng là hai hành vi
+tội ra bản án trái pháp luật,tội ra quyết định trái pháp luật,KEEP_SEPARATE,Bản án và quyết định là hai đối tượng
+tội cưỡng dâm,tội hiếp dâm,KEEP_SEPARATE,Khác tiêu đề tội danh
+cơ quan có thẩm quyền tiến hành tố tụng,người có thẩm quyền tiến hành tố tụng,KEEP_SEPARATE,Cơ quan và cá nhân khác kiểu
+hành vi vi phạm,hành vi xâm phạm,REVIEW,So hành vi theo phạm vi dân sự và hướng dẫn bồi thường
+hành vi vi phạm hành chính,vi phạm hành chính,REVIEW,Kiểm tra dạng có tiền tố hành vi với định nghĩa cùng văn bản
+người bị tố cáo,người bị buộc tội,KEEP_SEPARATE,Khác vai tố tụng
+thời hiệu thi hành quyết định xử phạt vi phạm hành chính,thời hiệu xử phạt vi phạm hành chính,KEEP_SEPARATE,Thời hiệu thi hành khác thời hiệu xử phạt
+người đại diện,đại diện,KEEP_SEPARATE,Chủ thể và quan hệ đại diện
+hành vi vi phạm pháp luật,hành vi trái pháp luật,REVIEW,Đối chiếu hai cách mô tả tính trái pháp luật
+người khuyết tật nặng,người khuyết tật đặc biệt nặng,KEEP_SEPARATE,Giữ mức độ đặc biệt
+tội phạm rất nghiêm trọng,tội phạm đặc biệt nghiêm trọng,KEEP_SEPARATE,Giữ hai mức độ phân loại
+sở hữu chung của cộng đồng,tài sản chung của cộng đồng,KEEP_SEPARATE,Quan hệ sở hữu khác đối tượng tài sản
+tội cướp tài sản,tội trộm cắp tài sản,KEEP_SEPARATE,Khác tiêu đề tội danh
+hành vi vi phạm pháp luật,hành vi vi phạm,REVIEW,Cụm rút gọn cần xác định đối tượng vi phạm
+"tội lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi","tội lợi dụng ảnh hưởng đối với người có chức vụ, quyền hạn để trục lợi",KEEP_SEPARATE,Khác vai người có chức vụ
+tội nhận hối lộ,tội đưa hối lộ,KEEP_SEPARATE,Hành vi nhận và đưa ngược chiều
+tội cướp giật tài sản,tội trộm cắp tài sản,KEEP_SEPARATE,Khác tiêu đề tội danh
+người giám hộ,người được giám hộ,KEEP_SEPARATE,Đảo vai giám hộ
+đồng phạm,người đồng phạm,KEEP_SEPARATE,Khái niệm và chủ thể
+người khiếu nại,người kháng cáo,KEEP_SEPARATE,Khác hành vi tố tụng
+người tham gia tố tụng,người tham gia phiên tòa,KEEP_SEPARATE,Phạm vi tố tụng và phiên tòa
+người đang chiếm hữu,người chiếm hữu,REVIEW,Giữ mốc đang chiếm hữu nếu dùng chung nhãn
+người bị tố cáo,người tố giác,KEEP_SEPARATE,Khác vai và hành vi
+"tội tổ chức, môi giới cho người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép","tội tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại việt nam trái phép",KEEP_SEPARATE,Khác phạm vi địa lý và hướng di chuyển
+người chưa thành niên,người thành niên,KEEP_SEPARATE,Có từ phủ định chưa
+hành vi vi phạm hành chính,hành vi vi phạm,KEEP_SEPARATE,Phạm vi hành chính hẹp hơn
+người vi phạm,người vi phạm hành chính,KEEP_SEPARATE,Chưa rõ lĩnh vực của người vi phạm
+người tố giác,người khiếu nại,KEEP_SEPARATE,Khác hành vi
+tội tổ chức đua xe trái phép,tội đua xe trái phép,KEEP_SEPARATE,Tổ chức và trực tiếp thực hiện
+tội dâm ô đối với người dưới 16 tuổi,tội hiếp dâm người dưới 16 tuổi,KEEP_SEPARATE,Khác hành vi
+dùng thủ đoạn tinh vi để phạm tội,dùng thủ đoạn xảo quyệt để phạm tội,KEEP_SEPARATE,Hai điểm diễn giải riêng
+việc định giá tài sản,việc định đoạt tài sản,KEEP_SEPARATE,Định giá và định đoạt khác hành vi
+tội phạm nghiêm trọng,tội phạm đặc biệt nghiêm trọng,KEEP_SEPARATE,Giữ mức độ đặc biệt
+người tố giác,người tố giác tội phạm,REVIEW,Kiểm tra nghĩa rút gọn khi có cụm báo tin về tội phạm

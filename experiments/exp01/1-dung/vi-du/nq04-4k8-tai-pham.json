@@ -1,0 +1,10 @@
+{
+  "_mo_ta": "Ví dụ tại NQ 04/2025, Điều 4, khoản 8: tháng 6/2024 A bị kết án 06 tháng tù về Tội trộm cắp tài sản (đã chấp hành xong); tháng 10/2025 A trộm xe máy trị giá 20.000.000 đồng. Kỳ vọng: áp dụng điểm h khoản 1 Điều 52. Ngày chấp hành xong không có trong ví dụ, giả định là 2024-12-01.",
+  "ngay_pham_toi": "2025-10-15",
+  "su_kien": {
+    "HV:trom_cap": true,
+    "DT:tai_san_cua_nguoi_khac": true,
+    "SK:da_bi_ket_an": [{"toi": "BLHS.173", "khoan": "BLHS.173.k1", "loi": "co_y", "hinh_phat": {"loai": "tu", "thang": 6}, "ngay_chap_hanh_xong": "2024-12-01", "da_chap_hanh_xong_hp_bo_sung": true}]
+  },
+  "so_lieu": {"gia_tri_tai_san": 20000000, "tuoi": 30}
+}

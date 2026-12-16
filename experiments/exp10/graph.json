@@ -1,0 +1,700 @@
+{
+  "registry": {
+    "draft/832c9aa18117": {
+      "name": "Công dân Việt Nam",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/ac0e168389a8": {
+      "name": "pháp nhân thương mại Việt Nam",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/4bdab1e09359": {
+      "name": "người không quốc tịch thường trú ở Việt Nam",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/7f47201a7316": {
+      "name": "các tội quy định tại Chương XIII của Bộ luật này",
+      "type": "LEGAL_CONCEPT"
+    },
+    "P-1-9.1.d": {
+      "name": "Tội phạm đặc biệt nghiêm trọng",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/4c624bd52af1": {
+      "name": "Hình phạt",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/1af297f39eee": {
+      "name": "người",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/3dd18386b912": {
+      "name": "pháp nhân thương mại",
+      "type": "LEGAL_CONCEPT"
+    },
+    "C0001": {
+      "name": "Phạt tiền",
+      "type": "SANCTION"
+    },
+    "C0002": {
+      "name": "Hình phạt chính",
+      "type": "CATEGORY"
+    },
+    "draft/e0a08f237ede": {
+      "name": "Đình chỉ hoạt động có thời hạn",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/94ec588f3814": {
+      "name": "Đình chỉ hoạt động vĩnh viễn",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/968478cb586c": {
+      "name": "Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định",
+      "type": "LEGAL_CONCEPT"
+    },
+    "C0003": {
+      "name": "Hình phạt bổ sung",
+      "type": "CATEGORY"
+    },
+    "draft/8f547dba942d": {
+      "name": "Cấm huy động vốn",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/21fda1b66228": {
+      "name": "pháp nhân thương mại phạm tội",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/f3a6a740c19d": {
+      "name": "gây thiệt hại",
+      "type": "ACTION"
+    },
+    "C0006": {
+      "name": "Tài sản",
+      "type": "OBJECT"
+    },
+    "draft/16bf49136f94": {
+      "name": "vô ý",
+      "type": "MENTAL_STATE"
+    },
+    "draft/77482a10ce2f": {
+      "name": "cảnh cáo",
+      "type": "SANCTION"
+    },
+    "draft/273491329730": {
+      "name": "cải tạo không giam giữ",
+      "type": "SANCTION"
+    },
+    "draft/dc61fad8ab0b": {
+      "name": "phạt tù",
+      "type": "SANCTION"
+    },
+    "C0004": {
+      "name": "Người tham gia tố tụng",
+      "type": "LEGAL_CONCEPT"
+    },
+    "C0011": {
+      "name": "Vi phạm hành chính",
+      "type": "ACTION"
+    },
+    "C0013": {
+      "name": "Hội đồng định giá tài sản",
+      "type": "ORGANIZATION"
+    },
+    "draft/c85513553673": {
+      "name": "Yêu cầu cơ quan có thẩm quyền tiến hành tố tụng cung cấp đầy đủ thông tin, tài liệu, hàng mẫu (nếu có) cần thiết cho việc định giá trong quá trình thực hiện định giá tài sản",
+      "type": "RIGHT"
+    },
+    "C0015": {
+      "name": "Phạt tiền",
+      "type": "SANCTION"
+    },
+    "C0016": {
+      "name": "Các hình thức xử phạt chính",
+      "type": "CATEGORY"
+    },
+    "C0017": {
+      "name": "Ngăn chặn tác hại của tội phạm",
+      "type": "ACTION"
+    },
+    "C0020": {
+      "name": "Doanh nghiệp, tổ chức ngoài nhà nước",
+      "type": "LEGAL_CONCEPT"
+    },
+    "draft/4ac3e4c05055": {
+      "name": "Có hành vi xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm, uy tín, tài sản, quyền, lợi ích hợp pháp khác của người khác",
+      "type": "LEGAL_CONCEPT"
+    },
+    "C0023": {
+      "name": "Cơ quan điều tra",
+      "type": "ORGANIZATION"
+    },
+    "draft/a43a7680e01d": {
+      "name": "Các cơ quan, tổ chức có trách nhiệm tiếp nhận tố giác, tin báo về tội phạm",
+      "type": "CATEGORY"
+    }
+  },
+  "edges": [
+    {
+      "source": "6.1",
+      "doc": "1",
+      "unit": "6.1",
+      "subject": "6.1",
+      "predicate": "MENTIONS",
+      "object": "draft/832c9aa18117"
+    },
+    {
+      "source": "6.1",
+      "doc": "1",
+      "unit": "6.1",
+      "subject": "6.1",
+      "predicate": "MENTIONS",
+      "object": "draft/ac0e168389a8"
+    },
+    {
+      "source": "6.1",
+      "doc": "1",
+      "unit": "6.1",
+      "subject": "6.1",
+      "predicate": "MENTIONS",
+      "object": "draft/4bdab1e09359"
+    },
+    {
+      "source": "19.1",
+      "doc": "1",
+      "unit": "19.1",
+      "subject": "19.1",
+      "predicate": "DAN_CHIEU",
+      "object": "390",
+      "context": "main",
+      "scope_text": " của Bộ luật này"
+    },
+    {
+      "source": "19.2",
+      "doc": "1",
+      "unit": "19.2",
+      "subject": "19.2",
+      "predicate": "DAN_CHIEU",
+      "object": "19.1",
+      "context": "main",
+      "scope_text": ", trừ trường hợp không tố giác các tội quy định tại Chương X"
+    },
+    {
+      "source": "19.2",
+      "doc": "1",
+      "unit": "19.2",
+      "subject": "19.2",
+      "predicate": "DAN_CHIEU",
+      "object": "Chương XIII",
+      "context": "exception",
+      "scope_text": " của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm t"
+    },
+    {
+      "source": "19.2",
+      "doc": "1",
+      "unit": "19.2",
+      "subject": "19.2",
+      "predicate": "REQUIRES",
+      "object": "draft/7f47201a7316",
+      "context": "exception",
+      "evidence": "trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng"
+    },
+    {
+      "source": "19.2",
+      "doc": "1",
+      "unit": "19.2",
+      "subject": "19.2",
+      "predicate": "REQUIRES",
+      "object": "P-1-9.1.d",
+      "context": "exception",
+      "evidence": "trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng"
+    },
+    {
+      "source": "19.3",
+      "doc": "1",
+      "unit": "19.3",
+      "subject": "19.3",
+      "predicate": "DAN_CHIEU",
+      "object": "19.1",
+      "context": "main",
+      "scope_text": ", trừ trường hợp không tố giác các tội quy định tại Chương X"
+    },
+    {
+      "source": "19.3",
+      "doc": "1",
+      "unit": "19.3",
+      "subject": "19.3",
+      "predicate": "DAN_CHIEU",
+      "object": "Chương XIII",
+      "context": "exception",
+      "scope_text": " của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm t"
+    },
+    {
+      "source": "19.3",
+      "doc": "1",
+      "unit": "19.3",
+      "subject": "19.3",
+      "predicate": "REQUIRES",
+      "object": "P-1-9.1.d",
+      "context": "exception",
+      "evidence": "trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng do chính người mà mình bào chữa đang chuẩn bị, đang thực hiện hoặc đã thực hiện mà người bào chữa biết rõ khi thực hiện việc bào chữa"
+    },
+    {
+      "source": "30.body",
+      "doc": "1",
+      "unit": "30.body",
+      "subject": "draft/4c624bd52af1",
+      "predicate": "DEFINED_IN",
+      "object": "30.body",
+      "definition": "biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước được quy định trong Bộ luật này, do Tòa án quyết định áp dụng đối với người hoặc pháp nhân thương mại phạm tội nhằm tước bỏ hoặc hạn chế quyền, lợi ích của người, pháp nhân thương mại đó"
+    },
+    {
+      "source": "30.body",
+      "doc": "1",
+      "unit": "30.body",
+      "subject": "30.body",
+      "predicate": "MENTIONS",
+      "object": "draft/1af297f39eee"
+    },
+    {
+      "source": "30.body",
+      "doc": "1",
+      "unit": "30.body",
+      "subject": "30.body",
+      "predicate": "MENTIONS",
+      "object": "draft/3dd18386b912"
+    },
+    {
+      "source": "33.1.a",
+      "doc": "1",
+      "unit": "33.1.a",
+      "subject": "C0001",
+      "predicate": "MEMBER_OF",
+      "object": "C0002",
+      "condition": null
+    },
+    {
+      "source": "33.1.b",
+      "doc": "1",
+      "unit": "33.1.b",
+      "subject": "draft/e0a08f237ede",
+      "predicate": "MEMBER_OF",
+      "object": "C0002",
+      "condition": null
+    },
+    {
+      "source": "33.1.c",
+      "doc": "1",
+      "unit": "33.1.c",
+      "subject": "draft/94ec588f3814",
+      "predicate": "MEMBER_OF",
+      "object": "C0002",
+      "condition": null
+    },
+    {
+      "source": "33.2.a",
+      "doc": "1",
+      "unit": "33.2.a",
+      "subject": "draft/968478cb586c",
+      "predicate": "MEMBER_OF",
+      "object": "C0003",
+      "condition": null
+    },
+    {
+      "source": "33.2.b",
+      "doc": "1",
+      "unit": "33.2.b",
+      "subject": "draft/8f547dba942d",
+      "predicate": "MEMBER_OF",
+      "object": "C0003",
+      "condition": null
+    },
+    {
+      "source": "33.2.c",
+      "doc": "1",
+      "unit": "33.2.c",
+      "subject": "C0001",
+      "predicate": "MEMBER_OF",
+      "object": "C0003",
+      "condition": "khi không áp dụng là hình phạt chính"
+    },
+    {
+      "source": "33.3",
+      "doc": "1",
+      "unit": "33.3",
+      "subject": "33.3",
+      "predicate": "MENTIONS",
+      "object": "draft/21fda1b66228"
+    },
+    {
+      "source": "33.3",
+      "doc": "1",
+      "unit": "33.3",
+      "subject": "33.3",
+      "predicate": "MENTIONS",
+      "object": "C0002"
+    },
+    {
+      "source": "33.3",
+      "doc": "1",
+      "unit": "33.3",
+      "subject": "33.3",
+      "predicate": "MENTIONS",
+      "object": "C0003"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1",
+      "predicate": "DESCRIBES",
+      "object": "180.1/e"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1/e",
+      "predicate": "HAS_ACTOR",
+      "object": "180.1/p"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1/e",
+      "predicate": "HAS_ACTION",
+      "object": "draft/f3a6a740c19d"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1/e",
+      "predicate": "HAS_OBJECT",
+      "object": "180.1/x"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1/x",
+      "predicate": "INSTANCE_OF",
+      "object": "C0006"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1/q",
+      "predicate": "OWNS",
+      "object": "180.1/x"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1/p",
+      "predicate": "HAS_STATE",
+      "object": "draft/16bf49136f94"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1/x",
+      "predicate": "HAS_VALUE",
+      "object": [
+        100000000,
+        500000000,
+        true,
+        false
+      ],
+      "measure": "VND"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1",
+      "predicate": "HAS_SANCTION",
+      "object": "180.1/s1"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1/s1",
+      "predicate": "INSTANCE_OF",
+      "object": "draft/77482a10ce2f"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1",
+      "predicate": "HAS_SANCTION",
+      "object": "180.1/s2"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1/s2",
+      "predicate": "INSTANCE_OF",
+      "object": "draft/273491329730"
+    },
+    {
+      "source": "180.1",
+      "doc": "1",
+      "unit": "180.1",
+      "subject": "180.1/s2",
+      "predicate": "HAS_TIME",
+      "object": [
+        null,
+        24
+      ],
+      "measure": "month"
+    },
+    {
+      "source": "180.2",
+      "doc": "1",
+      "unit": "180.2",
+      "subject": "180.1/x",
+      "predicate": "HAS_VALUE",
+      "object": [
+        500000000,
+        null,
+        true,
+        false
+      ],
+      "measure": "VND"
+    },
+    {
+      "source": "180.2",
+      "doc": "1",
+      "unit": "180.2",
+      "subject": "180.2",
+      "predicate": "HAS_SANCTION",
+      "object": "180.2/s1"
+    },
+    {
+      "source": "180.2",
+      "doc": "1",
+      "unit": "180.2",
+      "subject": "180.2/s1",
+      "predicate": "INSTANCE_OF",
+      "object": "draft/273491329730"
+    },
+    {
+      "source": "180.2",
+      "doc": "1",
+      "unit": "180.2",
+      "subject": "180.2/s1",
+      "predicate": "HAS_TIME",
+      "object": [
+        24,
+        36
+      ],
+      "measure": "month"
+    },
+    {
+      "source": "180.2",
+      "doc": "1",
+      "unit": "180.2",
+      "subject": "180.2",
+      "predicate": "HAS_SANCTION",
+      "object": "180.2/s2"
+    },
+    {
+      "source": "180.2",
+      "doc": "1",
+      "unit": "180.2",
+      "subject": "180.2/s2",
+      "predicate": "INSTANCE_OF",
+      "object": "draft/dc61fad8ab0b"
+    },
+    {
+      "source": "180.2",
+      "doc": "1",
+      "unit": "180.2",
+      "subject": "180.2/s2",
+      "predicate": "HAS_TIME",
+      "object": [
+        3,
+        24
+      ],
+      "measure": "month"
+    },
+    {
+      "source": "D1",
+      "doc": "1",
+      "unit": "32.1.b",
+      "subject": "C0001",
+      "predicate": "MEMBER_OF",
+      "object": "C0002",
+      "condition": null
+    },
+    {
+      "source": "D2",
+      "doc": "2",
+      "unit": "4.1.c",
+      "subject": "C0004",
+      "predicate": "DEFINED_IN",
+      "object": "D2",
+      "definition": "cá nhân, cơ quan, tổ chức tham gia hoạt động tố tụng theo quy định của Bộ luật này"
+    },
+    {
+      "source": "D3",
+      "doc": "3",
+      "unit": "105.1",
+      "subject": "C0006",
+      "predicate": "DEFINED_IN",
+      "object": "D3",
+      "definition": "vật, tiền, giấy tờ có giá và quyền tài sản"
+    },
+    {
+      "source": "D4",
+      "doc": "4",
+      "unit": "2.1",
+      "subject": "C0011",
+      "predicate": "DEFINED_IN",
+      "object": "D4",
+      "definition": "hành vi có lỗi do cá nhân, tổ chức thực hiện, vi phạm quy định của pháp luật về quản lý nhà nước mà không phải là tội phạm và theo quy định của pháp luật phải bị xử phạt vi phạm hành chính"
+    },
+    {
+      "source": "D5",
+      "doc": "5",
+      "unit": "13.1.a",
+      "subject": "C0013",
+      "predicate": "HAS_RIGHT",
+      "object": "draft/c85513553673"
+    },
+    {
+      "source": "D6",
+      "doc": "6",
+      "unit": "3.1.b",
+      "subject": "C0015",
+      "predicate": "MEMBER_OF",
+      "object": "C0016",
+      "condition": null
+    },
+    {
+      "source": "D7",
+      "doc": "7",
+      "unit": "2.1.a",
+      "subject": "C0017",
+      "predicate": "DEFINED_IN",
+      "object": "D7",
+      "definition": "khi tội phạm đã được thực hiện và người phạm tội tự mình hoặc có sự tác động khách quan nên đã bằng những khả năng có thể để ngăn chặn không cho tác hại của tội phạm xảy ra"
+    },
+    {
+      "source": "D8",
+      "doc": "8",
+      "unit": "2.3",
+      "subject": "C0020",
+      "predicate": "DEFINED_IN",
+      "object": "D8",
+      "definition": "doanh nghiệp, tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này"
+    },
+    {
+      "source": "D8",
+      "doc": "8",
+      "unit": "2.3",
+      "subject": "D8",
+      "predicate": "DAN_CHIEU",
+      "object": "353",
+      "scope_text": "Bộ luật Hình sự là doanh nghiệp, tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này",
+      "context": "main"
+    },
+    {
+      "source": "D8",
+      "doc": "8",
+      "unit": "2.3",
+      "subject": "D8",
+      "predicate": "DAN_CHIEU",
+      "object": "354",
+      "scope_text": "Bộ luật Hình sự là doanh nghiệp, tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này",
+      "context": "main"
+    },
+    {
+      "source": "D8",
+      "doc": "8",
+      "unit": "2.3",
+      "subject": "D8",
+      "predicate": "DAN_CHIEU",
+      "object": "364",
+      "scope_text": "Bộ luật Hình sự là doanh nghiệp, tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này",
+      "context": "main"
+    },
+    {
+      "source": "D8",
+      "doc": "8",
+      "unit": "2.3",
+      "subject": "D8",
+      "predicate": "DAN_CHIEU",
+      "object": "365",
+      "scope_text": "Bộ luật Hình sự là doanh nghiệp, tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này",
+      "context": "main"
+    },
+    {
+      "source": "D8",
+      "doc": "8",
+      "unit": "2.3",
+      "subject": "D8",
+      "predicate": "DAN_CHIEU",
+      "object": "2.2",
+      "context": "main",
+      "scope_text": ""
+    },
+    {
+      "source": "D9",
+      "doc": "9",
+      "unit": "2.1.a",
+      "subject": "D9",
+      "predicate": "REQUIRES",
+      "object": "draft/4ac3e4c05055",
+      "context": "Trách nhiệm bồi thường thiệt hại đối với trường hợp quy định tại khoản 1 Điều 584 của Bộ luật Dân sự phát sinh khi có đầy đủ các yếu tố sau đây"
+    },
+    {
+      "source": "D10",
+      "doc": "10",
+      "unit": "5.1.a",
+      "subject": "C0023",
+      "predicate": "MEMBER_OF",
+      "object": "draft/a43a7680e01d",
+      "condition": null
+    }
+  ],
+  "issues": [
+    [
+      "33.3",
+      "condition",
+      "Đối với mỗi tội phạm"
+    ],
+    [
+      "180.2",
+      "sanction",
+      "phạt cải tạo không giam giữ từ 02 năm đến 03 năm hoặc phạt tù từ 03 tháng đến 02 năm"
+    ],
+    [
+      "D5",
+      "right",
+      "Yêu cầu cơ quan có thẩm quyền tiến hành tố tụng cung cấp đầy đủ thông tin, tài liệu, hàng mẫu cần thiết cho việc định giá"
+    ],
+    [
+      [
+        "19.1"
+      ],
+      "invalid_json"
+    ],
+    [
+      "19.1",
+      "missing"
+    ],
+    [
+      "6.1",
+      "group_type",
+      "truy cứu trách nhiệm hình sự"
+    ]
+  ]
+}

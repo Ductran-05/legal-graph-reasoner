@@ -1,0 +1,294 @@
+{
+  "6.1": {
+    "doc": "1",
+    "unit": "6.1",
+    "line": 49,
+    "text": "1. Công dân Việt Nam hoặc pháp nhân thương mại Việt Nam có hành vi phạm tội ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam mà Bộ luật này quy định là tội phạm, thì có thể bị truy cứu trách nhiệm hình sự tại Việt Nam theo quy định của Bộ luật này. Quy định này cũng được áp dụng đối với người không quốc tịch thường trú ở Việt Nam.",
+    "parent": "Điều 6. Hiệu lực của Bộ luật Hình sự đối với những hành vi phạm tội ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+    "roles": [
+      "Hành vi",
+      "Nguyên tắc"
+    ]
+  },
+  "19.1": {
+    "doc": "1",
+    "unit": "19.1",
+    "line": 105,
+    "text": "1. Người nào biết rõ tội phạm đang được chuẩn bị, đang được thực hiện hoặc đã được thực hiện mà không tố giác, thì phải chịu trách nhiệm hình sự về tội không tố giác tội phạm quy định tại Điều 390 của Bộ luật này.",
+    "parent": "Điều 19. Không tố giác tội phạm[8]",
+    "roles": [
+      "Dẫn chiếu",
+      "Hành vi"
+    ]
+  },
+  "19.2": {
+    "doc": "1",
+    "unit": "19.2",
+    "line": 106,
+    "text": "2. Người không tố giác là ông, bà, cha, mẹ, con, cháu, anh chị em ruột, vợ hoặc chồng của người phạm tội không phải chịu trách nhiệm hình sự theo quy định tại khoản 1 Điều này, trừ trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng.",
+    "parent": "Điều 19. Không tố giác tội phạm[8]",
+    "roles": [
+      "Dẫn chiếu",
+      "Ngoại lệ",
+      "Điều kiện"
+    ]
+  },
+  "19.3": {
+    "doc": "1",
+    "unit": "19.3",
+    "line": 107,
+    "text": "3. Người không tố giác là người bào chữa không phải chịu trách nhiệm hình sự theo quy định tại khoản 1 Điều này, trừ trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng do chính người mà mình bào chữa đang chuẩn bị, đang thực hiện hoặc đã thực hiện mà người bào chữa biết rõ khi thực hiện việc bào chữa.",
+    "parent": "Điều 19. Không tố giác tội phạm[8]",
+    "roles": [
+      "Dẫn chiếu",
+      "Ngoại lệ",
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "30.body": {
+    "doc": "1",
+    "unit": "30.body",
+    "line": 160,
+    "roles": [
+      "Nguyên tắc",
+      "Định nghĩa"
+    ],
+    "text": "Hình phạt là biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước được quy định trong Bộ luật này, do Tòa án quyết định áp dụng đối với người hoặc pháp nhân thương mại phạm tội nhằm tước bỏ hoặc hạn chế quyền, lợi ích của người, pháp nhân thương mại đó.",
+    "parent": "Điều 30. Khái niệm hình phạt"
+  },
+  "33.1": {
+    "doc": "1",
+    "unit": "33.1",
+    "line": 182,
+    "text": "1. Hình phạt chính bao gồm:",
+    "parent": "Điều 33. Các hình phạt đối với pháp nhân thương mại phạm tội",
+    "roles": [
+      "Chế tài",
+      "Liệt kê",
+      "Thời hạn"
+    ]
+  },
+  "33.1.a": {
+    "doc": "1",
+    "unit": "33.1.a",
+    "line": 183,
+    "text": "a) Phạt tiền;",
+    "parent": "1. Hình phạt chính bao gồm:",
+    "roles": [
+      "Chế tài",
+      "Liệt kê"
+    ]
+  },
+  "33.1.b": {
+    "doc": "1",
+    "unit": "33.1.b",
+    "line": 184,
+    "text": "b) Đình chỉ hoạt động có thời hạn;",
+    "parent": "1. Hình phạt chính bao gồm:",
+    "roles": [
+      "Liệt kê",
+      "Thời hạn"
+    ]
+  },
+  "33.1.c": {
+    "doc": "1",
+    "unit": "33.1.c",
+    "line": 185,
+    "text": "c) Đình chỉ hoạt động vĩnh viễn.",
+    "parent": "1. Hình phạt chính bao gồm:",
+    "roles": [
+      "Liệt kê"
+    ]
+  },
+  "33.2": {
+    "doc": "1",
+    "unit": "33.2",
+    "line": 186,
+    "text": "2. Hình phạt bổ sung bao gồm:",
+    "parent": "Điều 33. Các hình phạt đối với pháp nhân thương mại phạm tội",
+    "roles": [
+      "Chế tài",
+      "Liệt kê",
+      "Ngoại lệ",
+      "Điều kiện"
+    ]
+  },
+  "33.2.a": {
+    "doc": "1",
+    "unit": "33.2.a",
+    "line": 187,
+    "text": "a) Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định;",
+    "parent": "2. Hình phạt bổ sung bao gồm:",
+    "roles": [
+      "Liệt kê"
+    ]
+  },
+  "33.2.b": {
+    "doc": "1",
+    "unit": "33.2.b",
+    "line": 188,
+    "text": "b) Cấm huy động vốn;",
+    "parent": "2. Hình phạt bổ sung bao gồm:",
+    "roles": [
+      "Liệt kê"
+    ]
+  },
+  "33.2.c": {
+    "doc": "1",
+    "unit": "33.2.c",
+    "line": 189,
+    "text": "c) Phạt tiền, khi không áp dụng là hình phạt chính.",
+    "parent": "2. Hình phạt bổ sung bao gồm:",
+    "roles": [
+      "Chế tài",
+      "Liệt kê",
+      "Ngoại lệ",
+      "Nguyên tắc",
+      "Điều kiện"
+    ]
+  },
+  "33.3": {
+    "doc": "1",
+    "unit": "33.3",
+    "line": 190,
+    "text": "3. Đối với mỗi tội phạm, pháp nhân thương mại phạm tội chỉ bị áp dụng một hình phạt chính và có thể bị áp dụng một hoặc một số hình phạt bổ sung.",
+    "parent": "Điều 33. Các hình phạt đối với pháp nhân thương mại phạm tội",
+    "roles": [
+      "Chế tài",
+      "Nguyên tắc"
+    ]
+  },
+  "180.1": {
+    "doc": "1",
+    "unit": "180.1",
+    "line": 1337,
+    "text": "1. Người nào vô ý gây thiệt hại cho tài sản của người khác trị giá từ 100.000.000 đồng đến dưới 500.000.000 đồng, thì bị phạt cảnh cáo hoặc phạt cải tạo không giam giữ đến 02 năm.",
+    "parent": "Điều 180. Tội vô ý gây thiệt hại nghiêm trọng đến tài sản",
+    "roles": [
+      "Chế tài",
+      "Hành vi"
+    ]
+  },
+  "180.2": {
+    "doc": "1",
+    "unit": "180.2",
+    "line": 1338,
+    "text": "2. Phạm tội gây thiệt hại cho tài sản của người khác trị giá 500.000.000 đồng trở lên, thì bị phạt cải tạo không giam giữ từ 02 năm đến 03 năm hoặc[114] phạt tù từ 03 tháng đến 02 năm.",
+    "parent": "Điều 180. Tội vô ý gây thiệt hại nghiêm trọng đến tài sản",
+    "roles": [
+      "Chế tài",
+      "Hành vi"
+    ]
+  },
+  "D1": {
+    "doc": "1",
+    "unit": "32.1.b",
+    "line": 166,
+    "text": "b) Phạt tiền;",
+    "parent": "1. Hình phạt chính bao gồm:",
+    "roles": [
+      "Chế tài",
+      "Liệt kê"
+    ]
+  },
+  "D2": {
+    "doc": "2",
+    "unit": "4.1.c",
+    "line": 37,
+    "text": "c) Người tham gia tố tụng là cá nhân, cơ quan, tổ chức tham gia hoạt động tố tụng theo quy định của Bộ luật này.",
+    "parent": "1. Trong Bộ luật này, các từ ngữ dưới đây được hiểu như sau:",
+    "roles": [
+      "Định nghĩa"
+    ]
+  },
+  "D3": {
+    "doc": "3",
+    "unit": "105.1",
+    "line": 534,
+    "text": "1. Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản.",
+    "parent": "Điều 105. Tài sản",
+    "roles": [
+      "Định nghĩa"
+    ]
+  },
+  "D4": {
+    "doc": "4",
+    "unit": "2.1",
+    "line": 28,
+    "text": "1. Vi phạm hành chính là hành vi có lỗi do cá nhân, tổ chức thực hiện, vi phạm quy định của pháp luật về quản lý nhà nước mà không phải là tội phạm và theo quy định của pháp luật phải bị xử phạt vi phạm hành chính.",
+    "parent": "Điều 2. Giải thích từ ngữ",
+    "roles": [
+      "Chế tài",
+      "Hành vi",
+      "Định nghĩa"
+    ]
+  },
+  "D5": {
+    "doc": "5",
+    "unit": "13.1.a",
+    "line": 108,
+    "text": "a) Yêu cầu cơ quan có thẩm quyền tiến hành tố tụng cung cấp đầy đủ thông tin, tài liệu, hàng mẫu (nếu có) cần thiết cho việc định giá trong quá trình thực hiện định giá tài sản;",
+    "parent": "1. Hội đồng định giá tài sản có quyền:",
+    "roles": [
+      "Quyền",
+      "Thẩm quyền",
+      "Điều kiện"
+    ]
+  },
+  "D6": {
+    "doc": "6",
+    "unit": "3.1.b",
+    "line": 38,
+    "text": "b) Phạt tiền.",
+    "parent": "1. Các hình thức xử phạt chính quy định tại Nghị định này bao gồm:",
+    "roles": [
+      "Chế tài",
+      "Liệt kê"
+    ]
+  },
+  "D7": {
+    "doc": "7",
+    "unit": "2.1.a",
+    "line": 16,
+    "text": "a) “Ngăn chặn tác hại của tội phạm” là khi tội phạm đã được thực hiện và người phạm tội tự mình hoặc có sự tác động khách quan nên đã bằng những khả năng có thể để ngăn chặn không cho tác hại của tội phạm xảy ra;",
+    "parent": "1. “Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm”quy định tại điểm a khoản 1 Điều 51 của Bộ luật Hình sự là thuộc một trong các trường hợp sau đây:",
+    "roles": [
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "D8": {
+    "doc": "8",
+    "unit": "2.3",
+    "line": 18,
+    "text": "3. “Doanh nghiệp, tổ chức ngoài nhà nước” quy định tại các điều 353, 354, 364 và 365 của Bộ luật Hình sự là doanh nghiệp, tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này.",
+    "parent": "Điều 2. Về một số từ ngữ",
+    "roles": [
+      "Dẫn chiếu",
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "D9": {
+    "doc": "9",
+    "unit": "2.1.a",
+    "line": 17,
+    "text": "a) Có hành vi xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm, uy tín, tài sản, quyền, lợi ích hợp pháp khác của người khác;",
+    "parent": "1. Trách nhiệm bồi thường thiệt hại đối với trường hợp quy định tại khoản 1 Điều 584 của Bộ luật Dân sự phát sinh khi có đầy đủ các yếu tố sau đây:",
+    "roles": [
+      "Hành vi",
+      "Điều kiện"
+    ]
+  },
+  "D10": {
+    "doc": "10",
+    "unit": "5.1.a",
+    "line": 29,
+    "text": "a) Cơ quan điều tra;",
+    "parent": "1. Các cơ quan, tổ chức có trách nhiệm tiếp nhận tố giác, tin báo về tội phạm:",
+    "roles": [
+      "Liệt kê"
+    ]
+  }
+}

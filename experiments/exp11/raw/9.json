@@ -1,0 +1,19 @@
+{
+  "keys": [
+    "1-3",
+    "1-4",
+    "2-0"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1765,
+    "total_tokens": 1767,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1112
+  },
+  "finish": "stop",
+  "content": "```json\n{\n  \"1-3\": {\n    \"holder\": [\"Người có chức vụ\"],\n    \"right\": [\"được giao thực hiện một nhiệm vụ nhất định\"],\n    \"condition\": [\"do bổ nhiệm, do bầu cử, do hợp đồng hoặc do một hình thức khác\", \"có hưởng lương hoặc không hưởng lương\"],\n    \"term\": [\"Người có chức vụ\"]\n  },\n  \"1-4\": {\n    \"subjects\": [\"Người phạm tội\"],\n    \"groups\": [\"cấm cư trú\", \"cấm đảm nhiệm chức vụ\"]\n  },\n  \"2-0\": {\n    \"category\": [\"những từ ngữ\"],\n    \"member\": [\"Cơ quan điều tra Công an tỉnh, thành phố\"],\n    \"term\": [\"Cơ quan điều tra cấp tỉnh\"]\n  }\n}\n```"
+}

@@ -1,0 +1,580 @@
+{
+  "1-0": {
+    "doc": "1",
+    "unit": "51.1.x",
+    "line": 304,
+    "text": "x)[18] Người phạm tội là người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ.",
+    "parent": "1. Các tình tiết sau đây là tình tiết giảm nhẹ trách nhiệm hình sự:",
+    "roles": [
+      "Định nghĩa"
+    ]
+  },
+  "1-1": {
+    "doc": "1",
+    "unit": "81.2.đ",
+    "line": 495,
+    "text": "đ) Cấm hình thành quỹ tín thác bất động sản.",
+    "parent": "2. Các hình thức cấm huy động vốn bao gồm:",
+    "roles": [
+      "Liệt kê"
+    ]
+  },
+  "1-2": {
+    "doc": "1",
+    "unit": "35.4",
+    "line": 199,
+    "text": "4. Hình phạt tiền đối với pháp nhân thương mại phạm tội được quy định tại Điều 77 của Bộ luật này.",
+    "parent": "Điều 35. Phạt tiền",
+    "roles": [
+      "Chế tài",
+      "Dẫn chiếu"
+    ]
+  },
+  "1-3": {
+    "doc": "1",
+    "unit": "352.2",
+    "line": 4020,
+    "text": "2. Người có chức vụ là người do bổ nhiệm, do bầu cử, do hợp đồng hoặc do một hình thức khác, có hưởng lương hoặc không hưởng lương, được giao thực hiện một nhiệm vụ nhất định và có quyền hạn nhất định trong khi thực hiện công vụ, nhiệm vụ.",
+    "parent": "Điều 352. Khái niệm tội phạm về chức vụ",
+    "roles": [
+      "Quyền",
+      "Thẩm quyền",
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "1-4": {
+    "doc": "1",
+    "unit": "388.3",
+    "line": 4459,
+    "text": "3. Người phạm tội còn có thể bị cấm cư trú từ 01 năm đến 03 năm, cấm đảm nhiệm chức vụ từ 01 năm đến 03 năm.",
+    "parent": "Điều 388. Tội vi phạm quy định về giam giữ",
+    "roles": [
+      "Nguyên tắc"
+    ]
+  },
+  "2-0": {
+    "doc": "2",
+    "unit": "4.2.b",
+    "line": 52,
+    "text": "b) Cơ quan điều tra Công an tỉnh, thành phố[4] sau đây gọi là Cơ quan điều tra cấp tỉnh.",
+    "parent": "2. Trong Bộ luật này, những từ ngữ dưới đây được gọi như sau:",
+    "roles": [
+      "Liệt kê",
+      "Định nghĩa"
+    ]
+  },
+  "2-1": {
+    "doc": "2",
+    "unit": "368.2.đ",
+    "line": 2596,
+    "text": "đ) Nhận xét và đề nghị của cơ quan lập hồ sơ.",
+    "parent": "2. Văn bản đề nghị tha tù trước thời hạn của cơ quan lập hồ sơ gồm các nội dung chính:",
+    "roles": [
+      "Liệt kê",
+      "Thủ tục"
+    ]
+  },
+  "2-2": {
+    "doc": "2",
+    "unit": "78.7.a",
+    "line": 783,
+    "text": "a) Khi phát hiện người bào chữa thuộc trường hợp quy định tại khoản 4 Điều 72 của Bộ luật này;",
+    "parent": "7. Cơ quan có thẩm quyền tiến hành tố tụng hủy bỏ việc đăng ký bào chữa và thông báo cho người bào chữa, cơ sở giam giữ khi thuộc một trong các trường hợp:",
+    "roles": [
+      "Dẫn chiếu",
+      "Điều kiện"
+    ]
+  },
+  "2-3": {
+    "doc": "2",
+    "unit": "57.1.e",
+    "line": 462,
+    "text": "e) Tự bảo vệ hoặc nhờ người bảo vệ quyền và lợi ích hợp pháp cho mình;",
+    "parent": "1. Người bị tố giác, người bị kiến nghị khởi tố có quyền:",
+    "roles": [
+      "Quyền"
+    ]
+  },
+  "2-4": {
+    "doc": "2",
+    "unit": "165.5",
+    "line": 1363,
+    "text": "5. Quyết định áp dụng, thay đổi, hủy bỏ biện pháp ngăn chặn, biện pháp cưỡng chế theo quy định của Bộ luật này.",
+    "parent": "Điều 165. Nhiệm vụ, quyền hạn của Viện kiểm sát khi thực hành quyền công tố trong giai đoạn điều tra vụ án hình sự",
+    "roles": [
+      "Nguyên tắc",
+      "Điều kiện"
+    ]
+  },
+  "3-0": {
+    "doc": "3",
+    "unit": "111.1",
+    "line": 560,
+    "text": "1. Vật chia được là vật khi bị phân chia vẫn giữ nguyên tính chất và tính năng sử dụng ban đầu.",
+    "parent": "Điều 111. Vật chia được và vật không chia được",
+    "roles": [
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "3-1": {
+    "doc": "3",
+    "unit": "107.1.d",
+    "line": 545,
+    "text": "d) Tài sản khác theo quy định của pháp luật.",
+    "parent": "1. Bất động sản bao gồm:",
+    "roles": [
+      "Liệt kê"
+    ]
+  },
+  "3-2": {
+    "doc": "3",
+    "unit": "623.1.a",
+    "line": 2665,
+    "text": "a) Di sản thuộc quyền sở hữu của người đang chiếm hữu theo quy định tại Điều 236 của Bộ luật này;",
+    "parent": "1. Thời hiệu để người thừa kế yêu cầu chia di sản là 30 năm đối với bất động sản, 10 năm đối với động sản, kể từ thời điểm mở thừa kế. Hết thời hạn này thì di sản thuộc về người thừa kế đang quản lý di sản đó. Trường hợp không có người thừa kế đang quản lý di sản thì di sản được giải quyết như sau:",
+    "roles": [
+      "Dẫn chiếu"
+    ]
+  },
+  "3-3": {
+    "doc": "3",
+    "unit": "142.1.b",
+    "line": 710,
+    "text": "b) Người được đại diện biết mà không phản đối trong một thời hạn hợp lý;",
+    "parent": "1. Giao dịch dân sự do người không có quyền đại diện xác lập, thực hiện không làm phát sinh quyền, nghĩa vụ đối với người được đại diện, trừ một trong các trường hợp sau đây:",
+    "roles": [
+      "Quyền",
+      "Thời hạn"
+    ]
+  },
+  "3-4": {
+    "doc": "3",
+    "unit": "670.1.a",
+    "line": 2888,
+    "text": "a) Hậu quả của việc áp dụng pháp luật nước ngoài trái với các nguyên tắc cơ bản của pháp luật Việt Nam;",
+    "parent": "1. Pháp luật nước ngoài được dẫn chiếu đến không được áp dụng trong trường hợp sau đây:",
+    "roles": [
+      "Nguyên tắc"
+    ]
+  },
+  "4-0": {
+    "doc": "4",
+    "unit": "5.2",
+    "line": 73,
+    "text": "2. Đối tượng bị áp dụng biện pháp xử lý hành chính là cá nhân được quy định tại các điều 90, 92, 94 và 96 của Luật này.",
+    "parent": "Điều 5. Đối tượng bị xử lý vi phạm hành chính",
+    "roles": [
+      "Dẫn chiếu",
+      "Ngoại lệ",
+      "Nguyên tắc",
+      "Định nghĩa"
+    ]
+  },
+  "4-1": {
+    "doc": "4",
+    "unit": "28.1.a",
+    "line": 256,
+    "text": "a) Buộc khôi phục lại tình trạng ban đầu;",
+    "parent": "1. Các biện pháp khắc phục hậu quả bao gồm:",
+    "roles": [
+      "Liệt kê"
+    ]
+  },
+  "4-2": {
+    "doc": "4",
+    "unit": "100.2.a",
+    "line": 675,
+    "text": "a) Hồ sơ đề nghị áp dụng biện pháp đưa vào trường giáo dưỡng quy định tại Điều 99 của Luật này;",
+    "parent": "2. Hồ sơ đề nghị Tòa án nhân dân khu vực xem xét, quyết định áp dụng biện pháp đưa vào trường giáo dưỡng bao gồm:",
+    "roles": [
+      "Dẫn chiếu",
+      "Liệt kê",
+      "Nguyên tắc",
+      "Thủ tục"
+    ]
+  },
+  "4-3": {
+    "doc": "4",
+    "unit": "123.1.d",
+    "line": 810,
+    "text": "d) Hải đội trưởng, Hải đoàn trưởng, Tư lệnh Vùng, Đoàn trưởng thuộc lực lượng Cảnh sát biển;",
+    "parent": "1.[226] Trong trường hợp quy định tại khoản 1 Điều 122 của Luật này, thì những người có thẩm quyền xử phạt vi phạm hành chính sau đây có quyền quyết định tạm giữ người theo thủ tục hành chính:",
+    "roles": [
+      "Quyền"
+    ]
+  },
+  "4-4": {
+    "doc": "4",
+    "unit": "3.2.b",
+    "line": 58,
+    "text": "b) Việc áp dụng các biện pháp xử lý hành chính phải được tiến hành theo quy định tại điểm b khoản 1 Điều này;",
+    "parent": "2. Nguyên tắc áp dụng các biện pháp xử lý hành chính bao gồm:",
+    "roles": [
+      "Dẫn chiếu",
+      "Liệt kê",
+      "Nguyên tắc"
+    ]
+  },
+  "5-0": {
+    "doc": "5",
+    "unit": "5.4",
+    "line": 34,
+    "text": "4. Đã tham gia với tư cách là người tiến hành tố tụng trong vụ án đang yêu cầu định giá tài sản.",
+    "parent": "Điều 5. Các trường hợp không được tham gia định giá tài sản",
+    "roles": [
+      "Định nghĩa"
+    ]
+  },
+  "5-1": {
+    "doc": "5",
+    "unit": "21.1.a",
+    "line": 200,
+    "text": "a) Xác định nội dung yêu cầu định giá tài sản;",
+    "parent": "1. Trước khi tiến hành định giá tài sản, Hội đồng định giá tài sản tiến hành lập kế hoạch định giá tài sản gồm các nội dung cơ bản sau:",
+    "roles": [
+      "Liệt kê",
+      "Điều kiện"
+    ]
+  },
+  "5-2": {
+    "doc": "5",
+    "unit": "8.3",
+    "line": 58,
+    "text": "3. Thành phần của Hội đồng định giá tài sản quy định tại khoản 1 và khoản 2 Điều này bao gồm:",
+    "parent": "Điều 8. Hội đồng định giá tài sản cấp xã",
+    "roles": [
+      "Dẫn chiếu",
+      "Hành vi",
+      "Liệt kê",
+      "Định nghĩa"
+    ]
+  },
+  "5-3": {
+    "doc": "5",
+    "unit": "14.1.b",
+    "line": 123,
+    "text": "b) Được nghiên cứu hồ sơ, tài liệu có liên quan đến tài sản cần định giá;",
+    "parent": "1. Thành viên của Hội đồng định giá tài sản có quyền:",
+    "roles": [
+      "Quyền",
+      "Thủ tục"
+    ]
+  },
+  "5-4": {
+    "doc": "5",
+    "unit": "21.1.b",
+    "line": 201,
+    "text": "b) Xác định các chính sách, văn bản pháp luật, phương pháp định giá áp dụng cho việc định giá tài sản;",
+    "parent": "1. Trước khi tiến hành định giá tài sản, Hội đồng định giá tài sản tiến hành lập kế hoạch định giá tài sản gồm các nội dung cơ bản sau:",
+    "roles": [
+      "Liệt kê",
+      "Nguyên tắc",
+      "Điều kiện"
+    ]
+  },
+  "6-0": {
+    "doc": "6",
+    "unit": "21.7",
+    "line": 540,
+    "text": "7. Phạt tiền từ 20.000.000 đồng đến 25.000.000 đồng đối với một trong những hành vi sau đây:",
+    "parent": "Điều 21. Vi phạm các quy định về xuất cảnh, nhập cảnh, quá cảnh, cư trú và đi lại",
+    "roles": [
+      "Chế tài",
+      "Hành vi",
+      "Liệt kê",
+      "Thẩm quyền",
+      "Thời hạn",
+      "Thủ tục",
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "6-1": {
+    "doc": "6",
+    "unit": "3.2.b",
+    "line": 41,
+    "text": "b) Đình chỉ hoạt động có thời hạn;",
+    "parent": "2. Các hình thức xử phạt bổ sung quy định tại Nghị định này bao gồm:",
+    "roles": [
+      "Liệt kê",
+      "Thời hạn"
+    ]
+  },
+  "6-2": {
+    "doc": "6",
+    "unit": "13.8.c",
+    "line": 289,
+    "text": "c) Buộc nộp lại giấy phép về pháo đối với hành vi vi phạm quy định tại điểm đ khoản 3 Điều này.",
+    "parent": "8. Biện pháp khắc phục hậu quả:",
+    "roles": [
+      "Dẫn chiếu",
+      "Hành vi"
+    ]
+  },
+  "6-3": {
+    "doc": "6",
+    "unit": "67.10.c",
+    "line": 1267,
+    "text": "c) Các hành vi vi phạm quy định tại các Điều 25, 26 và 27 Nghị định này.”.",
+    "parent": "10. Lực lượng Công an nhân dân có quyền xử phạt đối với các vi phạm hành chính trong lĩnh vực hàng không dân dụng trong các trường hợp sau đây:",
+    "roles": [
+      "Dẫn chiếu",
+      "Hành vi",
+      "Quyền"
+    ]
+  },
+  "6-4": {
+    "doc": "6",
+    "unit": "55.2.d",
+    "line": 975,
+    "text": "d) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c và e khoản 1 Điều 28 Luật Xử lý vi phạm hành chính.",
+    "parent": "2. Thủ trưởng đơn vị Cảnh sát cơ động cấp đại đội có quyền:",
+    "roles": [
+      "Dẫn chiếu",
+      "Nguyên tắc",
+      "Quyền"
+    ]
+  },
+  "7-0": {
+    "doc": "7",
+    "unit": "4.14.b",
+    "line": 148,
+    "text": "b) Người phạm tội biết rõ người bị xúi giục là người dưới 18 tuổi.",
+    "parent": "14. “Xúi giục người dưới 18 tuổi phạm tội” quy định tại điểm o khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp phạm tội khi có đủ 02 điều kiện sau đây:",
+    "roles": [
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "7-1": {
+    "doc": "7",
+    "unit": "4.14.a",
+    "line": 147,
+    "text": "a) Người phạm tội là người đã thành niên;",
+    "parent": "14. “Xúi giục người dưới 18 tuổi phạm tội” quy định tại điểm o khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp phạm tội khi có đủ 02 điều kiện sau đây:",
+    "roles": [
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "7-2": {
+    "doc": "7",
+    "unit": "4.10.b",
+    "line": 134,
+    "text": "b) “Người khuyết tật nặng hoặc khuyết tật đặc biệt nặng” là người được hướng dẫn tại điểm a và điểm b khoản 14 Điều 2 Nghị quyết này.",
+    "parent": "10. “Phạm tội đối với người ở trong tình trạng không thể tự vệ được, người khuyết tật nặng hoặc khuyết tật đặc biệt nặng, người bị hạn chế khả năng nhận thức hoặc người lệ thuộc mình về mặt vật chất, tinh thần, công tác hoặc các mặt khác” quy định tại điểm k khoản 1 Điều 52 của Bộ luật Hình sự là phạm tội với người thuộc một trong các trường hợp sau đây:",
+    "roles": [
+      "Dẫn chiếu",
+      "Định nghĩa"
+    ]
+  },
+  "7-3": {
+    "doc": "7",
+    "unit": "2.21.b",
+    "line": 97,
+    "text": "b) Người phạm tội là cha, mẹ, vợ, chồng, con của liệt sĩ.",
+    "parent": "21. “Người phạm tội là người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ” quy định tại điểm x khoản 1 Điều 51 của Bộ luật Hình sự là thuộc một trong các trường hợp sau đây:",
+    "roles": [
+      "Dẫn chiếu",
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "7-4": {
+    "doc": "7",
+    "unit": "5.2",
+    "line": 153,
+    "text": "2. Trường hợp người phạm tội có nhiều tình tiết tăng nặng trách nhiệm hình sự trong đó có tình tiết vừa là tình tiết định khung, vừa là tình tiết tăng nặng trách nhiệm hình sự thì áp dụng như sau:",
+    "parent": "Điều 5. Việc áp dụng các tình tiết giảm nhẹ, tăng nặng trách nhiệm hình sự trong một số trường hợp",
+    "roles": [
+      "Chế tài",
+      "Dẫn chiếu",
+      "Hành vi",
+      "Liệt kê",
+      "Nguyên tắc",
+      "Điều kiện"
+    ]
+  },
+  "8-0": {
+    "doc": "8",
+    "unit": "2.4",
+    "line": 19,
+    "text": "4. “Người có chức vụ” quy định tại khoản 2 Điều 352 của Bộ luật Hình sự là những người quy định tại khoản 2 Điều 3 của Luật Phòng, chống tham nhũng.",
+    "parent": "Điều 2. Về một số từ ngữ",
+    "roles": [
+      "Dẫn chiếu",
+      "Định nghĩa"
+    ]
+  },
+  "8-1": {
+    "doc": "8",
+    "unit": "11.2.d",
+    "line": 103,
+    "text": "d) Thiệt hại do hành vi phạm tội gây ra;",
+    "parent": "2. Tòa án xem xét, quyết định tịch thu sung vào ngân sách nhà nước, tịch thu tiêu hủy hoặc buộc trả lại, bồi thường cho chủ sở hữu, người quản lý hợp pháp theo đúng quy định của pháp luật đối với tài sản liên quan trực tiếp đến tội phạm tham nhũng, tội phạm khác về chức vụ, bao gồm:",
+    "roles": [
+      "Hành vi",
+      "Liệt kê"
+    ]
+  },
+  "8-2": {
+    "doc": "8",
+    "unit": "2.1",
+    "line": 16,
+    "text": "1. “Cơ quan, tổ chức” quy định tại khoản 1 Điều 352 của Bộ luật Hình sự bao gồm cơ quan, tổ chức, đơn vị nhà nước và doanh nghiệp, tổ chức ngoài nhà nước.",
+    "parent": "Điều 2. Về một số từ ngữ",
+    "roles": [
+      "Dẫn chiếu",
+      "Liệt kê"
+    ]
+  },
+  "8-3": {
+    "doc": "8",
+    "unit": "2.5",
+    "line": 20,
+    "text": "5. “Do một hình thức khác” quy định tại khoản 2 Điều của 352 Bộ luật Hình sự là trường hợp không phải do bổ nhiệm, do bầu cử, do tuyển dụng, do hợp đồng nhưng được giao thực hiện nhiệm vụ và có quyền hạn trong khi thực hiện nhiệm vụ đó.",
+    "parent": "Điều 2. Về một số từ ngữ",
+    "roles": [
+      "Dẫn chiếu",
+      "Quyền",
+      "Thẩm quyền",
+      "Ví dụ",
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "8-4": {
+    "doc": "8",
+    "unit": "5.1",
+    "line": 64,
+    "text": "1. Việc xử lý tội phạm tham nhũng, tội phạm khác về chức vụ phải bảo đảm nghiêm khắc và tuân thủ triệt để các nguyên tắc của pháp luật hình sự, pháp luật tố tụng hình sự.",
+    "parent": "Điều 5. Nguyên tắc xử lý đối với tội phạm tham nhũng, tội phạm khác về chức vụ",
+    "roles": [
+      "Nguyên tắc"
+    ]
+  },
+  "9-0": {
+    "doc": "9",
+    "unit": "3.1.b",
+    "line": 40,
+    "text": "b) “Thiệt hại phải được bồi thường toàn bộ” là tất cả các thiệt hại thực tế xảy ra đều phải được bồi thường.",
+    "parent": "1. Về khoản 1 Điều 585 của Bộ luật Dân sự",
+    "roles": [
+      "Định nghĩa"
+    ]
+  },
+  "9-1": {
+    "doc": "9",
+    "unit": "2.1.b",
+    "line": 18,
+    "text": "b) Có thiệt hại xảy ra là thiệt hại về vật chất, thiệt hại về tinh thần;",
+    "parent": "1. Trách nhiệm bồi thường thiệt hại đối với trường hợp quy định tại khoản 1 Điều 584 của Bộ luật Dân sự phát sinh khi có đầy đủ các yếu tố sau đây:",
+    "roles": [
+      "Liệt kê",
+      "Điều kiện"
+    ]
+  },
+  "9-2": {
+    "doc": "9",
+    "unit": "12.1",
+    "line": 118,
+    "text": "1. Nguồn nguy hiểm cao độ được xác định theo quy định tại Điều 601 của Bộ luật Dân sự và các văn bản pháp luật có liên quan.",
+    "parent": "Điều 12. Về bồi thường thiệt hại do nguồn nguy hiểm cao độ gây ra quy định tại Điều 601 của Bộ luật Dân sự",
+    "roles": [
+      "Dẫn chiếu",
+      "Liệt kê",
+      "Ví dụ"
+    ]
+  },
+  "9-3": {
+    "doc": "9",
+    "unit": "3.1",
+    "line": 37,
+    "text": "1. Về khoản 1 Điều 585 của Bộ luật Dân sự",
+    "parent": "Điều 3. Về nguyên tắc bồi thường thiệt hại quy định tại Điều 585 của Bộ luật Dân sự",
+    "roles": [
+      "Dẫn chiếu",
+      "Liệt kê",
+      "Quyền",
+      "Thủ tục",
+      "Ví dụ",
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "9-4": {
+    "doc": "9",
+    "unit": "2.3.a",
+    "line": 31,
+    "text": "a) Sự kiện bất khả kháng là sự kiện xảy ra một cách khách quan không thể lường trước được và không thể khắc phục được mặc dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép.",
+    "parent": "3. Người gây thiệt hại, chủ sở hữu tài sản, người chiếm hữu tài sản không phải chịu trách nhiệm bồi thường thiệt hại trong trường hợp thiệt hại phát sinh là do sự kiện bất khả kháng hoặc hoàn toàn do lỗi của người bị thiệt hại, trừ trường hợp có thỏa thuận khác hoặc luật có quy định khác.",
+    "roles": [
+      "Nguyên tắc",
+      "Ví dụ",
+      "Điều kiện",
+      "Định nghĩa"
+    ]
+  },
+  "10-0": {
+    "doc": "10",
+    "unit": "6.1",
+    "line": 37,
+    "text": "1. Cơ quan điều tra có trách nhiệm tiếp nhận và giải quyết kiến nghị khởi tố theo thẩm quyền điều tra của mình.",
+    "parent": "Điều 6. Trách nhiệm tiếp nhận, thẩm quyền giải quyết kiến nghị khởi tố",
+    "roles": [
+      "Nghĩa vụ",
+      "Thẩm quyền",
+      "Thủ tục"
+    ]
+  },
+  "10-1": {
+    "doc": "10",
+    "unit": "5.1.c",
+    "line": 31,
+    "text": "c) Viện kiểm sát các cấp;",
+    "parent": "1. Các cơ quan, tổ chức có trách nhiệm tiếp nhận tố giác, tin báo về tội phạm:",
+    "roles": [
+      "Liệt kê"
+    ]
+  },
+  "10-2": {
+    "doc": "10",
+    "unit": "12.5",
+    "line": 81,
+    "text": "5. Trường hợp có tranh chấp về thẩm quyền giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố thì thực hiện theo quy định tại Điều 150 Bộ luật Tố tụng hình sự năm 2015.",
+    "parent": "Điều 12. Giải quyết các trường hợp liên quan đến thẩm quyền của nhiều đơn vị có thẩm quyền giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố",
+    "roles": [
+      "Dẫn chiếu",
+      "Thẩm quyền",
+      "Điều kiện"
+    ]
+  },
+  "10-3": {
+    "doc": "10",
+    "unit": "15.2",
+    "line": 93,
+    "text": "2. Trường hợp không đồng ý với kết quả giải quyết của Cơ quan điều tra, Cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra hoặc Viện kiểm sát thì người tham gia tố tụng có quyền khiếu nại. Việc khiếu nại và giải quyết khiếu nại được thực hiện theo quy định tại Chương XXXIII của Bộ luật Tố tụng hình sự năm 2015.",
+    "parent": "Điều 15. Giải quyết yêu cầu, đề nghị của người tố giác, báo tin về tội phạm, người bị tố giác, người bị kiến nghị khởi tố và người bị hại",
+    "roles": [
+      "Dẫn chiếu",
+      "Quyền",
+      "Điều kiện"
+    ]
+  },
+  "10-4": {
+    "doc": "10",
+    "unit": "6.2",
+    "line": 38,
+    "text": "2. Viện kiểm sát có trách nhiệm tiếp nhận mọi kiến nghị khởi tố và chuyển ngay đến Cơ quan điều tra có thẩm quyền để giải quyết.",
+    "parent": "Điều 6. Trách nhiệm tiếp nhận, thẩm quyền giải quyết kiến nghị khởi tố",
+    "roles": [
+      "Nghĩa vụ",
+      "Thẩm quyền",
+      "Thời hạn",
+      "Thủ tục",
+      "Điều kiện"
+    ]
+  }
+}

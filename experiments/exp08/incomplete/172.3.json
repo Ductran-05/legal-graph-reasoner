@@ -1,0 +1,20 @@
+{
+  "finish": "length",
+  "sources": [
+    "172.3",
+    "172.3.a",
+    "172.3.c"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 72.2,
+  "usage": {
+    "prompt_tokens": 1164,
+    "completion_tokens": 6000,
+    "total_tokens": 7164,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": null
+}

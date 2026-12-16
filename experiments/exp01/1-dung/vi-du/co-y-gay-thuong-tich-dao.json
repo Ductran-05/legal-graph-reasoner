@@ -1,0 +1,9 @@
+{
+  "_mo_ta": "Dùng dao (hung khí nguy hiểm) cố ý gây thương tích, tỷ lệ tổn thương 25%. Kỳ vọng: Điều 134 khoản 2 điểm đ.",
+  "ngay_pham_toi": "2025-08-01",
+  "su_kien": {
+    "HV:co_y_gay_thuong_tich": true,
+    "TC:dung_hung_khi_nguy_hiem": true
+  },
+  "so_lieu": {"ty_le_ton_thuong": [25], "tuoi": 22}
+}

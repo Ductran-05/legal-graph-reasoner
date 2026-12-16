@@ -1,0 +1,12 @@
+{
+  "_mo_ta": "Q09. Em trai 17 tuổi bị bắt về 'tội tổ chức mua bán, sử dụng, tàng trữ ma túy' số lượng 30g. Hỏi kịch khung bao nhiêu năm tù. Mơ hồ: (1) loại ma túy không nêu – 30g heroine/methamphetamine khác hẳn 30g cần sa; (2) 'tổ chức' gắn với 'sử dụng' (Điều 255) hay chỉ là cách nói; (3) 30g là một lần hay cộng dồn, của một hành vi nào. Phiếu chính để loại ma túy chưa rõ (chỉ DT:chat_ma_tuy); chạy biến thể A (nhóm Heroine/Methamphetamine… 30g), B (chất khác thể rắn 30g), C (lá/hoa cần sa 30g). Tuổi 17 ghi so_lieu.tuoi. Không biết ngày phạm tội, tiền án.",
+  "su_kien": {
+    "HV:mua_ban_trai_phep_ma_tuy": true,
+    "HV:tang_tru_trai_phep_ma_tuy": true,
+    "HV:to_chuc_su_dung_ma_tuy": null,
+    "DT:chat_ma_tuy": true
+  },
+  "so_lieu": {
+    "tuoi": 17
+  }
+}

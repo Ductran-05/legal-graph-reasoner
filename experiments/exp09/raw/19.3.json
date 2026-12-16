@@ -1,0 +1,18 @@
+{
+  "finish": "stop",
+  "sources": [
+    "19.3"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 55.0,
+  "usage": {
+    "prompt_tokens": 1217,
+    "completion_tokens": 2638,
+    "total_tokens": 3855,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{\"action\":\"không tố giác\",\"actor\":\"Người không tố giác\",\"legal\":[\"tội phạm đặc biệt nghiêm trọng\"],\"consequence\":\"không phải chịu trách nhiệm hình sự\"}}"
+}

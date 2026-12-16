@@ -1,0 +1,22 @@
+{
+  "keys": [
+    "3-2",
+    "3-3",
+    "3-4",
+    "4-0",
+    "4-1",
+    "4-2"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1997,
+    "total_tokens": 1999,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1686
+  },
+  "finish": "stop",
+  "content": "```json\n{\n  \"3-2\": {\n    \"ref\": [\"Điều 236\"]\n  },\n  \"3-3\": {\n    \"holder\": [\"Người được đại diện\"],\n    \"right\": [\"biết mà không phản đối\"],\n    \"duration\": [\"một thời hạn hợp lý\"]\n  },\n  \"3-4\": {},\n  \"4-0\": {\n    \"ref\": [\"các điều 90, 92, 94 và 96\"],\n    \"subjects\": [\"cá nhân\"],\n    \"groups\": [\"biện pháp xử lý hành chính\"]\n  },\n  \"4-1\": {\n    \"category\": [\"Biện pháp khắc phục hậu quả\"],\n    \"member\": [\"Buộc khôi phục lại tình trạng ban đầu\"]\n  },\n  \"4-2\": {\n    \"ref\": [\"Điều 99\"],\n    \"category\": [\"Hồ sơ đề nghị Tòa án nhân dân khu vực xem xét, quyết định áp dụng biện pháp đưa vào trường giáo dưỡng\"],\n    \"member\": [\"Hồ sơ đề nghị áp dụng biện pháp đưa vào trường giáo dưỡng\"],\n    \"step\": [\"đề nghị áp dụng biện pháp đưa vào trường giáo dưỡng\"],\n    \"recipient\": [\"Tòa án nhân dân khu vực\"]\n  }\n}\n```"
+}

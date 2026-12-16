@@ -1,0 +1,18 @@
+{
+  "finish": "stop",
+  "sources": [
+    "19.2"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 43.0,
+  "usage": {
+    "prompt_tokens": 1189,
+    "completion_tokens": 1703,
+    "total_tokens": 2892,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{\"action\":\"không tố giác\",\"actor\":\"ông, bà, cha, mẹ, con, cháu, anh chị em ruột, vợ hoặc chồng của người phạm tội\",\"consequence\":\"không phải chịu trách nhiệm hình sự\"}}"
+}

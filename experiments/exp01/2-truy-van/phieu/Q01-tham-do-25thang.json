@@ -1,0 +1,15 @@
+{
+  "_mo_ta": "Thăm dò Q01: như Q01 nhưng 25 tháng từ khi chấp hành xong.",
+  "su_kien": {
+    "SK:da_bi_ket_an": [
+      {
+        "hinh_phat": {
+          "loai": "tu",
+          "thang": 3.33
+        },
+        "thang_tu_khi_chap_hanh_xong": 25
+      }
+    ]
+  },
+  "so_lieu": {}
+}

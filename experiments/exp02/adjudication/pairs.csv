@@ -1,0 +1,56 @@
+﻿A,B,Xử lý,Ghi chú,Tệp A,Đơn vị A,Dòng A,Tệp B,Đơn vị B,Dòng B
+biết của hối lộ,biết rõ của hối lộ,SKIP,Trả về ngữ cảnh nguồn trước khi so nghĩa,1,365.2.d,4198,1,354.2.e,4052
+trường hợp khác do luật quy định,trường hợp khác do pháp luật quy định,SKIP,Trả về ngữ cảnh nguồn trước khi so nghĩa,3,423.1.c,1866,3,165.1.e,845
+người phạm tội tự thú,người phạm tội đầu thú,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,1,29.2.c,155,7,3.1,103
+nghĩa vụ dân sự,nghĩa vụ quân sự,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,1,63.1,387,1,332,3880
+người tham gia tố tụng khác,người tham gia tố tụng,SKIP,Trả về ngữ cảnh nguồn trước khi so nghĩa,2,133.2,1150,1,376.1.b,4336
+người thi hành công vụ,người đang thi hành công vụ,REVIEW,Mốc đang thực hiện cần đối chiếu,1,118.1,617,1,155.2.d,999
+cảnh cáo,phạt cảnh cáo,REVIEW,Đối chiếu phạm vi chế tài trước khi duyệt bí danh,1,32.1.a,165,6,3.1.a,37
+người đại diện theo pháp luật của pháp nhân,đại diện theo pháp luật của pháp nhân,REVIEW,Vai người và quan hệ đại diện có thể khác kiểu,2,435.1,2838,3,77.2.đ,415
+thành phần của hội đồng định giá tài sản,thành phần của hội đồng định giá tài sản cấp bộ,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,5,8.2.a,56,5,10.3,91
+buộc khôi phục lại tình trạng ban đầu,khôi phục lại tình trạng ban đầu,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,4,135.2.a,948,1,46.2.c,258
+người bị khiếu nại,người khiếu nại,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,2,473.1,3077,1,166.1.b,1123
+người bị tố cáo,người tố cáo,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,2,480.1,3130,2,479.1,3120
+pháp nhân phi thương mại,pháp nhân thương mại,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,3,76.1,405,3,75.1,401
+thiệt hại xảy ra,có thiệt hại xảy ra,REVIEW,"So sánh mệnh đề đầy đủ, không gộp hai vế cắt",9,12.4.a,128,9,2.1.b,18
+bị tạm giữ người theo thủ tục hành chính,nơi tạm giữ người theo thủ tục hành chính,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,4,124.1.a,818,4,122.5,799
+dùng thủ đoạn tàn ác để phạm tội,dùng thủ đoạn tinh vi để phạm tội,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,7,4.12.c,142,7,4.12.a,140
+"lạm dụng chức vụ, quyền hạn","lợi dụng chức vụ, quyền hạn",KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,8,3.5,40,8,3.6,42
+người chấp hành án phạt cấm cư trú không cam kết việc chấp hành án,người chấp hành án phạt quản chế không cam kết việc chấp hành án,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,6,17.3.s,436,6,17.3.p,433
+năng lực pháp luật dân sự của cá nhân,năng lực pháp luật dân sự của pháp nhân,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,3,16.1,83,3,86.1,451
+thông báo về tình trạng di sản cho những người thừa kế,thông báo về di sản cho những người thừa kế,REVIEW,Kiểm tra đối tượng của thông báo,3,617.1.c,2630,3,617.2.b,2635
+tội phạm nghiêm trọng,tội phạm rất nghiêm trọng,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,9.1.b,65,1,9.1.c,66
+tội phạm nghiêm trọng,tội phạm ít nghiêm trọng,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,9.1.b,65,1,9.1.a,64
+tội phạm nghiêm trọng,vi phạm nghiêm trọng,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,1,9.1.b,65,3,423.2,1867
+tội phạm rất nghiêm trọng,tội phạm ít nghiêm trọng,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,9.1.c,66,1,9.1.a,64
+bảo lãnh,bảo lĩnh,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,3,335.1,1519,2,121.1,1035
+tự thú,đầu thú,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,2,4.1.h,42,2,4.1.i,43
+hành vi phạm tội,hành vi phạm tội mới,KEEP_SEPARATE,Chưa đủ căn cứ đồng nhất hai tên,1,1,18,1,27.3,141
+tội cản trở giao thông đường bộ,tội cản trở giao thông đường không,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,261,2804,1,278,3088
+tội cản trở giao thông đường bộ,tội cản trở giao thông đường sắt,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,261,2804,1,268,2932
+tội cản trở giao thông đường bộ,tội cản trở giao thông đường thủy,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,261,2804,1,273,3012
+tội cản trở giao thông đường không,tội cản trở giao thông đường thủy,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,278,3088,1,273,3012
+tội cản trở giao thông đường sắt,tội cản trở giao thông đường thủy,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,268,2932,1,273,3012
+tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,134,704,1,138,755
+tội cố ý làm lộ bí mật công tác quân sự,tội vô ý làm lộ bí mật công tác quân sự,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,404,4603,1,406,4617
+tội cố ý truyền hiv cho người khác,tội lây truyền hiv cho người khác,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,149,892,1,148,884
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,271,2977,1,276,3057
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,tội giao cho người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,271,2977,1,264,2850
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,271,2977,1,270,2962
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,271,2977,1,275,3042
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,tội giao cho người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,276,3057,1,264,2850
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,276,3057,1,270,2962
+tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,276,3057,1,275,3042
+tội giao cho người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,tội điều động người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,264,2850,1,263,2835
+tội không chấp hành án,tội không thi hành án,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,380,4392,1,379,4378
+tội không truy cứu trách nhiệm hình sự người có tội,tội truy cứu trách nhiệm hình sự người không có tội,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,369,4236,1,368,4221
+"tội sản xuất, buôn bán hàng cấm","tội sản xuất, buôn bán hàng giả",KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,190,1423,1,192,1489
+tội sử dụng trái phép chất ma túy,tội tổ chức sử dụng trái phép chất ma túy,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,256a,2723,1,255,2694
+tội vi phạm các quy định về quản lý nhà ở,tội vi phạm các quy định về quản lý đất đai,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,343,3952,1,229,2061
+tội vi phạm quy định về kế toán gây hậu quả nghiêm trọng,tội vi phạm quy định về xây dựng gây hậu quả nghiêm trọng,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,221,1952,1,298,3365
+tội vi phạm quy định về kế toán gây hậu quả nghiêm trọng,tội vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,221,1952,1,222,1966
+tội vi phạm quy định về điều khiển phương tiện giao thông đường sắt,tội vi phạm quy định về điều khiển phương tiện giao thông đường thủy,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,267,2912,1,272,2992
+tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,270,2962,1,275,3042
+tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt,tội điều động người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,270,2962,1,263,2835
+tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy,tội điều động người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ,KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,275,3042,1,263,2835
+tội đưa vào sử dụng phương tiện giao thông đường thủy không bảo đảm an toàn,"tội đưa vào sử dụng phương tiện, thiết bị giao thông đường sắt không bảo đảm an toàn",KEEP_SEPARATE,Khác nhãn phân loại hoặc tiêu đề. Giữ các yếu tố phân biệt.,1,274,3027,1,269,2947

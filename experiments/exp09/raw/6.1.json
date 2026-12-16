@@ -1,0 +1,18 @@
+{
+  "finish": "stop",
+  "sources": [
+    "6.1"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 22.0,
+  "usage": {
+    "prompt_tokens": 1218,
+    "completion_tokens": 1483,
+    "total_tokens": 2701,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{\"action\":\"phạm tội\",\"actor\":\"Công dân Việt Nam hoặc pháp nhân thương mại Việt Nam\",\"consequence\":\"có thể bị truy cứu trách nhiệm hình sự tại Việt Nam\"}}"
+}

@@ -1,0 +1,21 @@
+{
+  "finish": "stop",
+  "sources": [
+    "33.2",
+    "33.2.a",
+    "33.2.b",
+    "33.2.c"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 11.3,
+  "usage": {
+    "prompt_tokens": 1145,
+    "completion_tokens": 1585,
+    "total_tokens": 2730,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{},\"1\":{\"penalties\":[\"Cấm kinh doanh\",\"cấm hoạt động trong một số lĩnh vực nhất định\"]},\"2\":{\"penalties\":[\"Cấm huy động vốn\"]},\"3\":{\"penalties\":[\"Phạt tiền\"]}}"
+}

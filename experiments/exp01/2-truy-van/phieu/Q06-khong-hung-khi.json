@@ -1,0 +1,15 @@
+{
+  "_mo_ta": "Biến thể Q06-khong-hung-khi: bỏ nhận định hung khí nguy hiểm (để null) để xem khung phụ thuộc vào nhận định này thế nào.",
+  "su_kien": {
+    "HV:co_y_gay_thuong_tich": true,
+    "TC:dung_hung_khi_nguy_hiem": null,
+    "SK:hau_qua_chet_nguoi": false
+  },
+  "so_lieu": {
+    "ty_le_ton_thuong": [
+      6,
+      31
+    ],
+    "so_nguoi_bi_hai": 2
+  }
+}

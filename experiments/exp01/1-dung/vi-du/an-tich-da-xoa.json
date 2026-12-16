@@ -1,0 +1,10 @@
+{
+  "_mo_ta": "Từng bị phạt 3 năm tù về tội trộm cắp, chấp hành xong 2020-01-01; phạm tội trộm cắp mới 2023-06-01 trị giá 10 triệu. Theo điểm b khoản 2 Điều 70 thời hạn là 02 năm nên đã xóa án tích. Kỳ vọng: không tái phạm, điểm b khoản 1 Điều 173 sai.",
+  "ngay_pham_toi": "2023-06-01",
+  "su_kien": {
+    "HV:trom_cap": true,
+    "DT:tai_san_cua_nguoi_khac": true,
+    "SK:da_bi_ket_an": [{"toi": "BLHS.173", "khoan": "BLHS.173.k2", "loi": "co_y", "hinh_phat": {"loai": "tu", "thang": 36}, "ngay_chap_hanh_xong": "2020-01-01", "da_chap_hanh_xong_hp_bo_sung": true}]
+  },
+  "so_lieu": {"gia_tri_tai_san": 10000000, "tuoi": 35}
+}

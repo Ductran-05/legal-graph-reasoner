@@ -1,0 +1,20 @@
+{
+  "finish": "stop",
+  "sources": [
+    "174.4",
+    "174.4.a",
+    "174.4.c"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 24.9,
+  "usage": {
+    "prompt_tokens": 1175,
+    "completion_tokens": 3348,
+    "total_tokens": 4523,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{\"penalties\":[\"phạt tù từ 12 năm đến 20 năm hoặc tù chung thân\"]},\"1\":{\"action\":\"Chiếm đoạt\",\"object\":\"tài sản\",\"values\":[\"trị giá 500.000.000 đồng trở lên\"]},\"2\":{\"methods\":[\"Lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp\"]}}"
+}

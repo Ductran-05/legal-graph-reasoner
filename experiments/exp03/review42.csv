@@ -1,0 +1,43 @@
+﻿STT,A,B,Cosine,Đề xuất,Lý do,Tệp A,Đơn vị A,Dòng A,Tệp B,Đơn vị B,Dòng B
+1,thời hạn kháng cáo đối với bản án sơ thẩm,thời hạn kháng cáo đối với quyết định sơ thẩm,0.976668,KEEP_SEPARATE,Phân biệt đối tượng bản án và quyết định,2,333.1,2381,2,333.2,2382
+2,người phiên dịch,người dịch thuật,0.974058,KEEP_SEPARATE,"Hai tên xuất hiện song song, giữ vai riêng",1,382.1,4412,1,382.1,4412
+3,người tố cáo,người tố giác,0.969852,KEEP_SEPARATE,Khác thuật ngữ tố cáo và tố giác,2,479.1,3120,1,369.2.d,4242
+4,quyền chiếm hữu,quyền sở hữu,0.964334,KEEP_SEPARATE,Phân biệt quyền thành phần và tổng thể,3,158,812,3,106.1,537
+5,hội đồng xét xử phúc thẩm,hội đồng phúc thẩm,0.960290,REVIEW,Kiểm tra phạm vi hội đồng trong hai thủ tục phúc thẩm,2,254.2,1943,2,361.1,2539
+6,tội cướp giật tài sản,tội cướp tài sản,0.958785,KEEP_SEPARATE,Khác tiêu đề và hành vi,1,171,1199,1,168,1140
+7,hành vi vi phạm hành chính,hành vi vi phạm pháp luật,0.949481,KEEP_SEPARATE,Phạm vi hành chính và phạm vi rộng hơn,4,10.1.c,111,1,361.2.e,4155
+8,tội vi phạm các quy định về quản lý đất đai,tội vi phạm các quy định về sử dụng đất đai,0.949129,KEEP_SEPARATE,Quản lý và sử dụng là hai hành vi,1,229,2061,1,228,2054
+9,tội ra bản án trái pháp luật,tội ra quyết định trái pháp luật,0.942362,KEEP_SEPARATE,Bản án và quyết định là hai đối tượng,1,370,4250,1,371,4267
+10,tội cưỡng dâm,tội hiếp dâm,0.940881,KEEP_SEPARATE,Khác tiêu đề tội danh,1,143,813,1,141,774
+11,cơ quan có thẩm quyền tiến hành tố tụng,người có thẩm quyền tiến hành tố tụng,0.937147,KEEP_SEPARATE,Cơ quan và cá nhân khác kiểu,2,4.1.a,35,2,4.1.b,36
+12,hành vi vi phạm,hành vi xâm phạm,0.934915,REVIEW,So hành vi theo phạm vi dân sự và hướng dẫn bồi thường,3,169,855,9,2.1.c,21
+13,hành vi vi phạm hành chính,vi phạm hành chính,0.934281,REVIEW,Kiểm tra dạng có tiền tố hành vi với định nghĩa cùng văn bản,4,10.1.c,111,4,2.1,28
+14,người bị tố cáo,người bị buộc tội,0.933887,KEEP_SEPARATE,Khác vai tố tụng,2,480.1,3130,2,4.1.đ,39
+15,thời hiệu thi hành quyết định xử phạt vi phạm hành chính,thời hiệu xử phạt vi phạm hành chính,0.932314,KEEP_SEPARATE,Thời hiệu thi hành khác thời hiệu xử phạt,4,74.1,501,4,6.1.a,77
+16,người đại diện,đại diện,0.932125,KEEP_SEPARATE,Chủ thể và quan hệ đại diện,2,260.2.đ,1989,3,134.1,656
+17,hành vi vi phạm pháp luật,hành vi trái pháp luật,0.931838,REVIEW,Đối chiếu hai cách mô tả tính trái pháp luật,1,361.2.e,4155,1,330.1,3870
+18,người khuyết tật nặng,người khuyết tật đặc biệt nặng,0.931638,KEEP_SEPARATE,Giữ mức độ đặc biệt,7,2.14.a,64,7,2.14.b,65
+19,tội phạm rất nghiêm trọng,tội phạm đặc biệt nghiêm trọng,0.931477,KEEP_SEPARATE,Giữ hai mức độ phân loại,1,9.1.c,66,1,9.1.d,67
+20,sở hữu chung của cộng đồng,tài sản chung của cộng đồng,0.925920,KEEP_SEPARATE,Quan hệ sở hữu khác đối tượng tài sản,3,211.1,990,3,211.3,992
+21,tội cướp tài sản,tội trộm cắp tài sản,0.925884,KEEP_SEPARATE,Khác tiêu đề tội danh,1,168,1140,1,173,1242
+22,hành vi vi phạm pháp luật,hành vi vi phạm,0.922997,REVIEW,Cụm rút gọn cần xác định đối tượng vi phạm,1,361.2.e,4155,3,169,855
+23,"tội lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi","tội lợi dụng ảnh hưởng đối với người có chức vụ, quyền hạn để trục lợi",0.922787,KEEP_SEPARATE,Khác vai người có chức vụ,1,358,4099,1,366,4207
+24,tội nhận hối lộ,tội đưa hối lộ,0.921304,KEEP_SEPARATE,Hành vi nhận và đưa ngược chiều,1,354,4042,1,364,4173
+25,tội cướp giật tài sản,tội trộm cắp tài sản,0.920928,KEEP_SEPARATE,Khác tiêu đề tội danh,1,171,1199,1,173,1242
+26,người giám hộ,người được giám hộ,0.920423,KEEP_SEPARATE,Đảo vai giám hộ,3,42.1,225,3,47.1,242
+27,đồng phạm,người đồng phạm,0.919170,KEEP_SEPARATE,Khái niệm và chủ thể,1,17.1,93,1,17.3,95
+28,người khiếu nại,người kháng cáo,0.917847,KEEP_SEPARATE,Khác hành vi tố tụng,1,166.1.b,1123,2,255.2,1956
+29,người tham gia tố tụng,người tham gia phiên tòa,0.916890,KEEP_SEPARATE,Phạm vi tố tụng và phiên tòa,1,376.1.b,4336,1,391.1,4477
+30,người đang chiếm hữu,người chiếm hữu,0.915603,REVIEW,Giữ mốc đang chiếm hữu nếu dùng chung nhãn,3,314.1,1418,3,166.1,848
+31,người bị tố cáo,người tố giác,0.912561,KEEP_SEPARATE,Khác vai và hành vi,2,480.1,3130,1,369.2.d,4242
+32,"tội tổ chức, môi giới cho người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép","tội tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại việt nam trái phép",0.912560,KEEP_SEPARATE,Khác phạm vi địa lý và hướng di chuyển,1,349,3989,1,348,3975
+33,người chưa thành niên,người thành niên,0.911587,KEEP_SEPARATE,Có từ phủ định chưa,2,330.2,2361,3,20.1,95
+34,hành vi vi phạm hành chính,hành vi vi phạm,0.911306,KEEP_SEPARATE,Phạm vi hành chính hẹp hơn,4,10.1.c,111,3,169,855
+35,người vi phạm,người vi phạm hành chính,0.911023,KEEP_SEPARATE,Chưa rõ lĩnh vực của người vi phạm,2,160.3.d,1321,4,9.5,103
+36,người tố giác,người khiếu nại,0.910320,KEEP_SEPARATE,Khác hành vi,1,369.2.d,4242,1,166.1.b,1123
+37,tội tổ chức đua xe trái phép,tội đua xe trái phép,0.909248,KEEP_SEPARATE,Tổ chức và trực tiếp thực hiện,1,265,2865,1,266,2888
+38,tội dâm ô đối với người dưới 16 tuổi,tội hiếp dâm người dưới 16 tuổi,0.908221,KEEP_SEPARATE,Khác hành vi,1,146,857,1,142,793
+39,dùng thủ đoạn tinh vi để phạm tội,dùng thủ đoạn xảo quyệt để phạm tội,0.906830,KEEP_SEPARATE,Hai điểm diễn giải riêng,7,4.12.a,140,7,4.12.b,141
+40,việc định giá tài sản,việc định đoạt tài sản,0.905442,KEEP_SEPARATE,Định giá và định đoạt khác hành vi,5,20.2,185,3,506.2,2179
+41,tội phạm nghiêm trọng,tội phạm đặc biệt nghiêm trọng,0.904445,KEEP_SEPARATE,Giữ mức độ đặc biệt,1,9.1.b,65,1,9.1.d,67
+42,người tố giác,người tố giác tội phạm,0.902751,REVIEW,Kiểm tra nghĩa rút gọn khi có cụm báo tin về tội phạm,1,369.2.d,4242,2,484.1.a,3167

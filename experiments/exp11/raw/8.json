@@ -1,0 +1,18 @@
+{
+  "keys": [
+    "10-3",
+    "10-4"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 1122,
+    "completion_tokens": 832,
+    "total_tokens": 1954,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "finish": "stop",
+  "content": "{\"10-3\":{\"ref\":[\"Điều 15\"],\"holder\":[\"người tham gia tố tụng\"],\"right\":[\"có quyền khiếu nại\"],\"condition\":[\"Trường hợp không đồng ý với kết quả giải quyết của Cơ quan điều tra, Cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra hoặc Viện kiểm sát\"]},\"10-4\":{\"ref\":[\"Điều 6\"],\"duty\":[\"tiếp nhận mọi kiến nghị khởi tố\"],\"authority\":[\"Viện kiểm sát\"],\"duration\":[\"ngay\"],\"step\":[\"chuyển đến Cơ quan điều tra có thẩm quyền để giải quyết\"],\"recipient\":[\"Cơ quan điều tra có thẩm quyền\"]}}"
+}

@@ -1,0 +1,18 @@
+{
+  "finish": "stop",
+  "sources": [
+    "180.2"
+  ],
+  "model": "gpt-6-luna",
+  "seconds": 14.1,
+  "usage": {
+    "prompt_tokens": 1139,
+    "completion_tokens": 1790,
+    "total_tokens": 2929,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "{\"0\":{\"action\":\"gây thiệt hại\",\"object\":\"tài sản\",\"owner\":\"người khác\",\"values\":[\"trị giá 500.000.000 đồng trở lên\"],\"penalties\":[\"phạt cải tạo không giam giữ từ 02 năm đến 03 năm\",\"phạt tù từ 03 tháng đến 02 năm\"]}}"
+}

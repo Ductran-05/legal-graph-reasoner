@@ -1,0 +1,734 @@
+{
+  "total": {
+    "tp": 22,
+    "fp": 18,
+    "fn": 47,
+    "precision": 0.55,
+    "recall": 0.3188405797101449,
+    "f1": 0.4036697247706422
+  },
+  "by_type": {
+    "DAN_CHIEU": {
+      "tp": 11,
+      "fp": 3,
+      "fn": 16,
+      "precision": 0.7857142857142857,
+      "recall": 0.4074074074074074,
+      "f1": 0.5365853658536586
+    },
+    "DEFINED_IN": {
+      "tp": 3,
+      "fp": 3,
+      "fn": 6,
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1": 0.4
+    },
+    "HAS_AUTHORITY": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "HAS_OBLIGATION": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "HAS_RIGHT": {
+      "tp": 1,
+      "fp": 4,
+      "fn": 2,
+      "precision": 0.2,
+      "recall": 0.3333333333333333,
+      "f1": 0.25
+    },
+    "HAS_SANCTION": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "MEMBER_OF": {
+      "tp": 4,
+      "fp": 6,
+      "fn": 6,
+      "precision": 0.4,
+      "recall": 0.4,
+      "f1": 0.4
+    },
+    "MENTIONS": {
+      "tp": 2,
+      "fp": 2,
+      "fn": 2,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    },
+    "REQUIRES": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 7,
+      "precision": 1.0,
+      "recall": 0.125,
+      "f1": 0.2222222222222222
+    }
+  },
+  "by_doc": {
+    "1": {
+      "tp": 3,
+      "fp": 2,
+      "fn": 3,
+      "precision": 0.6,
+      "recall": 0.5,
+      "f1": 0.5454545454545454
+    },
+    "10": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.16666666666666666,
+      "f1": 0.2857142857142857
+    },
+    "2": {
+      "tp": 0,
+      "fp": 2,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "3": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 4,
+      "precision": 0.5,
+      "recall": 0.2,
+      "f1": 0.2857142857142857
+    },
+    "4": {
+      "tp": 8,
+      "fp": 4,
+      "fn": 2,
+      "precision": 0.6666666666666666,
+      "recall": 0.8,
+      "f1": 0.7272727272727273
+    },
+    "5": {
+      "tp": 2,
+      "fp": 3,
+      "fn": 4,
+      "precision": 0.4,
+      "recall": 0.3333333333333333,
+      "f1": 0.36363636363636365
+    },
+    "6": {
+      "tp": 2,
+      "fp": 4,
+      "fn": 8,
+      "precision": 0.3333333333333333,
+      "recall": 0.2,
+      "f1": 0.25
+    },
+    "7": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "8": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 5,
+      "precision": 0.75,
+      "recall": 0.375,
+      "f1": 0.5
+    },
+    "9": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 3,
+      "precision": 0.6666666666666666,
+      "recall": 0.4,
+      "f1": 0.5
+    }
+  },
+  "exact": [
+    "1-1",
+    "1-2",
+    "1-3",
+    "3-2",
+    "4-1",
+    "4-2",
+    "5-3",
+    "6-1",
+    "8-2",
+    "8-4",
+    "9-0"
+  ],
+  "matched": [
+    [
+      "1-1",
+      "MEMBER_OF",
+      "Cấm hình thành quỹ tín thác bất động sản",
+      "Các hình thức cấm huy động vốn"
+    ],
+    [
+      "1-2",
+      "DAN_CHIEU",
+      "1-2",
+      "77"
+    ],
+    [
+      "1-3",
+      "DEFINED_IN",
+      "Người có chức vụ",
+      "1-3"
+    ],
+    [
+      "3-2",
+      "DAN_CHIEU",
+      "3-2",
+      "236"
+    ],
+    [
+      "4-0",
+      "DEFINED_IN",
+      "Đối tượng bị áp dụng biện pháp xử lý hành chính",
+      "4-0"
+    ],
+    [
+      "4-0",
+      "DAN_CHIEU",
+      "4-0",
+      "90"
+    ],
+    [
+      "4-0",
+      "DAN_CHIEU",
+      "4-0",
+      "92"
+    ],
+    [
+      "4-0",
+      "DAN_CHIEU",
+      "4-0",
+      "94"
+    ],
+    [
+      "4-0",
+      "DAN_CHIEU",
+      "4-0",
+      "96"
+    ],
+    [
+      "4-1",
+      "MEMBER_OF",
+      "Buộc khôi phục lại tình trạng ban đầu",
+      "Các biện pháp khắc phục hậu quả"
+    ],
+    [
+      "4-2",
+      "MEMBER_OF",
+      "Hồ sơ đề nghị áp dụng biện pháp đưa vào trường giáo dưỡng quy định tại Điều 99 của Luật này",
+      "Hồ sơ đề nghị Tòa án nhân dân khu vực xem xét, quyết định áp dụng biện pháp đưa vào trường giáo dưỡng"
+    ],
+    [
+      "4-2",
+      "DAN_CHIEU",
+      "4-2",
+      "99"
+    ],
+    [
+      "5-2",
+      "DAN_CHIEU",
+      "5-2",
+      "8.2"
+    ],
+    [
+      "5-3",
+      "HAS_RIGHT",
+      "Thành viên của Hội đồng định giá tài sản",
+      "Được nghiên cứu hồ sơ, tài liệu có liên quan đến tài sản cần định giá"
+    ],
+    [
+      "6-1",
+      "MEMBER_OF",
+      "Đình chỉ hoạt động có thời hạn",
+      "Các hình thức xử phạt bổ sung"
+    ],
+    [
+      "6-3",
+      "DAN_CHIEU",
+      "6-3",
+      "25"
+    ],
+    [
+      "8-2",
+      "DAN_CHIEU",
+      "8-2",
+      "352.1"
+    ],
+    [
+      "8-4",
+      "MENTIONS",
+      "8-4",
+      "tội phạm tham nhũng"
+    ],
+    [
+      "8-4",
+      "MENTIONS",
+      "8-4",
+      "tội phạm khác về chức vụ"
+    ],
+    [
+      "9-0",
+      "DEFINED_IN",
+      "Thiệt hại phải được bồi thường toàn bộ",
+      "9-0"
+    ],
+    [
+      "9-1",
+      "REQUIRES",
+      "9-1",
+      "Có thiệt hại xảy ra là thiệt hại về vật chất, thiệt hại về tinh thần"
+    ],
+    [
+      "10-3",
+      "DAN_CHIEU",
+      "10-3",
+      "Chương XXXIII"
+    ]
+  ],
+  "extra": [
+    [
+      "1-0",
+      "DEFINED_IN",
+      "[18] Người phạm tội",
+      "1-0"
+    ],
+    [
+      "1-4",
+      "MENTIONS",
+      "1-4",
+      "Người phạm tội"
+    ],
+    [
+      "2-0",
+      "DEFINED_IN",
+      "Cơ quan điều tra Công an tỉnh, thành phố[4] sau đây gọi",
+      "2-0"
+    ],
+    [
+      "2-0",
+      "MEMBER_OF",
+      "Cơ quan điều tra Công an tỉnh, thành phố[4] sau đây gọi là Cơ quan điều tra cấp tỉnh",
+      "Trong Bộ luật này, những từ ngữ dưới đây được gọi như sau"
+    ],
+    [
+      "3-3",
+      "HAS_RIGHT",
+      "Giao dịch dân sự do người không",
+      "Người được đại diện biết mà không phản đối trong một thời hạn hợp lý"
+    ],
+    [
+      "4-0",
+      "MENTIONS",
+      "4-0",
+      "cá nhân"
+    ],
+    [
+      "4-3",
+      "HAS_RIGHT",
+      "[226] Trong trường hợp quy định tại khoản 1 Điều 122 của Luật này, thì những người có thẩm quyền xử phạt vi phạm hành chính sau đây",
+      "Hải đội trưởng, Hải đoàn trưởng, Tư lệnh Vùng, Đoàn trưởng thuộc lực lượng Cảnh sát biển"
+    ],
+    [
+      "4-4",
+      "MEMBER_OF",
+      "Việc áp dụng các biện pháp xử lý hành chính phải được tiến hành theo quy định tại điểm b khoản 1 Điều này",
+      "Nguyên tắc áp dụng các biện pháp xử lý hành chính"
+    ],
+    [
+      "4-4",
+      "DAN_CHIEU",
+      "4-4",
+      "3.1"
+    ],
+    [
+      "5-0",
+      "DEFINED_IN",
+      "Đã tham gia với tư cách",
+      "5-0"
+    ],
+    [
+      "5-1",
+      "MEMBER_OF",
+      "Xác định nội dung yêu cầu định giá tài sản",
+      "Trước khi tiến hành định giá tài sản, Hội đồng định giá tài sản tiến hành lập kế hoạch định giá tài sản gồm các nội dung cơ bản sau"
+    ],
+    [
+      "5-4",
+      "MEMBER_OF",
+      "Xác định các chính sách, văn bản pháp luật, phương pháp định giá áp dụng cho việc định giá tài sản",
+      "Trước khi tiến hành định giá tài sản, Hội đồng định giá tài sản tiến hành lập kế hoạch định giá tài sản gồm các nội dung cơ bản sau"
+    ],
+    [
+      "6-2",
+      "DAN_CHIEU",
+      "6-2",
+      "13.3"
+    ],
+    [
+      "6-3",
+      "HAS_RIGHT",
+      "Lực lượng Công an nhân dân",
+      "Các hành vi vi phạm quy định tại các Điều 25, 26 và 27 Nghị định này.”"
+    ],
+    [
+      "6-4",
+      "DAN_CHIEU",
+      "6-4",
+      "28.1"
+    ],
+    [
+      "6-4",
+      "HAS_RIGHT",
+      "Thủ trưởng đơn vị Cảnh sát cơ động cấp đại đội",
+      "Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c và e khoản 1 Điều 28 Luật Xử lý vi phạm hành chính"
+    ],
+    [
+      "8-1",
+      "MEMBER_OF",
+      "Thiệt hại do hành vi phạm tội gây ra",
+      "Tòa án xem xét, quyết định tịch thu sung vào ngân sách nhà nước, tịch thu tiêu hủy hoặc buộc trả lại, bồi thường cho chủ sở hữu, người quản lý hợp pháp theo đúng quy định của pháp luật đối với tài sản liên quan trực tiếp đến tội phạm tham nhũng, tội phạm khác về chức vụ,"
+    ],
+    [
+      "9-1",
+      "MEMBER_OF",
+      "Có thiệt hại xảy ra là thiệt hại về vật chất, thiệt hại về tinh thần",
+      "Trách nhiệm bồi thường thiệt hại đối với trường hợp"
+    ]
+  ],
+  "missing": [
+    [
+      "1-0",
+      "REQUIRES",
+      "1-0",
+      "Người phạm tội là người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ"
+    ],
+    [
+      "1-4",
+      "HAS_SANCTION",
+      "1-4",
+      "1-4/s1"
+    ],
+    [
+      "1-4",
+      "HAS_SANCTION",
+      "1-4",
+      "1-4/s2"
+    ],
+    [
+      "2-0",
+      "DEFINED_IN",
+      "Cơ quan điều tra cấp tỉnh",
+      "2-0"
+    ],
+    [
+      "2-1",
+      "MEMBER_OF",
+      "Nhận xét và đề nghị của cơ quan lập hồ sơ",
+      "Nội dung chính của văn bản đề nghị tha tù trước thời hạn"
+    ],
+    [
+      "2-2",
+      "DAN_CHIEU",
+      "2-2",
+      "72.4"
+    ],
+    [
+      "2-3",
+      "HAS_RIGHT",
+      "Người bị tố giác, người bị kiến nghị khởi tố",
+      "Tự bảo vệ hoặc nhờ người bảo vệ quyền và lợi ích hợp pháp cho mình"
+    ],
+    [
+      "2-4",
+      "HAS_AUTHORITY",
+      "Viện kiểm sát",
+      "Quyết định áp dụng, thay đổi, hủy bỏ biện pháp ngăn chặn, biện pháp cưỡng chế theo quy định của Bộ luật này"
+    ],
+    [
+      "3-0",
+      "DEFINED_IN",
+      "Vật chia được",
+      "3-0"
+    ],
+    [
+      "3-1",
+      "MEMBER_OF",
+      "Tài sản khác theo quy định của pháp luật",
+      "Bất động sản"
+    ],
+    [
+      "3-3",
+      "REQUIRES",
+      "3-3",
+      "Người được đại diện biết mà không phản đối trong một thời hạn hợp lý"
+    ],
+    [
+      "3-4",
+      "REQUIRES",
+      "3-4",
+      "Hậu quả của việc áp dụng pháp luật nước ngoài trái với các nguyên tắc cơ bản của pháp luật Việt Nam"
+    ],
+    [
+      "4-3",
+      "HAS_AUTHORITY",
+      "Hải đội trưởng, Hải đoàn trưởng, Tư lệnh Vùng, Đoàn trưởng thuộc lực lượng Cảnh sát biển",
+      "Quyết định tạm giữ người"
+    ],
+    [
+      "4-4",
+      "DAN_CHIEU",
+      "4-4",
+      "3.1.b"
+    ],
+    [
+      "5-0",
+      "REQUIRES",
+      "5-0",
+      "Đã tham gia với tư cách là người tiến hành tố tụng trong vụ án đang yêu cầu định giá tài sản"
+    ],
+    [
+      "5-1",
+      "MEMBER_OF",
+      "Xác định nội dung yêu cầu định giá tài sản",
+      "Nội dung cơ bản của kế hoạch định giá tài sản"
+    ],
+    [
+      "5-2",
+      "DAN_CHIEU",
+      "5-2",
+      "8.1"
+    ],
+    [
+      "5-4",
+      "MEMBER_OF",
+      "Xác định các chính sách, văn bản pháp luật, phương pháp định giá áp dụng cho việc định giá tài sản",
+      "Nội dung cơ bản của kế hoạch định giá tài sản"
+    ],
+    [
+      "6-0",
+      "HAS_SANCTION",
+      "6-0",
+      "6-0/s1"
+    ],
+    [
+      "6-2",
+      "DAN_CHIEU",
+      "6-2",
+      "13.3.đ"
+    ],
+    [
+      "6-3",
+      "DAN_CHIEU",
+      "6-3",
+      "26"
+    ],
+    [
+      "6-3",
+      "DAN_CHIEU",
+      "6-3",
+      "27"
+    ],
+    [
+      "6-4",
+      "DAN_CHIEU",
+      "6-4",
+      "28.1.a"
+    ],
+    [
+      "6-4",
+      "DAN_CHIEU",
+      "6-4",
+      "28.1.c"
+    ],
+    [
+      "6-4",
+      "DAN_CHIEU",
+      "6-4",
+      "28.1.e"
+    ],
+    [
+      "6-4",
+      "HAS_AUTHORITY",
+      "Thủ trưởng đơn vị Cảnh sát cơ động cấp đại đội",
+      "Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm a, c và e khoản 1 Điều 28 Luật Xử lý vi phạm hành chính"
+    ],
+    [
+      "7-0",
+      "REQUIRES",
+      "7-0",
+      "Người phạm tội biết rõ người bị xúi giục là người dưới 18 tuổi"
+    ],
+    [
+      "7-1",
+      "REQUIRES",
+      "7-1",
+      "Người phạm tội là người đã thành niên"
+    ],
+    [
+      "7-2",
+      "DEFINED_IN",
+      "Người khuyết tật nặng hoặc khuyết tật đặc biệt nặng",
+      "7-2"
+    ],
+    [
+      "7-2",
+      "DAN_CHIEU",
+      "7-2",
+      "2.14.a"
+    ],
+    [
+      "7-2",
+      "DAN_CHIEU",
+      "7-2",
+      "2.14.b"
+    ],
+    [
+      "7-3",
+      "REQUIRES",
+      "7-3",
+      "Người phạm tội là cha, mẹ, vợ, chồng, con của liệt sĩ"
+    ],
+    [
+      "7-4",
+      "MENTIONS",
+      "7-4",
+      "Tình tiết định khung"
+    ],
+    [
+      "7-4",
+      "MENTIONS",
+      "7-4",
+      "Tình tiết tăng nặng trách nhiệm hình sự"
+    ],
+    [
+      "8-0",
+      "DEFINED_IN",
+      "Người có chức vụ",
+      "8-0"
+    ],
+    [
+      "8-0",
+      "DAN_CHIEU",
+      "8-0",
+      "352.2"
+    ],
+    [
+      "8-0",
+      "DAN_CHIEU",
+      "8-0",
+      "3.2"
+    ],
+    [
+      "8-1",
+      "MEMBER_OF",
+      "Thiệt hại do hành vi phạm tội gây ra",
+      "Tài sản liên quan trực tiếp đến tội phạm tham nhũng, tội phạm khác về chức vụ"
+    ],
+    [
+      "8-3",
+      "DEFINED_IN",
+      "Do một hình thức khác",
+      "8-3"
+    ],
+    [
+      "9-2",
+      "DAN_CHIEU",
+      "9-2",
+      "601"
+    ],
+    [
+      "9-3",
+      "DAN_CHIEU",
+      "9-3",
+      "585.1"
+    ],
+    [
+      "9-4",
+      "DEFINED_IN",
+      "Sự kiện bất khả kháng",
+      "9-4"
+    ],
+    [
+      "10-0",
+      "HAS_OBLIGATION",
+      "Cơ quan điều tra",
+      "tiếp nhận và giải quyết kiến nghị khởi tố theo thẩm quyền điều tra của mình"
+    ],
+    [
+      "10-1",
+      "MEMBER_OF",
+      "Viện kiểm sát các cấp",
+      "Các cơ quan, tổ chức có trách nhiệm tiếp nhận tố giác, tin báo về tội phạm"
+    ],
+    [
+      "10-2",
+      "DAN_CHIEU",
+      "10-2",
+      "150"
+    ],
+    [
+      "10-3",
+      "HAS_RIGHT",
+      "Người tham gia tố tụng",
+      "Khiếu nại"
+    ],
+    [
+      "10-4",
+      "HAS_OBLIGATION",
+      "Viện kiểm sát",
+      "tiếp nhận mọi kiến nghị khởi tố và chuyển ngay đến Cơ quan điều tra có thẩm quyền để giải quyết"
+    ]
+  ],
+  "empty": [
+    "2-1",
+    "2-2",
+    "2-3",
+    "2-4",
+    "3-0",
+    "3-1",
+    "3-4",
+    "6-0",
+    "7-0",
+    "7-1",
+    "7-2",
+    "7-3",
+    "7-4",
+    "8-0",
+    "8-3",
+    "9-2",
+    "9-3",
+    "9-4",
+    "10-0",
+    "10-1",
+    "10-2",
+    "10-4"
+  ],
+  "concepts": 39,
+  "duplicates": [],
+  "duplicate_rate": 0.0
+}

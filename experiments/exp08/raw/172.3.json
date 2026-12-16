@@ -1,0 +1,10 @@
+{
+  "sources": [
+    "172.3",
+    "172.3.a",
+    "172.3.c"
+  ],
+  "model": "gpt-6-luna",
+  "reused": "174.3",
+  "content": "```json\n{\n  \"0\": {\n    \"penalties\": [\"phạt tù từ 07 năm đến 15 năm\"]\n  },\n  \"1\": {\n    \"action\": \"chiếm đoạt\",\n    \"object\": \"tài sản\",\n    \"values\": [\"từ 200.000.000 đồng đến dưới 500.000.000 đồng\"]\n  },\n  \"2\": {\n    \"action\": \"lợi dụng\",\n    \"methods\": [\"thiên tai\", \"dịch bệnh\"]\n  }\n}\n```"
+}

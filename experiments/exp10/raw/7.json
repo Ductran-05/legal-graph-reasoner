@@ -1,0 +1,17 @@
+{
+  "keys": [
+    "19.2"
+  ],
+  "model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 851,
+    "completion_tokens": 4110,
+    "total_tokens": 4961,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "finish": "stop",
+  "content": "{\"19.2\":{\"ref\":[\"theo quy định tại khoản 1 Điều này\"],\"exception\":[\"trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng\"],\"exception_type\":[\"các tội quy định tại Chương XIII của Bộ luật này\",\"tội phạm đặc biệt nghiêm trọng\"]}}"
+}

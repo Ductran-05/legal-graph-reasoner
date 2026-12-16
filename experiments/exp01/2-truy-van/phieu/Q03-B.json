@@ -1,0 +1,12 @@
+{
+  "_mo_ta": "Biến thể B của Q03: nhận định tự mình dừng dù không có gì ngăn cản (tự ý nửa chừng chấm dứt) Ghi thêm KN tương ứng bằng tay vì chay.py không tự suy KN từ đoạn định nghĩa (xem nhật ký).",
+  "su_kien": {
+    "HV:trom_cap": true,
+    "DT:tai_san_cua_nguoi_khac": true,
+    "TC:loi_co_y": true,
+    "TC:khong_thuc_hien_duoc_den_cung_ngoai_y_muon": false,
+    "TC:tu_y_cham_dut": true,
+    "KN:tu_y_nua_chung_cham_dut": true
+  },
+  "so_lieu": {}
+}

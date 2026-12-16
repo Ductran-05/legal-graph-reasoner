@@ -1,0 +1,492 @@
+{
+  "gold": 187,
+  "predicted": 179,
+  "matched": 160,
+  "by_relation": {
+    "MENTIONS": 6,
+    "THUOC": 42,
+    "DESCRIBES": 2,
+    "HAS_ACTOR": 2,
+    "HAS_ACTION": 2,
+    "HAS_OBJECT": 4,
+    "OWNS": 2,
+    "INSTANCE_OF": 16,
+    "HAS_CHARACTERISTIC": 3,
+    "HAS_VALUE": 12,
+    "HAS_SANCTION": 14,
+    "HAS_TIME": 11,
+    "REQUIRES": 16,
+    "HAS_STATE": 4,
+    "DAN_CHIEU": 16,
+    "HAS_METHOD": 5,
+    "BEFORE": 2,
+    "CAUSES": 1
+  },
+  "predicted_by_relation": {
+    "MENTIONS": 7,
+    "THUOC": 42,
+    "DESCRIBES": 2,
+    "HAS_ACTION": 4,
+    "HAS_ACTOR": 2,
+    "HAS_OBJECT": 4,
+    "INSTANCE_OF": 16,
+    "OWNS": 2,
+    "HAS_CHARACTERISTIC": 4,
+    "HAS_VALUE": 12,
+    "HAS_SANCTION": 14,
+    "HAS_TIME": 11,
+    "REQUIRES": 25,
+    "DAN_CHIEU": 16,
+    "HAS_STATE": 5,
+    "HAS_METHOD": 10,
+    "BEFORE": 2,
+    "CAUSES": 1
+  },
+  "gold_by_relation": {
+    "MENTIONS": 6,
+    "THUOC": 42,
+    "DESCRIBES": 2,
+    "HAS_ACTOR": 3,
+    "HAS_ACTION": 7,
+    "HAS_OBJECT": 6,
+    "OWNS": 2,
+    "INSTANCE_OF": 17,
+    "HAS_CHARACTERISTIC": 3,
+    "HAS_VALUE": 12,
+    "HAS_SANCTION": 15,
+    "HAS_TIME": 11,
+    "REQUIRES": 25,
+    "BEFORE": 4,
+    "HAS_STATE": 5,
+    "DAN_CHIEU": 16,
+    "CAUSES": 2,
+    "HAS_PURPOSE": 1,
+    "HAS_METHOD": 8
+  },
+  "missing": [
+    [
+      "172.1.a",
+      "172.1.a",
+      "REQUIRES",
+      "172.1.a/past"
+    ],
+    [
+      "172.1.a",
+      "172.1.a/past",
+      "BEFORE",
+      "172.1/e"
+    ],
+    [
+      "172.1.a",
+      "172.1.a/past",
+      "HAS_ACTION",
+      "C0012"
+    ],
+    [
+      "172.1.a",
+      "172.1.a/past",
+      "HAS_OBJECT",
+      "172.1/p"
+    ],
+    [
+      "172.1.b",
+      "172.1.b",
+      "REQUIRES",
+      "172.1.b/past"
+    ],
+    [
+      "172.1.b",
+      "172.1.b/past",
+      "BEFORE",
+      "172.1/e"
+    ],
+    [
+      "172.1.b",
+      "172.1.b/past",
+      "HAS_ACTION",
+      "tmp/convict"
+    ],
+    [
+      "172.1.b",
+      "172.1.b/past",
+      "HAS_OBJECT",
+      "172.1/p"
+    ],
+    [
+      "172.1.c",
+      "172.1.c",
+      "REQUIRES",
+      "tmp/impact"
+    ],
+    [
+      "172.1.c",
+      "172.1/e",
+      "CAUSES",
+      "tmp/impact"
+    ],
+    [
+      "172.1.d",
+      "172.1.d",
+      "REQUIRES",
+      "tmp/livelihood"
+    ],
+    [
+      "172.1.d",
+      "172.1/x",
+      "HAS_STATE",
+      "tmp/livelihood"
+    ],
+    [
+      "172.2.b",
+      "172.2.b",
+      "REQUIRES",
+      "172.2.b/escape"
+    ],
+    [
+      "172.2.b",
+      "172.2.b/escape",
+      "HAS_ACTOR",
+      "172.1/p"
+    ],
+    [
+      "172.2.b",
+      "172.2.b/escape",
+      "HAS_ACTION",
+      "tmp/attack"
+    ],
+    [
+      "172.2.b",
+      "172.2.b/escape",
+      "HAS_PURPOSE",
+      "tmp/escape"
+    ],
+    [
+      "172.2.c",
+      "172.2.c",
+      "REQUIRES",
+      "tmp/danger"
+    ],
+    [
+      "172.3.c",
+      "172.3.c",
+      "REQUIRES",
+      "tmp/lợi dụng thiên tai, dịch bệnh"
+    ],
+    [
+      "172.3.c",
+      "172.1/e",
+      "HAS_METHOD",
+      "tmp/lợi dụng thiên tai, dịch bệnh"
+    ],
+    [
+      "172.4.c",
+      "172.4.c",
+      "REQUIRES",
+      "tmp/lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp"
+    ],
+    [
+      "172.4.c",
+      "172.1/e",
+      "HAS_METHOD",
+      "tmp/lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp"
+    ],
+    [
+      "174.1.a",
+      "174.1.a/past",
+      "HAS_ACTION",
+      "C0012"
+    ],
+    [
+      "174.1.b",
+      "174.1.b/past",
+      "HAS_ACTION",
+      "tmp/convict"
+    ],
+    [
+      "174.3.c",
+      "174.3.c",
+      "REQUIRES",
+      "tmp/lợi dụng thiên tai, dịch bệnh"
+    ],
+    [
+      "174.3.c",
+      "174.1/e",
+      "HAS_METHOD",
+      "tmp/lợi dụng thiên tai, dịch bệnh"
+    ],
+    [
+      "174.4",
+      "174.4",
+      "HAS_SANCTION",
+      "174.4/s2"
+    ],
+    [
+      "174.4",
+      "174.4/s2",
+      "INSTANCE_OF",
+      "tmp/life"
+    ]
+  ],
+  "extra": [
+    [
+      "172.1.a",
+      "172.1.a",
+      "REQUIRES",
+      "draft/9c47cb5e2944"
+    ],
+    [
+      "172.1.d",
+      "172.1.d",
+      "REQUIRES",
+      "draft/3387fe106cb5"
+    ],
+    [
+      "172.1.d",
+      "172.1/x",
+      "HAS_STATE",
+      "draft/3387fe106cb5"
+    ],
+    [
+      "172.2.c",
+      "172.2.c",
+      "REQUIRES",
+      "draft/854ceb1be24e"
+    ],
+    [
+      "172.2.c",
+      "172.1/e",
+      "HAS_CHARACTERISTIC",
+      "draft/854ceb1be24e"
+    ],
+    [
+      "172.2.c",
+      "172.2.c",
+      "REQUIRES",
+      "draft/8442d30d8dad"
+    ],
+    [
+      "172.3.c",
+      "172.3.c",
+      "REQUIRES",
+      "draft/891c779fc9f7"
+    ],
+    [
+      "172.3.c",
+      "172.1/e",
+      "HAS_METHOD",
+      "draft/891c779fc9f7"
+    ],
+    [
+      "172.3.c",
+      "172.3.c",
+      "REQUIRES",
+      "draft/9236ae8d486d"
+    ],
+    [
+      "172.3.c",
+      "172.1/e",
+      "HAS_METHOD",
+      "draft/9236ae8d486d"
+    ],
+    [
+      "172.4.c",
+      "172.4.c",
+      "REQUIRES",
+      "draft/87d401fd0cbe"
+    ],
+    [
+      "172.4.c",
+      "172.1/e",
+      "HAS_METHOD",
+      "draft/87d401fd0cbe"
+    ],
+    [
+      "174.1.a",
+      "174.1.a/past",
+      "HAS_ACTION",
+      "draft/5e3617e99e37"
+    ],
+    [
+      "174.1.b",
+      "174.1.b/past",
+      "HAS_ACTION",
+      "draft/665c84b8283d"
+    ],
+    [
+      "174.1.b",
+      "174.1.b",
+      "MENTIONS",
+      "tmp/convict"
+    ],
+    [
+      "174.3.c",
+      "174.3.c",
+      "REQUIRES",
+      "draft/891c779fc9f7"
+    ],
+    [
+      "174.3.c",
+      "174.1/e",
+      "HAS_METHOD",
+      "draft/891c779fc9f7"
+    ],
+    [
+      "174.3.c",
+      "174.3.c",
+      "REQUIRES",
+      "draft/9236ae8d486d"
+    ],
+    [
+      "174.3.c",
+      "174.1/e",
+      "HAS_METHOD",
+      "draft/9236ae8d486d"
+    ]
+  ],
+  "exact_units": [
+    "172",
+    "172.1",
+    "172.2",
+    "172.2.a",
+    "172.2.d",
+    "172.2.đ",
+    "172.3",
+    "172.3.a",
+    "172.3.b",
+    "172.4",
+    "172.4.a",
+    "172.4.b",
+    "172.5",
+    "174",
+    "174.1",
+    "174.1.c",
+    "174.1.d",
+    "174.2",
+    "174.2.a",
+    "174.2.b",
+    "174.2.c",
+    "174.2.d",
+    "174.2.e",
+    "174.2.g",
+    "174.2.đ",
+    "174.3",
+    "174.3.a",
+    "174.3.b",
+    "174.4.a",
+    "174.4.b",
+    "174.4.c",
+    "174.5"
+  ],
+  "shared": {
+    "draft/174014263cf4": [
+      "172.1",
+      "172.1.a",
+      "174.1",
+      "174.1.a"
+    ],
+    "C0006": [
+      "172.1",
+      "174.1"
+    ],
+    "draft/273491329730": [
+      "172.1",
+      "174.1"
+    ],
+    "draft/dc61fad8ab0b": [
+      "172.1",
+      "172.2",
+      "172.3",
+      "172.4",
+      "174.1",
+      "174.2",
+      "174.3",
+      "174.4"
+    ],
+    "draft/59dd9231775a": [
+      "172.1.a",
+      "172.1.b",
+      "174.1.a",
+      "174.1.b"
+    ],
+    "draft/eba14d0cf8af": [
+      "172.1.b",
+      "174.1.b"
+    ],
+    "draft/891c779fc9f7": [
+      "172.3.c",
+      "174.3.c"
+    ],
+    "draft/9236ae8d486d": [
+      "172.3.c",
+      "174.3.c"
+    ],
+    "C0001": [
+      "172.5",
+      "174.5"
+    ]
+  },
+  "mapping": {
+    "draft/174014263cf4": "tmp/take",
+    "draft/917d0db8fafd": "tmp/open",
+    "draft/273491329730": "tmp/reform",
+    "draft/dc61fad8ab0b": "tmp/prison",
+    "draft/9c47cb5e2944": "draft/9c47cb5e2944",
+    "draft/59dd9231775a": "tmp/repeat",
+    "draft/eba14d0cf8af": "tmp/record",
+    "draft/3387fe106cb5": "draft/3387fe106cb5",
+    "draft/854ceb1be24e": "draft/854ceb1be24e",
+    "draft/8442d30d8dad": "draft/8442d30d8dad",
+    "draft/c74e433036cf": "tmp/aid",
+    "draft/891c779fc9f7": "draft/891c779fc9f7",
+    "draft/9236ae8d486d": "draft/9236ae8d486d",
+    "draft/87d401fd0cbe": "draft/87d401fd0cbe",
+    "draft/ce7c6455f86d": "tmp/fraud",
+    "draft/5e3617e99e37": "draft/5e3617e99e37",
+    "draft/665c84b8283d": "draft/665c84b8283d",
+    "draft/0eb86743cc0d": "tmp/convict",
+    "draft/d7f6df2a4228": "tmp/impact",
+    "draft/5db13ba50872": "tmp/livelihood",
+    "draft/0b7b160a5f6a": "tmp/có tổ chức",
+    "draft/42143360a236": "tmp/có tính chất chuyên nghiệp",
+    "draft/171824c91162": "tmp/danger",
+    "draft/2df2041472ae": "tmp/lợi dụng chức vụ, quyền hạn",
+    "draft/89f151561378": "tmp/lợi dụng danh nghĩa cơ quan, tổ chức",
+    "draft/1990c2e34cdd": "tmp/dùng thủ đoạn xảo quyệt",
+    "draft/c9208b4989c2": "tmp/lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp",
+    "draft/e15cd10e7862": "tmp/ban",
+    "draft/e4ae8f9d5d60": "tmp/confiscate"
+  },
+  "seed_used": [
+    "C0001",
+    "C0006",
+    "P-1-172",
+    "P-1-174"
+  ],
+  "issues": [
+    [
+      "172.1.b",
+      "legal",
+      "Đã bị kết án, chưa được xóa án tích"
+    ],
+    [
+      "172.1.c",
+      "consequence",
+      "Gây ảnh hưởng xấu đến an ninh trật tự an toàn xã hội"
+    ],
+    [
+      "172.4.c",
+      "methods",
+      "lợi dụng tình trạng khẩn cấp"
+    ],
+    [
+      "174.1.a",
+      "legal",
+      "tái phạm"
+    ],
+    [
+      "174.1.b",
+      "legal",
+      "tái phạm"
+    ]
+  ]
+}
