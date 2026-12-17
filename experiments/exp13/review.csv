@@ -1,0 +1,114 @@
+﻿Loại,ID,Cụm từ,Nguồn cũ,Nguồn sau tách,Lý do rà,Trạng thái
+alias,rob,lấy cắp bạo lực,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,force,hành động bạo lực,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,force,bạo hành,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+anchor,force,dùng vũ lực,170.1,170.1,Khớp chuỗi ngoài phạm vi exp12,PENDING
+alias,instant,đe dọa ngay,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,instant,dấy dưa vũ lực,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,hostage,bắt làm con tin,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,extort,tống tiền,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,extort,cưỡng đoạt,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,snatch,giật đoạt,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,snatch,cướp lấy,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,open,công khai chiếm đoạt,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,open,công nhiên lấy,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,theft,trộm lấy,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,theft,lấy trộm,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,fraud,chiếu lệnh,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,deceit,bịp bợm,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,trust,lạm dụng,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,trust,xâm phạm tín nhiệm,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,loan,mượn,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,loan,vay mượn,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,escape,trốn thoát,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,escape,trốn chạy,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,take,lấy chiếm,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,take,giữ chiếm,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+anchor,take,chiếm đoạt tài sản,171.2.c,171.2.c,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,take,chiếm đoạt tài sản,171.3.a,171.3.a,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,take,chiếm đoạt tài sản,171.4.a,171.4.a,Khớp chuỗi ngoài phạm vi exp12,PENDING
+alias,prior,tiền án,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,prior,bị kết án trước,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,record,còn án tích,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,record,chưa xóa án tích,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,admin,xử phạt hành chính,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,admin,bị phạt vi phạm hành chính,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,pro,tính chất chuyên nghiệp,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,pro,mang tính chuyên nghiệp,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,organized,tổ chức,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,organized,nhóm tổ chức,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,danger,nguy hiểm tái phạm,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,danger,khả năng tái phạm nguy hiểm,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,recid,tái phạm nhân,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+anchor,recid,tái phạm,168.2.h,168.2.h,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,recid,tái phạm,169.2.i,169.2.i,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,recid,tái phạm,170.2.e,170.2.e,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,recid,tái phạm,171.2.i,171.2.i,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,recid,tái phạm,172.2.c,172.2.c,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,recid,tái phạm,173.2.g,173.2.g,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,recid,tái phạm,174.2.d,174.2.d,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,recid,tái phạm,175.2.g,175.2.g,Khớp chuỗi ngoài phạm vi exp12,PENDING
+alias,joint,cùng phạm,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,joint,đồng phạm pháp,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,help,giúp sức,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,help,người hỗ trợ,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,incite,xúi giục,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,incite,người kích động,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+anchor,incite,xúi giục,52.1.o,52.1.o,LLM đề xuất,PENDING
+alias,class,phân loại,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,class,loại tội phạm,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,minor,tội ít nghiêm trọng,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,minor,mức độ ít nghiêm trọng,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,serious,tội rất nghiêm trọng,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,serious,tội đặc biệt nghiêm trọng,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+anchor,serious,tội phạm nghiêm trọng,69.2,69.2,LLM đề xuất,PENDING
+alias,mitigate,giảm hình phạt,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,mitigate,xem xét giảm nhẹ,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,repair,sửa chữa hậu quả,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,repair,bù đắp thiệt hại,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,giveup,đầu thú,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,giveup,khai báo tự thú,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,confess,thành tâm sám hối,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,confess,khai báo chân thực,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,first,lần đầu tiên phạm tội,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,first,tội phạm lần thứ nhất,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,merit,có công trạng,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,merit,hành động tích cực chuộc lỗi,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,hardship,gặp khó khăn đặc biệt,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,hardship,hoàn cảnh riêng biệt,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+anchor,hardship,khó khăn đặc biệt,52.1.l,52.1.l,LLM đề xuất,PENDING
+alias,aggravate,tăng hình phạt,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,aggravate,làm nặng thêm,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,violent,sử dụng bạo lực,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,violent,hành động hung hăng,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,trick,thủ đoạn tinh vi,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,trick,cách thức gian dối,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+anchor,trick,xảo quyệt,175.2.c,175.2.đ,Nguồn gộp nhiều điểm,PENDING
+alias,clear,ghi xóa tiền án,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,clear,hủy bỏ án tích,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+anchor,clear,xóa án tích,53.1,53.1,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,53.2.a,53.2.a,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,53.2.b,53.2.b,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,70,70,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,70.1,70.1,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,70.2,70.2,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,70.2.d,70.2.d,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,70.3,70.3,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,71,71,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,71.1,71.1,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,71.2,71.2,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,71.2.d,71.2.d,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,71.3,71.3,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,172.1.b,172.1.b,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,173.1.b,173.1.b,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,174.1.b,174.1.b,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,xóa án tích,175.1,175.1,Khớp chuỗi ngoài phạm vi exp12,PENDING
+anchor,clear,không có án tích,70.4,70.4,LLM đề xuất,PENDING
+alias,auto,tự động xóa,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,auto,xóa theo luật,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,court,xóa do tòa phán quyết,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+alias,court,hủy tiền án tòa quyết định,,,"Chỉ gợi ý truy xuất, chưa xác nhận đồng nghĩa",PENDING
+pair,3,người tố cáo / người tố giác,,,MERGE khác nhãn exp03,PENDING
+pair,10,tội cưỡng dâm / tội hiếp dâm,,,REVIEW khác nhãn exp03,PENDING
+pair,27,đồng phạm / người đồng phạm,,,MERGE khác nhãn exp03,PENDING
+pair,39,dùng thủ đoạn tinh vi để phạm tội / dùng thủ đoạn xảo quyệt để phạm tội,,,MERGE khác nhãn exp03,PENDING

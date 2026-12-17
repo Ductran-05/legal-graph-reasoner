@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2078,
+    "total_tokens": 2080,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 831
+  },
+  "content": "```json\n{\n  \"1\": \"KEEP\",\n  \"2\": \"KEEP\",\n  \"3\": \"MERGE\",\n  \"4\": \"KEEP\",\n  \"5\": \"MERGE\",\n  \"6\": \"KEEP\",\n  \"7\": \"KEEP\",\n  \"8\": \"KEEP\",\n  \"9\": \"KEEP\",\n  \"10\": \"REVIEW\",\n  \"11\": \"KEEP\",\n  \"12\": \"KEEP\",\n  \"13\": \"MERGE\",\n  \"14\": \"KEEP\"\n}\n```\n\n**Giải thích:**\n- **MERGE (3,5,13):** Các cặp có ý nghĩa pháp lý tương đương hoặc chỉ khác cách biểu đạt\n- **KEEP:** Phân biệt pháp lý rõ (bản án ≠ quyết định; chiếm hữu ≠ sở hữu; phiên dịch ≠ dịch thuật; người ≠ cơ quan)\n- **REVIEW (10):** Cưỡng dâm/hiếp dâm cần xác nhận với quy định pháp luật hiện hành để biết chúng là từ pháp lý chính thức hay từ đồng nghĩa"
+}

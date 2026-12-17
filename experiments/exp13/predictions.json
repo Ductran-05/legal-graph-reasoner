@@ -1,0 +1,386 @@
+{
+  "0": {
+    "exact": "AMBIGUOUS",
+    "nearest": "C0001",
+    "threshold": "AMBIGUOUS",
+    "luna_first": "AMBIGUOUS",
+    "luna_retry": "AMBIGUOUS",
+    "hybrid": "AMBIGUOUS"
+  },
+  "1": {
+    "exact": "help",
+    "nearest": "help",
+    "threshold": "help",
+    "luna_first": "help",
+    "luna_retry": "help",
+    "hybrid": "help"
+  },
+  "2": {
+    "exact": "NEW",
+    "nearest": "help",
+    "threshold": "NEW",
+    "luna_first": "NEW",
+    "luna_retry": "NEW",
+    "hybrid": "NEW"
+  },
+  "3": {
+    "exact": "prior",
+    "nearest": "prior",
+    "threshold": "prior",
+    "luna_first": "prior",
+    "luna_retry": "prior",
+    "hybrid": "prior"
+  },
+  "4": {
+    "exact": "NEW",
+    "nearest": "incite",
+    "threshold": "NEW",
+    "luna_first": "AMBIGUOUS",
+    "luna_retry": "AMBIGUOUS",
+    "hybrid": "AMBIGUOUS"
+  },
+  "5": {
+    "exact": "danger",
+    "nearest": "danger",
+    "threshold": "danger",
+    "luna_first": "danger",
+    "luna_retry": "danger",
+    "hybrid": "danger"
+  },
+  "6": {
+    "exact": "NEW",
+    "nearest": "auto",
+    "threshold": "auto",
+    "luna_first": "auto",
+    "luna_retry": "auto",
+    "hybrid": "auto"
+  },
+  "7": {
+    "exact": "fraud",
+    "nearest": "fraud",
+    "threshold": "fraud",
+    "luna_first": "fraud",
+    "luna_retry": "fraud",
+    "hybrid": "fraud"
+  },
+  "8": {
+    "exact": "repair",
+    "nearest": "repair",
+    "threshold": "repair",
+    "luna_first": "repair",
+    "luna_retry": "repair",
+    "hybrid": "repair"
+  },
+  "9": {
+    "exact": "NEW",
+    "nearest": "first",
+    "threshold": "first",
+    "luna_first": "first",
+    "luna_retry": "first",
+    "hybrid": "first"
+  },
+  "10": {
+    "exact": "C0015",
+    "nearest": "C0001",
+    "threshold": "C0015",
+    "luna_first": "C0015",
+    "luna_retry": "C0015",
+    "hybrid": "C0015"
+  },
+  "11": {
+    "exact": "organized",
+    "nearest": "organized",
+    "threshold": "organized",
+    "luna_first": "organized",
+    "luna_retry": "organized",
+    "hybrid": "organized"
+  },
+  "12": {
+    "exact": "AMBIGUOUS",
+    "nearest": "C0001",
+    "threshold": "AMBIGUOUS",
+    "luna_first": "AMBIGUOUS",
+    "luna_retry": "AMBIGUOUS",
+    "hybrid": "AMBIGUOUS"
+  },
+  "13": {
+    "exact": "NEW",
+    "nearest": "repeat",
+    "threshold": "repeat",
+    "luna_first": "repeat",
+    "luna_retry": "repeat",
+    "hybrid": "repeat"
+  },
+  "14": {
+    "exact": "NEW",
+    "nearest": "first",
+    "threshold": "NEW",
+    "luna_first": "NEW",
+    "luna_retry": "NEW",
+    "hybrid": "NEW"
+  },
+  "15": {
+    "exact": "NEW",
+    "nearest": "help",
+    "threshold": "NEW",
+    "luna_first": "help",
+    "luna_retry": "help",
+    "hybrid": "help"
+  },
+  "16": {
+    "exact": "NEW",
+    "nearest": "record",
+    "threshold": "record",
+    "luna_first": "record",
+    "luna_retry": "record",
+    "hybrid": "record"
+  },
+  "17": {
+    "exact": "NEW",
+    "nearest": "snatch",
+    "threshold": "snatch",
+    "luna_first": "AMBIGUOUS",
+    "luna_retry": "AMBIGUOUS",
+    "hybrid": "AMBIGUOUS"
+  },
+  "18": {
+    "exact": "extort",
+    "nearest": "extort",
+    "threshold": "extort",
+    "luna_first": "extort",
+    "luna_retry": "extort",
+    "hybrid": "extort"
+  },
+  "19": {
+    "exact": "NEW",
+    "nearest": "escape",
+    "threshold": "NEW",
+    "luna_first": "NEW",
+    "luna_retry": "NEW",
+    "hybrid": "NEW"
+  },
+  "20": {
+    "exact": "NEW",
+    "nearest": "prior",
+    "threshold": "NEW",
+    "luna_first": "AMBIGUOUS",
+    "luna_retry": "AMBIGUOUS",
+    "hybrid": "AMBIGUOUS"
+  },
+  "21": {
+    "exact": "NEW",
+    "nearest": "repair",
+    "threshold": "repair",
+    "luna_first": "repair",
+    "luna_retry": "repair",
+    "hybrid": "repair"
+  },
+  "22": {
+    "exact": "C0001",
+    "nearest": "C0001",
+    "threshold": "C0001",
+    "luna_first": "C0001",
+    "luna_retry": "C0001",
+    "hybrid": "C0001"
+  },
+  "23": {
+    "exact": "incite",
+    "nearest": "incite",
+    "threshold": "incite",
+    "luna_first": "incite",
+    "luna_retry": "incite",
+    "hybrid": "incite"
+  },
+  "24": {
+    "exact": "NEW",
+    "nearest": "escape",
+    "threshold": "NEW",
+    "luna_first": "NEW",
+    "luna_retry": "NEW",
+    "hybrid": "NEW"
+  },
+  "25": {
+    "exact": "C0001",
+    "nearest": "C0001",
+    "threshold": "C0001",
+    "luna_first": "C0001",
+    "luna_retry": "C0001",
+    "hybrid": "C0001"
+  },
+  "26": {
+    "exact": "NEW",
+    "nearest": "help",
+    "threshold": "NEW",
+    "luna_first": "NEW",
+    "luna_retry": "NEW",
+    "hybrid": "NEW"
+  },
+  "27": {
+    "exact": "C0015",
+    "nearest": "C0001",
+    "threshold": "C0015",
+    "luna_first": "C0015",
+    "luna_retry": "C0015",
+    "hybrid": "C0015"
+  },
+  "28": {
+    "exact": "theft",
+    "nearest": "theft",
+    "threshold": "theft",
+    "luna_first": "theft",
+    "luna_retry": "theft",
+    "hybrid": "theft"
+  },
+  "29": {
+    "exact": "giveup",
+    "nearest": "giveup",
+    "threshold": "giveup",
+    "luna_first": "giveup",
+    "luna_retry": "giveup",
+    "hybrid": "giveup"
+  },
+  "30": {
+    "exact": "C0015",
+    "nearest": "C0001",
+    "threshold": "C0015",
+    "luna_first": "C0015",
+    "luna_retry": "C0015",
+    "hybrid": "C0015"
+  },
+  "31": {
+    "exact": "NEW",
+    "nearest": "record",
+    "threshold": "record",
+    "luna_first": "record",
+    "luna_retry": "record",
+    "hybrid": "record"
+  },
+  "32": {
+    "exact": "record",
+    "nearest": "record",
+    "threshold": "record",
+    "luna_first": "record",
+    "luna_retry": "record",
+    "hybrid": "record"
+  },
+  "33": {
+    "exact": "NEW",
+    "nearest": "extort",
+    "threshold": "NEW",
+    "luna_first": "NEW",
+    "luna_retry": "NEW",
+    "hybrid": "NEW"
+  },
+  "34": {
+    "exact": "NEW",
+    "nearest": "court",
+    "threshold": "court",
+    "luna_first": "AMBIGUOUS",
+    "luna_retry": "AMBIGUOUS",
+    "hybrid": "AMBIGUOUS"
+  },
+  "35": {
+    "exact": "NEW",
+    "nearest": "prior",
+    "threshold": "prior",
+    "luna_first": "prior",
+    "luna_retry": "prior",
+    "hybrid": "prior"
+  },
+  "36": {
+    "exact": "NEW",
+    "nearest": "force",
+    "threshold": "force",
+    "luna_first": "FAILED",
+    "luna_retry": "force",
+    "hybrid": "force"
+  },
+  "37": {
+    "exact": "NEW",
+    "nearest": "danger",
+    "threshold": "danger",
+    "luna_first": "FAILED",
+    "luna_retry": "AMBIGUOUS",
+    "hybrid": "AMBIGUOUS"
+  },
+  "38": {
+    "exact": "NEW",
+    "nearest": "admin",
+    "threshold": "admin",
+    "luna_first": "FAILED",
+    "luna_retry": "admin",
+    "hybrid": "admin"
+  },
+  "39": {
+    "exact": "NEW",
+    "nearest": "theft",
+    "threshold": "theft",
+    "luna_first": "FAILED",
+    "luna_retry": "theft",
+    "hybrid": "theft"
+  },
+  "40": {
+    "exact": "snatch",
+    "nearest": "snatch",
+    "threshold": "snatch",
+    "luna_first": "FAILED",
+    "luna_retry": "snatch",
+    "hybrid": "snatch"
+  },
+  "41": {
+    "exact": "C0015",
+    "nearest": "C0001",
+    "threshold": "C0015",
+    "luna_first": "FAILED",
+    "luna_retry": "C0015",
+    "hybrid": "C0015"
+  },
+  "42": {
+    "exact": "NEW",
+    "nearest": "clear",
+    "threshold": "clear",
+    "luna_first": "FAILED",
+    "luna_retry": "AMBIGUOUS",
+    "hybrid": "AMBIGUOUS"
+  },
+  "43": {
+    "exact": "C0001",
+    "nearest": "C0001",
+    "threshold": "C0001",
+    "luna_first": "FAILED",
+    "luna_retry": "C0001",
+    "hybrid": "C0001"
+  },
+  "44": {
+    "exact": "NEW",
+    "nearest": "prior",
+    "threshold": "NEW",
+    "luna_first": "FAILED",
+    "luna_retry": "NEW",
+    "hybrid": "NEW"
+  },
+  "45": {
+    "exact": "NEW",
+    "nearest": "incite",
+    "threshold": "NEW",
+    "luna_first": "FAILED",
+    "luna_retry": "incite",
+    "hybrid": "incite"
+  },
+  "46": {
+    "exact": "C0001",
+    "nearest": "C0001",
+    "threshold": "C0001",
+    "luna_first": "FAILED",
+    "luna_retry": "C0001",
+    "hybrid": "C0001"
+  },
+  "47": {
+    "exact": "AMBIGUOUS",
+    "nearest": "C0001",
+    "threshold": "AMBIGUOUS",
+    "luna_first": "FAILED",
+    "luna_retry": "AMBIGUOUS",
+    "hybrid": "AMBIGUOUS"
+  }
+}

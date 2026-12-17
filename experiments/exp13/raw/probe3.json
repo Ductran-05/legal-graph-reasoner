@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 876,
+    "total_tokens": 878,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1831
+  },
+  "content": "Tôi không thấy dữ liệu đầu vào cần phân loại. Bạn đã cung cấp từ điển tham chiếu (C0001, C0015, admin, age, v.v.) và các dòng mẫu (36-47), nhưng chưa gửi các cụm từ Việt cần gán ID.\n\nVui lòng cung cấp dữ liệu có định dạng: `{\"mã_dòng\": \"cụm từ\", \"ngữ_cảnh\": \"...\", \"ứng_viên\": [\"ID1\", \"ID2\", ...]}` để tôi xử lý."
+}

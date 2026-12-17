@@ -1,0 +1,169 @@
+{
+  "exact": {
+    "correct": 31,
+    "by_group": {
+      "uncertain": 3,
+      "exact": 12,
+      "novel": 8,
+      "scope": 8
+    },
+    "wrong": [
+      "4",
+      "6",
+      "9",
+      "13",
+      "15",
+      "16",
+      "17",
+      "20",
+      "21",
+      "31",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "45"
+    ],
+    "links": 20,
+    "false_links": []
+  },
+  "nearest": {
+    "correct": 28,
+    "by_group": {
+      "exact": 12,
+      "variant": 12,
+      "scope": 4
+    },
+    "wrong": [
+      "0",
+      "2",
+      "4",
+      "10",
+      "12",
+      "14",
+      "17",
+      "19",
+      "20",
+      "24",
+      "26",
+      "27",
+      "30",
+      "33",
+      "34",
+      "37",
+      "41",
+      "42",
+      "44",
+      "47"
+    ],
+    "links": 48,
+    "false_links": [
+      "0",
+      "2",
+      "4",
+      "10",
+      "12",
+      "14",
+      "17",
+      "19",
+      "20",
+      "24",
+      "26",
+      "27",
+      "30",
+      "33",
+      "34",
+      "37",
+      "41",
+      "42",
+      "44",
+      "47"
+    ]
+  },
+  "threshold": {
+    "correct": 40,
+    "by_group": {
+      "uncertain": 3,
+      "exact": 12,
+      "novel": 7,
+      "variant": 10,
+      "scope": 8
+    },
+    "wrong": [
+      "4",
+      "15",
+      "17",
+      "20",
+      "34",
+      "37",
+      "42",
+      "45"
+    ],
+    "links": 34,
+    "false_links": [
+      "17",
+      "34",
+      "37",
+      "42"
+    ]
+  },
+  "luna_first": {
+    "correct": 36,
+    "by_group": {
+      "uncertain": 6,
+      "exact": 11,
+      "novel": 6,
+      "variant": 8,
+      "scope": 5
+    },
+    "wrong": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47"
+    ],
+    "links": 24,
+    "false_links": []
+  },
+  "luna_retry": {
+    "correct": 47,
+    "by_group": {
+      "uncertain": 8,
+      "exact": 12,
+      "novel": 7,
+      "variant": 12,
+      "scope": 8
+    },
+    "wrong": [
+      "42"
+    ],
+    "links": 32,
+    "false_links": []
+  },
+  "hybrid": {
+    "correct": 47,
+    "by_group": {
+      "uncertain": 8,
+      "exact": 12,
+      "novel": 7,
+      "variant": 12,
+      "scope": 8
+    },
+    "wrong": [
+      "42"
+    ],
+    "links": 32,
+    "false_links": []
+  },
+  "top5": 32
+}

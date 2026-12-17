@@ -1,0 +1,194 @@
+{
+  "0": [
+    "uncertain",
+    "AMBIGUOUS"
+  ],
+  "1": [
+    "exact",
+    "help"
+  ],
+  "2": [
+    "novel",
+    "NEW"
+  ],
+  "3": [
+    "exact",
+    "prior"
+  ],
+  "4": [
+    "uncertain",
+    "AMBIGUOUS"
+  ],
+  "5": [
+    "exact",
+    "danger"
+  ],
+  "6": [
+    "variant",
+    "auto"
+  ],
+  "7": [
+    "exact",
+    "fraud"
+  ],
+  "8": [
+    "exact",
+    "repair"
+  ],
+  "9": [
+    "variant",
+    "first"
+  ],
+  "10": [
+    "scope",
+    "C0015"
+  ],
+  "11": [
+    "exact",
+    "organized"
+  ],
+  "12": [
+    "uncertain",
+    "AMBIGUOUS"
+  ],
+  "13": [
+    "variant",
+    "repeat"
+  ],
+  "14": [
+    "novel",
+    "NEW"
+  ],
+  "15": [
+    "variant",
+    "help"
+  ],
+  "16": [
+    "variant",
+    "record"
+  ],
+  "17": [
+    "uncertain",
+    "AMBIGUOUS"
+  ],
+  "18": [
+    "exact",
+    "extort"
+  ],
+  "19": [
+    "novel",
+    "NEW"
+  ],
+  "20": [
+    "uncertain",
+    "AMBIGUOUS"
+  ],
+  "21": [
+    "variant",
+    "repair"
+  ],
+  "22": [
+    "scope",
+    "C0001"
+  ],
+  "23": [
+    "exact",
+    "incite"
+  ],
+  "24": [
+    "novel",
+    "NEW"
+  ],
+  "25": [
+    "scope",
+    "C0001"
+  ],
+  "26": [
+    "novel",
+    "NEW"
+  ],
+  "27": [
+    "scope",
+    "C0015"
+  ],
+  "28": [
+    "exact",
+    "theft"
+  ],
+  "29": [
+    "exact",
+    "giveup"
+  ],
+  "30": [
+    "scope",
+    "C0015"
+  ],
+  "31": [
+    "variant",
+    "record"
+  ],
+  "32": [
+    "exact",
+    "record"
+  ],
+  "33": [
+    "novel",
+    "NEW"
+  ],
+  "34": [
+    "uncertain",
+    "AMBIGUOUS"
+  ],
+  "35": [
+    "variant",
+    "prior"
+  ],
+  "36": [
+    "variant",
+    "force"
+  ],
+  "37": [
+    "uncertain",
+    "AMBIGUOUS"
+  ],
+  "38": [
+    "variant",
+    "admin"
+  ],
+  "39": [
+    "variant",
+    "theft"
+  ],
+  "40": [
+    "exact",
+    "snatch"
+  ],
+  "41": [
+    "scope",
+    "C0015"
+  ],
+  "42": [
+    "novel",
+    "NEW"
+  ],
+  "43": [
+    "scope",
+    "C0001"
+  ],
+  "44": [
+    "novel",
+    "NEW"
+  ],
+  "45": [
+    "variant",
+    "incite"
+  ],
+  "46": [
+    "scope",
+    "C0001"
+  ],
+  "47": [
+    "uncertain",
+    "AMBIGUOUS"
+  ]
+}

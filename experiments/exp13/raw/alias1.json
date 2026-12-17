@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1244,
+    "total_tokens": 1246,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 584
+  },
+  "content": "```json\n{\n  \"prior\": [\"tiền án\", \"bị kết án trước\"],\n  \"record\": [\"còn án tích\", \"chưa xóa án tích\"],\n  \"admin\": [\"xử phạt hành chính\", \"bị phạt vi phạm hành chính\"],\n  \"pro\": [\"tính chất chuyên nghiệp\", \"mang tính chuyên nghiệp\"],\n  \"organized\": [\"tổ chức\", \"nhóm tổ chức\"],\n  \"danger\": [\"nguy hiểm tái phạm\", \"khả năng tái phạm nguy hiểm\"],\n  \"recid\": [\"tái phạm nhân\", \"phạm tội lặp lại\"],\n  \"joint\": [\"cùng phạm\", \"đồng phạm pháp\"],\n  \"help\": [\"giúp sức\", \"người hỗ trợ\"],\n  \"incite\": [\"xúi giục\", \"người kích động\"],\n  \"age\": [],\n  \"class\": [\"phân loại\", \"loại tội phạm\"],\n  \"minor\": [\"tội ít nghiêm trọng\", \"mức độ ít nghiêm trọng\"],\n  \"serious\": [\"tội rất nghiêm trọng\", \"tội đặc biệt nghiêm trọng\"]\n}\n```"
+}

@@ -1,0 +1,1394 @@
+{
+  "0": {
+    "text": "phạt tiền",
+    "scope": "",
+    "status": "AMBIGUOUS",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  },
+  "1": {
+    "text": "người giúp sức",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "help",
+    "candidates": [
+      [
+        "help",
+        1.0
+      ],
+      [
+        "incite",
+        0.77456
+      ],
+      [
+        "joint",
+        0.66888
+      ],
+      [
+        "fraud",
+        0.62208
+      ],
+      [
+        "force",
+        0.59257
+      ]
+    ],
+    "approved": false
+  },
+  "2": {
+    "text": "người bị hại",
+    "scope": "",
+    "status": "NEW",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "help",
+        0.70658
+      ],
+      [
+        "repair",
+        0.69884
+      ],
+      [
+        "incite",
+        0.6842
+      ],
+      [
+        "hostage",
+        0.65369
+      ],
+      [
+        "extort",
+        0.65115
+      ]
+    ],
+    "approved": false
+  },
+  "3": {
+    "text": "đã bị kết án",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "prior",
+    "candidates": [
+      [
+        "prior",
+        1.0
+      ],
+      [
+        "admin",
+        0.78074
+      ],
+      [
+        "C0001",
+        0.68302
+      ],
+      [
+        "C0015",
+        0.68302
+      ],
+      [
+        "hostage",
+        0.61031
+      ]
+    ],
+    "approved": false
+  },
+  "4": {
+    "text": "giúp sức hoặc xúi giục",
+    "scope": "",
+    "status": "AMBIGUOUS",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "incite",
+        0.7395
+      ],
+      [
+        "help",
+        0.72983
+      ],
+      [
+        "fraud",
+        0.60292
+      ],
+      [
+        "force",
+        0.57199
+      ],
+      [
+        "extort",
+        0.54824
+      ]
+    ],
+    "approved": false
+  },
+  "5": {
+    "text": "tái phạm nguy hiểm",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "danger",
+    "candidates": [
+      [
+        "danger",
+        1.0
+      ],
+      [
+        "recid",
+        0.80425
+      ],
+      [
+        "repeat",
+        0.59654
+      ],
+      [
+        "first",
+        0.56758
+      ],
+      [
+        "trust",
+        0.55041
+      ]
+    ],
+    "approved": false
+  },
+  "6": {
+    "text": "xóa án tích một cách đương nhiên",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "auto",
+    "candidates": [
+      [
+        "auto",
+        0.89561
+      ],
+      [
+        "clear",
+        0.82542
+      ],
+      [
+        "court",
+        0.78828
+      ],
+      [
+        "record",
+        0.63482
+      ],
+      [
+        "open",
+        0.54997
+      ]
+    ],
+    "approved": false
+  },
+  "7": {
+    "text": "lừa đảo",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "fraud",
+    "candidates": [
+      [
+        "fraud",
+        1.0
+      ],
+      [
+        "deceit",
+        0.7986
+      ],
+      [
+        "extort",
+        0.72159
+      ],
+      [
+        "take",
+        0.71888
+      ],
+      [
+        "theft",
+        0.68518
+      ]
+    ],
+    "approved": false
+  },
+  "8": {
+    "text": "khắc phục hậu quả",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "repair",
+    "candidates": [
+      [
+        "repair",
+        1.0
+      ],
+      [
+        "C0001",
+        0.62962
+      ],
+      [
+        "C0015",
+        0.62962
+      ],
+      [
+        "confess",
+        0.61701
+      ],
+      [
+        "recid",
+        0.59724
+      ]
+    ],
+    "approved": false
+  },
+  "9": {
+    "text": "lần đầu tiên phạm tội",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "first",
+    "candidates": [
+      [
+        "first",
+        0.93379
+      ],
+      [
+        "recid",
+        0.63053
+      ],
+      [
+        "repeat",
+        0.6142
+      ],
+      [
+        "giveup",
+        0.58518
+      ],
+      [
+        "prior",
+        0.57253
+      ]
+    ],
+    "approved": false
+  },
+  "10": {
+    "text": "phạt tiền",
+    "scope": "Nghị định 282, xử phạt vi phạm hành chính",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "C0015",
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  },
+  "11": {
+    "text": "có tổ chức",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "organized",
+    "candidates": [
+      [
+        "organized",
+        1.0
+      ],
+      [
+        "pro",
+        0.64978
+      ],
+      [
+        "violent",
+        0.58996
+      ],
+      [
+        "help",
+        0.58266
+      ],
+      [
+        "joint",
+        0.57005
+      ]
+    ],
+    "approved": false
+  },
+  "12": {
+    "text": "phạt tiền",
+    "scope": "chưa biết là xử phạt hành chính hay hình sự",
+    "status": "AMBIGUOUS",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  },
+  "13": {
+    "text": "phạm tội từ hai lần trở lên",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "repeat",
+    "candidates": [
+      [
+        "repeat",
+        0.95178
+      ],
+      [
+        "recid",
+        0.7168
+      ],
+      [
+        "first",
+        0.64865
+      ],
+      [
+        "danger",
+        0.64256
+      ],
+      [
+        "class",
+        0.58639
+      ]
+    ],
+    "approved": false
+  },
+  "14": {
+    "text": "khởi tố vụ án",
+    "scope": "",
+    "status": "NEW",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "first",
+        0.71025
+      ],
+      [
+        "extort",
+        0.67647
+      ],
+      [
+        "hostage",
+        0.66814
+      ],
+      [
+        "take",
+        0.663
+      ],
+      [
+        "giveup",
+        0.64195
+      ]
+    ],
+    "approved": false
+  },
+  "15": {
+    "text": "người hỗ trợ cho việc thực hiện tội phạm",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "help",
+    "candidates": [
+      [
+        "help",
+        0.75691
+      ],
+      [
+        "joint",
+        0.60651
+      ],
+      [
+        "class",
+        0.60536
+      ],
+      [
+        "incite",
+        0.5674
+      ],
+      [
+        "merit",
+        0.56463
+      ]
+    ],
+    "approved": false
+  },
+  "16": {
+    "text": "chưa được xoá án tích",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "record",
+    "candidates": [
+      [
+        "record",
+        0.87848
+      ],
+      [
+        "clear",
+        0.67113
+      ],
+      [
+        "court",
+        0.59959
+      ],
+      [
+        "auto",
+        0.59251
+      ],
+      [
+        "admin",
+        0.53628
+      ]
+    ],
+    "approved": false
+  },
+  "17": {
+    "text": "cướp hay cướp giật",
+    "scope": "",
+    "status": "AMBIGUOUS",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "snatch",
+        0.88986
+      ],
+      [
+        "rob",
+        0.7823
+      ],
+      [
+        "theft",
+        0.77562
+      ],
+      [
+        "take",
+        0.70409
+      ],
+      [
+        "hostage",
+        0.68722
+      ]
+    ],
+    "approved": false
+  },
+  "18": {
+    "text": "cưỡng đoạt tài sản",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "extort",
+    "candidates": [
+      [
+        "extort",
+        1.0
+      ],
+      [
+        "take",
+        0.9114
+      ],
+      [
+        "rob",
+        0.8622
+      ],
+      [
+        "snatch",
+        0.73963
+      ],
+      [
+        "fraud",
+        0.72159
+      ]
+    ],
+    "approved": false
+  },
+  "19": {
+    "text": "án treo",
+    "scope": "",
+    "status": "NEW",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "escape",
+        0.56877
+      ],
+      [
+        "clear",
+        0.56576
+      ],
+      [
+        "C0001",
+        0.56571
+      ],
+      [
+        "C0015",
+        0.56571
+      ],
+      [
+        "prior",
+        0.56401
+      ]
+    ],
+    "approved": false
+  },
+  "20": {
+    "text": "đã từng đi tù",
+    "scope": "chưa rõ tình trạng án tích, cần xác định",
+    "status": "AMBIGUOUS",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "prior",
+        0.84567
+      ],
+      [
+        "admin",
+        0.68716
+      ],
+      [
+        "giveup",
+        0.60504
+      ],
+      [
+        "first",
+        0.59839
+      ],
+      [
+        "hostage",
+        0.59217
+      ]
+    ],
+    "approved": false
+  },
+  "21": {
+    "text": "đền bù thiệt hại",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "repair",
+    "candidates": [
+      [
+        "repair",
+        0.94414
+      ],
+      [
+        "C0001",
+        0.67432
+      ],
+      [
+        "C0015",
+        0.67432
+      ],
+      [
+        "extort",
+        0.67426
+      ],
+      [
+        "take",
+        0.66194
+      ]
+    ],
+    "approved": false
+  },
+  "22": {
+    "text": "phạt tiền",
+    "scope": "hình phạt hình sự",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "C0001",
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  },
+  "23": {
+    "text": "người xúi giục",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "incite",
+    "candidates": [
+      [
+        "incite",
+        1.0
+      ],
+      [
+        "help",
+        0.77456
+      ],
+      [
+        "fraud",
+        0.67305
+      ],
+      [
+        "extort",
+        0.619
+      ],
+      [
+        "deceit",
+        0.61701
+      ]
+    ],
+    "approved": false
+  },
+  "24": {
+    "text": "cấm đi khỏi nơi cư trú",
+    "scope": "",
+    "status": "NEW",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "escape",
+        0.55672
+      ],
+      [
+        "C0001",
+        0.50744
+      ],
+      [
+        "C0015",
+        0.50744
+      ],
+      [
+        "extort",
+        0.48344
+      ],
+      [
+        "hostage",
+        0.48088
+      ]
+    ],
+    "approved": false
+  },
+  "25": {
+    "text": "phạt tiền",
+    "scope": "BLHS, hình phạt chính",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "C0001",
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  },
+  "26": {
+    "text": "người làm chứng",
+    "scope": "",
+    "status": "NEW",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "help",
+        0.76826
+      ],
+      [
+        "incite",
+        0.73457
+      ],
+      [
+        "joint",
+        0.68065
+      ],
+      [
+        "fraud",
+        0.63077
+      ],
+      [
+        "confess",
+        0.62533
+      ]
+    ],
+    "approved": false
+  },
+  "27": {
+    "text": "phạt tiền",
+    "scope": "xử lý vi phạm hành chính",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "C0015",
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  },
+  "28": {
+    "text": "trộm cắp",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "theft",
+    "candidates": [
+      [
+        "theft",
+        1.0
+      ],
+      [
+        "snatch",
+        0.86309
+      ],
+      [
+        "rob",
+        0.79507
+      ],
+      [
+        "hostage",
+        0.74738
+      ],
+      [
+        "take",
+        0.7455
+      ]
+    ],
+    "approved": false
+  },
+  "29": {
+    "text": "tự thú",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "giveup",
+    "candidates": [
+      [
+        "giveup",
+        1.0
+      ],
+      [
+        "confess",
+        0.76407
+      ],
+      [
+        "fraud",
+        0.64854
+      ],
+      [
+        "escape",
+        0.64735
+      ],
+      [
+        "hostage",
+        0.64336
+      ]
+    ],
+    "approved": false
+  },
+  "30": {
+    "text": "phạt tiền",
+    "scope": "NĐ 282/2025/NĐ-CP",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "C0015",
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  },
+  "31": {
+    "text": "vẫn chưa được xóa án tích",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "record",
+    "candidates": [
+      [
+        "record",
+        0.96792
+      ],
+      [
+        "clear",
+        0.74201
+      ],
+      [
+        "auto",
+        0.72112
+      ],
+      [
+        "court",
+        0.6958
+      ],
+      [
+        "prior",
+        0.49052
+      ]
+    ],
+    "approved": false
+  },
+  "32": {
+    "text": "chưa được xóa án tích",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "record",
+    "candidates": [
+      [
+        "record",
+        1.0
+      ],
+      [
+        "clear",
+        0.77906
+      ],
+      [
+        "auto",
+        0.7272
+      ],
+      [
+        "court",
+        0.72006
+      ],
+      [
+        "prior",
+        0.51236
+      ]
+    ],
+    "approved": false
+  },
+  "33": {
+    "text": "tạm giữ tang vật",
+    "scope": "",
+    "status": "NEW",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "extort",
+        0.61917
+      ],
+      [
+        "take",
+        0.61277
+      ],
+      [
+        "hostage",
+        0.59792
+      ],
+      [
+        "rob",
+        0.59354
+      ],
+      [
+        "theft",
+        0.56491
+      ]
+    ],
+    "approved": false
+  },
+  "34": {
+    "text": "xóa án tích tự động hay theo quyết định của tòa",
+    "scope": "",
+    "status": "AMBIGUOUS",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "court",
+        0.87931
+      ],
+      [
+        "clear",
+        0.76518
+      ],
+      [
+        "auto",
+        0.74204
+      ],
+      [
+        "record",
+        0.62282
+      ],
+      [
+        "open",
+        0.43345
+      ]
+    ],
+    "approved": false
+  },
+  "35": {
+    "text": "người từng bị kết án",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "prior",
+    "candidates": [
+      [
+        "prior",
+        0.87471
+      ],
+      [
+        "admin",
+        0.68025
+      ],
+      [
+        "C0001",
+        0.60754
+      ],
+      [
+        "C0015",
+        0.60754
+      ],
+      [
+        "first",
+        0.56334
+      ]
+    ],
+    "approved": false
+  },
+  "36": {
+    "text": "dùng sức mạnh vũ lực",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "force",
+    "candidates": [
+      [
+        "force",
+        0.95624
+      ],
+      [
+        "extort",
+        0.72017
+      ],
+      [
+        "instant",
+        0.62877
+      ],
+      [
+        "violent",
+        0.59727
+      ],
+      [
+        "trust",
+        0.58188
+      ]
+    ],
+    "approved": false
+  },
+  "37": {
+    "text": "tái phạm hay tái phạm nguy hiểm",
+    "scope": "",
+    "status": "AMBIGUOUS",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "danger",
+        0.94945
+      ],
+      [
+        "recid",
+        0.7803
+      ],
+      [
+        "repeat",
+        0.6026
+      ],
+      [
+        "first",
+        0.53068
+      ],
+      [
+        "extort",
+        0.52823
+      ]
+    ],
+    "approved": false
+  },
+  "38": {
+    "text": "đã bị xử phạt hành chính về vi phạm",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "admin",
+    "candidates": [
+      [
+        "admin",
+        0.97347
+      ],
+      [
+        "C0001",
+        0.7479
+      ],
+      [
+        "C0015",
+        0.7479
+      ],
+      [
+        "prior",
+        0.71995
+      ],
+      [
+        "repeat",
+        0.53982
+      ]
+    ],
+    "approved": false
+  },
+  "39": {
+    "text": "ăn cắp",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "theft",
+    "candidates": [
+      [
+        "theft",
+        0.93522
+      ],
+      [
+        "snatch",
+        0.87216
+      ],
+      [
+        "rob",
+        0.79293
+      ],
+      [
+        "take",
+        0.76533
+      ],
+      [
+        "hostage",
+        0.76164
+      ]
+    ],
+    "approved": false
+  },
+  "40": {
+    "text": "cướp giật",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "snatch",
+    "candidates": [
+      [
+        "snatch",
+        1.0
+      ],
+      [
+        "theft",
+        0.86309
+      ],
+      [
+        "rob",
+        0.85162
+      ],
+      [
+        "take",
+        0.76729
+      ],
+      [
+        "hostage",
+        0.75717
+      ]
+    ],
+    "approved": false
+  },
+  "41": {
+    "text": "phạt tiền",
+    "scope": "hình thức xử phạt hành chính",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "C0015",
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  },
+  "42": {
+    "text": "đã được xóa án tích",
+    "scope": "",
+    "status": "AMBIGUOUS",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "clear",
+        0.86897
+      ],
+      [
+        "auto",
+        0.8504
+      ],
+      [
+        "record",
+        0.79756
+      ],
+      [
+        "court",
+        0.79165
+      ],
+      [
+        "prior",
+        0.65477
+      ]
+    ],
+    "approved": false
+  },
+  "43": {
+    "text": "phạt tiền",
+    "scope": "BLHS, hình phạt bổ sung",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "C0001",
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  },
+  "44": {
+    "text": "chưa từng bị kết án",
+    "scope": "",
+    "status": "NEW",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "prior",
+        0.65477
+      ],
+      [
+        "first",
+        0.60727
+      ],
+      [
+        "record",
+        0.58651
+      ],
+      [
+        "admin",
+        0.52956
+      ],
+      [
+        "age",
+        0.50024
+      ]
+    ],
+    "approved": false
+  },
+  "45": {
+    "text": "kẻ xúi người khác phạm tội",
+    "scope": "",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "incite",
+    "candidates": [
+      [
+        "incite",
+        0.7567
+      ],
+      [
+        "fraud",
+        0.61901
+      ],
+      [
+        "extort",
+        0.61777
+      ],
+      [
+        "help",
+        0.59866
+      ],
+      [
+        "repeat",
+        0.59642
+      ]
+    ],
+    "approved": false
+  },
+  "46": {
+    "text": "phạt tiền",
+    "scope": "Bộ luật Hình sự",
+    "status": "REVIEW_EXISTING",
+    "proposed_id": "C0001",
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  },
+  "47": {
+    "text": "phạt tiền",
+    "scope": "trích bản tổng hợp không rõ văn bản",
+    "status": "AMBIGUOUS",
+    "proposed_id": null,
+    "candidates": [
+      [
+        "C0001",
+        1.0
+      ],
+      [
+        "C0015",
+        1.0
+      ],
+      [
+        "admin",
+        0.7817
+      ],
+      [
+        "prior",
+        0.68302
+      ],
+      [
+        "repair",
+        0.68272
+      ]
+    ],
+    "approved": false
+  }
+}

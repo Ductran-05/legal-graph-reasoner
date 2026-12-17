@@ -1,0 +1,74 @@
+{
+  "issues": [
+    [
+      "collision",
+      "rob",
+      "cướp giật"
+    ],
+    [
+      "collision",
+      "fraud",
+      "gian dối"
+    ],
+    [
+      "collision",
+      "deceit",
+      "gian dối"
+    ],
+    [
+      "collision",
+      "recid",
+      "phạm tội lặp lại"
+    ],
+    [
+      "collision",
+      "repeat",
+      "tái phạm"
+    ],
+    [
+      "collision",
+      "repeat",
+      "phạm tội lặp lại"
+    ],
+    [
+      "span",
+      "71.1",
+      "clear",
+      "được xóa án tích"
+    ],
+    [
+      "span",
+      "71.2",
+      "clear",
+      "được xóa án tích"
+    ],
+    [
+      "span",
+      "71.2",
+      "court",
+      "theo quyết định của Tòa án"
+    ]
+  ],
+  "additions": [
+    [
+      "hardship",
+      "52.1.l",
+      "khó khăn đặc biệt"
+    ],
+    [
+      "incite",
+      "52.1.o",
+      "xúi giục"
+    ],
+    [
+      "serious",
+      "69.2",
+      "tội phạm nghiêm trọng"
+    ],
+    [
+      "clear",
+      "70.4",
+      "không có án tích"
+    ]
+  ]
+}

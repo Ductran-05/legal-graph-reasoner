@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 10021,
+    "total_tokens": 10023,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 3325
+  },
+  "content": "```json\n{\n  \"172.1.a\": [[\"admin\", \"xử phạt vi phạm hành chính\"]],\n  \"173.1.a\": [[\"admin\", \"xử phạt vi phạm hành chính\"]],\n  \"173.2.d\": [[\"trick\", \"thủ đoạn xảo quyệt\"]]\n}\n```"
+}

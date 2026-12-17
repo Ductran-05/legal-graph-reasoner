@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 5680,
+    "total_tokens": 5682,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4286
+  },
+  "content": "```json\n{\n  \"51.3\": [[\"mitigate\", \"tình tiết giảm nhẹ\"]],\n  \"52\": [[\"aggravate\", \"tình tiết tăng nặng\"]],\n  \"52.1\": [[\"aggravate\", \"tình tiết tăng nặng\"]],\n  \"52.1.a\": [[\"organized\", \"có tổ chức\"]],\n  \"52.1.b\": [[\"pro\", \"có tính chất chuyên nghiệp\"]],\n  \"52.1.d\": [[\"violent\", \"có tính chất côn đồ\"]],\n  \"52.1.g\": [[\"repeat\", \"phạm tội 02 lần trở lên\"]],\n  \"52.1.h\": [[\"recid\", \"tái phạm\"], [\"danger\", \"tái phạm nguy hiểm\"]],\n  \"52.1.l\": [[\"hardship\", \"khó khăn đặc biệt\"]],\n  \"52.1.m\": [[\"trick\", \"xảo quyệt\"]],\n  \"52.1.o\": [[\"incite\", \"xúi giục\"]],\n  \"52.1.p\": [[\"trick\", \"xảo quyệt\"]],\n  \"52.2\": [[\"aggravate\", \"tình tiết tăng nặng\"]],\n  \"53\": [[\"recid\", \"tái phạm\"], [\"danger\", \"tái phạm nguy hiểm\"]],\n  \"53.1\": [[\"prior\", \"đã bị kết án\"], [\"record\", \"chưa được xóa án tích\"], [\"serious\", \"rất nghiêm trọng\"], [\"serious\", \"đặc biệt nghiêm trọng\"]],\n  \"53.2\": [[\"danger\", \"tái phạm nguy hiểm\"]],\n  \"53.2.a\": [[\"prior\", \"đã bị kết án\"], [\"serious\", \"rất nghiêm trọng\"], [\"serious\", \"đặc biệt nghiêm trọng\"], [\"record\", \"chưa được xóa án tích\"]],\n  \"53.2.b\": [[\"recid\", \"tái phạm\"], [\"record\", \"chưa được xóa án tích\"]],\n  \"69\": [[\"clear\", \"xóa án tích\"]],\n  \"69.1\": [[\"clear\", \"được xóa án tích\"]],\n  \"69.2\": [[\"minor\", \"ít nghiêm trọng\"], [\"serious\", \"tội phạm nghiêm trọng\"]],\n  \"70\": [[\"clear\", \"được xóa án tích\"], [\"auto\", \"đương nhiên được xóa án tích\"]],\n  \"70.1\": [[\"auto\", \"đương nhiên được xóa án tích\"]],\n  \"70.2\": [[\"auto\", \"đương nhiên được xóa án tích\"]],\n  \"70.2.d\": [[\"clear\", \"được xóa án tích\"], [\"auto\", \"đương nhiên được xóa án tích\"]],\n  \"70.3\": [[\"auto\", \"đương nhiên được xóa án tích\"]],\n  \"70.4\": [[\"clear\", \"không có án tích\"]],\n  \"71\": [[\"clear\", \"xóa án tích\"], [\"court\", \"theo quyết định của Tòa án\"]],\n  \"71.1\": [[\"clear\", \"được xóa án tích\"], [\"court\", \"theo quyết định của Tòa án\"]],\n  \"71.2\": [[\"clear\", \"được xóa án tích\"], [\"court\", \"theo quyết định của Tòa án\"]]\n}\n```"
+}

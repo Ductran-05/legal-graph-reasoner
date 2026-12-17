@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1296,
+    "total_tokens": 1298,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 864
+  },
+  "content": "```json\n{\n  \"29\": \"KEEP\",\n  \"30\": \"MERGE\",\n  \"31\": \"KEEP\",\n  \"32\": \"KEEP\",\n  \"33\": \"KEEP\",\n  \"34\": \"KEEP\",\n  \"35\": \"KEEP\",\n  \"36\": \"KEEP\",\n  \"37\": \"KEEP\",\n  \"38\": \"KEEP\",\n  \"39\": \"MERGE\",\n  \"40\": \"KEEP\",\n  \"41\": \"KEEP\",\n  \"42\": \"MERGE\"\n}\n```\n\n**Giải thích chính:**\n- **MERGE** (30, 39, 42): Các cặp này về cơ bản tương đương hoặc khác nhau chỉ ở độ cụ thể hóa (chiếm hữu/đang chiếm hữu, thủ đoạn tinh vi/xảo quyệt, tố giác/tố giác tội phạm)\n- **KEEP** (phần còn lại): Các cặp có phân biệt pháp lý thực chất (vai trò khác nhau, mức độ tội lỗi khác, hành vi khác)"
+}

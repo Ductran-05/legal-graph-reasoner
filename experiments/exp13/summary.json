@@ -1,0 +1,312 @@
+{
+  "manual": {
+    "core": {
+      "B": {
+        "recall5": 0.49306,
+        "recall10": 0.55556,
+        "precision5": 0.15,
+        "mrr10": 0.47708
+      },
+      "C": {
+        "recall5": 0.63889,
+        "recall10": 0.65972,
+        "precision5": 0.19167,
+        "mrr10": 0.64005
+      },
+      "D": {
+        "recall5": 0.65972,
+        "recall10": 0.65972,
+        "precision5": 0.2,
+        "mrr10": 0.65625
+      }
+    },
+    "general": {
+      "B": {
+        "recall5": 0.77652,
+        "recall10": 0.80303,
+        "precision5": 0.18182,
+        "mrr10": 0.82008
+      },
+      "C": {
+        "recall5": 0.82197,
+        "recall10": 0.84848,
+        "precision5": 0.19091,
+        "mrr10": 0.9072
+      },
+      "D": {
+        "recall5": 0.82197,
+        "recall10": 0.84848,
+        "precision5": 0.19091,
+        "mrr10": 0.90657
+      }
+    },
+    "synthetic": {
+      "B": {
+        "recall5": 0.36667,
+        "recall10": 0.5,
+        "precision5": 0.16,
+        "mrr10": 0.66667
+      },
+      "C": {
+        "recall5": 0.95,
+        "recall10": 0.95,
+        "precision5": 0.4,
+        "mrr10": 0.9
+      },
+      "D": {
+        "recall5": 0.95,
+        "recall10": 0.95,
+        "precision5": 0.4,
+        "mrr10": 0.95
+      }
+    }
+  },
+  "literal": {
+    "core": {
+      "B": {
+        "recall5": 0.49306,
+        "recall10": 0.55556,
+        "precision5": 0.15,
+        "mrr10": 0.47708
+      },
+      "C": {
+        "recall5": 0.59722,
+        "recall10": 0.59722,
+        "precision5": 0.18333,
+        "mrr10": 0.59375
+      },
+      "D": {
+        "recall5": 0.59722,
+        "recall10": 0.59722,
+        "precision5": 0.18333,
+        "mrr10": 0.59375
+      }
+    },
+    "general": {
+      "B": {
+        "recall5": 0.77652,
+        "recall10": 0.80303,
+        "precision5": 0.18182,
+        "mrr10": 0.82008
+      },
+      "C": {
+        "recall5": 0.82197,
+        "recall10": 0.84848,
+        "precision5": 0.19091,
+        "mrr10": 0.85038
+      },
+      "D": {
+        "recall5": 0.82197,
+        "recall10": 0.84848,
+        "precision5": 0.19091,
+        "mrr10": 0.87311
+      }
+    },
+    "synthetic": {
+      "B": {
+        "recall5": 0.36667,
+        "recall10": 0.5,
+        "precision5": 0.16,
+        "mrr10": 0.66667
+      },
+      "C": {
+        "recall5": 0.55,
+        "recall10": 0.6,
+        "precision5": 0.24,
+        "mrr10": 0.8
+      },
+      "D": {
+        "recall5": 0.5,
+        "recall10": 0.6,
+        "precision5": 0.22,
+        "mrr10": 0.8
+      }
+    }
+  },
+  "auto": {
+    "core": {
+      "B": {
+        "recall5": 0.49306,
+        "recall10": 0.55556,
+        "precision5": 0.15,
+        "mrr10": 0.47708
+      },
+      "C": {
+        "recall5": 0.61806,
+        "recall10": 0.63889,
+        "precision5": 0.19167,
+        "mrr10": 0.60764
+      },
+      "D": {
+        "recall5": 0.61806,
+        "recall10": 0.63889,
+        "precision5": 0.19167,
+        "mrr10": 0.60417
+      }
+    },
+    "general": {
+      "B": {
+        "recall5": 0.77652,
+        "recall10": 0.80303,
+        "precision5": 0.18182,
+        "mrr10": 0.82008
+      },
+      "C": {
+        "recall5": 0.82197,
+        "recall10": 0.84848,
+        "precision5": 0.19091,
+        "mrr10": 0.8428
+      },
+      "D": {
+        "recall5": 0.82197,
+        "recall10": 0.84848,
+        "precision5": 0.19091,
+        "mrr10": 0.86553
+      }
+    },
+    "synthetic": {
+      "B": {
+        "recall5": 0.36667,
+        "recall10": 0.5,
+        "precision5": 0.16,
+        "mrr10": 0.66667
+      },
+      "C": {
+        "recall5": 0.65,
+        "recall10": 0.7,
+        "precision5": 0.28,
+        "mrr10": 0.8
+      },
+      "D": {
+        "recall5": 0.65,
+        "recall10": 0.75,
+        "precision5": 0.28,
+        "mrr10": 0.9
+      }
+    }
+  },
+  "manual_hints": {
+    "core": {
+      "B": {
+        "recall5": 0.49306,
+        "recall10": 0.55556,
+        "precision5": 0.15,
+        "mrr10": 0.47708
+      },
+      "C": {
+        "recall5": 0.63889,
+        "recall10": 0.65972,
+        "precision5": 0.19167,
+        "mrr10": 0.64005
+      },
+      "D": {
+        "recall5": 0.65972,
+        "recall10": 0.65972,
+        "precision5": 0.2,
+        "mrr10": 0.65625
+      }
+    },
+    "general": {
+      "B": {
+        "recall5": 0.77652,
+        "recall10": 0.80303,
+        "precision5": 0.18182,
+        "mrr10": 0.82008
+      },
+      "C": {
+        "recall5": 0.82197,
+        "recall10": 0.84848,
+        "precision5": 0.19091,
+        "mrr10": 0.9072
+      },
+      "D": {
+        "recall5": 0.82197,
+        "recall10": 0.84848,
+        "precision5": 0.19091,
+        "mrr10": 0.90657
+      }
+    },
+    "synthetic": {
+      "B": {
+        "recall5": 0.36667,
+        "recall10": 0.5,
+        "precision5": 0.16,
+        "mrr10": 0.66667
+      },
+      "C": {
+        "recall5": 0.9,
+        "recall10": 0.9,
+        "precision5": 0.38,
+        "mrr10": 0.9
+      },
+      "D": {
+        "recall5": 0.9,
+        "recall10": 0.95,
+        "precision5": 0.38,
+        "mrr10": 0.95
+      }
+    }
+  },
+  "auto_hints": {
+    "core": {
+      "B": {
+        "recall5": 0.49306,
+        "recall10": 0.55556,
+        "precision5": 0.15,
+        "mrr10": 0.47708
+      },
+      "C": {
+        "recall5": 0.61806,
+        "recall10": 0.63889,
+        "precision5": 0.19167,
+        "mrr10": 0.60764
+      },
+      "D": {
+        "recall5": 0.61806,
+        "recall10": 0.63889,
+        "precision5": 0.19167,
+        "mrr10": 0.60417
+      }
+    },
+    "general": {
+      "B": {
+        "recall5": 0.77652,
+        "recall10": 0.80303,
+        "precision5": 0.18182,
+        "mrr10": 0.82008
+      },
+      "C": {
+        "recall5": 0.82197,
+        "recall10": 0.84848,
+        "precision5": 0.19091,
+        "mrr10": 0.8428
+      },
+      "D": {
+        "recall5": 0.82197,
+        "recall10": 0.84848,
+        "precision5": 0.19091,
+        "mrr10": 0.86553
+      }
+    },
+    "synthetic": {
+      "B": {
+        "recall5": 0.36667,
+        "recall10": 0.5,
+        "precision5": 0.16,
+        "mrr10": 0.66667
+      },
+      "C": {
+        "recall5": 0.7,
+        "recall10": 0.75,
+        "precision5": 0.3,
+        "mrr10": 0.85
+      },
+      "D": {
+        "recall5": 0.65,
+        "recall10": 0.75,
+        "precision5": 0.28,
+        "mrr10": 0.9
+      }
+    }
+  }
+}

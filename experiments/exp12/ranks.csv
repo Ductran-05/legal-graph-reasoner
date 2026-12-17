@@ -1,0 +1,92 @@
+﻿Nhóm,ID,Điều tham chiếu,A,B,C,D,Đường dẫn lớp 1,Khái niệm,Quan hệ
+core,12861,174,3,3,1,1,290.1.c → 290.1 → 174,lừa đảo → fraud → 174,
+core,12861,341,1,1,2,2,,,
+core,12856,353,>10,>10,>10,>10,,,
+core,12856,175,>10,>10,>10,>10,,,
+core,12853,173,1,1,1,1,290.1.c → 290.1 → 173,trộm cắp → theft → 173,trộm cắp → theft → take → 173.4.a
+core,12853,178,2,2,2,2,391.1 → 391.1 → 178,,
+core,12451,175,1,1,1,1,174.1.b → 174.1.b → 175,vay tiền → loan → 175.1.a,vay tiền → loan → trust → 175
+general,12363,52,1,1,1,1,NQ/4.2 → NQ/4 → 52,nhiều lần → repeat → 52.1.g,có tính chất chuyên nghiệp → pro → aggravate → 52
+general,12352,52,1,1,1,1,NQ/4.4 → NQ/4.4 → 52.1.d,có tính chất côn đồ → violent → 52.1.d,có tính chất côn đồ → violent → aggravate → 52
+general,12349,52,1,1,1,1,NQ/4.5 → NQ/4 → 52,,
+general,12345,52,1,1,1,1,NQ/4.6 → NQ/4.6 → 52.1.e,,
+general,12344,52,1,1,1,1,NQ/4.12 → NQ/4.12 → 52.1.m,tăng nặng → aggravate → 52,
+general,12330,51,1,1,1,1,NQ/2 → NQ/2 → 51.1,giảm nhẹ → mitigate → 51,
+general,12328,51,1,1,1,1,NQ/2.12 → NQ/2.12 → 51.1.m,giảm nhẹ → mitigate → 51,
+general,12286,51,1,1,1,1,NQ/2.8.a → NQ/2.8 → 51.1.h,,
+general,12279,51,1,1,1,1,NQ/2.7 → NQ/2.7 → 51.1.g,giảm nhẹ → mitigate → 51,
+general,12278,51,1,1,1,1,NQ/2.6.b → NQ/2 → 51.1,giảm nhẹ → mitigate → 51,
+general,12277,51,1,1,1,1,NQ/3 → NQ/3 → 51.2,giảm nhẹ → mitigate → 51,
+general,12263,51,1,1,1,1,NQ/2.3 → NQ/2.3 → 51.1.c,,
+general,12262,51,1,1,1,1,NQ/2.1.b → NQ/2.1 → 51.1.a,giảm nhẹ → mitigate → 51,
+core,12167,173,1,1,1,1,290.1.a → 290.1 → 173,trộm cắp → theft → 173,trộm cắp → theft → take → 173.4.a
+general,12160,51,2,1,1,1,NQ/3 → NQ/3 → 51.2,giảm nhẹ → mitigate → 51,
+core,12083,170,>10,>10,>10,>10,,,
+core,12083,169,>10,>10,>10,>10,,,
+core,12083,155,>10,>10,>10,>10,,,
+core,12077,352,>10,>10,>10,>10,,,
+core,12077,353,9,4,4,4,213.1 → 213.1 → 353,,
+core,12077,175,>10,>10,>10,>10,,,
+core,11902,174,5,5,1,1,290.1.d → 290.1 → 174,lừa đảo → fraud → 174,lừa đảo → fraud → take → 174.4.a
+core,11896,174,>10,>10,>10,>10,,,
+core,11896,175,9,>10,>10,>10,389.1.c → 389.1.c → 175.4,,
+general,10465,65,1,3,3,3,,,
+general,10465,53,>10,>10,>10,>10,,,
+general,10465,52,>10,>10,>10,>10,,,
+general,10465,134,10,9,9,9,398.1 → 398.1 → 134,,
+general,9906,321,>10,>10,>10,>10,,,
+general,9906,70,1,1,1,1,69.1 → 69.1 → 70,,xóa án tích → clear → auto → 70
+general,8081,17,3,8,8,9,,,
+general,8081,54,>10,>10,>10,>10,,,
+general,8081,58,>10,>10,>10,>10,,,
+general,8017,17,>10,>10,2,2,,đồng phạm → joint → 17,
+core,7111,168,>10,>10,1,1,14.3 → 14.3 → 168,cướp → rob → 168,
+core,7108,168,>10,>10,>10,>10,,,
+general,7080,124,>10,>10,>10,>10,,,
+general,7080,17,1,3,1,1,,đồng phạm → joint → 17,
+core,6703,174,>10,>10,>10,>10,,,
+core,6503,174,>10,>10,9,2,290.1.a → 290.1 → 174,làm giả → deceit → 174.1,làm giả → deceit → fraud → 174
+core,6503,341,>10,>10,>10,>10,,,
+core,6484,175,1,1,1,1,174.1.b → 174.1.b → 175,lạm dụng tín nhiệm → trust → 175,
+general,6298,51,1,1,1,1,NQ/3.10 → NQ/3.10 → 51.2,giảm nhẹ → mitigate → 51,
+core,6213,174,1,1,1,1,290.1.d → 290.1 → 174,lừa đảo → fraud → 174,
+core,6393,52,1,1,1,1,NQ/4 → NQ/4 → 52,tăng nặng → aggravate → 52,
+core,6393,173,>10,6,2,2,290.1 → 290.1 → 173,trộm cắp → theft → 173,trộm cắp → theft → take → 173.4.a
+core,6396,173,2,2,1,1,290.1.c → 290.1 → 173,trộm cắp → theft → 173,trộm cắp → theft → take → 173.4.a
+core,6396,62,1,3,3,3,,,
+core,6390,174,>10,>10,>10,>10,,,
+general,6391,52,2,1,1,1,NQ/4 → NQ/4 → 52,tăng nặng → aggravate → 52,
+general,6391,11,>10,>10,>10,>10,,,
+core,5495,169,1,1,1,1,175.1 → 175.1 → 169,tiền chuộc → hostage → 169,
+core,5495,170,6,6,5,5,175.1 → 175.1 → 170,chiếm đoạt tài sản → take → 170.1,
+core,5108,175,1,1,1,1,172.1.b → 172.1.b → 175,,
+general,5106,141,>10,>10,>10,>10,,,
+general,5106,12,3,4,1,1,,14 tuổi → age → 12,14 tuổi → age → serious → 12.2
+general,5106,9,>10,>10,>10,>10,,,
+core,3697,174,1,1,1,1,290.1.d → 290.1 → 174,lừa đảo → fraud → 174,
+core,3697,175,3,3,2,2,172.1.b → 172.1.b → 175,thuê xe → loan → 175.1.a,thuê xe → loan → trust → 175
+core,1298,174,>10,>10,>10,>10,,,
+core,727,174,>10,>10,1,1,290.1.d → 290.1 → 174,lừa đảo → fraud → 174,lừa đảo → fraud → take → 174.4.a
+core,138,173,7,7,1,1,290.1 → 290.1 → 173,trộm cắp → theft → 173,trộm cắp → theft → take → 173.4.a
+core,138,51,>10,2,3,3,NQ/2.17.b → NQ/2 → 51.1,,
+synthetic,S01,17,>10,>10,3,3,,đồng bọn → joint → 17,
+synthetic,S01,173,>10,>10,2,2,290.1 → 290.1 → 173,lén lấy → theft → 173,lén lấy → theft → take → 173.1.a
+synthetic,S02,53,2,6,3,3,,tái phạm → recid → 53,
+synthetic,S02,173,>10,>10,2,1,172.1.b → 172.1.b → 173,trộm cắp → theft → 173,trộm cắp → theft → take → 173.4.a
+synthetic,S03,12,>10,>10,1,1,,15 tuổi → age → 12,15 tuổi → age → serious → 12.2
+synthetic,S03,171,>10,>10,2,2,172.1.b → 172.1.b → 171,giật túi → snatch → 171,
+synthetic,S04,174,>10,>10,>10,>10,,,
+synthetic,S04,51,2,1,1,1,NQ/2.2.d → NQ/2.2 → 51.1.b,giảm nhẹ → mitigate → 51,
+synthetic,S05,175,1,1,1,1,389.1.c → 389.1.c → 175.4,bỏ trốn → escape → 175.1.a,bỏ trốn → escape → trust → 175
+synthetic,S05,17,>10,>10,2,2,,đồng bọn → joint → 17,
+synthetic,S06,169,>10,>10,3,3,175.1 → 175.1 → 169,tiền chuộc → hostage → 169,tiền chuộc → hostage → take → 169
+synthetic,S06,52,1,1,1,1,NQ/4 → NQ/4 → 52,tăng nặng → aggravate → 52,
+synthetic,S07,170,>10,>10,2,2,12.2 → 12.2 → 170,dọa sẽ đánh → extort → 170,dọa sẽ đánh → extort → take → 170.1
+synthetic,S07,9,1,1,1,1,,mức độ nghiêm trọng → class → 9,mức độ nghiêm trọng → class → serious → 9.1.d
+synthetic,S08,69,4,6,2,2,,xóa án tích → clear → 69,
+synthetic,S08,70,9,4,3,3,72 → 72 → 70.2,tự động xóa án tích → auto → 70,
+synthetic,S08,71,1,1,1,1,73.3 → 73.3 → 71,,xóa án tích → clear → court → 71
+synthetic,S09,168,2,2,1,1,175.1.b → 175.1 → 168,dùng vũ lực → force → 168.1,dùng vũ lực → force → rob → 168
+synthetic,S09,17,>10,>10,3,2,,xúi giục → incite → 17.3,xúi giục → incite → joint → 17
+synthetic,S10,172,>10,10,2,2,175.1.a → 175.1 → 172,ngang nhiên lấy → open → 172,ngang nhiên lấy → open → take → 172
+synthetic,S10,51,1,1,1,1,NQ/3 → NQ/3 → 51.2,giảm nhẹ → mitigate → 51,

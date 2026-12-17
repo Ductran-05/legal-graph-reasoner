@@ -1,0 +1,571 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exp12 · Truy xuất điều luật</title>
+<style>
+body{font:16px/1.55 system-ui;color:#192b3a;background:#f7f7f3;margin:4% auto;max-width:1040px;padding:0 18px}h1{line-height:1.15;font-size:clamp(28px,4vw,44px);letter-spacing:-1px}small{letter-spacing:2px;color:#155e56}button{padding:10px 14px;border:1px solid #bacac8;border-radius:7px;background:white;font:inherit;margin:3px;cursor:pointer}button.active{color:white;background:#155e56}table{width:100%;border-collapse:collapse;background:white;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:9px;border-bottom:1px solid #dbe4dd}th{background:#e5eeea}.scroll{overflow:auto}mark{padding:3px;background:#b8ecd9;color:inherit}details{background:white;margin:7px 0;padding:12px;border-radius:6px}summary{cursor:pointer}summary strong{display:inline-block;min-width:95px}em{font-style:normal;color:#14695c;font-weight:600}p{max-width:850px}.bar{background:linear-gradient(to right,#b8ecd9 var(--p),transparent 0)}[hidden]{display:none}code{overflow-wrap:anywhere}</style>
+<small>EXP12 · 17/12/2026</small><h1>Lớp 2 giúp tìm thêm điều luật nào?</h1>
+<p>A dùng BM25. B thêm cấu trúc và dẫn chiếu. C thêm concept dùng chung và cách diễn đạt khác. D mở rộng qua một quan hệ. Tất cả xếp hạng trên 409 điều BLHS.</p>
+<button onclick="show(this)" data-key="core">24 câu sở hữu</button>
+<button onclick="show(this)" data-key="general">22 câu phần chung</button>
+<button onclick="show(this)" data-key="synthetic">10 câu tự thiết kế</button>
+<section id="core"><h2>24 câu sở hữu</h2><div class="scroll"><table><tr><th>Cấu hình<th>Recall@5<th>Recall@10<th>Precision@5<th>MRR@10</tr>
+<tr><td>A<td class="bar" style="--p:45.833%">45.8%<td class="bar" style="--p:53.471999999999994%">53.5%<td class="bar" style="--p:13.333%">13.3%<td class="bar" style="--p:48.187999999999995%">48.2%</tr>
+<tr><td>B<td class="bar" style="--p:49.306%">49.3%<td class="bar" style="--p:55.556000000000004%">55.6%<td class="bar" style="--p:15.0%">15.0%<td class="bar" style="--p:47.708%">47.7%</tr>
+<tr><td>C<td class="bar" style="--p:63.888999999999996%">63.9%<td class="bar" style="--p:65.972%">66.0%<td class="bar" style="--p:19.167%">19.2%<td class="bar" style="--p:64.005%">64.0%</tr>
+<tr><td>D<td class="bar" style="--p:65.972%">66.0%<td class="bar" style="--p:65.972%">66.0%<td class="bar" style="--p:20.0%">20.0%<td class="bar" style="--p:65.625%">65.6%</tr>
+</table></div><p>Chọn mã câu để xem thứ hạng. Màu xanh đánh dấu điều trong phiếu tham chiếu. Các đường dẫn giải thích điểm cộng, chưa xác nhận áp dụng pháp luật.</p>
+<details><summary><strong>12861</strong> Số điều khớp trong top 5 &nbsp; <em>2 → 2 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 174, 341</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>341</mark><td>342<td><mark>174</mark><td>27<td>368<td>290<td>340<td>253<td>369<td>28</tr>
+<tr><td>B<td><mark>341</mark><td>342<td><mark>174</mark><td>27<td>52<td>368<td>290<td>51<td>340<td>369</tr>
+<tr><td>C<td><mark>174</mark><td><mark>341</mark><td>342<td>175<td>27<td>173<td>172<td>52<td>368<td>169</tr>
+<tr><td>D<td><mark>174</mark><td><mark>341</mark><td>175<td>342<td>27<td>173<td>172<td>52<td>368<td>169</tr>
+</table></div>
+<p><b>Điều 174</b> · 174 · 290.1.c → 290.1 → 174 · lừa đảo → fraud → 174</p>
+<p><b>Điều 341</b> · 341</p>
+</details>
+<details><summary><strong>12856</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 0 → 0</em> &nbsp; · &nbsp; Tham chiếu 353, 175</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>217a<td>29<td>336<td>364<td>133<td>87<td>18<td>80<td>324<td>281</tr>
+<tr><td>B<td>217a<td>51<td>336<td>29<td>18<td>80<td>133<td>364<td>281<td>200</tr>
+<tr><td>C<td>217a<td>51<td>336<td>29<td>18<td>80<td>133<td>364<td>281<td>200</tr>
+<tr><td>D<td>217a<td>51<td>336<td>29<td>18<td>80<td>133<td>364<td>281<td>200</tr>
+</table></div>
+<p><b>Điều 353</b> · Ngoài top 10</p>
+<p><b>Điều 175</b> · Ngoài top 10</p>
+</details>
+<details><summary><strong>12853</strong> Số điều khớp trong top 5 &nbsp; <em>2 → 2 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 173, 178</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>173</mark><td><mark>178</mark><td>385<td>242<td>243<td>175<td>35<td>289<td>368<td>171</tr>
+<tr><td>B<td><mark>173</mark><td><mark>178</mark><td>243<td>242<td>385<td>175<td>289<td>27<td>51<td>171</tr>
+<tr><td>C<td><mark>173</mark><td><mark>178</mark><td>243<td>242<td>385<td>175<td>289<td>27<td>51<td>171</tr>
+<tr><td>D<td><mark>173</mark><td><mark>178</mark><td>175<td>243<td>242<td>385<td>289<td>172<td>27<td>51</tr>
+</table></div>
+<p><b>Điều 173</b> · 290.1.c → 290.1 → 173 · 173 · trộm cắp → theft → 173 · trộm cắp → theft → take → 173.4.a</p>
+<p><b>Điều 178</b> · 178 · 391.1 → 391.1 → 178</p>
+</details>
+<details><summary><strong>12451</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 175</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>175</mark><td>359<td>201<td>364<td>27<td>66<td>55<td>376<td>70<td>62</tr>
+<tr><td>B<td><mark>175</mark><td>27<td>55<td>201<td>71<td>51<td>70<td>359<td>63<td>56</tr>
+<tr><td>C<td><mark>175</mark><td>27<td>55<td>201<td>71<td>51<td>70<td>359<td>63<td>56</tr>
+<tr><td>D<td><mark>175</mark><td>27<td>55<td>201<td>71<td>51<td>70<td>359<td>63<td>56</tr>
+</table></div>
+<p><b>Điều 175</b> · 175.1.a · 174.1.b → 174.1.b → 175 · vay tiền → loan → 175.1.a · vay tiền → loan → trust → 175</p>
+</details>
+<details><summary><strong>12167</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 173</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>173</mark><td>200<td>358<td>63<td>354<td>175<td>6<td>10<td>27<td>369</tr>
+<tr><td>B<td><mark>173</mark><td>52<td>200<td>51<td>63<td>27<td>358<td>175<td>369<td>188</tr>
+<tr><td>C<td><mark>173</mark><td>52<td>200<td>51<td>63<td>27<td>358<td>175<td>369<td>188</tr>
+<tr><td>D<td><mark>173</mark><td>52<td>200<td>175<td>172<td>51<td>63<td>174<td>27<td>358</tr>
+</table></div>
+<p><b>Điều 173</b> · 290.1.a → 290.1 → 173 · 173 · trộm cắp → theft → 173 · trộm cắp → theft → take → 173.4.a</p>
+</details>
+<details><summary><strong>12083</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 0 → 0</em> &nbsp; · &nbsp; Tham chiếu 170, 169, 155</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>205<td>361<td>132<td>47<td>206<td>241<td>342<td>324<td>230<td>223</tr>
+<tr><td>B<td>205<td>361<td>132<td>47<td>51<td>342<td>241<td>206<td>380<td>324</tr>
+<tr><td>C<td>205<td>361<td>132<td>47<td>51<td>342<td>241<td>206<td>380<td>324</tr>
+<tr><td>D<td>205<td>361<td>132<td>47<td>51<td>342<td>241<td>206<td>380<td>324</tr>
+</table></div>
+<p><b>Điều 170</b> · Ngoài top 10</p>
+<p><b>Điều 169</b> · Ngoài top 10</p>
+<p><b>Điều 155</b> · Ngoài top 10</p>
+</details>
+<details><summary><strong>12077</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 352, 353, 175</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>48<td>16<td>176<td>247<td>47<td>354<td>86<td>364<td><mark>353</mark><td>110</tr>
+<tr><td>B<td>48<td>51<td>55<td><mark>353</mark><td>86<td>220<td>259<td>281<td>176<td>47</tr>
+<tr><td>C<td>48<td>51<td>55<td><mark>353</mark><td>86<td>220<td>259<td>281<td>176<td>174</tr>
+<tr><td>D<td>48<td>51<td>55<td><mark>353</mark><td>86<td>220<td>259<td>281<td>176<td>174</tr>
+</table></div>
+<p><b>Điều 352</b> · Ngoài top 10</p>
+<p><b>Điều 353</b> · 213.1 → 213.1 → 353 · 353.6</p>
+<p><b>Điều 175</b> · Ngoài top 10</p>
+</details>
+<details><summary><strong>11902</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 174</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>229<td>353<td>355<td>379<td><mark>174</mark><td>316<td>165<td>336<td>199<td>159</tr>
+<tr><td>B<td>353<td>355<td>229<td>379<td><mark>174</mark><td>316<td>159<td>224<td>165<td>51</tr>
+<tr><td>C<td><mark>174</mark><td>353<td>355<td>229<td>379<td>316<td>159<td>224<td>165<td>51</tr>
+<tr><td>D<td><mark>174</mark><td>353<td>355<td>229<td>379<td>316<td>159<td>224<td>165<td>51</tr>
+</table></div>
+<p><b>Điều 174</b> · 290.1.d → 290.1 → 174 · 174 · lừa đảo → fraud → 174 · lừa đảo → fraud → take → 174.4.a</p>
+</details>
+<details><summary><strong>11896</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 0 → 0</em> &nbsp; · &nbsp; Tham chiếu 174, 175</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>290<td>113<td>150<td>151<td>364<td>301<td>354<td>112<td><mark>175</mark><td>300</tr>
+<tr><td>B<td>290<td>113<td>150<td>151<td>112<td>354<td>299<td>364<td>301<td>348</tr>
+<tr><td>C<td>290<td>113<td>150<td>151<td>112<td>354<td>299<td>364<td>301<td>348</tr>
+<tr><td>D<td>290<td>113<td>150<td>151<td>112<td>354<td>299<td>364<td>301<td>348</tr>
+</table></div>
+<p><b>Điều 174</b> · Ngoài top 10</p>
+<p><b>Điều 175</b> · 389.1.c → 389.1.c → 175.4 · 175.1.b</p>
+</details>
+<details><summary><strong>7111</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 168</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>75<td>2<td>392<td>23<td>17<td>12<td>20<td>24<td>76<td>19</tr>
+<tr><td>B<td>75<td>2<td>52<td>51<td>76<td>392<td>12<td>23<td>17<td>24</tr>
+<tr><td>C<td><mark>168</mark><td>75<td>2<td>52<td>170<td>51<td>76<td>392<td>12<td>172</tr>
+<tr><td>D<td><mark>168</mark><td>75<td>2<td>52<td>170<td>51<td>76<td>392<td>12<td>172</tr>
+</table></div>
+<p><b>Điều 168</b> · 14.3 → 14.3 → 168 · 168.1 · cướp → rob → 168</p>
+</details>
+<details><summary><strong>7108</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 0 → 0</em> &nbsp; · &nbsp; Tham chiếu 168</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>75<td>392<td>2<td>17<td>12<td>23<td>20<td>24<td>76<td>21</tr>
+<tr><td>B<td>75<td>51<td>52<td>2<td>392<td>76<td>12<td>17<td>27<td>23</tr>
+<tr><td>C<td>75<td>51<td>52<td>2<td>392<td>76<td>12<td>17<td>27<td>23</tr>
+<tr><td>D<td>75<td>51<td>52<td>2<td>392<td>76<td>12<td>17<td>27<td>23</tr>
+</table></div>
+<p><b>Điều 168</b> · Ngoài top 10</p>
+</details>
+<details><summary><strong>6703</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 0 → 0</em> &nbsp; · &nbsp; Tham chiếu 174</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>359<td>182<td>322<td>51<td>23<td>183<td>321<td>206<td>63<td>159</tr>
+<tr><td>B<td>51<td>359<td>322<td>182<td>23<td>321<td>63<td>183<td>52<td>206</tr>
+<tr><td>C<td>51<td>175<td>359<td>322<td>182<td>23<td>321<td>63<td>183<td>52</tr>
+<tr><td>D<td>175<td>51<td>359<td>322<td>182<td>23<td>321<td>63<td>183<td>52</tr>
+</table></div>
+<p><b>Điều 174</b> · Ngoài top 10</p>
+</details>
+<details><summary><strong>6503</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 0 → 1</em> &nbsp; · &nbsp; Tham chiếu 174, 341</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>206<td>290<td>224<td>110<td>217<td>220<td>210<td>364<td>82<td>84</tr>
+<tr><td>B<td>51<td>206<td>224<td>290<td>110<td>217<td>220<td>210<td>281<td>52</tr>
+<tr><td>C<td>51<td>206<td>224<td>290<td>110<td>217<td>220<td>210<td><mark>174</mark><td>281</tr>
+<tr><td>D<td>51<td><mark>174</mark><td>206<td>224<td>175<td>290<td>110<td>217<td>220<td>210</tr>
+</table></div>
+<p><b>Điều 174</b> · 174.1.b · 290.1.a → 290.1 → 174 · làm giả → deceit → 174.1 · làm giả → deceit → fraud → 174</p>
+<p><b>Điều 341</b> · Ngoài top 10</p>
+</details>
+<details><summary><strong>6484</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 175</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>175</mark><td>355<td>369<td>416<td>290<td>216<td>374<td>172<td>426<td>233</tr>
+<tr><td>B<td><mark>175</mark><td>355<td>51<td>52<td>369<td>290<td>416<td>174<td>172<td>374</tr>
+<tr><td>C<td><mark>175</mark><td>174<td>172<td>169<td>173<td>355<td>51<td>168<td>170<td>52</tr>
+<tr><td>D<td><mark>175</mark><td>174<td>172<td>169<td>173<td>355<td>51<td>168<td>170<td>52</tr>
+</table></div>
+<p><b>Điều 175</b> · 175 · 174.1.b → 174.1.b → 175 · lạm dụng tín nhiệm → trust → 175</p>
+</details>
+<details><summary><strong>6213</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 174</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>174</mark><td>24<td>290<td>175<td>168<td>169<td>170<td>171<td>172<td>173</tr>
+<tr><td>B<td><mark>174</mark><td>51<td>24<td>290<td>173<td>172<td>169<td>355<td>175<td>353</tr>
+<tr><td>C<td><mark>174</mark><td>173<td>172<td>169<td>175<td>170<td>168<td>51<td>24<td>290</tr>
+<tr><td>D<td><mark>174</mark><td>173<td>172<td>169<td>175<td>170<td>168<td>51<td>24<td>290</tr>
+</table></div>
+<p><b>Điều 174</b> · 174 · 290.1.d → 290.1 → 174 · lừa đảo → fraud → 174</p>
+</details>
+<details><summary><strong>6393</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 52, 173</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>52</mark><td>85<td>365<td>50<td>51<td>84<td>150<td>151<td>152<td>153</tr>
+<tr><td>B<td><mark>52</mark><td>51<td>85<td>365<td>84<td><mark>173</mark><td>322<td>168<td>321<td>174</tr>
+<tr><td>C<td><mark>52</mark><td><mark>173</mark><td>51<td>85<td>168<td>174<td>169<td>170<td>171<td>175</tr>
+<tr><td>D<td><mark>52</mark><td><mark>173</mark><td>51<td>85<td>168<td>174<td>169<td>170<td>175<td>171</tr>
+</table></div>
+<p><b>Điều 52</b> · 52.1 · NQ/4 → NQ/4 → 52 · tăng nặng → aggravate → 52</p>
+<p><b>Điều 173</b> · 290.1 → 290.1 → 173 · 173.2.b · trộm cắp → theft → 173 · trộm cắp → theft → take → 173.4.a</p>
+</details>
+<details><summary><strong>6396</strong> Số điều khớp trong top 5 &nbsp; <em>2 → 2 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 173, 62</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>62</mark><td><mark>173</mark><td>63<td>67<td>73<td>56<td>110<td>68<td>64<td>87</tr>
+<tr><td>B<td>67<td><mark>173</mark><td><mark>62</mark><td>63<td>56<td>51<td>52<td>73<td>110<td>68</tr>
+<tr><td>C<td><mark>173</mark><td>67<td><mark>62</mark><td>63<td>56<td>51<td>52<td>73<td>110<td>68</tr>
+<tr><td>D<td><mark>173</mark><td>67<td><mark>62</mark><td>63<td>56<td>51<td>52<td>73<td>110<td>68</tr>
+</table></div>
+<p><b>Điều 173</b> · 173 · 290.1.c → 290.1 → 173 · trộm cắp → theft → 173 · trộm cắp → theft → take → 173.4.a</p>
+<p><b>Điều 62</b> · 62.3</p>
+</details>
+<details><summary><strong>6390</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 0 → 0</em> &nbsp; · &nbsp; Tham chiếu 174</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>192<td>193<td>194<td>195<td>210<td>317<td>322<td>202<td>265<td>310</tr>
+<tr><td>B<td>195<td>193<td>194<td>51<td>210<td>192<td>322<td>265<td>317<td>202</tr>
+<tr><td>C<td>195<td>193<td>194<td>51<td>210<td>192<td>322<td>265<td>317<td>202</tr>
+<tr><td>D<td>195<td>193<td>194<td>51<td>210<td>192<td>322<td>265<td>317<td>202</tr>
+</table></div>
+<p><b>Điều 174</b> · Ngoài top 10</p>
+</details>
+<details><summary><strong>5495</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 169, 170</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>169</mark><td>172<td>290<td>301<td>217<td><mark>170</mark><td>174<td>175<td>282<td>221</tr>
+<tr><td>B<td><mark>169</mark><td>172<td>290<td>301<td>174<td><mark>170</mark><td>173<td>217<td>51<td>175</tr>
+<tr><td>C<td><mark>169</mark><td>168<td>172<td>174<td><mark>170</mark><td>173<td>175<td>290<td>301<td>217</tr>
+<tr><td>D<td><mark>169</mark><td>168<td>172<td>174<td><mark>170</mark><td>173<td>175<td>290<td>301<td>217</tr>
+</table></div>
+<p><b>Điều 169</b> · 169 · 175.1 → 175.1 → 169 · tiền chuộc → hostage → 169</p>
+<p><b>Điều 170</b> · 170.1 · 175.1 → 175.1 → 170 · chiếm đoạt tài sản → take → 170.1</p>
+</details>
+<details><summary><strong>5108</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 175</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>175</mark><td>256a<td>46<td>48<td>27<td>47<td>221<td>60<td>200<td>210</tr>
+<tr><td>B<td><mark>175</mark><td>256a<td>48<td>27<td>46<td>47<td>51<td>221<td>200<td>210</tr>
+<tr><td>C<td><mark>175</mark><td>256a<td>48<td>27<td>46<td>47<td>51<td>221<td>200<td>210</tr>
+<tr><td>D<td><mark>175</mark><td>256a<td>48<td>27<td>46<td>47<td>51<td>221<td>200<td>210</tr>
+</table></div>
+<p><b>Điều 175</b> · 175.1.b · 172.1.b → 172.1.b → 175</p>
+</details>
+<details><summary><strong>3697</strong> Số điều khớp trong top 5 &nbsp; <em>2 → 2 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 174, 175</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>174</mark><td>290<td><mark>175</mark><td>172<td>48<td>282<td>169<td>168<td>170<td>171</tr>
+<tr><td>B<td><mark>174</mark><td>290<td><mark>175</mark><td>172<td>173<td>169<td>170<td>168<td>171<td>48</tr>
+<tr><td>C<td><mark>174</mark><td><mark>175</mark><td>172<td>173<td>169<td>290<td>170<td>168<td>171<td>48</tr>
+<tr><td>D<td><mark>174</mark><td><mark>175</mark><td>172<td>173<td>169<td>290<td>170<td>168<td>171<td>48</tr>
+</table></div>
+<p><b>Điều 174</b> · 174 · 290.1.d → 290.1 → 174 · lừa đảo → fraud → 174</p>
+<p><b>Điều 175</b> · 175.1.a · 172.1.b → 172.1.b → 175 · thuê xe → loan → 175.1.a · thuê xe → loan → trust → 175</p>
+</details>
+<details><summary><strong>1298</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 0 → 0</em> &nbsp; · &nbsp; Tham chiếu 174</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>364<td>80<td>200<td>175<td>11<td>5<td>10<td>324<td>213<td>374</tr>
+<tr><td>B<td>51<td>80<td>364<td>200<td>175<td>290<td>5<td>11<td>52<td>213</tr>
+<tr><td>C<td>51<td>80<td>364<td>200<td>175<td>290<td>5<td>11<td>52<td>213</tr>
+<tr><td>D<td>51<td>80<td>364<td>200<td>175<td>290<td>5<td>11<td>52<td>213</tr>
+</table></div>
+<p><b>Điều 174</b> · Ngoài top 10</p>
+</details>
+<details><summary><strong>727</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 174</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>211<td>288<td>324<td>21<td>253<td>22<td>49<td>18<td>26<td>290</tr>
+<tr><td>B<td>51<td>211<td>52<td>288<td>21<td>324<td>290<td>253<td>18<td>56</tr>
+<tr><td>C<td><mark>174</mark><td>51<td>211<td>52<td>288<td>21<td>324<td>290<td>253<td>18</tr>
+<tr><td>D<td><mark>174</mark><td>51<td>211<td>52<td>288<td>21<td>324<td>290<td>253<td>18</tr>
+</table></div>
+<p><b>Điều 174</b> · 290.1.d → 290.1 → 174 · 174 · lừa đảo → fraud → 174 · lừa đảo → fraud → take → 174.4.a</p>
+</details>
+<details><summary><strong>138</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 1 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 173, 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>374<td>134<td>364<td>123<td>46<td>48<td><mark>173</mark><td>175<td>400<td>377</tr>
+<tr><td>B<td>134<td><mark>51</mark><td>374<td>123<td>364<td>48<td><mark>173</mark><td>46<td>52<td>175</tr>
+<tr><td>C<td><mark>173</mark><td>134<td><mark>51</mark><td>374<td>123<td>364<td>48<td>46<td>52<td>175</tr>
+<tr><td>D<td><mark>173</mark><td>134<td><mark>51</mark><td>374<td>123<td>364<td>48<td>175<td>46<td>52</tr>
+</table></div>
+<p><b>Điều 173</b> · 173 · 290.1 → 290.1 → 173 · trộm cắp → theft → 173 · trộm cắp → theft → take → 173.4.a</p>
+<p><b>Điều 51</b> · NQ/2.17.b → NQ/2 → 51.1 · 51.1.e</p>
+</details>
+</section>
+<section id="general"><h2>22 câu phần chung</h2><div class="scroll"><table><tr><th>Cấu hình<th>Recall@5<th>Recall@10<th>Precision@5<th>MRR@10</tr>
+<tr><td>A<td class="bar" style="--p:79.167%">79.2%<td class="bar" style="--p:80.303%">80.3%<td class="bar" style="--p:19.091%">19.1%<td class="bar" style="--p:84.848%">84.8%</tr>
+<tr><td>B<td class="bar" style="--p:77.652%">77.7%<td class="bar" style="--p:80.303%">80.3%<td class="bar" style="--p:18.182000000000002%">18.2%<td class="bar" style="--p:82.00800000000001%">82.0%</tr>
+<tr><td>C<td class="bar" style="--p:82.197%">82.2%<td class="bar" style="--p:84.848%">84.8%<td class="bar" style="--p:19.091%">19.1%<td class="bar" style="--p:90.72%">90.7%</tr>
+<tr><td>D<td class="bar" style="--p:82.197%">82.2%<td class="bar" style="--p:84.848%">84.8%<td class="bar" style="--p:19.091%">19.1%<td class="bar" style="--p:90.657%">90.7%</tr>
+</table></div><p>Chọn mã câu để xem thứ hạng. Màu xanh đánh dấu điều trong phiếu tham chiếu. Các đường dẫn giải thích điểm cộng, chưa xác nhận áp dụng pháp luật.</p>
+<details><summary><strong>12363</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 52</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>52</mark><td>365<td>150<td>151<td>152<td>153<td>154<td>168<td>169<td>170</tr>
+<tr><td>B<td><mark>52</mark><td>365<td>173<td>322<td>174<td>153<td>290<td>193<td>194<td>195</tr>
+<tr><td>C<td><mark>52</mark><td>173<td>174<td>168<td>169<td>170<td>171<td>175<td>365<td>322</tr>
+<tr><td>D<td><mark>52</mark><td>173<td>174<td>168<td>169<td>170<td>175<td>171<td>365<td>322</tr>
+</table></div>
+<p><b>Điều 52</b> · 52.1.b · NQ/4.2 → NQ/4 → 52 · nhiều lần → repeat → 52.1.g · có tính chất chuyên nghiệp → pro → aggravate → 52</p>
+</details>
+<details><summary><strong>12352</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 52</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>52</mark><td>123<td>134<td>365<td>69<td>9<td>3<td>268<td>141<td>142</tr>
+<tr><td>B<td><mark>52</mark><td>134<td>123<td>365<td>51<td>69<td>322<td>9<td>142<td>145</tr>
+<tr><td>C<td><mark>52</mark><td>134<td>123<td>365<td>51<td>69<td>322<td>9<td>142<td>145</tr>
+<tr><td>D<td><mark>52</mark><td>134<td>123<td>365<td>51<td>69<td>322<td>9<td>142<td>145</tr>
+</table></div>
+<p><b>Điều 52</b> · 52.1.d · NQ/4.4 → NQ/4.4 → 52.1.d · có tính chất côn đồ → violent → 52.1.d · có tính chất côn đồ → violent → aggravate → 52</p>
+</details>
+<details><summary><strong>12349</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 52</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>52</mark><td>123<td>150<td>151<td>156<td>319<td>350<td>257<td>258<td>230</tr>
+<tr><td>B<td><mark>52</mark><td>123<td>156<td>150<td>151<td>319<td>350<td>257<td>258<td>51</tr>
+<tr><td>C<td><mark>52</mark><td>123<td>156<td>150<td>151<td>319<td>350<td>257<td>258<td>51</tr>
+<tr><td>D<td><mark>52</mark><td>123<td>156<td>150<td>151<td>319<td>350<td>257<td>258<td>51</tr>
+</table></div>
+<p><b>Điều 52</b> · 52.1.đ · NQ/4.5 → NQ/4 → 52</p>
+</details>
+<details><summary><strong>12345</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 52</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>52</mark><td>85<td>15<td>376<td>369<td>381<td>378<td>379<td>47<td>51</tr>
+<tr><td>B<td><mark>52</mark><td>51<td>85<td>376<td>15<td>369<td>381<td>378<td>379<td>47</tr>
+<tr><td>C<td><mark>52</mark><td>51<td>85<td>376<td>15<td>369<td>381<td>378<td>379<td>47</tr>
+<tr><td>D<td><mark>52</mark><td>51<td>85<td>376<td>15<td>369<td>381<td>378<td>379<td>47</tr>
+</table></div>
+<p><b>Điều 52</b> · NQ/4.6 → NQ/4.6 → 52.1.e · 52.1.e</p>
+</details>
+<details><summary><strong>12344</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 52</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>52</mark><td>213<td>214<td>215<td>217<td>218<td>219<td>220<td>221<td>222</tr>
+<tr><td>B<td><mark>52</mark><td>51<td>85<td>380<td>224<td>219<td>220<td>324<td>213<td>217</tr>
+<tr><td>C<td><mark>52</mark><td>51<td>174<td>85<td>380<td>224<td>219<td>220<td>173<td>324</tr>
+<tr><td>D<td><mark>52</mark><td>51<td>174<td>85<td>380<td>224<td>219<td>220<td>173<td>324</tr>
+</table></div>
+<p><b>Điều 52</b> · NQ/4.12 → NQ/4.12 → 52.1.m · 52.1.m · tăng nặng → aggravate → 52</p>
+</details>
+<details><summary><strong>12330</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>51</mark><td>84<td>54<td>2<td>75<td>27<td>50<td>7<td>14<td>52</tr>
+<tr><td>B<td><mark>51</mark><td>52<td>84<td>54<td>27<td>2<td>75<td>76<td>7<td>14</tr>
+<tr><td>C<td><mark>51</mark><td>52<td>84<td>54<td>27<td>2<td>75<td>76<td>7<td>14</tr>
+<tr><td>D<td><mark>51</mark><td>52<td>84<td>54<td>27<td>2<td>75<td>76<td>7<td>14</tr>
+</table></div>
+<p><b>Điều 51</b> · NQ/2 → NQ/2 → 51.1 · 51 · giảm nhẹ → mitigate → 51</p>
+</details>
+<details><summary><strong>12328</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>51</mark><td>84<td>7<td>52<td>85<td>27<td>368<td>50<td>75<td>108</tr>
+<tr><td>B<td><mark>51</mark><td>84<td>52<td>7<td>27<td>85<td>368<td>75<td>50<td>369</tr>
+<tr><td>C<td><mark>51</mark><td>84<td>52<td>7<td>27<td>85<td>368<td>75<td>50<td>369</tr>
+<tr><td>D<td><mark>51</mark><td>84<td>52<td>7<td>27<td>85<td>368<td>75<td>50<td>369</tr>
+</table></div>
+<p><b>Điều 51</b> · 51 · NQ/2.12 → NQ/2.12 → 51.1.m · giảm nhẹ → mitigate → 51</p>
+</details>
+<details><summary><strong>12286</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>51</mark><td>84<td>243<td>364<td>24<td>322<td>53<td>179<td>266<td>178</tr>
+<tr><td>B<td><mark>51</mark><td>84<td>52<td>243<td>322<td>364<td>24<td>178<td>179<td>53</tr>
+<tr><td>C<td><mark>51</mark><td>173<td>84<td>52<td>243<td>322<td>364<td>24<td>178<td>179</tr>
+<tr><td>D<td><mark>51</mark><td>173<td>84<td>52<td>243<td>322<td>364<td>24<td>178<td>179</tr>
+</table></div>
+<p><b>Điều 51</b> · NQ/2.8.a → NQ/2.8 → 51.1.h · 51.1.h</p>
+</details>
+<details><summary><strong>12279</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>51</mark><td>62<td>84<td>188<td>377<td>157<td>52<td>85<td>34<td>173</tr>
+<tr><td>B<td><mark>51</mark><td>52<td>84<td>188<td>62<td>377<td>173<td>157<td>85<td>27</tr>
+<tr><td>C<td><mark>51</mark><td>173<td>52<td>84<td>188<td>62<td>377<td>157<td>85<td>27</tr>
+<tr><td>D<td><mark>51</mark><td>173<td>52<td>84<td>188<td>62<td>175<td>377<td>157<td>85</tr>
+</table></div>
+<p><b>Điều 51</b> · NQ/2.7 → NQ/2.7 → 51.1.g · 51.1.g · giảm nhẹ → mitigate → 51</p>
+</details>
+<details><summary><strong>12278</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>51</mark><td>84<td>83<td>125<td>140<td>146<td>147<td>149<td>155<td>156</tr>
+<tr><td>B<td><mark>51</mark><td>84<td>52<td>83<td>125<td>368<td>155<td>156<td>135<td>185</tr>
+<tr><td>C<td><mark>51</mark><td>84<td>52<td>83<td>125<td>368<td>155<td>156<td>135<td>185</tr>
+<tr><td>D<td><mark>51</mark><td>84<td>52<td>83<td>125<td>368<td>155<td>156<td>135<td>185</tr>
+</table></div>
+<p><b>Điều 51</b> · NQ/2.6.b → NQ/2 → 51.1 · 51.1.e · giảm nhẹ → mitigate → 51</p>
+</details>
+<details><summary><strong>12277</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>51</mark><td>23<td>84<td>54<td>7<td>50<td>108<td>2<td>27<td>75</tr>
+<tr><td>B<td><mark>51</mark><td>23<td>52<td>84<td>54<td>7<td>27<td>50<td>108<td>2</tr>
+<tr><td>C<td><mark>51</mark><td>23<td>52<td>84<td>54<td>7<td>27<td>50<td>108<td>2</tr>
+<tr><td>D<td><mark>51</mark><td>23<td>52<td>84<td>54<td>7<td>27<td>50<td>108<td>2</tr>
+</table></div>
+<p><b>Điều 51</b> · NQ/3 → NQ/3 → 51.2 · 51.1.d · giảm nhẹ → mitigate → 51</p>
+</details>
+<details><summary><strong>12263</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>51</mark><td>22<td>126<td>136<td>374<td>113<td>63<td>299<td>327<td>146</tr>
+<tr><td>B<td><mark>51</mark><td>22<td>126<td>136<td>52<td>374<td>63<td>55<td>113<td>134</tr>
+<tr><td>C<td><mark>51</mark><td>52<td>168<td>22<td>126<td>136<td>374<td>63<td>55<td>113</tr>
+<tr><td>D<td><mark>51</mark><td>52<td>168<td>22<td>126<td>136<td>374<td>169<td>63<td>55</tr>
+</table></div>
+<p><b>Điều 51</b> · NQ/2.3 → NQ/2.3 → 51.1.c · 51.1.c</p>
+</details>
+<details><summary><strong>12262</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>51</mark><td>84<td>390<td>7<td>28<td>34<td>329<td>27<td>85<td>108</tr>
+<tr><td>B<td><mark>51</mark><td>84<td>52<td>390<td>27<td>281<td>7<td>28<td>85<td>145</tr>
+<tr><td>C<td><mark>51</mark><td>84<td>52<td>390<td>27<td>281<td>7<td>28<td>85<td>145</tr>
+<tr><td>D<td><mark>51</mark><td>84<td>52<td>390<td>27<td>281<td>7<td>28<td>85<td>145</tr>
+</table></div>
+<p><b>Điều 51</b> · NQ/2.1.b → NQ/2.1 → 51.1.a · 51.1.a · giảm nhẹ → mitigate → 51</p>
+</details>
+<details><summary><strong>12160</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>84<td><mark>51</mark><td>50<td>54<td>83<td>29<td>58<td>52<td>85<td>71</tr>
+<tr><td>B<td><mark>51</mark><td>52<td>84<td>50<td>54<td>29<td>83<td>71<td>58<td>56</tr>
+<tr><td>C<td><mark>51</mark><td>52<td>84<td>50<td>54<td>29<td>83<td>71<td>58<td>56</tr>
+<tr><td>D<td><mark>51</mark><td>52<td>84<td>50<td>54<td>29<td>83<td>71<td>58<td>56</tr>
+</table></div>
+<p><b>Điều 51</b> · NQ/3 → NQ/3 → 51.2 · 51.3 · giảm nhẹ → mitigate → 51</p>
+</details>
+<details><summary><strong>10465</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 65, 53, 52, 134</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>65</mark><td>71<td>70<td>44<td>40<td>63<td>66<td>73<td>67<td><mark>134</mark></tr>
+<tr><td>B<td>71<td>70<td><mark>65</mark><td>40<td>44<td>56<td>63<td>51<td><mark>134</mark><td>67</tr>
+<tr><td>C<td>71<td>70<td><mark>65</mark><td>40<td>44<td>56<td>63<td>51<td><mark>134</mark><td>67</tr>
+<tr><td>D<td>71<td>70<td><mark>65</mark><td>40<td>44<td>56<td>63<td>51<td><mark>134</mark><td>67</tr>
+</table></div>
+<p><b>Điều 65</b> · 65.5</p>
+<p><b>Điều 53</b> · Ngoài top 10</p>
+<p><b>Điều 52</b> · Ngoài top 10</p>
+<p><b>Điều 134</b> · 134 · 398.1 → 398.1 → 134</p>
+</details>
+<details><summary><strong>9906</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 321, 70</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>70</mark><td>66<td>3<td>71<td>73<td>89<td>316<td>53<td>198<td>202</tr>
+<tr><td>B<td><mark>70</mark><td>71<td>66<td>73<td>3<td>51<td>286<td>63<td>89<td>56</tr>
+<tr><td>C<td><mark>70</mark><td>69<td>71<td>66<td>73<td>53<td>3<td>174<td>51<td>172</tr>
+<tr><td>D<td><mark>70</mark><td>71<td>69<td>53<td>66<td>73<td>3<td>174<td>51<td>172</tr>
+</table></div>
+<p><b>Điều 321</b> · Ngoài top 10</p>
+<p><b>Điều 70</b> · 69.1 → 69.1 → 70 · 70.4 · xóa án tích → clear → auto → 70</p>
+</details>
+<details><summary><strong>8081</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 0 → 0 → 0</em> &nbsp; · &nbsp; Tham chiếu 17, 54, 58</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>75<td>2<td><mark>17</mark><td>392<td>12<td>23<td>24<td>20<td>21<td>76</tr>
+<tr><td>B<td>75<td>51<td>2<td>12<td>52<td>76<td>392<td><mark>17</mark><td>27<td>24</tr>
+<tr><td>C<td>75<td>51<td>2<td>12<td>52<td>76<td>392<td><mark>17</mark><td>27<td>24</tr>
+<tr><td>D<td>75<td>175<td>51<td>2<td>12<td>52<td>76<td>392<td><mark>17</mark><td>27</tr>
+</table></div>
+<p><b>Điều 17</b> · 17.4</p>
+<p><b>Điều 54</b> · Ngoài top 10</p>
+<p><b>Điều 58</b> · Ngoài top 10</p>
+</details>
+<details><summary><strong>8017</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 17</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>174<td>290<td>291<td>324<td>211<td>286<td>287<td>289<td>47<td>172</tr>
+<tr><td>B<td>174<td>290<td>291<td>324<td>286<td>289<td>211<td>51<td>287<td>172</tr>
+<tr><td>C<td>174<td><mark>17</mark><td>290<td>172<td>173<td>175<td>169<td>170<td>168<td>291</tr>
+<tr><td>D<td>174<td><mark>17</mark><td>290<td>172<td>173<td>175<td>169<td>170<td>168<td>291</tr>
+</table></div>
+<p><b>Điều 17</b> · 17.1 · đồng phạm → joint → 17</p>
+</details>
+<details><summary><strong>7080</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 124, 17</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>17</mark><td>2<td>21<td>24<td>75<td>18<td>23<td>392<td>19<td>12</tr>
+<tr><td>B<td>51<td>52<td><mark>17</mark><td>2<td>75<td>18<td>21<td>27<td>76<td>24</tr>
+<tr><td>C<td><mark>17</mark><td>51<td>52<td>2<td>75<td>18<td>21<td>27<td>76<td>24</tr>
+<tr><td>D<td><mark>17</mark><td>51<td>52<td>2<td>75<td>18<td>21<td>27<td>76<td>24</tr>
+</table></div>
+<p><b>Điều 124</b> · Ngoài top 10</p>
+<p><b>Điều 17</b> · 17.4 · đồng phạm → joint → 17</p>
+</details>
+<details><summary><strong>6298</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>51</mark><td>84<td>108<td>134<td>34<td>52<td>85<td>135<td>364<td>54</tr>
+<tr><td>B<td><mark>51</mark><td>84<td>52<td>134<td>108<td>85<td>54<td>110<td>34<td>135</tr>
+<tr><td>C<td><mark>51</mark><td>84<td>52<td>134<td>108<td>85<td>54<td>110<td>34<td>135</tr>
+<tr><td>D<td><mark>51</mark><td>84<td>52<td>134<td>108<td>85<td>54<td>110<td>34<td>135</tr>
+</table></div>
+<p><b>Điều 51</b> · NQ/3.10 → NQ/3.10 → 51.2 · 51.1 · giảm nhẹ → mitigate → 51</p>
+</details>
+<details><summary><strong>6391</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 52, 11</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>260<td><mark>52</mark><td>85<td>264<td>263<td>267<td>272<td>19<td>7<td>58</tr>
+<tr><td>B<td><mark>52</mark><td>260<td>51<td>85<td>264<td>263<td>272<td>267<td>19<td>27</tr>
+<tr><td>C<td><mark>52</mark><td>260<td>51<td>85<td>264<td>263<td>272<td>267<td>19<td>27</tr>
+<tr><td>D<td><mark>52</mark><td>260<td>51<td>85<td>264<td>263<td>272<td>267<td>19<td>27</tr>
+</table></div>
+<p><b>Điều 52</b> · NQ/4 → NQ/4 → 52 · 52.1 · tăng nặng → aggravate → 52</p>
+<p><b>Điều 11</b> · Ngoài top 10</p>
+</details>
+<details><summary><strong>5106</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 141, 12, 9</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>145<td>14<td><mark>12</mark><td>17<td>20<td>142<td>327<td>328<td>329<td>144</tr>
+<tr><td>B<td>145<td>14<td>144<td><mark>12</mark><td>142<td>52<td>17<td>20<td>21<td>327</tr>
+<tr><td>C<td><mark>12</mark><td>145<td>14<td>144<td>142<td>52<td>17<td>20<td>21<td>327</tr>
+<tr><td>D<td><mark>12</mark><td>145<td>14<td>144<td>142<td>52<td>17<td>20<td>21<td>327</tr>
+</table></div>
+<p><b>Điều 141</b> · Ngoài top 10</p>
+<p><b>Điều 12</b> · 12.1 · 14 tuổi → age → 12 · 14 tuổi → age → serious → 12.2</p>
+<p><b>Điều 9</b> · Ngoài top 10</p>
+</details>
+</section>
+<section id="synthetic"><h2>10 câu tự thiết kế</h2><div class="scroll"><table><tr><th>Cấu hình<th>Recall@5<th>Recall@10<th>Precision@5<th>MRR@10</tr>
+<tr><td>A<td class="bar" style="--p:41.667%">41.7%<td class="bar" style="--p:45.0%">45.0%<td class="bar" style="--p:18.0%">18.0%<td class="bar" style="--p:65.0%">65.0%</tr>
+<tr><td>B<td class="bar" style="--p:36.667%">36.7%<td class="bar" style="--p:50.0%">50.0%<td class="bar" style="--p:16.0%">16.0%<td class="bar" style="--p:66.667%">66.7%</tr>
+<tr><td>C<td class="bar" style="--p:95.0%">95.0%<td class="bar" style="--p:95.0%">95.0%<td class="bar" style="--p:40.0%">40.0%<td class="bar" style="--p:90.0%">90.0%</tr>
+<tr><td>D<td class="bar" style="--p:95.0%">95.0%<td class="bar" style="--p:95.0%">95.0%<td class="bar" style="--p:40.0%">40.0%<td class="bar" style="--p:95.0%">95.0%</tr>
+</table></div><p>Chọn mã câu để xem thứ hạng. Màu xanh đánh dấu điều trong phiếu tham chiếu. Các đường dẫn giải thích điểm cộng, chưa xác nhận áp dụng pháp luật.</p>
+<details><summary><strong>S01</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 17, 173</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>230<td>307<td>231<td>364<td>322<td>347<td>22<td>346<td>317<td>308</tr>
+<tr><td>B<td>230<td>307<td>52<td>322<td>231<td>51<td>308<td>364<td>306<td>178</tr>
+<tr><td>C<td>230<td><mark>173</mark><td><mark>17</mark><td>307<td>52<td>322<td>231<td>51<td>308<td>364</tr>
+<tr><td>D<td>230<td><mark>173</mark><td><mark>17</mark><td>307<td>52<td>322<td>231<td>51<td>308<td>364</tr>
+</table></div>
+<p><b>Điều 17</b> · 17.4 · đồng bọn → joint → 17</p>
+<p><b>Điều 173</b> · 173.1.b · 290.1 → 290.1 → 173 · lén lấy → theft → 173 · lén lấy → theft → take → 173.1.a</p>
+</details>
+<details><summary><strong>S02</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 0 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 53, 173</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>178<td><mark>53</mark><td>353<td>355<td>198<td>202<td>217a<td>247<td>286<td>287</tr>
+<tr><td>B<td>286<td>178<td>73<td>174<td>69<td><mark>53</mark><td>253<td>287<td>202<td>353</tr>
+<tr><td>C<td>69<td><mark>173</mark><td><mark>53</mark><td>174<td>172<td>52<td>286<td>178<td>73<td>253</tr>
+<tr><td>D<td><mark>173</mark><td>69<td><mark>53</mark><td>52<td>174<td>172<td>70<td>71<td>286<td>178</tr>
+</table></div>
+<p><b>Điều 53</b> · 53.2.b · tái phạm → recid → 53</p>
+<p><b>Điều 173</b> · 172.1.b → 172.1.b → 173 · 173.1.b · trộm cắp → theft → 173 · trộm cắp → theft → take → 173.4.a</p>
+</details>
+<details><summary><strong>S03</strong> Số điều khớp trong top 5 &nbsp; <em>0 → 0 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 12, 171</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>296<td>346<td>57<td>182<td>185<td>238<td>322<td>22<td>232<td>229</tr>
+<tr><td>B<td>51<td>232<td>296<td>322<td>220<td>185<td>346<td>388<td>238<td>243</tr>
+<tr><td>C<td><mark>12</mark><td><mark>171</mark><td>51<td>232<td>296<td>322<td>220<td>185<td>346<td>388</tr>
+<tr><td>D<td><mark>12</mark><td><mark>171</mark><td>51<td>232<td>296<td>322<td>9<td>220<td>185<td>346</tr>
+</table></div>
+<p><b>Điều 12</b> · 12.1 · 15 tuổi → age → 12 · 15 tuổi → age → serious → 12.2</p>
+<p><b>Điều 171</b> · 171 · 172.1.b → 172.1.b → 171 · giật túi → snatch → 171</p>
+</details>
+<details><summary><strong>S04</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 1 → 1</em> &nbsp; · &nbsp; Tham chiếu 174, 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>359<td><mark>51</mark><td>84<td>108<td>341<td>34<td>361<td>50<td>213<td>7</tr>
+<tr><td>B<td><mark>51</mark><td>84<td>359<td>52<td>108<td>341<td>34<td>361<td>208<td>213</tr>
+<tr><td>C<td><mark>51</mark><td>84<td>359<td>52<td>108<td>341<td>34<td>361<td>208<td>213</tr>
+<tr><td>D<td><mark>51</mark><td>84<td>359<td>52<td>108<td>341<td>34<td>361<td>208<td>213</tr>
+</table></div>
+<p><b>Điều 174</b> · Ngoài top 10</p>
+<p><b>Điều 51</b> · 51.1 · NQ/2.2.d → NQ/2.2 → 51.1.b · giảm nhẹ → mitigate → 51</p>
+</details>
+<details><summary><strong>S05</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 175, 17</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>175</mark><td>376<td>54<td>260<td>266<td>267<td>272<td>378<td>379<td>381</tr>
+<tr><td>B<td><mark>175</mark><td>376<td>54<td>52<td>290<td>266<td>260<td>267<td>272<td>172</tr>
+<tr><td>C<td><mark>175</mark><td><mark>17</mark><td>172<td>174<td>169<td>170<td>173<td>168<td>376<td>54</tr>
+<tr><td>D<td><mark>175</mark><td><mark>17</mark><td>172<td>174<td>169<td>170<td>173<td>168<td>376<td>54</tr>
+</table></div>
+<p><b>Điều 175</b> · 175.1.a · 389.1.c → 389.1.c → 175.4 · bỏ trốn → escape → 175.1.a · bỏ trốn → escape → trust → 175</p>
+<p><b>Điều 17</b> · 17.3 · đồng bọn → joint → 17</p>
+</details>
+<details><summary><strong>S06</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 169, 52</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>52</mark><td>85<td>50<td>301<td>7<td>83<td>108<td>57<td>34<td>63</tr>
+<tr><td>B<td><mark>52</mark><td>85<td>51<td>50<td>301<td>7<td>83<td>108<td>57<td>84</tr>
+<tr><td>C<td><mark>52</mark><td>85<td><mark>169</mark><td>51<td>50<td>301<td>7<td>83<td>108<td>57</tr>
+<tr><td>D<td><mark>52</mark><td>85<td><mark>169</mark><td>51<td>50<td>301<td>7<td>83<td>108<td>57</tr>
+</table></div>
+<p><b>Điều 169</b> · 169.1 · 175.1 → 175.1 → 169 · tiền chuộc → hostage → 169 · tiền chuộc → hostage → take → 169</p>
+<p><b>Điều 52</b> · NQ/4 → NQ/4 → 52 · 52 · tăng nặng → aggravate → 52</p>
+</details>
+<details><summary><strong>S07</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 170, 9</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>9</mark><td>370<td>374<td>69<td>369<td>378<td>156<td>398<td>404<td>405</tr>
+<tr><td>B<td><mark>9</mark><td>51<td>370<td>376<td>362<td>374<td>369<td>156<td>69<td>378</tr>
+<tr><td>C<td><mark>9</mark><td><mark>170</mark><td>51<td>370<td>376<td>362<td>374<td>369<td>156<td>69</tr>
+<tr><td>D<td><mark>9</mark><td><mark>170</mark><td>51<td>69<td>370<td>376<td>362<td>374<td>369<td>53</tr>
+</table></div>
+<p><b>Điều 170</b> · 170.1 · 12.2 → 12.2 → 170 · dọa sẽ đánh → extort → 170 · dọa sẽ đánh → extort → take → 170.1</p>
+<p><b>Điều 9</b> · 9 · mức độ nghiêm trọng → class → 9 · mức độ nghiêm trọng → class → serious → 9.1.d</p>
+</details>
+<details><summary><strong>S08</strong> Số điều khớp trong top 5 &nbsp; <em>2 → 2 → 3 → 3</em> &nbsp; · &nbsp; Tham chiếu 69, 70, 71</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>71</mark><td>73<td>3<td><mark>69</mark><td>62<td>72<td>65<td>80<td><mark>70</mark><td>82</tr>
+<tr><td>B<td><mark>71</mark><td>73<td>51<td><mark>70</mark><td>3<td><mark>69</mark><td>62<td>80<td>65<td>72</tr>
+<tr><td>C<td><mark>71</mark><td><mark>69</mark><td><mark>70</mark><td>73<td>51<td>3<td>62<td>80<td>65<td>72</tr>
+<tr><td>D<td><mark>71</mark><td><mark>69</mark><td><mark>70</mark><td>73<td>51<td>3<td>62<td>80<td>65<td>72</tr>
+</table></div>
+<p><b>Điều 69</b> · 69 · xóa án tích → clear → 69</p>
+<p><b>Điều 70</b> · 70 · 72 → 72 → 70.2 · tự động xóa án tích → auto → 70</p>
+<p><b>Điều 71</b> · 71 · 73.3 → 73.3 → 71 · xóa án tích → clear → court → 71</p>
+</details>
+<details><summary><strong>S09</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 168, 17</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td>384<td><mark>168</mark><td>150<td>166<td>325<td>394<td>396<td>318<td>153<td>257</tr>
+<tr><td>B<td>52<td><mark>168</mark><td>150<td>384<td>166<td>325<td>394<td>396<td>142<td>170</tr>
+<tr><td>C<td><mark>168</mark><td>52<td><mark>17</mark><td>150<td>384<td>166<td>325<td>394<td>396<td>142</tr>
+<tr><td>D<td><mark>168</mark><td><mark>17</mark><td>52<td>150<td>384<td>166<td>325<td>394<td>396<td>142</tr>
+</table></div>
+<p><b>Điều 168</b> · 175.1.b → 175.1 → 168 · 168.1 · dùng vũ lực → force → 168.1 · dùng vũ lực → force → rob → 168</p>
+<p><b>Điều 17</b> · 17.3 · xúi giục → incite → 17.3 · xúi giục → incite → joint → 17</p>
+</details>
+<details><summary><strong>S10</strong> Số điều khớp trong top 5 &nbsp; <em>1 → 1 → 2 → 2</em> &nbsp; · &nbsp; Tham chiếu 172, 51</summary>
+<div class="scroll"><table><tr><th>Hạng<th>1<th>2<th>3<th>4<th>5<th>6<th>7<th>8<th>9<th>10</tr>
+<tr><td>A<td><mark>51</mark><td>84<td>108<td>34<td>29<td>7<td>54<td>50<td>52<td>85</tr>
+<tr><td>B<td><mark>51</mark><td>84<td>52<td>108<td>34<td>29<td>54<td>7<td>50<td><mark>172</mark></tr>
+<tr><td>C<td><mark>51</mark><td><mark>172</mark><td>84<td>52<td>108<td>34<td>29<td>54<td>7<td>50</tr>
+<tr><td>D<td><mark>51</mark><td><mark>172</mark><td>84<td>52<td>108<td>34<td>29<td>54<td>7<td>175</tr>
+</table></div>
+<p><b>Điều 172</b> · 172 · 175.1.a → 175.1 → 172 · ngang nhiên lấy → open → 172 · ngang nhiên lấy → open → take → 172</p>
+<p><b>Điều 51</b> · NQ/3 → NQ/3 → 51.2 · 51.2 · giảm nhẹ → mitigate → 51</p>
+</details>
+</section>
+<p>Đáp án được gán nhãn nội bộ. Không so điểm các nhóm với nhau. Bộ tự thiết kế chỉ kiểm tra cơ chế.</p>
+<script>function show(b){document.querySelectorAll('section').forEach(x=>x.hidden=x.id!==b.dataset.key);document.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b))}show(document.querySelector('button'))</script></html>

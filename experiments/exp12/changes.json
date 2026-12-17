@@ -1,0 +1,3449 @@
+[
+  {
+    "id": "12861",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12861",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "12861",
+    "group": "core",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "12861",
+    "group": "core",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "169",
+      "172",
+      "173",
+      "175"
+    ]
+  },
+  {
+    "id": "12861",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "12861",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "169",
+      "172",
+      "173",
+      "175",
+      "52"
+    ]
+  },
+  {
+    "id": "12856",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "18",
+      "51"
+    ]
+  },
+  {
+    "id": "12856",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "200",
+      "51"
+    ]
+  },
+  {
+    "id": "12856",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "18",
+      "51"
+    ]
+  },
+  {
+    "id": "12856",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "200",
+      "51"
+    ]
+  },
+  {
+    "id": "12853",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "51"
+    ]
+  },
+  {
+    "id": "12853",
+    "group": "core",
+    "step": "CD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "12853",
+    "group": "core",
+    "step": "CD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "172"
+    ]
+  },
+  {
+    "id": "12853",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "12853",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "172",
+      "27",
+      "51"
+    ]
+  },
+  {
+    "id": "12451",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "55",
+      "71"
+    ]
+  },
+  {
+    "id": "12451",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "56",
+      "63",
+      "71"
+    ]
+  },
+  {
+    "id": "12451",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "55",
+      "71"
+    ]
+  },
+  {
+    "id": "12451",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "56",
+      "63",
+      "71"
+    ]
+  },
+  {
+    "id": "12167",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "12167",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "188",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "12167",
+    "group": "core",
+    "step": "CD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "172",
+      "175"
+    ]
+  },
+  {
+    "id": "12167",
+    "group": "core",
+    "step": "CD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "172",
+      "174"
+    ]
+  },
+  {
+    "id": "12167",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "172",
+      "175",
+      "52"
+    ]
+  },
+  {
+    "id": "12167",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "172",
+      "174",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "12083",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "12083",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "380",
+      "51"
+    ]
+  },
+  {
+    "id": "12083",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "12083",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "380",
+      "51"
+    ]
+  },
+  {
+    "id": "12077",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [
+      "353"
+    ],
+    "loss": [],
+    "outside": [
+      "51",
+      "55",
+      "86"
+    ]
+  },
+  {
+    "id": "12077",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "220",
+      "259",
+      "281",
+      "51",
+      "55"
+    ]
+  },
+  {
+    "id": "12077",
+    "group": "core",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "174"
+    ]
+  },
+  {
+    "id": "12077",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "353"
+    ],
+    "loss": [],
+    "outside": [
+      "51",
+      "55",
+      "86"
+    ]
+  },
+  {
+    "id": "12077",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "174",
+      "220",
+      "259",
+      "281",
+      "51",
+      "55"
+    ]
+  },
+  {
+    "id": "11902",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "224",
+      "51"
+    ]
+  },
+  {
+    "id": "11902",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "224",
+      "51"
+    ]
+  },
+  {
+    "id": "11896",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "112"
+    ]
+  },
+  {
+    "id": "11896",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [
+      "175"
+    ],
+    "outside": [
+      "299",
+      "348"
+    ]
+  },
+  {
+    "id": "11896",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "112"
+    ]
+  },
+  {
+    "id": "11896",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [
+      "175"
+    ],
+    "outside": [
+      "299",
+      "348"
+    ]
+  },
+  {
+    "id": "7111",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52",
+      "76"
+    ]
+  },
+  {
+    "id": "7111",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "7111",
+    "group": "core",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "168"
+    ],
+    "loss": [],
+    "outside": [
+      "170"
+    ]
+  },
+  {
+    "id": "7111",
+    "group": "core",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "168"
+    ],
+    "loss": [],
+    "outside": [
+      "170",
+      "172"
+    ]
+  },
+  {
+    "id": "7111",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "168"
+    ],
+    "loss": [],
+    "outside": [
+      "170",
+      "52"
+    ]
+  },
+  {
+    "id": "7111",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "168"
+    ],
+    "loss": [],
+    "outside": [
+      "170",
+      "172",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "7108",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "7108",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "7108",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "7108",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "6703",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "6703",
+    "group": "core",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "6703",
+    "group": "core",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "6703",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "6703",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175",
+      "52"
+    ]
+  },
+  {
+    "id": "6503",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "6503",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "281",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "6503",
+    "group": "core",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "174"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "6503",
+    "group": "core",
+    "step": "CD",
+    "k": 5,
+    "gain": [
+      "174"
+    ],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "6503",
+    "group": "core",
+    "step": "CD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "6503",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "174"
+    ],
+    "loss": [],
+    "outside": [
+      "175",
+      "51"
+    ]
+  },
+  {
+    "id": "6503",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "174"
+    ],
+    "loss": [],
+    "outside": [
+      "175",
+      "51"
+    ]
+  },
+  {
+    "id": "6484",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "6484",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "174",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "6484",
+    "group": "core",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "169",
+      "172",
+      "173",
+      "174"
+    ]
+  },
+  {
+    "id": "6484",
+    "group": "core",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168",
+      "169",
+      "170",
+      "173"
+    ]
+  },
+  {
+    "id": "6484",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "169",
+      "172",
+      "173",
+      "174"
+    ]
+  },
+  {
+    "id": "6484",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168",
+      "169",
+      "170",
+      "173",
+      "174",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "6213",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173",
+      "51"
+    ]
+  },
+  {
+    "id": "6213",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "353",
+      "355",
+      "51"
+    ]
+  },
+  {
+    "id": "6213",
+    "group": "core",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "169",
+      "172",
+      "175"
+    ]
+  },
+  {
+    "id": "6213",
+    "group": "core",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168",
+      "170"
+    ]
+  },
+  {
+    "id": "6213",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "169",
+      "172",
+      "173"
+    ]
+  },
+  {
+    "id": "6213",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "6393",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "84"
+    ]
+  },
+  {
+    "id": "6393",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [
+      "173"
+    ],
+    "loss": [],
+    "outside": [
+      "168",
+      "174",
+      "321",
+      "322"
+    ]
+  },
+  {
+    "id": "6393",
+    "group": "core",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "173"
+    ],
+    "loss": [],
+    "outside": [
+      "168"
+    ]
+  },
+  {
+    "id": "6393",
+    "group": "core",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "169",
+      "170",
+      "171",
+      "175"
+    ]
+  },
+  {
+    "id": "6393",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "173"
+    ],
+    "loss": [],
+    "outside": [
+      "168"
+    ]
+  },
+  {
+    "id": "6393",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "173"
+    ],
+    "loss": [],
+    "outside": [
+      "168",
+      "169",
+      "170",
+      "171",
+      "174",
+      "175"
+    ]
+  },
+  {
+    "id": "6396",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "56"
+    ]
+  },
+  {
+    "id": "6396",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "6396",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "56"
+    ]
+  },
+  {
+    "id": "6396",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "6390",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "6390",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "6390",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "6390",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "5495",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "174"
+    ]
+  },
+  {
+    "id": "5495",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173",
+      "51"
+    ]
+  },
+  {
+    "id": "5495",
+    "group": "core",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "170"
+    ],
+    "loss": [],
+    "outside": [
+      "168"
+    ]
+  },
+  {
+    "id": "5495",
+    "group": "core",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168"
+    ]
+  },
+  {
+    "id": "5495",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "170"
+    ],
+    "loss": [],
+    "outside": [
+      "168",
+      "174"
+    ]
+  },
+  {
+    "id": "5495",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168",
+      "173"
+    ]
+  },
+  {
+    "id": "5108",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "5108",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "3697",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173"
+    ]
+  },
+  {
+    "id": "3697",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173"
+    ]
+  },
+  {
+    "id": "3697",
+    "group": "core",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "169"
+    ]
+  },
+  {
+    "id": "3697",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "169",
+      "173"
+    ]
+  },
+  {
+    "id": "3697",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173"
+    ]
+  },
+  {
+    "id": "1298",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "1298",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "290",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "1298",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "1298",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "290",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "727",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "727",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52",
+      "56"
+    ]
+  },
+  {
+    "id": "727",
+    "group": "core",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "174"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "727",
+    "group": "core",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "174"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "727",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "174"
+    ],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "727",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "174"
+    ],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "138",
+    "group": "core",
+    "step": "AB",
+    "k": 5,
+    "gain": [
+      "51"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "138",
+    "group": "core",
+    "step": "AB",
+    "k": 10,
+    "gain": [
+      "51"
+    ],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "138",
+    "group": "core",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "173"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "138",
+    "group": "core",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "173",
+      "51"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "138",
+    "group": "core",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "51"
+    ],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12363",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173",
+      "174",
+      "322"
+    ]
+  },
+  {
+    "id": "12363",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173",
+      "174",
+      "193",
+      "194",
+      "195",
+      "290",
+      "322"
+    ]
+  },
+  {
+    "id": "12363",
+    "group": "general",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168",
+      "169"
+    ]
+  },
+  {
+    "id": "12363",
+    "group": "general",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168",
+      "169",
+      "170",
+      "171",
+      "175"
+    ]
+  },
+  {
+    "id": "12363",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168",
+      "169",
+      "173",
+      "174"
+    ]
+  },
+  {
+    "id": "12363",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "171",
+      "173",
+      "174",
+      "175",
+      "322"
+    ]
+  },
+  {
+    "id": "12352",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "12352",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "145",
+      "322",
+      "51"
+    ]
+  },
+  {
+    "id": "12352",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "12352",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "145",
+      "322",
+      "51"
+    ]
+  },
+  {
+    "id": "12349",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "12349",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "12345",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "12345",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "12344",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "224",
+      "380",
+      "51",
+      "85"
+    ]
+  },
+  {
+    "id": "12344",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "224",
+      "324",
+      "380",
+      "51",
+      "85"
+    ]
+  },
+  {
+    "id": "12344",
+    "group": "general",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "174"
+    ]
+  },
+  {
+    "id": "12344",
+    "group": "general",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173",
+      "174"
+    ]
+  },
+  {
+    "id": "12344",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "174",
+      "380",
+      "51",
+      "85"
+    ]
+  },
+  {
+    "id": "12344",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173",
+      "174",
+      "224",
+      "324",
+      "380",
+      "51",
+      "85"
+    ]
+  },
+  {
+    "id": "12330",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "52"
+    ]
+  },
+  {
+    "id": "12330",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "76"
+    ]
+  },
+  {
+    "id": "12330",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "52"
+    ]
+  },
+  {
+    "id": "12330",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "76"
+    ]
+  },
+  {
+    "id": "12328",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27"
+    ]
+  },
+  {
+    "id": "12328",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "369"
+    ]
+  },
+  {
+    "id": "12328",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27"
+    ]
+  },
+  {
+    "id": "12328",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "369"
+    ]
+  },
+  {
+    "id": "12286",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "322",
+      "52"
+    ]
+  },
+  {
+    "id": "12286",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12286",
+    "group": "general",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173"
+    ]
+  },
+  {
+    "id": "12286",
+    "group": "general",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173"
+    ]
+  },
+  {
+    "id": "12286",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173",
+      "52"
+    ]
+  },
+  {
+    "id": "12286",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173",
+      "52"
+    ]
+  },
+  {
+    "id": "12279",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12279",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27"
+    ]
+  },
+  {
+    "id": "12279",
+    "group": "general",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173"
+    ]
+  },
+  {
+    "id": "12279",
+    "group": "general",
+    "step": "CD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "12279",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "173",
+      "52"
+    ]
+  },
+  {
+    "id": "12279",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "12278",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12278",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "135",
+      "185",
+      "368",
+      "52"
+    ]
+  },
+  {
+    "id": "12278",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12278",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "135",
+      "185",
+      "368",
+      "52"
+    ]
+  },
+  {
+    "id": "12277",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12277",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12277",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12277",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12263",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12263",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "134",
+      "52",
+      "55"
+    ]
+  },
+  {
+    "id": "12263",
+    "group": "general",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168"
+    ]
+  },
+  {
+    "id": "12263",
+    "group": "general",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168"
+    ]
+  },
+  {
+    "id": "12263",
+    "group": "general",
+    "step": "CD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "169"
+    ]
+  },
+  {
+    "id": "12263",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168",
+      "52"
+    ]
+  },
+  {
+    "id": "12263",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "168",
+      "169",
+      "52",
+      "55"
+    ]
+  },
+  {
+    "id": "12262",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "52"
+    ]
+  },
+  {
+    "id": "12262",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "145",
+      "281",
+      "52"
+    ]
+  },
+  {
+    "id": "12262",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "52"
+    ]
+  },
+  {
+    "id": "12262",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "145",
+      "281",
+      "52"
+    ]
+  },
+  {
+    "id": "12160",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12160",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "56"
+    ]
+  },
+  {
+    "id": "12160",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "12160",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "56"
+    ]
+  },
+  {
+    "id": "10465",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "56"
+    ]
+  },
+  {
+    "id": "10465",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "56"
+    ]
+  },
+  {
+    "id": "9906",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "286",
+      "51",
+      "56",
+      "63"
+    ]
+  },
+  {
+    "id": "9906",
+    "group": "general",
+    "step": "BC",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "69"
+    ]
+  },
+  {
+    "id": "9906",
+    "group": "general",
+    "step": "BC",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "172",
+      "174",
+      "53",
+      "69"
+    ]
+  },
+  {
+    "id": "9906",
+    "group": "general",
+    "step": "CD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "53"
+    ]
+  },
+  {
+    "id": "9906",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "53",
+      "69"
+    ]
+  },
+  {
+    "id": "9906",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "172",
+      "174",
+      "51",
+      "69"
+    ]
+  },
+  {
+    "id": "8081",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [
+      "17"
+    ],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "8081",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "8081",
+    "group": "general",
+    "step": "CD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "8081",
+    "group": "general",
+    "step": "CD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "8081",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [
+      "17"
+    ],
+    "outside": [
+      "175",
+      "51"
+    ]
+  },
+  {
+    "id": "8081",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175",
+      "27",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "8017",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "286"
+    ]
+  },
+  {
+    "id": "8017",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "8017",
+    "group": "general",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": [
+      "172",
+      "173"
+    ]
+  },
+  {
+    "id": "8017",
+    "group": "general",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": [
+      "168",
+      "169",
+      "170",
+      "173",
+      "175"
+    ]
+  },
+  {
+    "id": "8017",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": [
+      "172",
+      "173"
+    ]
+  },
+  {
+    "id": "8017",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": [
+      "168",
+      "169",
+      "170",
+      "173",
+      "175"
+    ]
+  },
+  {
+    "id": "7080",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "7080",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "51",
+      "52",
+      "76"
+    ]
+  },
+  {
+    "id": "7080",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "7080",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "51",
+      "52",
+      "76"
+    ]
+  },
+  {
+    "id": "6298",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "6298",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "110"
+    ]
+  },
+  {
+    "id": "6298",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "6298",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "110"
+    ]
+  },
+  {
+    "id": "6391",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "6391",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "51"
+    ]
+  },
+  {
+    "id": "6391",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "6391",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "27",
+      "51"
+    ]
+  },
+  {
+    "id": "5106",
+    "group": "general",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "142",
+      "144"
+    ]
+  },
+  {
+    "id": "5106",
+    "group": "general",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "21",
+      "52"
+    ]
+  },
+  {
+    "id": "5106",
+    "group": "general",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "142",
+      "144"
+    ]
+  },
+  {
+    "id": "5106",
+    "group": "general",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "21",
+      "52"
+    ]
+  },
+  {
+    "id": "S01",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "S01",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "178",
+      "306",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "S01",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "17",
+      "173"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S01",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "17",
+      "173"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S01",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "17",
+      "173"
+    ],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "S01",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "17",
+      "173"
+    ],
+    "loss": [],
+    "outside": [
+      "51",
+      "52"
+    ]
+  },
+  {
+    "id": "S02",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [
+      "53"
+    ],
+    "outside": [
+      "174",
+      "286",
+      "69",
+      "73"
+    ]
+  },
+  {
+    "id": "S02",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "174",
+      "253",
+      "69",
+      "73"
+    ]
+  },
+  {
+    "id": "S02",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "173",
+      "53"
+    ],
+    "loss": [],
+    "outside": [
+      "172"
+    ]
+  },
+  {
+    "id": "S02",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "173"
+    ],
+    "loss": [],
+    "outside": [
+      "172",
+      "52"
+    ]
+  },
+  {
+    "id": "S02",
+    "group": "synthetic",
+    "step": "CD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "S02",
+    "group": "synthetic",
+    "step": "CD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "70",
+      "71"
+    ]
+  },
+  {
+    "id": "S02",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "173"
+    ],
+    "loss": [],
+    "outside": [
+      "174",
+      "52",
+      "69"
+    ]
+  },
+  {
+    "id": "S02",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "173"
+    ],
+    "loss": [],
+    "outside": [
+      "172",
+      "174",
+      "52",
+      "69",
+      "70",
+      "71"
+    ]
+  },
+  {
+    "id": "S03",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "220",
+      "232",
+      "322",
+      "51"
+    ]
+  },
+  {
+    "id": "S03",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "220",
+      "243",
+      "388",
+      "51"
+    ]
+  },
+  {
+    "id": "S03",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "12",
+      "171"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S03",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "12",
+      "171"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S03",
+    "group": "synthetic",
+    "step": "CD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "9"
+    ]
+  },
+  {
+    "id": "S03",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "12",
+      "171"
+    ],
+    "loss": [],
+    "outside": [
+      "232",
+      "51"
+    ]
+  },
+  {
+    "id": "S03",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "12",
+      "171"
+    ],
+    "loss": [],
+    "outside": [
+      "220",
+      "51",
+      "9"
+    ]
+  },
+  {
+    "id": "S04",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "S04",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "208",
+      "52"
+    ]
+  },
+  {
+    "id": "S04",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "S04",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "208",
+      "52"
+    ]
+  },
+  {
+    "id": "S05",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "290",
+      "52"
+    ]
+  },
+  {
+    "id": "S05",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "172",
+      "290",
+      "52"
+    ]
+  },
+  {
+    "id": "S05",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": [
+      "169",
+      "172",
+      "174"
+    ]
+  },
+  {
+    "id": "S05",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": [
+      "168",
+      "169",
+      "170",
+      "173",
+      "174"
+    ]
+  },
+  {
+    "id": "S05",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": [
+      "169",
+      "172",
+      "174"
+    ]
+  },
+  {
+    "id": "S05",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": [
+      "168",
+      "169",
+      "170",
+      "172",
+      "173",
+      "174"
+    ]
+  },
+  {
+    "id": "S06",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "S06",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51",
+      "84"
+    ]
+  },
+  {
+    "id": "S06",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "169"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S06",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "169"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S06",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "169"
+    ],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "S06",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "169"
+    ],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "S07",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "362",
+      "376",
+      "51"
+    ]
+  },
+  {
+    "id": "S07",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "362",
+      "376",
+      "51"
+    ]
+  },
+  {
+    "id": "S07",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "170"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S07",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "170"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S07",
+    "group": "synthetic",
+    "step": "CD",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "69"
+    ]
+  },
+  {
+    "id": "S07",
+    "group": "synthetic",
+    "step": "CD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "53"
+    ]
+  },
+  {
+    "id": "S07",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "170"
+    ],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "S07",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "170"
+    ],
+    "loss": [],
+    "outside": [
+      "362",
+      "376",
+      "51",
+      "53"
+    ]
+  },
+  {
+    "id": "S08",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 5,
+    "gain": [
+      "70"
+    ],
+    "loss": [
+      "69"
+    ],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "S08",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "S08",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "69"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S08",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "70"
+    ],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "S08",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "51"
+    ]
+  },
+  {
+    "id": "S09",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "S09",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "142",
+      "170",
+      "52"
+    ]
+  },
+  {
+    "id": "S09",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S09",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 10,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S09",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "S09",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "17"
+    ],
+    "loss": [],
+    "outside": [
+      "142",
+      "52"
+    ]
+  },
+  {
+    "id": "S10",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 5,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "S10",
+    "group": "synthetic",
+    "step": "AB",
+    "k": 10,
+    "gain": [
+      "172"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S10",
+    "group": "synthetic",
+    "step": "BC",
+    "k": 5,
+    "gain": [
+      "172"
+    ],
+    "loss": [],
+    "outside": []
+  },
+  {
+    "id": "S10",
+    "group": "synthetic",
+    "step": "CD",
+    "k": 10,
+    "gain": [],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  },
+  {
+    "id": "S10",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 5,
+    "gain": [
+      "172"
+    ],
+    "loss": [],
+    "outside": [
+      "52"
+    ]
+  },
+  {
+    "id": "S10",
+    "group": "synthetic",
+    "step": "AD",
+    "k": 10,
+    "gain": [
+      "172"
+    ],
+    "loss": [],
+    "outside": [
+      "175"
+    ]
+  }
+]

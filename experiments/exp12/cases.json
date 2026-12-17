@@ -1,0 +1,383 @@
+{
+  "12861": {
+    "group": "core",
+    "gold": [
+      "174",
+      "341"
+    ]
+  },
+  "12856": {
+    "group": "core",
+    "gold": [
+      "353",
+      "175"
+    ]
+  },
+  "12853": {
+    "group": "core",
+    "gold": [
+      "173",
+      "178"
+    ]
+  },
+  "12451": {
+    "group": "core",
+    "gold": [
+      "175"
+    ]
+  },
+  "12363": {
+    "group": "general",
+    "gold": [
+      "52"
+    ]
+  },
+  "12352": {
+    "group": "general",
+    "gold": [
+      "52"
+    ]
+  },
+  "12349": {
+    "group": "general",
+    "gold": [
+      "52"
+    ]
+  },
+  "12345": {
+    "group": "general",
+    "gold": [
+      "52"
+    ]
+  },
+  "12344": {
+    "group": "general",
+    "gold": [
+      "52"
+    ]
+  },
+  "12330": {
+    "group": "general",
+    "gold": [
+      "51"
+    ]
+  },
+  "12328": {
+    "group": "general",
+    "gold": [
+      "51"
+    ]
+  },
+  "12286": {
+    "group": "general",
+    "gold": [
+      "51"
+    ]
+  },
+  "12279": {
+    "group": "general",
+    "gold": [
+      "51"
+    ]
+  },
+  "12278": {
+    "group": "general",
+    "gold": [
+      "51"
+    ]
+  },
+  "12277": {
+    "group": "general",
+    "gold": [
+      "51"
+    ]
+  },
+  "12263": {
+    "group": "general",
+    "gold": [
+      "51"
+    ]
+  },
+  "12262": {
+    "group": "general",
+    "gold": [
+      "51"
+    ]
+  },
+  "12167": {
+    "group": "core",
+    "gold": [
+      "173"
+    ]
+  },
+  "12160": {
+    "group": "general",
+    "gold": [
+      "51"
+    ]
+  },
+  "12083": {
+    "group": "core",
+    "gold": [
+      "170",
+      "169",
+      "155"
+    ]
+  },
+  "12077": {
+    "group": "core",
+    "gold": [
+      "352",
+      "353",
+      "175"
+    ]
+  },
+  "11902": {
+    "group": "core",
+    "gold": [
+      "174"
+    ]
+  },
+  "11896": {
+    "group": "core",
+    "gold": [
+      "174",
+      "175"
+    ]
+  },
+  "10465": {
+    "group": "general",
+    "gold": [
+      "65",
+      "53",
+      "52",
+      "134"
+    ]
+  },
+  "9906": {
+    "group": "general",
+    "gold": [
+      "321",
+      "70"
+    ]
+  },
+  "8081": {
+    "group": "general",
+    "gold": [
+      "17",
+      "54",
+      "58"
+    ]
+  },
+  "8017": {
+    "group": "general",
+    "gold": [
+      "17"
+    ]
+  },
+  "7111": {
+    "group": "core",
+    "gold": [
+      "168"
+    ]
+  },
+  "7108": {
+    "group": "core",
+    "gold": [
+      "168"
+    ]
+  },
+  "7080": {
+    "group": "general",
+    "gold": [
+      "124",
+      "17"
+    ]
+  },
+  "6703": {
+    "group": "core",
+    "gold": [
+      "174"
+    ]
+  },
+  "6503": {
+    "group": "core",
+    "gold": [
+      "174",
+      "341"
+    ]
+  },
+  "6484": {
+    "group": "core",
+    "gold": [
+      "175"
+    ]
+  },
+  "6298": {
+    "group": "general",
+    "gold": [
+      "51"
+    ]
+  },
+  "6213": {
+    "group": "core",
+    "gold": [
+      "174"
+    ]
+  },
+  "6393": {
+    "group": "core",
+    "gold": [
+      "52",
+      "173"
+    ]
+  },
+  "6396": {
+    "group": "core",
+    "gold": [
+      "173",
+      "62"
+    ]
+  },
+  "6390": {
+    "group": "core",
+    "gold": [
+      "174"
+    ]
+  },
+  "6391": {
+    "group": "general",
+    "gold": [
+      "52",
+      "11"
+    ]
+  },
+  "5495": {
+    "group": "core",
+    "gold": [
+      "169",
+      "170"
+    ]
+  },
+  "5108": {
+    "group": "core",
+    "gold": [
+      "175"
+    ]
+  },
+  "5106": {
+    "group": "general",
+    "gold": [
+      "141",
+      "12",
+      "9"
+    ]
+  },
+  "3697": {
+    "group": "core",
+    "gold": [
+      "174",
+      "175"
+    ]
+  },
+  "1298": {
+    "group": "core",
+    "gold": [
+      "174"
+    ]
+  },
+  "727": {
+    "group": "core",
+    "gold": [
+      "174"
+    ]
+  },
+  "138": {
+    "group": "core",
+    "gold": [
+      "173",
+      "51"
+    ]
+  },
+  "S01": {
+    "group": "synthetic",
+    "gold": [
+      "17",
+      "173"
+    ],
+    "question": "Một nhóm phân công người đứng ngoài cảnh giới để đồng bọn lén lấy xe. Cần tra quy định nào về vai trò người hỗ trợ và hành vi lấy xe?"
+  },
+  "S02": {
+    "group": "synthetic",
+    "gold": [
+      "53",
+      "173"
+    ],
+    "question": "Người từng bị kết án, chưa được xóa án tích, lại trộm cắp. Muốn tra cả quy định về tái phạm và hành vi lần này."
+  },
+  "S03": {
+    "group": "synthetic",
+    "gold": [
+      "12",
+      "171"
+    ],
+    "question": "Người 15 tuổi giật túi xách rồi chạy. Cần tìm quy định về độ tuổi và hành vi này."
+  },
+  "S04": {
+    "group": "synthetic",
+    "gold": [
+      "174",
+      "51"
+    ],
+    "question": "Dùng giấy tờ giả để người khác tin và giao tiền, sau đó tự nguyện bồi thường. Tra hành vi và tình tiết giảm nhẹ nào?"
+  },
+  "S05": {
+    "group": "synthetic",
+    "gold": [
+      "175",
+      "17"
+    ],
+    "question": "Mượn xe máy rồi bỏ trốn để chiếm đoạt, có đồng bọn giúp sức. Cần tra tội danh và vai trò đồng bọn."
+  },
+  "S06": {
+    "group": "synthetic",
+    "gold": [
+      "169",
+      "52"
+    ],
+    "question": "Giữ con tin đòi tiền chuộc rồi nhiều lần phạm tội. Tra hành vi và tình tiết tăng nặng."
+  },
+  "S07": {
+    "group": "synthetic",
+    "gold": [
+      "170",
+      "9"
+    ],
+    "question": "Một người dọa sẽ đánh nếu không giao tiền. Cần tra tội danh và cách phân loại mức độ nghiêm trọng."
+  },
+  "S08": {
+    "group": "synthetic",
+    "gold": [
+      "69",
+      "70",
+      "71"
+    ],
+    "question": "Có thể tự động xóa án tích hay cần tòa quyết định? Cần xem nguyên tắc chung và cả hai cơ chế."
+  },
+  "S09": {
+    "group": "synthetic",
+    "gold": [
+      "168",
+      "17"
+    ],
+    "question": "Một người xông vào dùng vũ lực lấy tài sản, người khác xúi giục. Tra hành vi và vai trò của cả hai."
+  },
+  "S10": {
+    "group": "synthetic",
+    "gold": [
+      "172",
+      "51"
+    ],
+    "question": "Ngang nhiên lấy tài sản trước mặt chủ rồi tự thú. Tra tội danh và tình tiết có thể giảm nhẹ."
+  }
+}

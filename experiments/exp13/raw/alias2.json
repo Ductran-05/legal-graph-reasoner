@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1249,
+    "total_tokens": 1251,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 588
+  },
+  "content": "```json\n{\n  \"mitigate\": [\"giảm hình phạt\", \"xem xét giảm nhẹ\"],\n  \"repair\": [\"sửa chữa hậu quả\", \"bù đắp thiệt hại\"],\n  \"giveup\": [\"đầu thú\", \"khai báo tự thú\"],\n  \"confess\": [\"thành tâm sám hối\", \"khai báo chân thực\"],\n  \"first\": [\"lần đầu tiên phạm tội\", \"tội phạm lần thứ nhất\"],\n  \"merit\": [\"có công trạng\", \"hành động tích cực chuộc lỗi\"],\n  \"hardship\": [\"gặp khó khăn đặc biệt\", \"hoàn cảnh riêng biệt\"],\n  \"aggravate\": [\"tăng hình phạt\", \"làm nặng thêm\"],\n  \"repeat\": [\"tái phạm\", \"phạm tội lặp lại\"],\n  \"violent\": [\"sử dụng bạo lực\", \"hành động hung hăng\"],\n  \"trick\": [\"thủ đoạn tinh vi\", \"cách thức gian dối\"],\n  \"clear\": [\"ghi xóa tiền án\", \"hủy bỏ án tích\"],\n  \"auto\": [\"tự động xóa\", \"xóa theo luật\"],\n  \"court\": [\"xóa do tòa phán quyết\", \"hủy tiền án tòa quyết định\"]\n}\n```"
+}

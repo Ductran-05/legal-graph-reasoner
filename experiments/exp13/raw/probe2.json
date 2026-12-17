@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1286,
+    "total_tokens": 1288,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1686
+  },
+  "content": "```json\n{\n  \"24\": \"NEW\",\n  \"25\": \"C0001\",\n  \"26\": \"NEW\",\n  \"27\": \"C0015\",\n  \"28\": \"theft\",\n  \"29\": \"giveup\",\n  \"30\": \"C0015\",\n  \"31\": \"record\",\n  \"32\": \"record\",\n  \"33\": \"NEW\",\n  \"34\": \"AMBIGUOUS\",\n  \"35\": \"prior\"\n}\n```"
+}

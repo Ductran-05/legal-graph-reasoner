@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1325,
+    "total_tokens": 1327,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 583
+  },
+  "content": "```json\n{\n  \"rob\": [\"cướp giật\", \"lấy cắp bạo lực\"],\n  \"force\": [\"hành động bạo lực\", \"bạo hành\"],\n  \"instant\": [\"đe dọa ngay\", \"dấy dưa vũ lực\"],\n  \"hostage\": [\"con tin\", \"bắt làm con tin\"],\n  \"extort\": [\"tống tiền\", \"cưỡng đoạt\"],\n  \"snatch\": [\"giật đoạt\", \"cướp lấy\"],\n  \"open\": [\"công khai chiếm đoạt\", \"công nhiên lấy\"],\n  \"theft\": [\"trộm lấy\", \"lấy trộm\"],\n  \"fraud\": [\"gian dối\", \"chiếu lệnh\"],\n  \"deceit\": [\"gian dối\", \"bịp bợm\"],\n  \"trust\": [\"lạm dụng\", \"xâm phạm tín nhiệm\"],\n  \"loan\": [\"mượn\", \"vay mượn\"],\n  \"escape\": [\"trốn thoát\", \"trốn chạy\"],\n  \"take\": [\"lấy chiếm\", \"giữ chiếm\"]\n}\n```"
+}

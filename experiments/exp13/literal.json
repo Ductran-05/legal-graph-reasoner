@@ -1,0 +1,1817 @@
+{
+  "rob": {
+    "terms": [
+      "cướp tài sản"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "168",
+        "match": "cướp tài sản",
+        "lines": [
+          1140
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "force": {
+    "terms": [
+      "dùng vũ lực"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "168.1",
+        "match": "dùng vũ lực",
+        "lines": [
+          1141
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "170.1",
+        "match": "dùng vũ lực",
+        "lines": [
+          1184
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "instant": {
+    "terms": [
+      "đe dọa dùng vũ lực ngay tức khắc"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "168.1",
+        "match": "đe dọa dùng vũ lực ngay tức khắc",
+        "lines": [
+          1141
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "hostage": {
+    "terms": [
+      "bắt cóc",
+      "con tin"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "169",
+        "match": "bắt cóc",
+        "lines": [
+          1162
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "169.1",
+        "match": "bắt cóc",
+        "lines": [
+          1163
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "extort": {
+    "terms": [
+      "cưỡng đoạt tài sản",
+      "uy hiếp tinh thần",
+      "đe dọa sẽ dùng vũ lực"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "170",
+        "match": "cưỡng đoạt tài sản",
+        "lines": [
+          1183
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "170.1",
+        "match": "uy hiếp tinh thần",
+        "lines": [
+          1184
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "snatch": {
+    "terms": [
+      "cướp giật"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "171",
+        "match": "cướp giật",
+        "lines": [
+          1199
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "171.1",
+        "match": "cướp giật",
+        "lines": [
+          1200
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "open": {
+    "terms": [
+      "công nhiên chiếm đoạt"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "172",
+        "match": "công nhiên chiếm đoạt",
+        "lines": [
+          1221
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.1",
+        "match": "công nhiên chiếm đoạt",
+        "lines": [
+          1222
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "theft": {
+    "terms": [
+      "trộm cắp"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "173",
+        "match": "trộm cắp",
+        "lines": [
+          1242
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.1",
+        "match": "trộm cắp",
+        "lines": [
+          1243
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "fraud": {
+    "terms": [
+      "lừa đảo"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "174",
+        "match": "lừa đảo",
+        "lines": [
+          1264
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "deceit": {
+    "terms": [
+      "thủ đoạn gian dối"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "174.1",
+        "match": "thủ đoạn gian dối",
+        "lines": [
+          1265
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.1.a",
+        "match": "thủ đoạn gian dối",
+        "lines": [
+          1289
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "trust": {
+    "terms": [
+      "lạm dụng tín nhiệm"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "175",
+        "match": "lạm dụng tín nhiệm",
+        "lines": [
+          1287
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "loan": {
+    "terms": [
+      "vay, mượn, thuê tài sản"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "175.1.a",
+        "match": "vay, mượn, thuê tài sản",
+        "lines": [
+          1289
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.1.b",
+        "match": "vay, mượn, thuê tài sản",
+        "lines": [
+          1290
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "escape": {
+    "terms": [
+      "bỏ trốn"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "175.1.a",
+        "match": "bỏ trốn",
+        "lines": [
+          1289
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "take": {
+    "terms": [
+      "chiếm đoạt tài sản"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "168.1",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1141
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "168.2.đ",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1147
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "168.3.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1152
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "168.4.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1156
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "169",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1162
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "169.1",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1163
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "169.2.e",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1170
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "169.3.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1175
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "169.4.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1178
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "170.1",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1184
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "170.2.d",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1189
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "170.3.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1193
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "170.4.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1196
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "171.2.c",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1204
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "171.3.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1212
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "171.4.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1216
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1221
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.1",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1222
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.1.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1223
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.2.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1228
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.2.d",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1231
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.3.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1234
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.4.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1238
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.1.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1244
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.2.c",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1252
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.3.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1258
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.4.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1261
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1264
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.1",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1265
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.1.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1266
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.2.c",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1273
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.3.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1279
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.4.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1283
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1287
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.1",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1288
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.1.a",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1289
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.2.c",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1294
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.3",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1297
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.4",
+        "match": "chiếm đoạt tài sản",
+        "lines": [
+          1298
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "prior": {
+    "terms": [
+      "đã bị kết án"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "53.1",
+        "match": "đã bị kết án",
+        "lines": [
+          326
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.2.a",
+        "match": "đã bị kết án",
+        "lines": [
+          328
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.1.b",
+        "match": "đã bị kết án",
+        "lines": [
+          1224
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.1.b",
+        "match": "đã bị kết án",
+        "lines": [
+          1245
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.1.b",
+        "match": "đã bị kết án",
+        "lines": [
+          1267
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.1",
+        "match": "đã bị kết án",
+        "lines": [
+          1288
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "record": {
+    "terms": [
+      "chưa được xóa án tích"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "53.1",
+        "match": "chưa được xóa án tích",
+        "lines": [
+          326
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.2.a",
+        "match": "chưa được xóa án tích",
+        "lines": [
+          328
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.2.b",
+        "match": "chưa được xóa án tích",
+        "lines": [
+          329
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.1.b",
+        "match": "chưa được xóa án tích",
+        "lines": [
+          1224
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.1.b",
+        "match": "chưa được xóa án tích",
+        "lines": [
+          1245
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.1.b",
+        "match": "chưa được xóa án tích",
+        "lines": [
+          1267
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.1",
+        "match": "chưa được xóa án tích",
+        "lines": [
+          1288
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "admin": {
+    "terms": [
+      "đã bị xử phạt vi phạm hành chính"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "172.1.a",
+        "match": "đã bị xử phạt vi phạm hành chính",
+        "lines": [
+          1223
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.1.a",
+        "match": "đã bị xử phạt vi phạm hành chính",
+        "lines": [
+          1244
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.1.a",
+        "match": "đã bị xử phạt vi phạm hành chính",
+        "lines": [
+          1266
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.1",
+        "match": "đã bị xử phạt vi phạm hành chính",
+        "lines": [
+          1288
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "pro": {
+    "terms": [
+      "có tính chất chuyên nghiệp"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "52.1.b",
+        "match": "có tính chất chuyên nghiệp",
+        "lines": [
+          310
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "168.2.b",
+        "match": "có tính chất chuyên nghiệp",
+        "lines": [
+          1144
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "169.2.b",
+        "match": "có tính chất chuyên nghiệp",
+        "lines": [
+          1166
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "170.2.b",
+        "match": "có tính chất chuyên nghiệp",
+        "lines": [
+          1187
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "171.2.b",
+        "match": "có tính chất chuyên nghiệp",
+        "lines": [
+          1203
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.2.b",
+        "match": "có tính chất chuyên nghiệp",
+        "lines": [
+          1251
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.2.b",
+        "match": "có tính chất chuyên nghiệp",
+        "lines": [
+          1272
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.2.b",
+        "match": "có tính chất chuyên nghiệp",
+        "lines": [
+          1293
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "organized": {
+    "terms": [
+      "có tổ chức"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "17.2",
+        "match": "có tổ chức",
+        "lines": [
+          94
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "52.1.a",
+        "match": "có tổ chức",
+        "lines": [
+          309
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "168.2.a",
+        "match": "có tổ chức",
+        "lines": [
+          1143
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "169.2.a",
+        "match": "có tổ chức",
+        "lines": [
+          1165
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "170.2.a",
+        "match": "có tổ chức",
+        "lines": [
+          1186
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "171.2.a",
+        "match": "có tổ chức",
+        "lines": [
+          1202
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.2.a",
+        "match": "có tổ chức",
+        "lines": [
+          1250
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.2.a",
+        "match": "có tổ chức",
+        "lines": [
+          1271
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.2.a",
+        "match": "có tổ chức",
+        "lines": [
+          1292
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "danger": {
+    "terms": [
+      "tái phạm nguy hiểm"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "52.1.h",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          316
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          325
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.2",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          327
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "168.2.h",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          1150
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "169.2.i",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          1173
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "170.2.e",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          1191
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "171.2.i",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          1210
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.2.c",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          1230
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.2.g",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          1256
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.2.d",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          1274
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.2.g",
+        "match": "tái phạm nguy hiểm",
+        "lines": [
+          1296
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "recid": {
+    "terms": [
+      "tái phạm"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "52.1.h",
+        "match": "tái phạm",
+        "lines": [
+          316
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53",
+        "match": "tái phạm",
+        "lines": [
+          325
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.1",
+        "match": "tái phạm",
+        "lines": [
+          326
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.2",
+        "match": "tái phạm",
+        "lines": [
+          327
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.2.b",
+        "match": "tái phạm",
+        "lines": [
+          329
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "168.2.h",
+        "match": "tái phạm",
+        "lines": [
+          1150
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "169.2.i",
+        "match": "tái phạm",
+        "lines": [
+          1173
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "170.2.e",
+        "match": "tái phạm",
+        "lines": [
+          1191
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "171.2.i",
+        "match": "tái phạm",
+        "lines": [
+          1210
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.2.c",
+        "match": "tái phạm",
+        "lines": [
+          1230
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.2.g",
+        "match": "tái phạm",
+        "lines": [
+          1256
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.2.d",
+        "match": "tái phạm",
+        "lines": [
+          1274
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.2.g",
+        "match": "tái phạm",
+        "lines": [
+          1296
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "joint": {
+    "terms": [
+      "đồng phạm"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "17",
+        "match": "đồng phạm",
+        "lines": [
+          92
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "17.1",
+        "match": "đồng phạm",
+        "lines": [
+          93
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "17.2",
+        "match": "đồng phạm",
+        "lines": [
+          94
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "17.3",
+        "match": "đồng phạm",
+        "lines": [
+          95,
+          96,
+          97,
+          98,
+          99
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "17.4",
+        "match": "đồng phạm",
+        "lines": [
+          100
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "help": {
+    "terms": [
+      "người giúp sức"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "17.3",
+        "match": "người giúp sức",
+        "lines": [
+          95,
+          96,
+          97,
+          98,
+          99
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "incite": {
+    "terms": [
+      "người xúi giục"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "17.3",
+        "match": "người xúi giục",
+        "lines": [
+          95,
+          96,
+          97,
+          98,
+          99
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "age": {
+    "terms": [
+      "tuổi chịu trách nhiệm hình sự",
+      "từ đủ 14 tuổi đến dưới 16 tuổi"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "12",
+        "match": "tuổi chịu trách nhiệm hình sự",
+        "lines": [
+          77
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "12.2",
+        "match": "từ đủ 14 tuổi đến dưới 16 tuổi",
+        "lines": [
+          79
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "class": {
+    "terms": [
+      "phân loại tội phạm"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "9",
+        "match": "phân loại tội phạm",
+        "lines": [
+          62
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "minor": {
+    "terms": [
+      "ít nghiêm trọng"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "9.1.a",
+        "match": "ít nghiêm trọng",
+        "lines": [
+          64
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "51.1.i",
+        "match": "ít nghiêm trọng",
+        "lines": [
+          291
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "69.2",
+        "match": "ít nghiêm trọng",
+        "lines": [
+          435
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "serious": {
+    "terms": [
+      "rất nghiêm trọng",
+      "đặc biệt nghiêm trọng"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "9.1.c",
+        "match": "rất nghiêm trọng",
+        "lines": [
+          66
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "9.1.d",
+        "match": "đặc biệt nghiêm trọng",
+        "lines": [
+          67
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "12.2",
+        "match": "rất nghiêm trọng",
+        "lines": [
+          79
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.1",
+        "match": "rất nghiêm trọng",
+        "lines": [
+          326
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.2.a",
+        "match": "rất nghiêm trọng",
+        "lines": [
+          328
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "mitigate": {
+    "terms": [
+      "giảm nhẹ"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "51",
+        "match": "giảm nhẹ",
+        "lines": [
+          281
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "51.1",
+        "match": "giảm nhẹ",
+        "lines": [
+          282
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "51.2",
+        "match": "giảm nhẹ",
+        "lines": [
+          305
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "51.3",
+        "match": "giảm nhẹ",
+        "lines": [
+          306
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "repair": {
+    "terms": [
+      "bồi thường thiệt hại",
+      "khắc phục hậu quả"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "51.1.b",
+        "match": "bồi thường thiệt hại",
+        "lines": [
+          284
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "giveup": {
+    "terms": [
+      "tự thú"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "51.1.r",
+        "match": "tự thú",
+        "lines": [
+          299
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "confess": {
+    "terms": [
+      "thành khẩn khai báo",
+      "ăn năn hối cải"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "51.1.s",
+        "match": "thành khẩn khai báo",
+        "lines": [
+          300
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "first": {
+    "terms": [
+      "phạm tội lần đầu"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "51.1.i",
+        "match": "phạm tội lần đầu",
+        "lines": [
+          291
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "merit": {
+    "terms": [
+      "lập công chuộc tội"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "51.1.u",
+        "match": "lập công chuộc tội",
+        "lines": [
+          302
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "hardship": {
+    "terms": [
+      "hoàn cảnh đặc biệt khó khăn"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "51.1.g",
+        "match": "hoàn cảnh đặc biệt khó khăn",
+        "lines": [
+          289
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "aggravate": {
+    "terms": [
+      "tăng nặng"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "52",
+        "match": "tăng nặng",
+        "lines": [
+          307
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "52.1",
+        "match": "tăng nặng",
+        "lines": [
+          308
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "52.2",
+        "match": "tăng nặng",
+        "lines": [
+          324
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "repeat": {
+    "terms": [
+      "phạm tội 02 lần trở lên"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "52.1.g",
+        "match": "phạm tội 02 lần trở lên",
+        "lines": [
+          315
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "violent": {
+    "terms": [
+      "có tính chất côn đồ"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "52.1.d",
+        "match": "có tính chất côn đồ",
+        "lines": [
+          312
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "trick": {
+    "terms": [
+      "xảo quyệt"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "52.1.m",
+        "match": "xảo quyệt",
+        "lines": [
+          320
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "52.1.p",
+        "match": "xảo quyệt",
+        "lines": [
+          323
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.2.d",
+        "match": "xảo quyệt",
+        "lines": [
+          1253
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.2.e",
+        "match": "xảo quyệt",
+        "lines": [
+          1276
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.2.c",
+        "match": "xảo quyệt",
+        "lines": [
+          1294
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "clear": {
+    "terms": [
+      "xóa án tích"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "53.1",
+        "match": "xóa án tích",
+        "lines": [
+          326
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.2.a",
+        "match": "xóa án tích",
+        "lines": [
+          328
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "53.2.b",
+        "match": "xóa án tích",
+        "lines": [
+          329
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "69",
+        "match": "xóa án tích",
+        "lines": [
+          432
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "69.1",
+        "match": "xóa án tích",
+        "lines": [
+          433,
+          434
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "70",
+        "match": "xóa án tích",
+        "lines": [
+          436
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "70.1",
+        "match": "xóa án tích",
+        "lines": [
+          437
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "70.2",
+        "match": "xóa án tích",
+        "lines": [
+          438
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "70.2.d",
+        "match": "xóa án tích",
+        "lines": [
+          442,
+          443
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "70.3",
+        "match": "xóa án tích",
+        "lines": [
+          444
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "71",
+        "match": "xóa án tích",
+        "lines": [
+          446
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "71.1",
+        "match": "xóa án tích",
+        "lines": [
+          447
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "71.2",
+        "match": "xóa án tích",
+        "lines": [
+          448
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "71.2.d",
+        "match": "xóa án tích",
+        "lines": [
+          452,
+          453
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "71.3",
+        "match": "xóa án tích",
+        "lines": [
+          454
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "172.1.b",
+        "match": "xóa án tích",
+        "lines": [
+          1224
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "173.1.b",
+        "match": "xóa án tích",
+        "lines": [
+          1245
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "174.1.b",
+        "match": "xóa án tích",
+        "lines": [
+          1267
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "175.1",
+        "match": "xóa án tích",
+        "lines": [
+          1288
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "auto": {
+    "terms": [
+      "đương nhiên được xóa án tích"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "70",
+        "match": "đương nhiên được xóa án tích",
+        "lines": [
+          436
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "70.1",
+        "match": "đương nhiên được xóa án tích",
+        "lines": [
+          437
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "70.2",
+        "match": "đương nhiên được xóa án tích",
+        "lines": [
+          438
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "70.2.d",
+        "match": "đương nhiên được xóa án tích",
+        "lines": [
+          442,
+          443
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "70.3",
+        "match": "đương nhiên được xóa án tích",
+        "lines": [
+          444
+        ],
+        "via": "exact"
+      }
+    ]
+  },
+  "court": {
+    "terms": [
+      "xóa án tích theo quyết định của tòa án"
+    ],
+    "hints": [],
+    "mentions": [
+      {
+        "unit": "71",
+        "match": "xóa án tích theo quyết định của tòa án",
+        "lines": [
+          446
+        ],
+        "via": "exact"
+      },
+      {
+        "unit": "71.1",
+        "match": "xóa án tích theo quyết định của tòa án",
+        "lines": [
+          447
+        ],
+        "via": "exact"
+      }
+    ]
+  }
+}

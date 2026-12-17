@@ -1,0 +1,9 @@
+{
+  "calls": 17,
+  "totals": {
+    "prompt_tokens": 34,
+    "completion_tokens": 46736,
+    "total_tokens": 46770,
+    "cache_creation_input_tokens": 35517
+  }
+}

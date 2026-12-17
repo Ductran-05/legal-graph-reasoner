@@ -1,0 +1,2356 @@
+{
+  "13105": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "134",
+      "135",
+      "136",
+      "138",
+      "139",
+      "141",
+      "143",
+      "155",
+      "156"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "13038": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "321",
+      "322"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12862": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "304"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12861": {
+    "group": "core",
+    "mentioned_numbers": [
+      "174",
+      "341"
+    ],
+    "reason": ""
+  },
+  "12856": {
+    "group": "core",
+    "mentioned_numbers": [
+      "175",
+      "353",
+      "4",
+      "79"
+    ],
+    "reason": ""
+  },
+  "12853": {
+    "group": "core",
+    "mentioned_numbers": [
+      "173",
+      "178"
+    ],
+    "reason": ""
+  },
+  "12685": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "142",
+      "145",
+      "50"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12663": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "256a",
+      "30"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12454": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "133",
+      "134",
+      "155",
+      "185",
+      "37",
+      "39"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12451": {
+    "group": "core",
+    "mentioned_numbers": [
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "290"
+    ],
+    "reason": ""
+  },
+  "12420": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "3",
+      "40"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12393": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "83"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12363": {
+    "group": "general",
+    "mentioned_numbers": [
+      "4",
+      "52"
+    ],
+    "reason": ""
+  },
+  "12357": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "3"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12352": {
+    "group": "general",
+    "mentioned_numbers": [
+      "4",
+      "52"
+    ],
+    "reason": ""
+  },
+  "12349": {
+    "group": "general",
+    "mentioned_numbers": [
+      "4",
+      "52"
+    ],
+    "reason": ""
+  },
+  "12345": {
+    "group": "general",
+    "mentioned_numbers": [
+      "4",
+      "52"
+    ],
+    "reason": ""
+  },
+  "12344": {
+    "group": "general",
+    "mentioned_numbers": [
+      "4",
+      "52"
+    ],
+    "reason": ""
+  },
+  "12330": {
+    "group": "general",
+    "mentioned_numbers": [
+      "2",
+      "51"
+    ],
+    "reason": ""
+  },
+  "12328": {
+    "group": "general",
+    "mentioned_numbers": [
+      "2",
+      "51"
+    ],
+    "reason": ""
+  },
+  "12317": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "146",
+      "2",
+      "51",
+      "52"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12290": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "2",
+      "51"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12287": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "2",
+      "51"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12286": {
+    "group": "general",
+    "mentioned_numbers": [
+      "2",
+      "51"
+    ],
+    "reason": ""
+  },
+  "12279": {
+    "group": "general",
+    "mentioned_numbers": [
+      "2",
+      "51"
+    ],
+    "reason": ""
+  },
+  "12278": {
+    "group": "general",
+    "mentioned_numbers": [
+      "2",
+      "51"
+    ],
+    "reason": ""
+  },
+  "12277": {
+    "group": "general",
+    "mentioned_numbers": [
+      "2",
+      "51"
+    ],
+    "reason": ""
+  },
+  "12263": {
+    "group": "general",
+    "mentioned_numbers": [
+      "51"
+    ],
+    "reason": ""
+  },
+  "12262": {
+    "group": "general",
+    "mentioned_numbers": [
+      "51"
+    ],
+    "reason": ""
+  },
+  "12167": {
+    "group": "core",
+    "mentioned_numbers": [
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "290"
+    ],
+    "reason": ""
+  },
+  "12160": {
+    "group": "general",
+    "mentioned_numbers": [
+      "51"
+    ],
+    "reason": ""
+  },
+  "12156": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12144": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "101",
+      "102",
+      "13"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12134": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "16",
+      "17",
+      "19",
+      "21",
+      "23",
+      "341"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12133": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "127",
+      "132",
+      "133",
+      "206"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12131": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "268"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12130": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "2",
+      "352",
+      "353"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12111": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "51",
+      "54"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12110": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "2",
+      "5",
+      "63"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12108": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "46",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12102": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12101": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "15"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12100": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "17",
+      "255"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12090": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "14",
+      "19",
+      "2",
+      "389",
+      "390"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12089": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "14",
+      "19",
+      "2",
+      "389",
+      "390"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12088": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "2",
+      "323"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12087": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "341"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12083": {
+    "group": "core",
+    "mentioned_numbers": [
+      "155",
+      "169",
+      "170",
+      "463",
+      "464",
+      "7"
+    ],
+    "reason": ""
+  },
+  "12077": {
+    "group": "core",
+    "mentioned_numbers": [
+      "175",
+      "2",
+      "352",
+      "353"
+    ],
+    "reason": ""
+  },
+  "12054": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "107",
+      "12",
+      "134",
+      "135",
+      "136",
+      "138",
+      "139",
+      "141",
+      "143",
+      "155",
+      "156",
+      "184",
+      "91"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12043": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "28",
+      "321",
+      "322"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12015": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "260"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "12010": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "28",
+      "321",
+      "322",
+      "4",
+      "6"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11978": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "173"
+    ],
+    "reason": "BLTTHS"
+  },
+  "11940": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "60",
+      "61",
+      "63",
+      "68"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11950": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "165",
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "2",
+      "290",
+      "3",
+      "30",
+      "32",
+      "33",
+      "50",
+      "51",
+      "52",
+      "54",
+      "62"
+    ],
+    "reason": "Ví dụ minh họa"
+  },
+  "11929": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "201",
+      "468"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11926": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "182",
+      "3",
+      "59"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11920": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "158"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11919": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "13",
+      "2",
+      "382"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11915": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "12",
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "146",
+      "20",
+      "3",
+      "7"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11907": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "106",
+      "321"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11903": {
+    "group": "excluded",
+    "mentioned_numbers": [],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11902": {
+    "group": "core",
+    "mentioned_numbers": [
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "290"
+    ],
+    "reason": ""
+  },
+  "11901": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "106"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11899": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "28",
+      "321",
+      "322"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11896": {
+    "group": "core",
+    "mentioned_numbers": [
+      "10",
+      "15",
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "290",
+      "5"
+    ],
+    "reason": ""
+  },
+  "11895": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "155",
+      "2"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11892": {
+    "group": "excluded",
+    "mentioned_numbers": [],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11890": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "321",
+      "322"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11888": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "584",
+      "601"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11876": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "119",
+      "36",
+      "40",
+      "51",
+      "56",
+      "67"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11804": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "15",
+      "178",
+      "7"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11703": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "2",
+      "3",
+      "4a",
+      "51",
+      "52",
+      "56",
+      "65"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11694": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "4",
+      "41",
+      "48",
+      "52",
+      "7",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11588": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "109",
+      "123",
+      "60",
+      "61"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11661": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "11",
+      "134",
+      "135",
+      "136",
+      "138",
+      "139",
+      "141",
+      "143",
+      "155",
+      "156",
+      "260",
+      "51"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11635": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "321",
+      "51",
+      "52",
+      "64"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11653": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "28"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11622": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "24",
+      "25",
+      "3"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11615": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "21",
+      "24",
+      "25",
+      "44"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "10465": {
+    "group": "general",
+    "mentioned_numbers": [
+      "1",
+      "123",
+      "134",
+      "40",
+      "52",
+      "53",
+      "65"
+    ],
+    "reason": ""
+  },
+  "11587": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "23",
+      "249"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11577": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "21",
+      "364",
+      "4"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "11520": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "2",
+      "203",
+      "79"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "10796": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "123",
+      "134",
+      "141",
+      "142",
+      "143",
+      "144",
+      "150",
+      "151",
+      "168",
+      "169",
+      "170",
+      "171",
+      "173",
+      "178",
+      "248",
+      "249",
+      "250",
+      "251",
+      "252",
+      "265",
+      "266",
+      "286",
+      "287",
+      "289",
+      "290",
+      "299",
+      "303",
+      "304",
+      "58",
+      "60"
+    ],
+    "reason": "Danh sách lồng"
+  },
+  "10902": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "142",
+      "144",
+      "145",
+      "40",
+      "45"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "10437": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "117",
+      "321",
+      "33"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "10274": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "135",
+      "136",
+      "138",
+      "139",
+      "141",
+      "143",
+      "155",
+      "156",
+      "19"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "10258": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "2",
+      "27",
+      "28",
+      "353",
+      "354",
+      "4"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "9689": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "146",
+      "246",
+      "3"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "9688": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "248",
+      "249",
+      "321",
+      "322",
+      "48"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "10091": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "12",
+      "123",
+      "134",
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "150",
+      "151",
+      "168",
+      "169",
+      "170",
+      "171",
+      "173",
+      "178",
+      "248",
+      "249",
+      "250",
+      "251",
+      "252",
+      "265",
+      "266",
+      "286",
+      "287",
+      "289",
+      "290",
+      "299",
+      "303",
+      "304"
+    ],
+    "reason": "Danh sách lồng"
+  },
+  "10055": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "289",
+      "65"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "9663": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "2",
+      "51",
+      "52"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "9662": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "3",
+      "4",
+      "5",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "9906": {
+    "group": "general",
+    "mentioned_numbers": [
+      "10",
+      "321",
+      "70"
+    ],
+    "reason": ""
+  },
+  "9866": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "113",
+      "121"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "9651": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "3"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "8999": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "33",
+      "76"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "9000": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "158",
+      "178"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "8671": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "10",
+      "156",
+      "2",
+      "30",
+      "63",
+      "8",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6546": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "318",
+      "5",
+      "7"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "8353": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "2",
+      "27",
+      "32",
+      "33",
+      "35",
+      "4",
+      "5"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "8080": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "101",
+      "155",
+      "32"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "8079": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "11a",
+      "168",
+      "186",
+      "188",
+      "62",
+      "82"
+    ],
+    "reason": "Luật Đất đai"
+  },
+  "8081": {
+    "group": "general",
+    "mentioned_numbers": [
+      "17",
+      "54",
+      "58"
+    ],
+    "reason": ""
+  },
+  "8017": {
+    "group": "general",
+    "mentioned_numbers": [
+      "17"
+    ],
+    "reason": ""
+  },
+  "7881": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "138"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7853": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "2"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7849": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "135",
+      "136",
+      "138",
+      "139",
+      "141",
+      "143",
+      "155",
+      "156",
+      "206",
+      "226"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7649": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "21",
+      "22",
+      "586"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7650": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "153",
+      "157",
+      "377"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7111": {
+    "group": "core",
+    "mentioned_numbers": [
+      "168"
+    ],
+    "reason": ""
+  },
+  "7108": {
+    "group": "core",
+    "mentioned_numbers": [
+      "168"
+    ],
+    "reason": ""
+  },
+  "7110": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "3"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6820": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "178",
+      "589"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7614": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "123",
+      "52"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7519": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "122",
+      "134",
+      "22",
+      "4",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7249": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "15",
+      "178"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7241": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "22",
+      "23"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7071": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "10",
+      "14",
+      "4",
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7081": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "123",
+      "319"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "7080": {
+    "group": "general",
+    "mentioned_numbers": [
+      "124",
+      "17"
+    ],
+    "reason": ""
+  },
+  "7106": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "15",
+      "178",
+      "20",
+      "330"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6715": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "103",
+      "55",
+      "56"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6964": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "145",
+      "3",
+      "329"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6884": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "244"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6711": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "127",
+      "131"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6706": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "16",
+      "21",
+      "23",
+      "234",
+      "24",
+      "244"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6802": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "182"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6799": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "10",
+      "18",
+      "3",
+      "307",
+      "5"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6703": {
+    "group": "core",
+    "mentioned_numbers": [
+      "123",
+      "131",
+      "174",
+      "24"
+    ],
+    "reason": ""
+  },
+  "6638": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "186",
+      "3",
+      "54"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6636": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "102",
+      "125",
+      "13",
+      "21",
+      "5"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6501": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "323",
+      "48"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6482": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "181",
+      "3",
+      "5",
+      "55"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6503": {
+    "group": "core",
+    "mentioned_numbers": [
+      "174",
+      "341"
+    ],
+    "reason": ""
+  },
+  "6484": {
+    "group": "core",
+    "mentioned_numbers": [
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "290"
+    ],
+    "reason": ""
+  },
+  "6595": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "122",
+      "124",
+      "129",
+      "157",
+      "158",
+      "20",
+      "22"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6514": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "10",
+      "414"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6513": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "323"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6296": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "2",
+      "321",
+      "322"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6298": {
+    "group": "general",
+    "mentioned_numbers": [
+      "51"
+    ],
+    "reason": ""
+  },
+  "6479": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "130"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6481": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "27"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6490": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "341"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6489": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "341"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6213": {
+    "group": "core",
+    "mentioned_numbers": [
+      "134",
+      "135",
+      "136",
+      "138",
+      "139",
+      "141",
+      "143",
+      "155",
+      "156",
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "226",
+      "290"
+    ],
+    "reason": ""
+  },
+  "6208": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "491",
+      "492",
+      "6"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6427": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "153"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6394": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "52"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6393": {
+    "group": "core",
+    "mentioned_numbers": [
+      "173",
+      "48",
+      "5",
+      "52"
+    ],
+    "reason": ""
+  },
+  "6396": {
+    "group": "core",
+    "mentioned_numbers": [
+      "173",
+      "62"
+    ],
+    "reason": ""
+  },
+  "6397": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "104",
+      "134",
+      "138",
+      "5",
+      "590"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6287": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "3",
+      "55",
+      "61"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6290": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "15",
+      "188",
+      "3",
+      "5"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6392": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6390": {
+    "group": "core",
+    "mentioned_numbers": [
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "290"
+    ],
+    "reason": ""
+  },
+  "6391": {
+    "group": "general",
+    "mentioned_numbers": [
+      "11",
+      "52"
+    ],
+    "reason": ""
+  },
+  "6326": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "321"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6327": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "272",
+      "36",
+      "585",
+      "590"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6325": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "321",
+      "52"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6284": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "26",
+      "321",
+      "322"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6286": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "10",
+      "12",
+      "17",
+      "188",
+      "189",
+      "190",
+      "191",
+      "192",
+      "193",
+      "194",
+      "195",
+      "196",
+      "200",
+      "202",
+      "250",
+      "251",
+      "253",
+      "254",
+      "304",
+      "305",
+      "306",
+      "309",
+      "311",
+      "8",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6338": {
+    "group": "excluded",
+    "mentioned_numbers": [],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6321": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "10",
+      "194",
+      "52",
+      "6",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6294": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "321",
+      "322"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6237": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "123",
+      "129",
+      "259",
+      "3",
+      "315",
+      "40"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5154": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "123",
+      "319",
+      "8"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6204": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "122",
+      "162"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6131": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "123"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5945": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "123",
+      "15",
+      "19",
+      "57",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "6013": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "37",
+      "5"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5967": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5917": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "104",
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "3",
+      "319"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5684": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "33",
+      "36",
+      "7"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5789": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "24",
+      "4",
+      "56",
+      "67",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5790": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "140",
+      "185"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5677": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "18",
+      "260"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5166": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "2",
+      "260",
+      "264",
+      "51",
+      "52",
+      "58",
+      "59",
+      "60",
+      "65"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5494": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "23"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5495": {
+    "group": "core",
+    "mentioned_numbers": [
+      "169",
+      "170"
+    ],
+    "reason": ""
+  },
+  "5496": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "12",
+      "123",
+      "134",
+      "141",
+      "142",
+      "143",
+      "144",
+      "150",
+      "151",
+      "168",
+      "169",
+      "170",
+      "171",
+      "173",
+      "178",
+      "248",
+      "249",
+      "250",
+      "251",
+      "252",
+      "265",
+      "266",
+      "286",
+      "287",
+      "289",
+      "290",
+      "299",
+      "303",
+      "304",
+      "5",
+      "9"
+    ],
+    "reason": "Danh sách lồng"
+  },
+  "5415": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "5"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5139": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "106",
+      "244"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5118": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "248",
+      "249",
+      "250",
+      "251",
+      "252"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5108": {
+    "group": "core",
+    "mentioned_numbers": [
+      "175"
+    ],
+    "reason": ""
+  },
+  "5106": {
+    "group": "general",
+    "mentioned_numbers": [
+      "12",
+      "141",
+      "9"
+    ],
+    "reason": ""
+  },
+  "5288": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "123",
+      "131"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "5115": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "139"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "3703": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "46",
+      "51"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "3701": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "1",
+      "206",
+      "26"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "3689": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "39",
+      "63"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "3697": {
+    "group": "core",
+    "mentioned_numbers": [
+      "174",
+      "175",
+      "482"
+    ],
+    "reason": ""
+  },
+  "3610": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "4",
+      "584",
+      "590"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "3314": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "250",
+      "53",
+      "70"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "3352": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "21",
+      "249",
+      "251"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "3311": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "29"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "2294": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "188",
+      "189",
+      "190",
+      "191",
+      "192",
+      "193",
+      "194",
+      "195",
+      "196",
+      "200",
+      "3"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "2215": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "584"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "2217": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "247",
+      "7"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "2221": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "260",
+      "5"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "2053": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "113",
+      "12",
+      "123",
+      "134",
+      "141",
+      "142",
+      "143",
+      "144",
+      "150",
+      "151",
+      "168",
+      "169",
+      "170",
+      "171",
+      "173",
+      "178",
+      "248",
+      "249",
+      "250",
+      "251",
+      "252",
+      "265",
+      "266",
+      "27",
+      "286",
+      "287",
+      "289",
+      "290",
+      "299",
+      "303",
+      "304"
+    ],
+    "reason": "Danh sách lồng"
+  },
+  "2052": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "19",
+      "249",
+      "251",
+      "321",
+      "322",
+      "389",
+      "390",
+      "47"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "2054": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "101",
+      "134",
+      "135",
+      "136",
+      "138",
+      "139",
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "155",
+      "156",
+      "226",
+      "47"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "2029": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "33",
+      "4"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1836": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "260"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1298": {
+    "group": "core",
+    "mentioned_numbers": [
+      "174"
+    ],
+    "reason": ""
+  },
+  "1440": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "135",
+      "136",
+      "65"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1368": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "155",
+      "3",
+      "38"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1247": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "26",
+      "321",
+      "322"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1276": {
+    "group": "excluded",
+    "mentioned_numbers": [],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1287": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "23",
+      "8",
+      "9"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1118": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "155",
+      "156",
+      "32",
+      "34",
+      "592",
+      "66"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1190": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "3",
+      "4"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1181": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "37",
+      "67"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1130": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "2",
+      "317",
+      "4",
+      "8"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1129": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "333",
+      "343",
+      "364"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "1078": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "201",
+      "24",
+      "25",
+      "26",
+      "27",
+      "30",
+      "36",
+      "37",
+      "468",
+      "7"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "852": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "121"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "464": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "117",
+      "131"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "727": {
+    "group": "core",
+    "mentioned_numbers": [
+      "147",
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "290"
+    ],
+    "reason": ""
+  },
+  "550": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "155",
+      "5"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "434": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "62"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "280": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "134",
+      "5",
+      "590"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "207": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "125"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "145": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "21",
+      "22",
+      "248",
+      "249",
+      "250",
+      "251",
+      "252"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "138": {
+    "group": "core",
+    "mentioned_numbers": [
+      "134",
+      "135",
+      "136",
+      "138",
+      "139",
+      "141",
+      "143",
+      "155",
+      "156",
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "226",
+      "290",
+      "51",
+      "73"
+    ],
+    "reason": ""
+  },
+  "121": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "153",
+      "157",
+      "377"
+    ],
+    "reason": "Không chọn vào mẫu"
+  },
+  "111": {
+    "group": "excluded",
+    "mentioned_numbers": [
+      "156",
+      "592"
+    ],
+    "reason": "Không chọn vào mẫu"
+  }
+}

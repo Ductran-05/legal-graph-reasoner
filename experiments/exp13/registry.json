@@ -1,0 +1,273 @@
+{
+  "rob": {
+    "terms": [
+      "cướp tài sản"
+    ],
+    "scope": "BLHS"
+  },
+  "force": {
+    "terms": [
+      "dùng vũ lực"
+    ],
+    "scope": "BLHS"
+  },
+  "instant": {
+    "terms": [
+      "đe dọa dùng vũ lực ngay tức khắc"
+    ],
+    "scope": "BLHS"
+  },
+  "hostage": {
+    "terms": [
+      "bắt cóc",
+      "con tin"
+    ],
+    "scope": "BLHS"
+  },
+  "extort": {
+    "terms": [
+      "cưỡng đoạt tài sản",
+      "uy hiếp tinh thần",
+      "đe dọa sẽ dùng vũ lực"
+    ],
+    "scope": "BLHS"
+  },
+  "snatch": {
+    "terms": [
+      "cướp giật"
+    ],
+    "scope": "BLHS"
+  },
+  "open": {
+    "terms": [
+      "công nhiên chiếm đoạt"
+    ],
+    "scope": "BLHS"
+  },
+  "theft": {
+    "terms": [
+      "trộm cắp"
+    ],
+    "scope": "BLHS"
+  },
+  "fraud": {
+    "terms": [
+      "lừa đảo"
+    ],
+    "scope": "BLHS"
+  },
+  "deceit": {
+    "terms": [
+      "thủ đoạn gian dối"
+    ],
+    "scope": "BLHS"
+  },
+  "trust": {
+    "terms": [
+      "lạm dụng tín nhiệm"
+    ],
+    "scope": "BLHS"
+  },
+  "loan": {
+    "terms": [
+      "vay, mượn, thuê tài sản"
+    ],
+    "scope": "BLHS"
+  },
+  "escape": {
+    "terms": [
+      "bỏ trốn"
+    ],
+    "scope": "BLHS"
+  },
+  "take": {
+    "terms": [
+      "chiếm đoạt tài sản"
+    ],
+    "scope": "BLHS"
+  },
+  "prior": {
+    "terms": [
+      "đã bị kết án"
+    ],
+    "scope": "BLHS"
+  },
+  "record": {
+    "terms": [
+      "chưa được xóa án tích"
+    ],
+    "scope": "BLHS"
+  },
+  "admin": {
+    "terms": [
+      "đã bị xử phạt vi phạm hành chính"
+    ],
+    "scope": "BLHS"
+  },
+  "pro": {
+    "terms": [
+      "có tính chất chuyên nghiệp"
+    ],
+    "scope": "BLHS"
+  },
+  "organized": {
+    "terms": [
+      "có tổ chức"
+    ],
+    "scope": "BLHS"
+  },
+  "danger": {
+    "terms": [
+      "tái phạm nguy hiểm"
+    ],
+    "scope": "BLHS"
+  },
+  "recid": {
+    "terms": [
+      "tái phạm"
+    ],
+    "scope": "BLHS"
+  },
+  "joint": {
+    "terms": [
+      "đồng phạm"
+    ],
+    "scope": "BLHS"
+  },
+  "help": {
+    "terms": [
+      "người giúp sức"
+    ],
+    "scope": "BLHS"
+  },
+  "incite": {
+    "terms": [
+      "người xúi giục"
+    ],
+    "scope": "BLHS"
+  },
+  "age": {
+    "terms": [
+      "tuổi chịu trách nhiệm hình sự",
+      "từ đủ 14 tuổi đến dưới 16 tuổi"
+    ],
+    "scope": "BLHS"
+  },
+  "class": {
+    "terms": [
+      "phân loại tội phạm"
+    ],
+    "scope": "BLHS"
+  },
+  "minor": {
+    "terms": [
+      "ít nghiêm trọng"
+    ],
+    "scope": "BLHS"
+  },
+  "serious": {
+    "terms": [
+      "rất nghiêm trọng",
+      "đặc biệt nghiêm trọng"
+    ],
+    "scope": "BLHS"
+  },
+  "mitigate": {
+    "terms": [
+      "giảm nhẹ"
+    ],
+    "scope": "BLHS"
+  },
+  "repair": {
+    "terms": [
+      "bồi thường thiệt hại",
+      "khắc phục hậu quả"
+    ],
+    "scope": "BLHS"
+  },
+  "giveup": {
+    "terms": [
+      "tự thú"
+    ],
+    "scope": "BLHS"
+  },
+  "confess": {
+    "terms": [
+      "thành khẩn khai báo",
+      "ăn năn hối cải"
+    ],
+    "scope": "BLHS"
+  },
+  "first": {
+    "terms": [
+      "phạm tội lần đầu"
+    ],
+    "scope": "BLHS"
+  },
+  "merit": {
+    "terms": [
+      "lập công chuộc tội"
+    ],
+    "scope": "BLHS"
+  },
+  "hardship": {
+    "terms": [
+      "hoàn cảnh đặc biệt khó khăn"
+    ],
+    "scope": "BLHS"
+  },
+  "aggravate": {
+    "terms": [
+      "tăng nặng"
+    ],
+    "scope": "BLHS"
+  },
+  "repeat": {
+    "terms": [
+      "phạm tội 02 lần trở lên"
+    ],
+    "scope": "BLHS"
+  },
+  "violent": {
+    "terms": [
+      "có tính chất côn đồ"
+    ],
+    "scope": "BLHS"
+  },
+  "trick": {
+    "terms": [
+      "xảo quyệt"
+    ],
+    "scope": "BLHS"
+  },
+  "clear": {
+    "terms": [
+      "xóa án tích"
+    ],
+    "scope": "BLHS"
+  },
+  "auto": {
+    "terms": [
+      "đương nhiên được xóa án tích"
+    ],
+    "scope": "BLHS"
+  },
+  "court": {
+    "terms": [
+      "xóa án tích theo quyết định của tòa án"
+    ],
+    "scope": "BLHS"
+  },
+  "C0001": {
+    "terms": [
+      "Phạt tiền"
+    ],
+    "scope": "Hình phạt trong BLHS hình sự"
+  },
+  "C0015": {
+    "terms": [
+      "Phạt tiền"
+    ],
+    "scope": "Hình thức xử phạt trong NĐ 282 vi phạm hành chính"
+  }
+}

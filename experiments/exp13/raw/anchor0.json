@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2914,
+    "total_tokens": 2916,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 3994
+  },
+  "content": "```json\n{\n  \"9.1.a\": [[\"minor\", \"ít nghiêm trọng\"]],\n  \"9.1.c\": [[\"serious\", \"rất nghiêm trọng\"]],\n  \"9.1.d\": [[\"serious\", \"đặc biệt nghiêm trọng\"]],\n  \"12.2\": [[\"age\", \"từ đủ 14 tuổi đến dưới 16 tuổi\"], [\"serious\", \"rất nghiêm trọng\"], [\"serious\", \"đặc biệt nghiêm trọng\"]],\n  \"17.2\": [[\"organized\", \"có tổ chức\"]],\n  \"17.3\": [[\"incite\", \"người xúi giục\"], [\"help\", \"người giúp sức\"]],\n  \"51.1\": [[\"mitigate\", \"giảm nhẹ\"]],\n  \"51.1.b\": [[\"repair\", \"bồi thường thiệt hại\"], [\"repair\", \"khắc phục hậu quả\"]],\n  \"51.1.g\": [[\"hardship\", \"hoàn cảnh đặc biệt khó khăn\"]],\n  \"51.1.i\": [[\"first\", \"lần đầu\"], [\"minor\", \"ít nghiêm trọng\"]],\n  \"51.1.r\": [[\"giveup\", \"tự thú\"]],\n  \"51.1.s\": [[\"confess\", \"thành khẩn khai báo\"], [\"confess\", \"ăn năn hối cải\"]],\n  \"51.1.u\": [[\"merit\", \"lập công chuộc tội\"]],\n  \"51.2\": [[\"mitigate\", \"giảm nhẹ\"]]\n}\n```"
+}

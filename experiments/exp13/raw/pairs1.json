@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-luna",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1616,
+    "total_tokens": 1618,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 853
+  },
+  "content": "```json\n{\n  \"15\": \"KEEP\",\n  \"16\": \"KEEP\",\n  \"17\": \"MERGE\",\n  \"18\": \"KEEP\",\n  \"19\": \"KEEP\",\n  \"20\": \"KEEP\",\n  \"21\": \"KEEP\",\n  \"22\": \"MERGE\",\n  \"23\": \"KEEP\",\n  \"24\": \"KEEP\",\n  \"25\": \"KEEP\",\n  \"26\": \"KEEP\",\n  \"27\": \"MERGE\",\n  \"28\": \"KEEP\"\n}\n```\n\n**Giải thích ngắn:**\n- **MERGE** (17, 22, 27): Các cặp này biểu thị cùng khái niệm pháp lý, chỉ khác nhau về cách diễn đạt hoặc độ chi tiết\n- **KEEP**: Các cặp còn lại có sự khác biệt về ý nghĩa pháp lý (mức độ, quyền/nghĩa vụ khác nhau, loại tội danh khác nhau)"
+}
