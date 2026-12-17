@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 53.8,
+  "prompt_sha256": "95794b2d14c99660d0a6fa37b91ba678b5e77e9849d03d926e35609208765c2b",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 5896,
+    "total_tokens": 5898,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2227
+  },
+  "content": "```json\n{\n  \"124\": [\n    {\"span\": \"giết hoặc vứt bỏ con mới đẻ\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"giết con mới đẻ\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"vứt bỏ con mới đẻ\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"124.1\": [\n    {\"span\": \"Người mẹ\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"ảnh hưởng nặng nề của tư tưởng lạc hậu\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"hoàn cảnh khách quan đặc biệt\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"giết con do mình đẻ ra\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"124.2\": [\n    {\"span\": \"Người mẹ\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"ảnh hưởng nặng nề của tư tưởng lạc hậu\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"hoàn cảnh khách quan đặc biệt\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"vứt bỏ con do mình đẻ ra\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"đứa trẻ chết\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

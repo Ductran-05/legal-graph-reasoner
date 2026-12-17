@@ -1,0 +1,13 @@
+{
+  "pipeline.py": "bbca4d756c02d04bb0c313732f48447883ce5da725c6affd0d15f396154b3caa",
+  "run.py": "7ce45149c7b10e807bcd75442323d5295cff801666c135275774b90c2c307fa9",
+  "../exp14/units.json": "743cd64a2f288ea001dfb4ea5187d9a9d6ff1a5e6c03eb5d49e6f8684b400a02",
+  "../exp14/seed.json": "a0c2ccea6e42f1d5e6cc2528e4c9ca3f917a312bb7b0a289cb7ede08c5f04731",
+  "../exp14/layer2-full.json": "a2b52c43a84f46c3865006283d2f64cceed85aa74c272274731ef6e27dd781b3",
+  "../exp15/results.json": "eab0f117bbdcaeff0535e3f8841021346cd08bcc489e23f1b54987f3bc91cae1",
+  "../exp12/retrieve.py": "d9cad224bc43955f85ee349180e670225b1fa3d142bab517b8a3759a5c32a008",
+  "../exp12/cases.json": "63c1d2ec9d3fe57276f60643500973f70610b4092da730dd3e0606ad0d37f8d9",
+  "../exp12/layer1.json": "6a3cab8793cdee414d14737eed977217bec419f609f2244aa92f952c4bfed113",
+  "../exp12/layer2.json": "0b093aefeea201f2c6d6be14c43630532674e60a3d36fce3600740f5f123b87e",
+  "../exp12/results.json": "7bcf0dcaefbfa4df7f3a83b14c7e99bc07d2286337efa39d1b26ac3814d89599"
+}

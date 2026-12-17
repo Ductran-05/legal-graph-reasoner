@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 56.1,
+  "prompt_sha256": "90f5bd03181a60aaeac0d5f2cecf799d75a601ce396f6fe4d6126d5aef98ef54",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 13785,
+    "total_tokens": 13787,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1992
+  },
+  "content": "```json\n{\n  \"69\": [\n    {\"span\": \"Xóa án tích\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"69.1\": [\n    {\"span\": \"bị kết án\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"xóa án tích\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"chưa bị kết án\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"69.2\": [\n    {\"span\": \"bị kết án\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"lỗi vô ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tội phạm ít nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tội phạm nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"miễn hình phạt\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"có án tích\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"không bị coi là có án tích\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"}\n  ]\n}\n```"
+}

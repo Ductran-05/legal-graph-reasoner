@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 18.9,
+  "prompt_sha256": "b6d62dae8fd4bce805e0798bbb6226154c57620742687681a5e22c0676deff00",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2933,
+    "total_tokens": 2935,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4822
+  },
+  "content": "```json\n{\n  \"X637d8293\": [\"khiếm khuyết thể chất nặng\"],\n  \"X638b2612\": [\"tự mình đi đầu thú\", \"tự nguyện nhận tội\"],\n  \"X66fa7e1b\": [],\n  \"X69a9bfb3\": [],\n  \"X6a5d9d97\": [\"lợi dụng lúc chiến tranh\", \"lợi dụng thời khẩn cấp\"],\n  \"X6ab8f62e\": [\"hết thời hạn thi hành\"],\n  \"X6ae794e7\": [],\n  \"X6c504b19\": [\"không có tiền sử tù tội\", \"không bị xử phạt\"],\n  \"X6eec61cb\": [\"có công cách mạng\", \"con em liệt sĩ\"],\n  \"X70d40f82\": [\"khiếm khuyết đặc biệt nặng\"],\n  \"X7242718f\": [\"bị giám sát hành chính\"],\n  \"X7356337b\": [\"vô tình\", \"do sơ suất\"],\n  \"X735b054d\": [\"bão lũ\", \"thảm họa thiên nhiên\"],\n  \"X73842dcb\": [],\n  \"X747fdcc9\": [\"bị tịch thu tài sản\", \"mất hết của cải\"],\n  \"X74aa8df0\": [],\n  \"X75bff842\": [\"dọa đánh tới tươi\", \"dọa làm tổn hại\"],\n  \"X76819935\": [\"hiểu biết bị hạn chế\"],\n  \"X778abe4c\": [\"người tâm thần\", \"người không nhận thức đủ\"],\n  \"X79c4580f\": [\"lấy chiếm tài sản\", \"bắt làm của mình\"],\n  \"X79e2b413\": [\"xúi em nhỏ phạm tội\", \"dạy con nít làm chuyện xấu\"],\n  \"X7ae96fce\": [\"giật của\", \"cướp đồ dùng vũ lực\"],\n  \"X7b9297bb\": [\"giết chết người\", \"làm chết\"],\n  \"X7e1124ea\": [\"được giảm hình phạt\", \"giảm bản án\"],\n  \"X7ed7205e\": [\"xử tử\", \"bị tử hình\"],\n  \"X8071f636\": [\"không phạm tội nữa\", \"không tái phạm\"],\n  \"X808214d1\": [\"chuẩn bị để phạm tội\", \"dự tính phạm tội\"],\n  \"X80c8b836\": [],\n  \"X817904fa\": [\"hoàn cảnh khó khăn đặc biệt\", \"khó khăn bất khả kháng\"],\n  \"X818f8ab2\": [],\n  \"X8305c2d9\": [\"giúp bạn phạm tội\", \"hỗ trợ phạm tội\"],\n  \"X84eae8cf\": [\"phạm tội lần hai\", \"tái phạm\"],\n  \"X85e61ea1\": [\"người lớn tuổi\", \"cụ già\"],\n  \"X86070a9b\": [\"bệnh dịch\", \"dịch bệnh\"],\n  \"X873c2b4f\": [\"người bị ăn theo\", \"người phụ thuộc\"],\n  \"X887ffa75\": [\"mạo danh cơ quan\", \"giả danh tổ chức\"],\n  \"X8ba8d4e6\": [\"cướp của\", \"cướp tài vật\"],\n  \"X8c66475e\": [\"phụ nữ mang thai\", \"mẹ bầu\"],\n  \"X8fc00cd8\": [],\n  \"X90e51efa\": [\"còn án tích\", \"chưa xóa sạch\"]\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 69.5,
+  "prompt_sha256": "2058bf217f867da2d8b309d0d0797a52f05bc00d184b61a5f23e06654076b7d7",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 9790,
+    "total_tokens": 9792,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2566
+  },
+  "content": "```json\n{\n  \"146\": [\n    {\"span\": \"dâm ô đối với người dưới 16 tuổi\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"dâm ô\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"người dưới 16 tuổi\", \"type\": \"PERSON\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"146.1\": [\n    {\"span\": \"đủ 18 tuổi trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"dâm ô đối với người dưới 16 tuổi\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"không nhằm mục đích giao cấu\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"không nhằm thực hiện các hành vi quan hệ tình dục khác\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"146.2\": [],\n  \"146.2.a\": [\n    {\"span\": \"phạm tội có tổ chức\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"}\n  ],\n  \"146.2.b\": [\n    {\"span\": \"phạm tội 02 lần trở lên\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"}\n  ],\n  \"146.2.c\": [\n    {\"span\": \"đối với 02 người trở lên\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"}\n  ],\n  \"146.2.d\": [\n    {\"span\": \"có trách nhiệm chăm sóc\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"có trách nhiệm giáo dục\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"có trách nhiệm chữa bệnh\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"146.2.đ\": [\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"146.2.e\": [\n    {\"span\": \"tái phạm nguy hiểm\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"146.3\": [],\n  \"146.3.a\": [\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"146.3.b\": [\n    {\"span\": \"làm nạn nhân tự sát\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"146.4\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

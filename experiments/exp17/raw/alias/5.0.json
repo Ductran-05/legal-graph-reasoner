@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 19.0,
+  "prompt_sha256": "c0bb38984662371d394c4f9aeb35a95bebc901d8e0e473606f39af31be9ce385",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3405,
+    "total_tokens": 3407,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4526
+  },
+  "content": "```json\n{\n  \"X9c01e3fc\": [\"axit mạnh\", \"chất độc hóa học\", \"dung dịch ăn mòn\"],\n  \"X9d0cd932\": [\"xúi bảo làm tội\", \"thúc đẩy phạm tội\"],\n  \"X9da4a57b\": [],\n  \"X9e1c92ee\": [\"đốc nạn nhân qua biên\", \"tẩu thoát ra nước ngoài\"],\n  \"X9e728d45\": [],\n  \"X9f5eb607\": [\"dùng lực quá mức bắt giữ\"],\n  \"Xa012defc\": [],\n  \"Xa054d29a\": [],\n  \"Xa05f40dd\": [\"tội phạm có câu kết chặt chẽ\"],\n  \"Xa07c4870\": [\"chửi xúc phạm danh dự\", \"làm nhục người khác\", \"nói xấu danh tiếng\"],\n  \"Xa10924ba\": [],\n  \"Xa13d66b9\": [],\n  \"Xa1b1ab22\": [\"hiếp dâm\", \"cưỡng bức quan hệ tình dục\", \"bắt buộc giao cấu\"],\n  \"Xa3089ddb\": [],\n  \"Xa34969be\": [],\n  \"Xa4e7d55a\": [],\n  \"Xa81c8e8f\": [\"sửa chữa thiệt hại\", \"bồi thường cho nạn nhân\"],\n  \"Xa852f633\": [\"không phải chịu tội\"],\n  \"Xa9910ae6\": [],\n  \"Xa9b86b95\": [\"chủ mưu\", \"cầm đầu tội phạm\", \"người chỉ huy\"],\n  \"Xab0261e2\": [\"báo cáo cơ quan công an\", \"thông báo tội phạm\"],\n  \"Xab44233c\": [\"tìm cách tinh vi che giấu\", \"dùng sách lược trốn tránh\"],\n  \"Xabeb6959\": [\"dùng sức mạnh\", \"bạo lực\", \"đánh đập\"],\n  \"Xae757d5f\": [\"xúi bảo thực hiện tội\", \"thúc giục làm tội ác\"],\n  \"Xafe270ef\": [\"súng đạn\", \"dao kiếm\", \"công cụ sát thương\"],\n  \"Xb10bb19a\": [],\n  \"Xb2065975\": [\"thay thế em bé\", \"giấu trẻ sơ sinh\"],\n  \"Xb20b00f5\": [\"giam tạm thời\", \"nhà tù tạm\"],\n  \"Xb213faa0\": [],\n  \"Xb570f48e\": [],\n  \"Xb61e85fd\": [],\n  \"Xb6579137\": [],\n  \"Xb7224726\": [\"bị nhiều người hiếp dâm\", \"cưỡng bức tập thể\"],\n  \"Xb84f3755\": [],\n  \"Xb8f200fd\": [],\n  \"Xb91d4629\": [\"giết người bằng cách ép\", \"tự sát bị ép buộc\"],\n  \"Xb98e9971\": [\"tố cáo tính dục với trẻ\", \"xâm hại tình dục trẻ em\"],\n  \"Xb9b5d06b\": [\"dùng lực quá mức cần\", \"hành động quá trớn\"],\n  \"Xba167147\": [],\n  \"Xbaa4a2f7\": [\"phải chịu tội\", \"bị xử lý hình sự\"]\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 27.0,
+  "prompt_sha256": "379345da32531f0d011a46a8a5b80318dc0f7774918c74f2cb99bdc32ac05868",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 7319,
+    "total_tokens": 7321,
+    "prompt_tokens_details": {
+      "cached_tokens": 2693
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "```json\n{\n  \"9\": [\n    {\"span\": \"Phân loại tội phạm\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"9.1\": [\n    {\"span\": \"tính chất và mức độ nguy hiểm cho xã hội\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"hành vi phạm tội\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"9.1.a\": [\n    {\"span\": \"Tội phạm ít nghiêm trọng\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"mức độ nguy hiểm cho xã hội không lớn\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"khung hình phạt\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"9.1.b\": [\n    {\"span\": \"Tội phạm nghiêm trọng\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"mức độ nguy hiểm cho xã hội lớn\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"khung hình phạt\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"9.1.c\": [\n    {\"span\": \"Tội phạm rất nghiêm trọng\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"mức độ nguy hiểm cho xã hội rất lớn\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"khung hình phạt\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"9.1.d\": [\n    {\"span\": \"Tội phạm đặc biệt nghiêm trọng\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"mức độ nguy hiểm cho xã hội đặc biệt lớn\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"khung hình phạt\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tù chung thân\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tử hình\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"9.2\": [\n    {\"span\": \"pháp nhân thương mại\", \"type\": \"ORGANIZATION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tính chất và mức độ nguy hiểm cho xã hội\", \"type\": \"CHARACTERISTIC\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"hành vi phạm tội\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ]\n}\n```"
+}

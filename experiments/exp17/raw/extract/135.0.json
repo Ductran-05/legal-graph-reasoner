@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 46.5,
+  "prompt_sha256": "00bfe330cb5968214dd0113066d19958266cd9e4e8cece39c29d2825d2dc31ff",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 13116,
+    "total_tokens": 13118,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2430
+  },
+  "content": "```json\n{\n  \"135\": [\n    {\"span\": \"cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong trạng thái tinh thần bị kích động mạnh\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây thương tích hoặc gây tổn hại cho sức khỏe\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"trong trạng thái tinh thần bị kích động mạnh\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"135.1\": [\n    {\"span\": \"cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"trong trạng thái tinh thần bị kích động mạnh\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"hành vi trái pháp luật nghiêm trọng\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"Phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"135.2\": [],\n  \"135.2.a\": [\n    {\"span\": \"Gây thương tích hoặc gây tổn hại cho sức khỏe\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"135.2.b\": [\n    {\"span\": \"Gây thương tích hoặc gây tổn hại cho sức khỏe\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"dẫn đến chết người\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"}\n  ]\n}\n```"
+}

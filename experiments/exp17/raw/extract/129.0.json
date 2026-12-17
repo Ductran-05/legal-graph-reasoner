@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 77.0,
+  "prompt_sha256": "2569e81ff3f6b0a3687bd81df3482dd03adc0ecf3121e31207cdef17d30c2f35",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 11902,
+    "total_tokens": 11904,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2194
+  },
+  "content": "```json\n{\n  \"129\": [\n    {\"span\": \"vô ý làm chết người do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"làm chết người\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"vô ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"vi phạm quy tắc nghề nghiệp\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"vi phạm quy tắc hành chính\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"}\n  ],\n  \"129.1\": [\n    {\"span\": \"vô ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"vi phạm quy tắc nghề nghiệp\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"vi phạm quy tắc hành chính\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"129.2\": [\n    {\"span\": \"phạm tội làm chết 02 người trở lên\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"làm chết người\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"129.3\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

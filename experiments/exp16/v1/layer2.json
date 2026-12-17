@@ -1,0 +1,5746 @@
+{
+  "nodes": {
+    "X41d6ce72": {
+      "terms": [
+        "mức độ nguy hiểm cho xã hội"
+      ],
+      "hints": [
+        "mức độ nguy hiểm"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1",
+          "match": "mức độ nguy hiểm cho xã hội",
+          "lines": [
+            63
+          ]
+        },
+        {
+          "unit": "9.2",
+          "match": "mức độ nguy hiểm cho xã hội",
+          "lines": [
+            68
+          ]
+        }
+      ]
+    },
+    "Xcb218160": {
+      "terms": [
+        "tội phạm"
+      ],
+      "hints": [
+        "hành vi phạm pháp luật",
+        "làm điều trái luật"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1",
+          "match": "tội phạm",
+          "lines": [
+            63
+          ]
+        },
+        {
+          "unit": "71.1",
+          "match": "tội",
+          "lines": [
+            447
+          ]
+        }
+      ]
+    },
+    "X4c9a7a58": {
+      "terms": [
+        "tội phạm ít nghiêm trọng"
+      ],
+      "hints": [
+        "tội nhẹ"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1.a",
+          "match": "tội phạm ít nghiêm trọng",
+          "lines": [
+            64
+          ]
+        },
+        {
+          "unit": "69.2",
+          "match": "tội phạm ít nghiêm trọng",
+          "lines": [
+            435
+          ]
+        }
+      ]
+    },
+    "Xd969cac3": {
+      "terms": [
+        "mức độ nguy hiểm cho xã hội không lớn"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "9.1.a",
+          "match": "mức độ nguy hiểm cho xã hội không lớn",
+          "lines": [
+            64
+          ]
+        }
+      ]
+    },
+    "X7b406b03": {
+      "terms": [
+        "khung hình phạt"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "9.1.a",
+          "match": "khung hình phạt",
+          "lines": [
+            64
+          ]
+        },
+        {
+          "unit": "9.1.b",
+          "match": "khung hình phạt",
+          "lines": [
+            65
+          ]
+        },
+        {
+          "unit": "9.1.c",
+          "match": "khung hình phạt",
+          "lines": [
+            66
+          ]
+        },
+        {
+          "unit": "9.1.d",
+          "match": "khung hình phạt",
+          "lines": [
+            67
+          ]
+        }
+      ]
+    },
+    "C0015": {
+      "terms": [],
+      "hints": [
+        "đóng tiền phạt"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1.a",
+          "match": "phạt tiền",
+          "lines": [
+            64
+          ]
+        },
+        {
+          "unit": "70.2.a",
+          "match": "phạt tiền",
+          "lines": [
+            439
+          ]
+        },
+        {
+          "unit": "168.6",
+          "match": "phạt tiền",
+          "lines": [
+            1161
+          ]
+        },
+        {
+          "unit": "169.6",
+          "match": "phạt tiền",
+          "lines": [
+            1182
+          ]
+        },
+        {
+          "unit": "170.5",
+          "match": "phạt tiền",
+          "lines": [
+            1198
+          ]
+        },
+        {
+          "unit": "171.5",
+          "match": "phạt tiền",
+          "lines": [
+            1220
+          ]
+        },
+        {
+          "unit": "172.5",
+          "match": "phạt tiền",
+          "lines": [
+            1241
+          ]
+        },
+        {
+          "unit": "173.5",
+          "match": "phạt tiền",
+          "lines": [
+            1263
+          ]
+        },
+        {
+          "unit": "174.5",
+          "match": "phạt tiền",
+          "lines": [
+            1286
+          ]
+        },
+        {
+          "unit": "175.5",
+          "match": "phạt tiền",
+          "lines": [
+            1299
+          ]
+        }
+      ]
+    },
+    "X548d6d4a": {
+      "terms": [
+        "phạt cải tạo không giam giữ"
+      ],
+      "hints": [
+        "cải tạo không phải đi tù"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1.a",
+          "match": "phạt cải tạo không giam giữ",
+          "lines": [
+            64
+          ]
+        },
+        {
+          "unit": "71.2.a",
+          "match": "phạt cải tạo không giam giữ",
+          "lines": [
+            449
+          ]
+        },
+        {
+          "unit": "172.1",
+          "match": "phạt cải tạo không giam giữ",
+          "lines": [
+            1222
+          ]
+        },
+        {
+          "unit": "173.1",
+          "match": "phạt cải tạo không giam giữ",
+          "lines": [
+            1243
+          ]
+        },
+        {
+          "unit": "174.1",
+          "match": "phạt cải tạo không giam giữ",
+          "lines": [
+            1265
+          ]
+        },
+        {
+          "unit": "175.1",
+          "match": "phạt cải tạo không giam giữ",
+          "lines": [
+            1288
+          ]
+        }
+      ]
+    },
+    "Xb10bb19a": {
+      "terms": [],
+      "hints": [
+        "bị tù",
+        "phạt giam giữ"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1.a",
+          "match": "phạt tù",
+          "lines": [
+            64
+          ]
+        },
+        {
+          "unit": "71.2.a",
+          "match": "phạt tù",
+          "lines": [
+            449
+          ]
+        },
+        {
+          "unit": "71.2.b",
+          "match": "phạt tù",
+          "lines": [
+            450
+          ]
+        },
+        {
+          "unit": "71.2.c",
+          "match": "phạt tù",
+          "lines": [
+            451
+          ]
+        },
+        {
+          "unit": "71.2.d",
+          "match": "phạt tù",
+          "lines": [
+            452,
+            453
+          ]
+        },
+        {
+          "unit": "168.1",
+          "match": "phạt tù",
+          "lines": [
+            1141
+          ]
+        },
+        {
+          "unit": "169.1",
+          "match": "phạt tù",
+          "lines": [
+            1163
+          ]
+        },
+        {
+          "unit": "169.2",
+          "match": "phạt tù",
+          "lines": [
+            1164
+          ]
+        },
+        {
+          "unit": "169.3",
+          "match": "phạt tù",
+          "lines": [
+            1174
+          ]
+        },
+        {
+          "unit": "169.4",
+          "match": "phạt tù",
+          "lines": [
+            1177
+          ]
+        },
+        {
+          "unit": "169.5",
+          "match": "phạt tù",
+          "lines": [
+            1181
+          ]
+        },
+        {
+          "unit": "171.1",
+          "match": "phạt tù",
+          "lines": [
+            1200
+          ]
+        },
+        {
+          "unit": "171.2",
+          "match": "phạt tù",
+          "lines": [
+            1201
+          ]
+        },
+        {
+          "unit": "171.3",
+          "match": "phạt tù",
+          "lines": [
+            1211
+          ]
+        },
+        {
+          "unit": "171.4",
+          "match": "phạt tù",
+          "lines": [
+            1215
+          ]
+        },
+        {
+          "unit": "172.1",
+          "match": "phạt tù",
+          "lines": [
+            1222
+          ]
+        },
+        {
+          "unit": "172.2",
+          "match": "phạt tù",
+          "lines": [
+            1227
+          ]
+        },
+        {
+          "unit": "172.3",
+          "match": "phạt tù",
+          "lines": [
+            1233
+          ]
+        },
+        {
+          "unit": "172.4",
+          "match": "phạt tù",
+          "lines": [
+            1237
+          ]
+        },
+        {
+          "unit": "173.1",
+          "match": "phạt tù",
+          "lines": [
+            1243
+          ]
+        },
+        {
+          "unit": "174.1",
+          "match": "phạt tù",
+          "lines": [
+            1265
+          ]
+        },
+        {
+          "unit": "174.2",
+          "match": "phạt tù",
+          "lines": [
+            1270
+          ]
+        },
+        {
+          "unit": "174.3",
+          "match": "phạt tù",
+          "lines": [
+            1278
+          ]
+        },
+        {
+          "unit": "174.4",
+          "match": "phạt tù",
+          "lines": [
+            1282
+          ]
+        },
+        {
+          "unit": "175.1",
+          "match": "phạt tù",
+          "lines": [
+            1288
+          ]
+        },
+        {
+          "unit": "175.3",
+          "match": "phạt tù",
+          "lines": [
+            1297
+          ]
+        },
+        {
+          "unit": "175.4",
+          "match": "phạt tù",
+          "lines": [
+            1298
+          ]
+        }
+      ]
+    },
+    "X0757ef52": {
+      "terms": [
+        "tội phạm nghiêm trọng"
+      ],
+      "hints": [
+        "phạm tội lớn",
+        "tội nặng"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1.b",
+          "match": "tội phạm nghiêm trọng",
+          "lines": [
+            65
+          ]
+        },
+        {
+          "unit": "69.2",
+          "match": "tội phạm nghiêm trọng",
+          "lines": [
+            435
+          ]
+        }
+      ]
+    },
+    "Xa13d66b9": {
+      "terms": [
+        "mức độ nguy hiểm cho xã hội lớn"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "9.1.b",
+          "match": "mức độ nguy hiểm cho xã hội lớn",
+          "lines": [
+            65
+          ]
+        }
+      ]
+    },
+    "X95a8dc86": {
+      "terms": [
+        "tội phạm rất nghiêm trọng"
+      ],
+      "hints": [
+        "phạm tội lần lượt",
+        "tội lớn nhất",
+        "tội rất nặng"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1.c",
+          "match": "tội phạm rất nghiêm trọng",
+          "lines": [
+            66
+          ]
+        },
+        {
+          "unit": "12.2",
+          "match": "tội phạm rất nghiêm trọng",
+          "lines": [
+            79
+          ]
+        },
+        {
+          "unit": "53.1",
+          "match": "tội phạm rất nghiêm trọng",
+          "lines": [
+            326
+          ]
+        },
+        {
+          "unit": "53.2.a",
+          "match": "tội phạm rất nghiêm trọng",
+          "lines": [
+            328
+          ]
+        }
+      ]
+    },
+    "X89fd9ebc": {
+      "terms": [
+        "mức độ nguy hiểm cho xã hội rất lớn"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "9.1.c",
+          "match": "mức độ nguy hiểm cho xã hội rất lớn",
+          "lines": [
+            66
+          ]
+        }
+      ]
+    },
+    "Xa10924ba": {
+      "terms": [
+        "tội phạm đặc biệt nghiêm trọng"
+      ],
+      "hints": [
+        "phạm tội rất nặng",
+        "tội nặng nhất",
+        "tội tử hình"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1.d",
+          "match": "tội phạm đặc biệt nghiêm trọng",
+          "lines": [
+            67
+          ]
+        },
+        {
+          "unit": "12.2",
+          "match": "tội phạm đặc biệt nghiêm trọng",
+          "lines": [
+            79
+          ]
+        },
+        {
+          "unit": "53.1",
+          "match": "tội phạm đặc biệt nghiêm trọng",
+          "lines": [
+            326
+          ]
+        },
+        {
+          "unit": "53.2.a",
+          "match": "tội phạm đặc biệt nghiêm trọng",
+          "lines": [
+            328
+          ]
+        }
+      ]
+    },
+    "Xee369af5": {
+      "terms": [
+        "mức độ nguy hiểm cho xã hội đặc biệt lớn"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "9.1.d",
+          "match": "mức độ nguy hiểm cho xã hội đặc biệt lớn",
+          "lines": [
+            67
+          ]
+        }
+      ]
+    },
+    "Xfe6cf847": {
+      "terms": [
+        "tù chung thân"
+      ],
+      "hints": [
+        "ngồi tù suốt đời"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1.d",
+          "match": "tù chung thân",
+          "lines": [
+            67
+          ]
+        },
+        {
+          "unit": "70.2.d",
+          "match": "tù chung thân",
+          "lines": [
+            442,
+            443
+          ]
+        },
+        {
+          "unit": "71.2.d",
+          "match": "tù chung thân",
+          "lines": [
+            452,
+            453
+          ]
+        },
+        {
+          "unit": "168.4",
+          "match": "tù chung thân",
+          "lines": [
+            1155
+          ]
+        },
+        {
+          "unit": "169.4",
+          "match": "tù chung thân",
+          "lines": [
+            1177
+          ]
+        },
+        {
+          "unit": "171.4",
+          "match": "tù chung thân",
+          "lines": [
+            1215
+          ]
+        },
+        {
+          "unit": "174.4",
+          "match": "tù chung thân",
+          "lines": [
+            1282
+          ]
+        }
+      ]
+    },
+    "X7ed7205e": {
+      "terms": [
+        "tử hình"
+      ],
+      "hints": [
+        "xử tử"
+      ],
+      "mentions": [
+        {
+          "unit": "9.1.d",
+          "match": "tử hình",
+          "lines": [
+            67
+          ]
+        },
+        {
+          "unit": "70.2.d",
+          "match": "tử hình",
+          "lines": [
+            442,
+            443
+          ]
+        },
+        {
+          "unit": "71.2.d",
+          "match": "tử hình",
+          "lines": [
+            452,
+            453
+          ]
+        }
+      ]
+    },
+    "X583446df": {
+      "terms": [
+        "tội phạm do pháp nhân thương mại thực hiện"
+      ],
+      "hints": [
+        "tội phạm của công ty"
+      ],
+      "mentions": [
+        {
+          "unit": "9.2",
+          "match": "tội phạm do pháp nhân thương mại thực hiện",
+          "lines": [
+            68
+          ]
+        }
+      ]
+    },
+    "Xa012defc": {
+      "terms": [
+        "pháp nhân thương mại"
+      ],
+      "hints": [
+        "công ty tư nhân",
+        "công ty, doanh nghiệp"
+      ],
+      "mentions": [
+        {
+          "unit": "9.2",
+          "match": "pháp nhân thương mại",
+          "lines": [
+            68
+          ]
+        }
+      ]
+    },
+    "X04806f9b": {
+      "terms": [
+        "tuổi chịu trách nhiệm hình sự"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "12",
+          "match": "Tuổi chịu trách nhiệm hình sự",
+          "lines": [
+            77
+          ]
+        }
+      ]
+    },
+    "X35a27e14": {
+      "terms": [
+        "từ đủ 16 tuổi trở lên"
+      ],
+      "hints": [
+        "từ 16 tuổi trở lên"
+      ],
+      "mentions": [
+        {
+          "unit": "12.1",
+          "match": "từ đủ 16 tuổi trở lên",
+          "lines": [
+            78
+          ]
+        }
+      ]
+    },
+    "Xbaa4a2f7": {
+      "terms": [
+        "chịu trách nhiệm hình sự"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "12.1",
+          "match": "chịu trách nhiệm hình sự",
+          "lines": [
+            78
+          ]
+        },
+        {
+          "unit": "12.2",
+          "match": "chịu trách nhiệm hình sự",
+          "lines": [
+            79
+          ]
+        }
+      ]
+    },
+    "Xd98d5fe5": {
+      "terms": [
+        "từ đủ 14 tuổi đến dưới 16 tuổi"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "12.2",
+          "match": "từ đủ 14 tuổi đến dưới 16 tuổi",
+          "lines": [
+            79
+          ]
+        }
+      ]
+    },
+    "Xbd76d0b6": {
+      "terms": [
+        "đồng phạm"
+      ],
+      "hints": [
+        "cùng phạm tội với người khác",
+        "cộng sự phạm tội"
+      ],
+      "mentions": [
+        {
+          "unit": "17.1",
+          "match": "Đồng phạm",
+          "lines": [
+            93
+          ]
+        }
+      ]
+    },
+    "X16befc14": {
+      "terms": [
+        "cố tình",
+        "cố ý",
+        "do cố ý"
+      ],
+      "hints": [
+        "định bộp"
+      ],
+      "mentions": [
+        {
+          "unit": "17.1",
+          "match": "cố ý",
+          "lines": [
+            93
+          ]
+        },
+        {
+          "unit": "52.1.e",
+          "match": "cố tình",
+          "lines": [
+            314
+          ]
+        },
+        {
+          "unit": "53.1",
+          "match": "do cố ý",
+          "lines": [
+            326
+          ]
+        },
+        {
+          "unit": "53.2.a",
+          "match": "do cố ý",
+          "lines": [
+            328
+          ]
+        },
+        {
+          "unit": "53.2.b",
+          "match": "do cố ý",
+          "lines": [
+            329
+          ]
+        }
+      ]
+    },
+    "Xa05f40dd": {
+      "terms": [
+        "phạm tội có tổ chức"
+      ],
+      "hints": [
+        "bọn tội phạm",
+        "bọn tội phạm chuyên nghiệp",
+        "nhóm tội phạm có tổ chức"
+      ],
+      "mentions": [
+        {
+          "unit": "17.2",
+          "match": "Phạm tội có tổ chức",
+          "lines": [
+            94
+          ]
+        },
+        {
+          "unit": "52.1.a",
+          "match": "phạm tội có tổ chức",
+          "lines": [
+            309
+          ]
+        }
+      ]
+    },
+    "Xea9949b9": {
+      "terms": [
+        "hình thức đồng phạm"
+      ],
+      "hints": [
+        "cùng thực hiện tội phạm có tổ chức"
+      ],
+      "mentions": [
+        {
+          "unit": "17.2",
+          "match": "hình thức đồng phạm",
+          "lines": [
+            94
+          ]
+        }
+      ]
+    },
+    "X33593411": {
+      "terms": [
+        "câu kết chặt chẽ"
+      ],
+      "hints": [
+        "kết bạn chặt chẽ trong tội phạm",
+        "mối liên hệ chủng tộc"
+      ],
+      "mentions": [
+        {
+          "unit": "17.2",
+          "match": "câu kết chặt chẽ",
+          "lines": [
+            94
+          ]
+        }
+      ]
+    },
+    "Xa9b86b95": {
+      "terms": [
+        "người tổ chức"
+      ],
+      "hints": [
+        "kẻ chủ mưu",
+        "thủ phạm",
+        "đầu sỏ"
+      ],
+      "mentions": [
+        {
+          "unit": "17.3",
+          "match": "người tổ chức",
+          "lines": [
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        }
+      ]
+    },
+    "Xd7080635": {
+      "terms": [
+        "người thực hành"
+      ],
+      "hints": [
+        "người trực tiếp thực hiện tội phạm"
+      ],
+      "mentions": [
+        {
+          "unit": "17.3",
+          "match": "người thực hành",
+          "lines": [
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        }
+      ]
+    },
+    "Xeee83fb9": {
+      "terms": [
+        "người xúi giục"
+      ],
+      "hints": [
+        "xui bẫy phạm tội",
+        "xúi giục người khác phạm tội"
+      ],
+      "mentions": [
+        {
+          "unit": "17.3",
+          "match": "người xúi giục",
+          "lines": [
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        }
+      ]
+    },
+    "X8305c2d9": {
+      "terms": [
+        "người giúp sức"
+      ],
+      "hints": [
+        "giúp phạm tội",
+        "đồng bọn"
+      ],
+      "mentions": [
+        {
+          "unit": "17.3",
+          "match": "người giúp sức",
+          "lines": [
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        }
+      ]
+    },
+    "X34aa68f0": {
+      "terms": [
+        "trực tiếp thực hiện tội phạm"
+      ],
+      "hints": [
+        "kẻ trực tiếp gây ra tội",
+        "người thực hiện hành động tội phạm"
+      ],
+      "mentions": [
+        {
+          "unit": "17.3",
+          "match": "trực tiếp thực hiện tội phạm",
+          "lines": [
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        }
+      ]
+    },
+    "X22ecfce9": {
+      "terms": [
+        "chủ mưu, cầm đầu, chỉ huy"
+      ],
+      "hints": [
+        "chỉ huy",
+        "cầm đầu"
+      ],
+      "mentions": [
+        {
+          "unit": "17.3",
+          "match": "chủ mưu, cầm đầu, chỉ huy",
+          "lines": [
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        }
+      ]
+    },
+    "X136f79ab": {
+      "terms": [
+        "kích động, dụ dỗ, thúc đẩy"
+      ],
+      "hints": [
+        "dụ dỗ",
+        "xúi giục"
+      ],
+      "mentions": [
+        {
+          "unit": "17.3",
+          "match": "kích động, dụ dỗ, thúc đẩy",
+          "lines": [
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        }
+      ]
+    },
+    "X3a818129": {
+      "terms": [
+        "tạo điều kiện tinh thần hoặc vật chất"
+      ],
+      "hints": [
+        "tạo điều kiện thuận lợi"
+      ],
+      "mentions": [
+        {
+          "unit": "17.3",
+          "match": "tạo điều kiện tinh thần hoặc vật chất",
+          "lines": [
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        }
+      ]
+    },
+    "Xa852f633": {
+      "terms": [
+        "không phải chịu trách nhiệm hình sự"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "17.4",
+          "match": "không phải chịu trách nhiệm hình sự",
+          "lines": [
+            100
+          ]
+        }
+      ]
+    },
+    "Xe9aa69af": {
+      "terms": [
+        "hành vi vượt quá"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "17.4",
+          "match": "hành vi vượt quá",
+          "lines": [
+            100
+          ]
+        }
+      ]
+    },
+    "X15bc6f6b": {
+      "terms": [
+        "tình tiết giảm nhẹ trách nhiệm hình sự"
+      ],
+      "hints": [
+        "lý do giảm nhẹ",
+        "tình tiết tha thứ"
+      ],
+      "mentions": [
+        {
+          "unit": "51",
+          "match": "tình tiết giảm nhẹ trách nhiệm hình sự",
+          "lines": [
+            281
+          ]
+        }
+      ]
+    },
+    "C0018": {
+      "terms": [
+        "làm giảm bớt tác hại của tội phạm"
+      ],
+      "hints": [
+        "bù đắp thiệt hại",
+        "làm giảm thiệt hại"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.a",
+          "match": "làm giảm bớt tác hại của tội phạm",
+          "lines": [
+            283
+          ]
+        }
+      ]
+    },
+    "X32fab59a": {
+      "terms": [
+        "tự nguyện sửa chữa"
+      ],
+      "hints": [
+        "chủ động sửa sai",
+        "tự nguyện bồi thường"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.b",
+          "match": "tự nguyện sửa chữa",
+          "lines": [
+            284
+          ]
+        }
+      ]
+    },
+    "X60a41830": {
+      "terms": [
+        "bồi thường thiệt hại"
+      ],
+      "hints": [
+        "bồi thường tổn thất"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.b",
+          "match": "bồi thường thiệt hại",
+          "lines": [
+            284
+          ]
+        }
+      ]
+    },
+    "Xa81c8e8f": {
+      "terms": [
+        "khắc phục hậu quả"
+      ],
+      "hints": [
+        "bồi hoàn tổn thất",
+        "sửa chữa hại"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.b",
+          "match": "khắc phục hậu quả",
+          "lines": [
+            284
+          ]
+        }
+      ]
+    },
+    "Xed117e58": {
+      "terms": [
+        "vượt quá giới hạn phòng vệ chính đáng"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "51.1.c",
+          "match": "vượt quá giới hạn phòng vệ chính đáng",
+          "lines": [
+            285
+          ]
+        }
+      ]
+    },
+    "X4d6e81c3": {
+      "terms": [
+        "phòng vệ chính đáng"
+      ],
+      "hints": [
+        "tự vệ vượt quá giới hạn"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.c",
+          "match": "phòng vệ chính đáng",
+          "lines": [
+            285
+          ]
+        }
+      ]
+    },
+    "Xb9b5d06b": {
+      "terms": [
+        "vượt quá yêu cầu của tình thế cấp thiết"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "51.1.d",
+          "match": "vượt quá yêu cầu của tình thế cấp thiết",
+          "lines": [
+            286
+          ]
+        }
+      ]
+    },
+    "X1b517d95": {
+      "terms": [
+        "tình thế cấp thiết"
+      ],
+      "hints": [
+        "hoàn cảnh khẩn cấp",
+        "tình huống nguy hiểm"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.d",
+          "match": "tình thế cấp thiết",
+          "lines": [
+            286
+          ]
+        }
+      ]
+    },
+    "X9f5eb607": {
+      "terms": [
+        "vượt quá mức cần thiết khi bắt giữ"
+      ],
+      "hints": [
+        "bắt bạo lực",
+        "bắt quá sức",
+        "bắt tàn bạo"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.đ",
+          "match": "vượt quá mức cần thiết khi bắt giữ",
+          "lines": [
+            287
+          ]
+        }
+      ]
+    },
+    "Xf43a4c36": {
+      "terms": [
+        "bắt giữ"
+      ],
+      "hints": [
+        "bị bắt",
+        "bị bắt giam",
+        "bị tạm giữ"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.đ",
+          "match": "bắt giữ",
+          "lines": [
+            287
+          ]
+        }
+      ]
+    },
+    "X2a70c236": {
+      "terms": [
+        "bị kích động về tinh thần"
+      ],
+      "hints": [
+        "bị kích động cảm xúc",
+        "bị xúi bạo lực"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.e",
+          "match": "bị kích động về tinh thần",
+          "lines": [
+            288
+          ]
+        }
+      ]
+    },
+    "Xbcbe69f3": {
+      "terms": [
+        "hành vi trái pháp luật của nạn nhân"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "51.1.e",
+          "match": "hành vi trái pháp luật của nạn nhân",
+          "lines": [
+            288
+          ]
+        }
+      ]
+    },
+    "X817904fa": {
+      "terms": [
+        "hoàn cảnh đặc biệt khó khăn"
+      ],
+      "hints": [
+        "cơ cực",
+        "hoàn cảnh khó khăn"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.g",
+          "match": "hoàn cảnh đặc biệt khó khăn",
+          "lines": [
+            289
+          ]
+        }
+      ]
+    },
+    "Xbe43029f": {
+      "terms": [
+        "không phải do lỗi của mình gây ra",
+        "không phải do mình tự gây ra"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "51.1.g",
+          "match": "không phải do mình tự gây ra",
+          "lines": [
+            289
+          ]
+        },
+        {
+          "unit": "51.1.l",
+          "match": "không phải do lỗi của mình gây ra",
+          "lines": [
+            293
+          ]
+        }
+      ]
+    },
+    "X125ba623": {
+      "terms": [
+        "chưa gây thiệt hại"
+      ],
+      "hints": [
+        "chưa gây hại",
+        "thiệt hại nhẹ"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.h",
+          "match": "chưa gây thiệt hại",
+          "lines": [
+            290
+          ]
+        }
+      ]
+    },
+    "Xf13e45a0": {
+      "terms": [
+        "gây thiệt hại không lớn"
+      ],
+      "hints": [
+        "gây hại vừa phải",
+        "thiệt hại nhỏ"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.h",
+          "match": "gây thiệt hại không lớn",
+          "lines": [
+            290
+          ]
+        }
+      ]
+    },
+    "X93007159": {
+      "terms": [
+        "lần đầu"
+      ],
+      "hints": [
+        "chưa phạm tội",
+        "lần đầu tiên"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.i",
+          "match": "lần đầu",
+          "lines": [
+            291
+          ]
+        }
+      ]
+    },
+    "X01113c73": {
+      "terms": [
+        "ít nghiêm trọng"
+      ],
+      "hints": [
+        "lỗi không quá nặng"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.i",
+          "match": "ít nghiêm trọng",
+          "lines": [
+            291
+          ]
+        }
+      ]
+    },
+    "X792198d2": {
+      "terms": [
+        "cưỡng bức"
+      ],
+      "hints": [
+        "bị ép buộc",
+        "bị đe dọa"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.k",
+          "match": "cưỡng bức",
+          "lines": [
+            292
+          ]
+        }
+      ]
+    },
+    "X76819935": {
+      "terms": [
+        "bị hạn chế khả năng nhận thức",
+        "người bị hạn chế khả năng nhận thức"
+      ],
+      "hints": [
+        "tâm thần không tỉnh táo"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.l",
+          "match": "bị hạn chế khả năng nhận thức",
+          "lines": [
+            293
+          ]
+        },
+        {
+          "unit": "52.1.k",
+          "match": "người bị hạn chế khả năng nhận thức",
+          "lines": [
+            318
+          ]
+        }
+      ]
+    },
+    "X51373f02": {
+      "terms": [
+        "lạc hậu"
+      ],
+      "hints": [
+        "phạm tội do ngu dốt"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.m",
+          "match": "lạc hậu",
+          "lines": [
+            294
+          ]
+        }
+      ]
+    },
+    "X8c66475e": {
+      "terms": [
+        "phụ nữ có thai"
+      ],
+      "hints": [
+        "phụ nữ mang thai"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.n",
+          "match": "phụ nữ có thai",
+          "lines": [
+            295
+          ]
+        },
+        {
+          "unit": "52.1.i",
+          "match": "phụ nữ có thai",
+          "lines": [
+            317
+          ]
+        }
+      ]
+    },
+    "Xb213faa0": {
+      "terms": [
+        "người đủ 70 tuổi trở lên",
+        "đủ 70 tuổi trở lên"
+      ],
+      "hints": [
+        "tuổi cao",
+        "tuổi trên 70"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.o",
+          "match": "đủ 70 tuổi trở lên",
+          "lines": [
+            296
+          ]
+        },
+        {
+          "unit": "52.1.i",
+          "match": "người đủ 70 tuổi trở lên",
+          "lines": [
+            317
+          ]
+        }
+      ]
+    },
+    "X637d8293": {
+      "terms": [
+        "khuyết tật nặng",
+        "người khuyết tật nặng"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "51.1.p",
+          "match": "khuyết tật nặng",
+          "lines": [
+            297
+          ]
+        },
+        {
+          "unit": "52.1.k",
+          "match": "người khuyết tật nặng",
+          "lines": [
+            318
+          ]
+        }
+      ]
+    },
+    "X70d40f82": {
+      "terms": [
+        "khuyết tật đặc biệt nặng"
+      ],
+      "hints": [
+        "khuyết tật nặng lắm",
+        "tàn tật nặng"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.p",
+          "match": "khuyết tật đặc biệt nặng",
+          "lines": [
+            297
+          ]
+        },
+        {
+          "unit": "52.1.k",
+          "match": "khuyết tật đặc biệt nặng",
+          "lines": [
+            318
+          ]
+        }
+      ]
+    },
+    "X6d6e4097": {
+      "terms": [
+        "có bệnh bị hạn chế khả năng nhận thức"
+      ],
+      "hints": [
+        "không tỉnh táo",
+        "tâm thần không ổn"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.q",
+          "match": "có bệnh bị hạn chế khả năng nhận thức",
+          "lines": [
+            298
+          ]
+        }
+      ]
+    },
+    "X638b2612": {
+      "terms": [
+        "tự thú"
+      ],
+      "hints": [
+        "tự mình đến khai báo tội"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.r",
+          "match": "tự thú",
+          "lines": [
+            299
+          ]
+        }
+      ]
+    },
+    "X3d15ba26": {
+      "terms": [
+        "thành khẩn khai báo"
+      ],
+      "hints": [
+        "khai báo thành thật",
+        "thừa nhận lỗi"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.s",
+          "match": "thành khẩn khai báo",
+          "lines": [
+            300
+          ]
+        }
+      ]
+    },
+    "Xe5bd296d": {
+      "terms": [
+        "ăn năn hối cải"
+      ],
+      "hints": [
+        "tỏ ra hối hận"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.s",
+          "match": "ăn năn hối cải",
+          "lines": [
+            300
+          ]
+        }
+      ]
+    },
+    "X55d49375": {
+      "terms": [
+        "tích cực hợp tác"
+      ],
+      "hints": [
+        "giúp cơ quan điều tra phát hiện tội"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.t",
+          "match": "tích cực hợp tác",
+          "lines": [
+            301
+          ]
+        }
+      ]
+    },
+    "Xc4669b14": {
+      "terms": [
+        "phát hiện tội phạm"
+      ],
+      "hints": [
+        "phơi bày hành vi phạm tội",
+        "tìm ra tội phạm"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.t",
+          "match": "phát hiện tội phạm",
+          "lines": [
+            301
+          ]
+        }
+      ]
+    },
+    "Xa5fe09f5": {
+      "terms": [
+        "giải quyết vụ án"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "51.1.t",
+          "match": "giải quyết vụ án",
+          "lines": [
+            301
+          ]
+        }
+      ]
+    },
+    "Xff1356d9": {
+      "terms": [
+        "lập công chuộc tội"
+      ],
+      "hints": [
+        "được giảm án vì có công",
+        "được ân xá vì có công"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.u",
+          "match": "lập công chuộc tội",
+          "lines": [
+            302
+          ]
+        }
+      ]
+    },
+    "X1d0471c4": {
+      "terms": [
+        "thành tích xuất sắc"
+      ],
+      "hints": [
+        "công lao lớn",
+        "thành tích tốt"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.v",
+          "match": "thành tích xuất sắc",
+          "lines": [
+            303
+          ]
+        }
+      ]
+    },
+    "X6eec61cb": {
+      "terms": [
+        "có công với cách mạng"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "51.1.x",
+          "match": "có công với cách mạng",
+          "lines": [
+            304
+          ]
+        }
+      ]
+    },
+    "Xa34969be": {
+      "terms": [
+        "cha, mẹ, vợ, chồng, con của liệt sĩ"
+      ],
+      "hints": [
+        "gia đình liệt sĩ",
+        "người thân liệt sĩ"
+      ],
+      "mentions": [
+        {
+          "unit": "51.1.x",
+          "match": "cha, mẹ, vợ, chồng, con của liệt sĩ",
+          "lines": [
+            304
+          ]
+        }
+      ]
+    },
+    "X7784b6bd": {
+      "terms": [
+        "quyết định hình phạt"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "51.2",
+          "match": "quyết định hình phạt",
+          "lines": [
+            305
+          ]
+        }
+      ]
+    },
+    "X0d0acee7": {
+      "terms": [
+        "đầu thú"
+      ],
+      "hints": [
+        "nhận lỗi",
+        "tự thú tội",
+        "tự trình diện"
+      ],
+      "mentions": [
+        {
+          "unit": "51.2",
+          "match": "đầu thú",
+          "lines": [
+            305
+          ]
+        }
+      ]
+    },
+    "X31518e37": {
+      "terms": [
+        "bản án"
+      ],
+      "hints": [
+        "bản phán quyết"
+      ],
+      "mentions": [
+        {
+          "unit": "51.2",
+          "match": "bản án",
+          "lines": [
+            305
+          ]
+        },
+        {
+          "unit": "71.2",
+          "match": "bản án",
+          "lines": [
+            448
+          ]
+        }
+      ]
+    },
+    "X51378623": {
+      "terms": [
+        "dấu hiệu định tội"
+      ],
+      "hints": [
+        "dấu chỉ để xác định tội phạm"
+      ],
+      "mentions": [
+        {
+          "unit": "51.3",
+          "match": "dấu hiệu định tội",
+          "lines": [
+            306
+          ]
+        },
+        {
+          "unit": "52.2",
+          "match": "dấu hiệu định tội",
+          "lines": [
+            324
+          ]
+        }
+      ]
+    },
+    "X5722c61e": {
+      "terms": [
+        "định khung"
+      ],
+      "hints": [
+        "xác định mức hình phạt"
+      ],
+      "mentions": [
+        {
+          "unit": "51.3",
+          "match": "định khung",
+          "lines": [
+            306
+          ]
+        }
+      ]
+    },
+    "Xc5cbb8f9": {
+      "terms": [
+        "không được coi là tình tiết giảm nhẹ"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "51.3",
+          "match": "không được coi là tình tiết giảm nhẹ",
+          "lines": [
+            306
+          ]
+        }
+      ]
+    },
+    "X4b4f3be3": {
+      "terms": [
+        "tình tiết tăng nặng trách nhiệm hình sự"
+      ],
+      "hints": [
+        "tình tiết làm nặng lên hình phạt"
+      ],
+      "mentions": [
+        {
+          "unit": "52",
+          "match": "tình tiết tăng nặng trách nhiệm hình sự",
+          "lines": [
+            307
+          ]
+        },
+        {
+          "unit": "52.1",
+          "match": "tình tiết tăng nặng trách nhiệm hình sự",
+          "lines": [
+            308
+          ]
+        }
+      ]
+    },
+    "Xfb7faf40": {
+      "terms": [
+        "có tổ chức"
+      ],
+      "hints": [
+        "phạm tội có thống nhất",
+        "phạm tội theo nhóm"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.a",
+          "match": "có tổ chức",
+          "lines": [
+            309
+          ]
+        },
+        {
+          "unit": "168.2.a",
+          "match": "Có tổ chức",
+          "lines": [
+            1143
+          ]
+        },
+        {
+          "unit": "169.2.a",
+          "match": "có tổ chức",
+          "lines": [
+            1165
+          ]
+        },
+        {
+          "unit": "170.2.a",
+          "match": "có tổ chức",
+          "lines": [
+            1186
+          ]
+        },
+        {
+          "unit": "171.2.a",
+          "match": "có tổ chức",
+          "lines": [
+            1202
+          ]
+        },
+        {
+          "unit": "173.2.a",
+          "match": "có tổ chức",
+          "lines": [
+            1250
+          ]
+        },
+        {
+          "unit": "174.2.a",
+          "match": "có tổ chức",
+          "lines": [
+            1271
+          ]
+        },
+        {
+          "unit": "175.2.a",
+          "match": "có tổ chức",
+          "lines": [
+            1292
+          ]
+        }
+      ]
+    },
+    "Xc70af673": {
+      "terms": [
+        "phạm tội có tính chất chuyên nghiệp"
+      ],
+      "hints": [
+        "phạm tội theo nghề",
+        "tội phạm chuyên nghiệp"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.b",
+          "match": "phạm tội có tính chất chuyên nghiệp",
+          "lines": [
+            310
+          ]
+        }
+      ]
+    },
+    "X0530540d": {
+      "terms": [
+        "có tính chất chuyên nghiệp",
+        "tính chất chuyên nghiệp"
+      ],
+      "hints": [
+        "làm tội như nghề",
+        "phạm tội có tính chuyên nghiệp"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.b",
+          "match": "tính chất chuyên nghiệp",
+          "lines": [
+            310
+          ]
+        },
+        {
+          "unit": "168.2.b",
+          "match": "Có tính chất chuyên nghiệp",
+          "lines": [
+            1144
+          ]
+        },
+        {
+          "unit": "169.2.b",
+          "match": "tính chất chuyên nghiệp",
+          "lines": [
+            1166
+          ]
+        },
+        {
+          "unit": "170.2.b",
+          "match": "có tính chất chuyên nghiệp",
+          "lines": [
+            1187
+          ]
+        },
+        {
+          "unit": "171.2.b",
+          "match": "tính chất chuyên nghiệp",
+          "lines": [
+            1203
+          ]
+        },
+        {
+          "unit": "173.2.b",
+          "match": "có tính chất chuyên nghiệp",
+          "lines": [
+            1251
+          ]
+        },
+        {
+          "unit": "174.2.b",
+          "match": "có tính chất chuyên nghiệp",
+          "lines": [
+            1272
+          ]
+        },
+        {
+          "unit": "175.2.b",
+          "match": "có tính chất chuyên nghiệp",
+          "lines": [
+            1293
+          ]
+        }
+      ]
+    },
+    "X2818a5e1": {
+      "terms": [
+        "lợi dụng chức vụ, quyền hạn để phạm tội"
+      ],
+      "hints": [
+        "dùng chức vụ làm tội",
+        "lợi dụng quyền lực"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.c",
+          "match": "lợi dụng chức vụ, quyền hạn để phạm tội",
+          "lines": [
+            311
+          ]
+        }
+      ]
+    },
+    "Xe4d5053e": {
+      "terms": [
+        "lợi dụng chức vụ"
+      ],
+      "hints": [
+        "dùng chức vụ làm xấu",
+        "lợi dụng quyền hạn để phạm tội"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.c",
+          "match": "lợi dụng chức vụ",
+          "lines": [
+            311
+          ]
+        },
+        {
+          "unit": "174.2.đ",
+          "match": "lợi dụng chức vụ",
+          "lines": [
+            1275
+          ]
+        },
+        {
+          "unit": "175.2.d",
+          "match": "lợi dụng chức vụ",
+          "lines": [
+            1294
+          ]
+        }
+      ]
+    },
+    "Xd8a307e8": {
+      "terms": [
+        "phạm tội có tính chất côn đồ"
+      ],
+      "hints": [
+        "hành xử theo kiểu côn đồ",
+        "phạm tội côn đồ"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.d",
+          "match": "phạm tội có tính chất côn đồ",
+          "lines": [
+            312
+          ]
+        }
+      ]
+    },
+    "X33becab9": {
+      "terms": [
+        "tính chất côn đồ"
+      ],
+      "hints": [
+        "hành vi côn đồ",
+        "đánh người bắt nạn"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.d",
+          "match": "tính chất côn đồ",
+          "lines": [
+            312
+          ]
+        }
+      ]
+    },
+    "X1f74a7a3": {
+      "terms": [
+        "phạm tội vì động cơ đê hèn"
+      ],
+      "hints": [
+        "mục đích đê hèn",
+        "động cơ xấu"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.đ",
+          "match": "phạm tội vì động cơ đê hèn",
+          "lines": [
+            313
+          ]
+        }
+      ]
+    },
+    "X382a1afe": {
+      "terms": [
+        "động cơ đê hèn"
+      ],
+      "hints": [
+        "phạm tội vì lý do xấu xa",
+        "động lực đê hèn"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.đ",
+          "match": "động cơ đê hèn",
+          "lines": [
+            313
+          ]
+        }
+      ]
+    },
+    "X4aee3cc5": {
+      "terms": [
+        "cố tình thực hiện tội phạm đến cùng"
+      ],
+      "hints": [
+        "cố ý phạm tội đến cuối cùng"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.e",
+          "match": "cố tình thực hiện tội phạm đến cùng",
+          "lines": [
+            314
+          ]
+        }
+      ]
+    },
+    "X84eae8cf": {
+      "terms": [
+        "tái phạm"
+      ],
+      "hints": [
+        "phạm tội lại"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.h",
+          "match": "tái phạm",
+          "lines": [
+            316
+          ]
+        },
+        {
+          "unit": "53",
+          "match": "Tái phạm",
+          "lines": [
+            325
+          ]
+        },
+        {
+          "unit": "53.1",
+          "match": "Tái phạm",
+          "lines": [
+            326
+          ]
+        },
+        {
+          "unit": "171.2.i",
+          "match": "tái phạm",
+          "lines": [
+            1210
+          ]
+        }
+      ]
+    },
+    "X0b20a404": {
+      "terms": [
+        "tái phạm nguy hiểm"
+      ],
+      "hints": [
+        "phạm tội lại lần nữa"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.h",
+          "match": "tái phạm nguy hiểm",
+          "lines": [
+            316
+          ]
+        },
+        {
+          "unit": "53",
+          "match": "Tái phạm nguy hiểm",
+          "lines": [
+            325
+          ]
+        },
+        {
+          "unit": "168.2.h",
+          "match": "Tái phạm nguy hiểm",
+          "lines": [
+            1150
+          ]
+        },
+        {
+          "unit": "169.2.i",
+          "match": "tái phạm nguy hiểm",
+          "lines": [
+            1173
+          ]
+        },
+        {
+          "unit": "170.2.e",
+          "match": "tái phạm nguy hiểm",
+          "lines": [
+            1191
+          ]
+        },
+        {
+          "unit": "171.2.i",
+          "match": "tái phạm nguy hiểm",
+          "lines": [
+            1210
+          ]
+        },
+        {
+          "unit": "172.2.c",
+          "match": "tái phạm nguy hiểm",
+          "lines": [
+            1230
+          ]
+        },
+        {
+          "unit": "173.2.g",
+          "match": "tái phạm nguy hiểm",
+          "lines": [
+            1256
+          ]
+        },
+        {
+          "unit": "174.2.d",
+          "match": "tái phạm nguy hiểm",
+          "lines": [
+            1274
+          ]
+        },
+        {
+          "unit": "175.2.g",
+          "match": "tái phạm nguy hiểm",
+          "lines": [
+            1296
+          ]
+        }
+      ]
+    },
+    "X2ba9c482": {
+      "terms": [
+        "người dưới 16 tuổi"
+      ],
+      "hints": [
+        "bé dưới 16",
+        "thiếu nhi",
+        "trẻ em"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.i",
+          "match": "người dưới 16 tuổi",
+          "lines": [
+            317
+          ]
+        },
+        {
+          "unit": "169.2.d",
+          "match": "người dưới 16 tuổi",
+          "lines": [
+            1168
+          ]
+        },
+        {
+          "unit": "170.2.c",
+          "match": "người dưới 16 tuổi",
+          "lines": [
+            1188
+          ]
+        },
+        {
+          "unit": "171.2.g",
+          "match": "người dưới 16 tuổi",
+          "lines": [
+            1208
+          ]
+        }
+      ]
+    },
+    "Xff0eeec2": {
+      "terms": [
+        "hoàn cảnh chiến tranh"
+      ],
+      "hints": [
+        "lúc xảy ra chiến tranh",
+        "trong thời kỳ khẩn cấp"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.l",
+          "match": "hoàn cảnh chiến tranh",
+          "lines": [
+            319
+          ]
+        },
+        {
+          "unit": "171.4.d",
+          "match": "hoàn cảnh chiến tranh",
+          "lines": [
+            1219
+          ]
+        }
+      ]
+    },
+    "Xf5a20f23": {
+      "terms": [
+        "tình trạng khẩn cấp"
+      ],
+      "hints": [
+        "khi có sự cố lớn",
+        "lúc khẩn cấp",
+        "thời kỳ thiên tai dịch bệnh"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.l",
+          "match": "tình trạng khẩn cấp",
+          "lines": [
+            319
+          ]
+        },
+        {
+          "unit": "171.4.d",
+          "match": "tình trạng khẩn cấp",
+          "lines": [
+            1219
+          ]
+        }
+      ]
+    },
+    "X735b054d": {
+      "terms": [
+        "thiên tai"
+      ],
+      "hints": [
+        "bão tố",
+        "lũ lụt",
+        "động đất"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.l",
+          "match": "thiên tai",
+          "lines": [
+            319
+          ]
+        },
+        {
+          "unit": "171.3.c",
+          "match": "thiên tai",
+          "lines": [
+            1214
+          ]
+        }
+      ]
+    },
+    "X86070a9b": {
+      "terms": [
+        "dịch bệnh"
+      ],
+      "hints": [
+        "bệnh lây"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.l",
+          "match": "dịch bệnh",
+          "lines": [
+            319
+          ]
+        },
+        {
+          "unit": "171.3.c",
+          "match": "dịch bệnh",
+          "lines": [
+            1214
+          ]
+        }
+      ]
+    },
+    "X796bf4e4": {
+      "terms": [
+        "dùng thủ đoạn tinh vi"
+      ],
+      "hints": [
+        "dùng mưu kế",
+        "dùng thủ đoạn xảo trá"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.m",
+          "match": "dùng thủ đoạn tinh vi",
+          "lines": [
+            320
+          ]
+        }
+      ]
+    },
+    "X79e2b413": {
+      "terms": [
+        "xúi giục người dưới 18 tuổi phạm tội"
+      ],
+      "hints": [
+        "xúi trẻ em phạm tội"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.o",
+          "match": "xúi giục người dưới 18 tuổi phạm tội",
+          "lines": [
+            322
+          ]
+        }
+      ]
+    },
+    "Xd69ac375": {
+      "terms": [
+        "người dưới 18 tuổi"
+      ],
+      "hints": [
+        "chưa thành niên",
+        "thiếu niên"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.o",
+          "match": "người dưới 18 tuổi",
+          "lines": [
+            322
+          ]
+        }
+      ]
+    },
+    "Xab44233c": {
+      "terms": [
+        "hành động xảo quyệt hoặc hung hãn"
+      ],
+      "hints": [
+        "che giấu tội lỗi",
+        "giấu diếu",
+        "xóa vết tích"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.p",
+          "match": "hành động xảo quyệt hoặc hung hãn",
+          "lines": [
+            323
+          ]
+        }
+      ]
+    },
+    "Xde4534ff": {
+      "terms": [
+        "che giấu tội phạm"
+      ],
+      "hints": [
+        "che dấu hành vi phạm tội",
+        "giấu giếm tội phạm"
+      ],
+      "mentions": [
+        {
+          "unit": "52.1.p",
+          "match": "che giấu tội phạm",
+          "lines": [
+            323
+          ]
+        }
+      ]
+    },
+    "X74aa8df0": {
+      "terms": [
+        "định khung hình phạt"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "52.2",
+          "match": "định khung hình phạt",
+          "lines": [
+            324
+          ]
+        }
+      ]
+    },
+    "Xd0401bd2": {
+      "terms": [
+        "tình tiết tăng nặng"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "52.2",
+          "match": "tình tiết tăng nặng",
+          "lines": [
+            324
+          ]
+        }
+      ]
+    },
+    "X11f285e4": {
+      "terms": [
+        "đã bị kết án"
+      ],
+      "hints": [
+        "có tiền án",
+        "từng bị tuyên bố tội"
+      ],
+      "mentions": [
+        {
+          "unit": "53.1",
+          "match": "đã bị kết án",
+          "lines": [
+            326
+          ]
+        },
+        {
+          "unit": "53.2.a",
+          "match": "đã bị kết án",
+          "lines": [
+            328
+          ]
+        },
+        {
+          "unit": "172.1.b",
+          "match": "đã bị kết án",
+          "lines": [
+            1224
+          ]
+        },
+        {
+          "unit": "174.1.b",
+          "match": "đã bị kết án",
+          "lines": [
+            1267
+          ]
+        }
+      ]
+    },
+    "X90e51efa": {
+      "terms": [
+        "chưa được xóa án tích"
+      ],
+      "hints": [
+        "còn tiền án"
+      ],
+      "mentions": [
+        {
+          "unit": "53.1",
+          "match": "chưa được xóa án tích",
+          "lines": [
+            326
+          ]
+        },
+        {
+          "unit": "53.2.a",
+          "match": "chưa được xóa án tích",
+          "lines": [
+            328
+          ]
+        },
+        {
+          "unit": "53.2.b",
+          "match": "chưa được xóa án tích",
+          "lines": [
+            329
+          ]
+        },
+        {
+          "unit": "172.1.b",
+          "match": "chưa được xóa án tích",
+          "lines": [
+            1224
+          ]
+        },
+        {
+          "unit": "173.1.b",
+          "match": "chưa được xóa án tích",
+          "lines": [
+            1245
+          ]
+        },
+        {
+          "unit": "174.1.b",
+          "match": "chưa được xóa án tích",
+          "lines": [
+            1267
+          ]
+        },
+        {
+          "unit": "175.1",
+          "match": "chưa được xóa án tích",
+          "lines": [
+            1288
+          ]
+        }
+      ]
+    },
+    "X04a4a191": {
+      "terms": [
+        "thực hiện hành vi phạm tội"
+      ],
+      "hints": [
+        "làm tội phạm",
+        "thực hiện hành động phạm pháp"
+      ],
+      "mentions": [
+        {
+          "unit": "53.1",
+          "match": "thực hiện hành vi phạm tội",
+          "lines": [
+            326
+          ]
+        },
+        {
+          "unit": "53.2.a",
+          "match": "thực hiện hành vi phạm tội",
+          "lines": [
+            328
+          ]
+        },
+        {
+          "unit": "53.2.b",
+          "match": "thực hiện hành vi phạm tội",
+          "lines": [
+            329
+          ]
+        }
+      ]
+    },
+    "X7356337b": {
+      "terms": [
+        "do vô ý"
+      ],
+      "hints": [
+        "không cố ý",
+        "vô tình"
+      ],
+      "mentions": [
+        {
+          "unit": "53.1",
+          "match": "do vô ý",
+          "lines": [
+            326
+          ]
+        }
+      ]
+    },
+    "Xc4454dbf": {
+      "terms": [
+        "đã tái phạm"
+      ],
+      "hints": [
+        "phạm tội lần thứ hai"
+      ],
+      "mentions": [
+        {
+          "unit": "53.2.b",
+          "match": "Đã tái phạm",
+          "lines": [
+            329
+          ]
+        }
+      ]
+    },
+    "Xfdcdfa1a": {
+      "terms": [
+        "xóa án tích"
+      ],
+      "hints": [
+        "xóa hồ sơ tội án",
+        "được tẩy sạch án tích"
+      ],
+      "mentions": [
+        {
+          "unit": "69",
+          "match": "Xóa án tích",
+          "lines": [
+            432
+          ]
+        },
+        {
+          "unit": "69.1",
+          "match": "xóa án tích",
+          "lines": [
+            433,
+            434
+          ]
+        },
+        {
+          "unit": "70",
+          "match": "xóa án tích",
+          "lines": [
+            436
+          ]
+        },
+        {
+          "unit": "71",
+          "match": "Xóa án tích",
+          "lines": [
+            446
+          ]
+        },
+        {
+          "unit": "71.1",
+          "match": "Xóa án tích",
+          "lines": [
+            447
+          ]
+        },
+        {
+          "unit": "71.2",
+          "match": "xóa án tích",
+          "lines": [
+            448
+          ]
+        }
+      ]
+    },
+    "X28fb7d44": {
+      "terms": [
+        "bị kết án",
+        "người bị kết án"
+      ],
+      "hints": [
+        "bị tuyên bố tội",
+        "có tội"
+      ],
+      "mentions": [
+        {
+          "unit": "69.1",
+          "match": "bị kết án",
+          "lines": [
+            433,
+            434
+          ]
+        },
+        {
+          "unit": "69.2",
+          "match": "bị kết án",
+          "lines": [
+            435
+          ]
+        },
+        {
+          "unit": "70.1",
+          "match": "người bị kết án",
+          "lines": [
+            437
+          ]
+        },
+        {
+          "unit": "71.1",
+          "match": "người bị kết án",
+          "lines": [
+            447
+          ]
+        },
+        {
+          "unit": "71.2",
+          "match": "người bị kết án",
+          "lines": [
+            448
+          ]
+        },
+        {
+          "unit": "71.2.d",
+          "match": "người bị kết án",
+          "lines": [
+            452,
+            453
+          ]
+        }
+      ]
+    },
+    "X6c504b19": {
+      "terms": [
+        "chưa bị kết án"
+      ],
+      "hints": [
+        "không có tiền án",
+        "lần đầu bị kết án",
+        "sạch sẽ"
+      ],
+      "mentions": [
+        {
+          "unit": "69.1",
+          "match": "chưa bị kết án",
+          "lines": [
+            433,
+            434
+          ]
+        }
+      ]
+    },
+    "X62291600": {
+      "terms": [
+        "lỗi vô ý"
+      ],
+      "hints": [
+        "lỗi không cố ý"
+      ],
+      "mentions": [
+        {
+          "unit": "69.2",
+          "match": "lỗi vô ý",
+          "lines": [
+            435
+          ]
+        }
+      ]
+    },
+    "X653e2187": {
+      "terms": [
+        "miễn hình phạt"
+      ],
+      "hints": [
+        "miễn được đi tù"
+      ],
+      "mentions": [
+        {
+          "unit": "69.2",
+          "match": "miễn hình phạt",
+          "lines": [
+            435
+          ]
+        }
+      ]
+    },
+    "X1c2a9df1": {
+      "terms": [
+        "có án tích"
+      ],
+      "hints": [
+        "bản ghi có tội"
+      ],
+      "mentions": [
+        {
+          "unit": "69.2",
+          "match": "có án tích",
+          "lines": [
+            435
+          ]
+        }
+      ]
+    },
+    "Xf071715f": {
+      "terms": [
+        "không bị coi là có án tích"
+      ],
+      "hints": [
+        "không còn tiền án",
+        "được xóa hồ sơ án tích"
+      ],
+      "mentions": [
+        {
+          "unit": "69.2",
+          "match": "không bị coi là có án tích",
+          "lines": [
+            435
+          ]
+        }
+      ]
+    },
+    "X0d700ed9": {
+      "terms": [
+        "đương nhiên được xóa án tích"
+      ],
+      "hints": [
+        "tự động xóa án tích",
+        "xóa sạch tiền án"
+      ],
+      "mentions": [
+        {
+          "unit": "70",
+          "match": "Đương nhiên được xóa án tích",
+          "lines": [
+            436
+          ]
+        }
+      ]
+    },
+    "X9457edaa": {
+      "terms": [
+        "chấp hành xong hình phạt chính"
+      ],
+      "hints": [
+        "thi hành xong hình phạt"
+      ],
+      "mentions": [
+        {
+          "unit": "70.1",
+          "match": "chấp hành xong hình phạt chính",
+          "lines": [
+            437
+          ]
+        },
+        {
+          "unit": "71.2",
+          "match": "chấp hành xong hình phạt chính",
+          "lines": [
+            448
+          ]
+        }
+      ]
+    },
+    "C0002": {
+      "terms": [
+        "hình phạt chính"
+      ],
+      "hints": [
+        "bản án tù chính",
+        "phạt tù chính"
+      ],
+      "mentions": [
+        {
+          "unit": "70.1",
+          "match": "hình phạt chính",
+          "lines": [
+            437
+          ]
+        },
+        {
+          "unit": "71.2",
+          "match": "hình phạt chính",
+          "lines": [
+            448
+          ]
+        }
+      ]
+    },
+    "X51f93be5": {
+      "terms": [
+        "thời gian thử thách án treo"
+      ],
+      "hints": [
+        "thời gian kiểm tra hình phạt"
+      ],
+      "mentions": [
+        {
+          "unit": "70.1",
+          "match": "thời gian thử thách án treo",
+          "lines": [
+            437
+          ]
+        }
+      ]
+    },
+    "X6ab8f62e": {
+      "terms": [
+        "hết thời hiệu thi hành bản án"
+      ],
+      "hints": [
+        "hết hạn thi hành quyết định"
+      ],
+      "mentions": [
+        {
+          "unit": "70.1",
+          "match": "hết thời hiệu thi hành bản án",
+          "lines": [
+            437
+          ]
+        },
+        {
+          "unit": "70.3",
+          "match": "hết thời hiệu thi hành bản án",
+          "lines": [
+            444
+          ]
+        }
+      ]
+    },
+    "X4ac665d5": {
+      "terms": [
+        "chấp hành xong hình phạt bổ sung"
+      ],
+      "hints": [
+        "hoàn thành xong hình phạt bổ sung"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2",
+          "match": "chấp hành xong hình phạt bổ sung",
+          "lines": [
+            438
+          ]
+        },
+        {
+          "unit": "71.2",
+          "match": "chấp hành xong hình phạt bổ sung",
+          "lines": [
+            448
+          ]
+        }
+      ]
+    },
+    "C0003": {
+      "terms": [
+        "chấp hành hình phạt bổ sung",
+        "hình phạt bổ sung"
+      ],
+      "hints": [
+        "phạt thêm sau"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2",
+          "match": "hình phạt bổ sung",
+          "lines": [
+            438
+          ]
+        },
+        {
+          "unit": "71.2",
+          "match": "hình phạt bổ sung",
+          "lines": [
+            448
+          ]
+        },
+        {
+          "unit": "71.2.d",
+          "match": "chấp hành hình phạt bổ sung",
+          "lines": [
+            452,
+            453
+          ]
+        }
+      ]
+    },
+    "X8071f636": {
+      "terms": [
+        "không thực hiện hành vi phạm tội mới"
+      ],
+      "hints": [
+        "không phạm tội lần nữa"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2",
+          "match": "không thực hiện hành vi phạm tội mới",
+          "lines": [
+            438
+          ]
+        },
+        {
+          "unit": "70.3",
+          "match": "không thực hiện hành vi phạm tội mới",
+          "lines": [
+            444
+          ]
+        }
+      ]
+    },
+    "Xe20d3255": {
+      "terms": [
+        "hành vi phạm tội mới"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "70.2",
+          "match": "hành vi phạm tội mới",
+          "lines": [
+            438
+          ]
+        },
+        {
+          "unit": "70.3",
+          "match": "hành vi phạm tội mới",
+          "lines": [
+            444
+          ]
+        },
+        {
+          "unit": "71.2",
+          "match": "hành vi phạm tội mới",
+          "lines": [
+            448
+          ]
+        }
+      ]
+    },
+    "Xba167147": {
+      "terms": [
+        "phạt cảnh cáo"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "70.2.a",
+          "match": "phạt cảnh cáo",
+          "lines": [
+            439
+          ]
+        },
+        {
+          "unit": "71.2.a",
+          "match": "phạt cảnh cáo",
+          "lines": [
+            449
+          ]
+        }
+      ]
+    },
+    "X06d2a781": {
+      "terms": [
+        "cải tạo không giam giữ"
+      ],
+      "hints": [
+        "làm công ích",
+        "phạt lao động không nhốt"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2.a",
+          "match": "cải tạo không giam giữ",
+          "lines": [
+            439
+          ]
+        },
+        {
+          "unit": "71.2.a",
+          "match": "cải tạo không giam giữ",
+          "lines": [
+            449
+          ]
+        }
+      ]
+    },
+    "Xf0b98448": {
+      "terms": [
+        "phạt tù nhưng được hưởng án treo"
+      ],
+      "hints": [
+        "bị tù nhưng hoãn chấp hành",
+        "tù nhưng được tạm hoãn"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2.a",
+          "match": "phạt tù nhưng được hưởng án treo",
+          "lines": [
+            439
+          ]
+        }
+      ]
+    },
+    "Xd5f4289a": {
+      "terms": [
+        "được hưởng án treo"
+      ],
+      "hints": [
+        "được tạm hoãn chấp hành hình phạt"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2.a",
+          "match": "được hưởng án treo",
+          "lines": [
+            439
+          ]
+        },
+        {
+          "unit": "71.2.a",
+          "match": "được hưởng án treo",
+          "lines": [
+            449
+          ]
+        }
+      ]
+    },
+    "Xc90bedba": {
+      "terms": [],
+      "hints": [
+        "chấp hành hình phạt tù",
+        "vào tù"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2.b",
+          "match": "bị phạt tù",
+          "lines": [
+            440
+          ]
+        },
+        {
+          "unit": "70.2.c",
+          "match": "bị phạt tù",
+          "lines": [
+            441
+          ]
+        },
+        {
+          "unit": "70.2.d",
+          "match": "bị phạt tù",
+          "lines": [
+            442,
+            443
+          ]
+        }
+      ]
+    },
+    "X3da45e10": {
+      "terms": [
+        "đã được giảm án"
+      ],
+      "hints": [
+        "đã được giảm bớt hình phạt"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2.d",
+          "match": "đã được giảm án",
+          "lines": [
+            442,
+            443
+          ]
+        }
+      ]
+    },
+    "X7242718f": {
+      "terms": [
+        "quản chế"
+      ],
+      "hints": [
+        "bị giám sát",
+        "bị quản thúc"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2.d",
+          "match": "quản chế",
+          "lines": [
+            442,
+            443
+          ]
+        },
+        {
+          "unit": "71.2.d",
+          "match": "quản chế",
+          "lines": [
+            452,
+            453
+          ]
+        }
+      ]
+    },
+    "X45dff89a": {
+      "terms": [
+        "cấm cư trú"
+      ],
+      "hints": [
+        "cấm sống ở một nơi"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2.d",
+          "match": "cấm cư trú",
+          "lines": [
+            442,
+            443
+          ]
+        },
+        {
+          "unit": "71.2.d",
+          "match": "cấm cư trú",
+          "lines": [
+            452,
+            453
+          ]
+        },
+        {
+          "unit": "168.6",
+          "match": "cấm cư trú",
+          "lines": [
+            1161
+          ]
+        },
+        {
+          "unit": "169.6",
+          "match": "cấm cư trú",
+          "lines": [
+            1182
+          ]
+        }
+      ]
+    },
+    "Xc983aba9": {
+      "terms": [
+        "cấm đảm nhiệm chức vụ"
+      ],
+      "hints": [
+        "bị cấm đảm nhiệm chức vụ",
+        "không được làm công chức"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2.d",
+          "match": "cấm đảm nhiệm chức vụ",
+          "lines": [
+            442,
+            443
+          ]
+        },
+        {
+          "unit": "174.5",
+          "match": "cấm đảm nhiệm chức vụ",
+          "lines": [
+            1286
+          ]
+        },
+        {
+          "unit": "175.5",
+          "match": "cấm đảm nhiệm chức vụ",
+          "lines": [
+            1299
+          ]
+        }
+      ]
+    },
+    "X936f35f5": {
+      "terms": [
+        "cấm hành nghề"
+      ],
+      "hints": [
+        "cấm kinh doanh",
+        "cấm làm nghề"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2.d",
+          "match": "cấm hành nghề",
+          "lines": [
+            442,
+            443
+          ]
+        },
+        {
+          "unit": "174.5",
+          "match": "cấm hành nghề",
+          "lines": [
+            1286
+          ]
+        },
+        {
+          "unit": "175.5",
+          "match": "cấm hành nghề",
+          "lines": [
+            1299
+          ]
+        }
+      ]
+    },
+    "Xfccacd99": {
+      "terms": [
+        "tước một số quyền công dân"
+      ],
+      "hints": [
+        "bị tước quyền công dân",
+        "mất một số quyền"
+      ],
+      "mentions": [
+        {
+          "unit": "70.2.d",
+          "match": "tước một số quyền công dân",
+          "lines": [
+            442,
+            443
+          ]
+        },
+        {
+          "unit": "71.2.d",
+          "match": "tước một số quyền công dân",
+          "lines": [
+            452,
+            453
+          ]
+        }
+      ]
+    },
+    "X9eb82cf6": {
+      "terms": [
+        "cập nhật thông tin"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "70.4",
+          "match": "cập nhật thông tin",
+          "lines": [
+            445
+          ]
+        }
+      ]
+    },
+    "Xa9910ae6": {
+      "terms": [
+        "phiếu lý lịch tư pháp"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "70.4",
+          "match": "phiếu lý lịch tư pháp",
+          "lines": [
+            445
+          ]
+        }
+      ]
+    },
+    "X52dd2a89": {
+      "terms": [
+        "không có án tích"
+      ],
+      "hints": [
+        "không có tiền sử phạm tội"
+      ],
+      "mentions": [
+        {
+          "unit": "70.4",
+          "match": "không có án tích",
+          "lines": [
+            445
+          ]
+        }
+      ]
+    },
+    "Xacdcbc1f": {
+      "terms": [
+        "quyết định của tòa án"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "71",
+          "match": "quyết định của Tòa án",
+          "lines": [
+            446
+          ]
+        }
+      ]
+    },
+    "X052ea780": {
+      "terms": [
+        "tòa án"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "71",
+          "match": "Tòa án",
+          "lines": [
+            446
+          ]
+        }
+      ]
+    },
+    "X6ae794e7": {
+      "terms": [
+        "tính chất của tội phạm"
+      ],
+      "hints": [
+        "bản chất của hành vi phạm tội"
+      ],
+      "mentions": [
+        {
+          "unit": "71.1",
+          "match": "tính chất của tội phạm",
+          "lines": [
+            447
+          ]
+        }
+      ]
+    },
+    "X2d1956d4": {
+      "terms": [
+        "thái độ chấp hành pháp luật"
+      ],
+      "hints": [
+        "chấp hành lệnh tòa",
+        "tuân thủ pháp luật"
+      ],
+      "mentions": [
+        {
+          "unit": "71.1",
+          "match": "thái độ chấp hành pháp luật",
+          "lines": [
+            447
+          ]
+        }
+      ]
+    },
+    "X818f8ab2": {
+      "terms": [
+        "thái độ lao động"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "71.1",
+          "match": "thái độ lao động",
+          "lines": [
+            447
+          ]
+        }
+      ]
+    },
+    "Xdbe64e53": {
+      "terms": [
+        "hết thời gian thử thách án treo"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "71.2",
+          "match": "hết thời gian thử thách án treo",
+          "lines": [
+            448
+          ]
+        }
+      ]
+    },
+    "Xfea5de91": {
+      "terms": [
+        "án treo"
+      ],
+      "hints": [
+        "bị phạt nhưng được hoãn",
+        "được hoãn thi hành hình phạt"
+      ],
+      "mentions": [
+        {
+          "unit": "71.2",
+          "match": "án treo",
+          "lines": [
+            448
+          ]
+        },
+        {
+          "unit": "71.2.a",
+          "match": "án treo",
+          "lines": [
+            449
+          ]
+        }
+      ]
+    },
+    "X7e1124ea": {
+      "terms": [
+        "được giảm án"
+      ],
+      "hints": [
+        "giảm hình phạt",
+        "được ân xá"
+      ],
+      "mentions": [
+        {
+          "unit": "71.2.d",
+          "match": "được giảm án",
+          "lines": [
+            452,
+            453
+          ]
+        }
+      ]
+    },
+    "X79cca828": {
+      "terms": [
+        "xin xóa án tích"
+      ],
+      "hints": [
+        "bỏ tiền án"
+      ],
+      "mentions": [
+        {
+          "unit": "71.3",
+          "match": "xin xóa án tích",
+          "lines": [
+            454
+          ]
+        }
+      ]
+    },
+    "X52152202": {
+      "terms": [
+        "bác đơn"
+      ],
+      "hints": [
+        "từ chối đơn xin xóa án tích"
+      ],
+      "mentions": [
+        {
+          "unit": "71.3",
+          "match": "bác đơn",
+          "lines": [
+            454
+          ]
+        }
+      ]
+    },
+    "X8ba8d4e6": {
+      "terms": [
+        "cướp tài sản",
+        "tội cướp tài sản"
+      ],
+      "hints": [
+        "cướp của"
+      ],
+      "mentions": [
+        {
+          "unit": "168",
+          "match": "Tội cướp tài sản",
+          "lines": [
+            1140
+          ]
+        }
+      ]
+    },
+    "Xabeb6959": {
+      "terms": [
+        "dùng vũ lực"
+      ],
+      "hints": [
+        "dùng vũ lực cướp tài sản",
+        "đánh cướp"
+      ],
+      "mentions": [
+        {
+          "unit": "168.1",
+          "match": "dùng vũ lực",
+          "lines": [
+            1141
+          ]
+        },
+        {
+          "unit": "170.1",
+          "match": "dùng vũ lực",
+          "lines": [
+            1184
+          ]
+        }
+      ]
+    },
+    "X75bff842": {
+      "terms": [
+        "đe dọa dùng vũ lực ngay tức khắc"
+      ],
+      "hints": [
+        "đe dọa dùng bạo lực"
+      ],
+      "mentions": [
+        {
+          "unit": "168.1",
+          "match": "đe dọa dùng vũ lực ngay tức khắc",
+          "lines": [
+            1141
+          ]
+        }
+      ]
+    },
+    "X7ba6ae91": {
+      "terms": [
+        "lâm vào tình trạng không thể chống cự được"
+      ],
+      "hints": [
+        "bị bất lực",
+        "không thể chống cự"
+      ],
+      "mentions": [
+        {
+          "unit": "168.1",
+          "match": "lâm vào tình trạng không thể chống cự được",
+          "lines": [
+            1141
+          ]
+        }
+      ]
+    },
+    "X79c4580f": {
+      "terms": [
+        "chiếm đoạt",
+        "chiếm đoạt tài sản"
+      ],
+      "hints": [
+        "cướp tiền của",
+        "lấy cắp tài sản"
+      ],
+      "mentions": [
+        {
+          "unit": "168.1",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1141
+          ]
+        },
+        {
+          "unit": "168.2.đ",
+          "match": "Chiếm đoạt tài sản",
+          "lines": [
+            1147
+          ]
+        },
+        {
+          "unit": "168.3.a",
+          "match": "Chiếm đoạt tài sản",
+          "lines": [
+            1152
+          ]
+        },
+        {
+          "unit": "168.4.a",
+          "match": "Chiếm đoạt tài sản",
+          "lines": [
+            1156
+          ]
+        },
+        {
+          "unit": "169.1",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1163
+          ]
+        },
+        {
+          "unit": "169.2.e",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1170
+          ]
+        },
+        {
+          "unit": "169.3.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1175
+          ]
+        },
+        {
+          "unit": "169.4.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1178
+          ]
+        },
+        {
+          "unit": "170.1",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1184
+          ]
+        },
+        {
+          "unit": "171.2.c",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1204
+          ]
+        },
+        {
+          "unit": "171.3.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1212
+          ]
+        },
+        {
+          "unit": "171.4.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1216
+          ]
+        },
+        {
+          "unit": "172",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1221
+          ]
+        },
+        {
+          "unit": "172.1",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1222
+          ]
+        },
+        {
+          "unit": "172.1.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1223
+          ]
+        },
+        {
+          "unit": "172.2.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1228
+          ]
+        },
+        {
+          "unit": "172.2.d",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1231
+          ]
+        },
+        {
+          "unit": "172.3.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1234
+          ]
+        },
+        {
+          "unit": "172.4.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1238
+          ]
+        },
+        {
+          "unit": "173.1.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1244
+          ]
+        },
+        {
+          "unit": "173.2.c",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1252
+          ]
+        },
+        {
+          "unit": "173.3.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1258
+          ]
+        },
+        {
+          "unit": "173.4.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1261
+          ]
+        },
+        {
+          "unit": "174.1",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1265
+          ]
+        },
+        {
+          "unit": "174.1.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1266
+          ]
+        },
+        {
+          "unit": "174.2.c",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1273
+          ]
+        },
+        {
+          "unit": "174.3.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1279
+          ]
+        },
+        {
+          "unit": "174.4.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1283
+          ]
+        },
+        {
+          "unit": "175",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1287
+          ]
+        },
+        {
+          "unit": "175.1",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1288
+          ]
+        },
+        {
+          "unit": "175.1.a",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1289
+          ]
+        },
+        {
+          "unit": "175.2.c",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1294
+          ]
+        },
+        {
+          "unit": "175.3",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1297
+          ]
+        },
+        {
+          "unit": "175.4",
+          "match": "chiếm đoạt tài sản",
+          "lines": [
+            1298
+          ]
+        }
+      ]
+    },
+    "X2909f040": {
+      "terms": [],
+      "hints": [
+        "gây chấn thương",
+        "làm tổn thương"
+      ],
+      "mentions": [
+        {
+          "unit": "168.2.c",
+          "match": "Gây thương tích",
+          "lines": [
+            1145
+          ]
+        },
+        {
+          "unit": "169.2.g",
+          "match": "gây thương tích",
+          "lines": [
+            1171
+          ]
+        },
+        {
+          "unit": "169.3.b",
+          "match": "gây thương tích",
+          "lines": [
+            1176
+          ]
+        },
+        {
+          "unit": "169.4.c",
+          "match": "gây thương tích",
+          "lines": [
+            1180
+          ]
+        },
+        {
+          "unit": "171.2.e",
+          "match": "gây thương tích",
+          "lines": [
+            1207
+          ]
+        },
+        {
+          "unit": "171.3.b",
+          "match": "gây thương tích",
+          "lines": [
+            1213
+          ]
+        },
+        {
+          "unit": "171.4.b",
+          "match": "gây thương tích",
+          "lines": [
+            1217
+          ]
+        }
+      ]
+    },
+    "X1538dec6": {
+      "terms": [],
+      "hints": [
+        "gây ảnh hưởng sức khỏe",
+        "làm bệnh"
+      ],
+      "mentions": [
+        {
+          "unit": "168.2.c",
+          "match": "gây tổn hại cho sức khỏe",
+          "lines": [
+            1145
+          ]
+        },
+        {
+          "unit": "169.2.g",
+          "match": "gây tổn hại cho sức khỏe",
+          "lines": [
+            1171
+          ]
+        },
+        {
+          "unit": "169.3.b",
+          "match": "gây tổn hại cho sức khỏe",
+          "lines": [
+            1176
+          ]
+        },
+        {
+          "unit": "169.4.c",
+          "match": "gây tổn hại cho sức khỏe",
+          "lines": [
+            1180
+          ]
+        },
+        {
+          "unit": "171.2.e",
+          "match": "gây tổn hại cho sức khỏe",
+          "lines": [
+            1207
+          ]
+        },
+        {
+          "unit": "171.3.b",
+          "match": "gây tổn hại cho sức khỏe",
+          "lines": [
+            1213
+          ]
+        },
+        {
+          "unit": "171.4.b",
+          "match": "gây tổn hại cho sức khỏe",
+          "lines": [
+            1217
+          ]
+        }
+      ]
+    },
+    "X9f33ca12": {
+      "terms": [
+        "dùng vũ khí",
+        "sử dụng vũ khí"
+      ],
+      "hints": [
+        "dùng dao kiếm",
+        "dùng hung khí",
+        "dùng súng"
+      ],
+      "mentions": [
+        {
+          "unit": "168.2.d",
+          "match": "Sử dụng vũ khí",
+          "lines": [
+            1146
+          ]
+        },
+        {
+          "unit": "169.2.c",
+          "match": "dùng vũ khí",
+          "lines": [
+            1167
+          ]
+        }
+      ]
+    },
+    "Xa7dd0572": {
+      "terms": [
+        "dùng thủ đoạn nguy hiểm",
+        "thủ đoạn nguy hiểm",
+        "thủ đoạn nguy hiểm khác"
+      ],
+      "hints": [
+        "dùng dao"
+      ],
+      "mentions": [
+        {
+          "unit": "168.2.d",
+          "match": "thủ đoạn nguy hiểm khác",
+          "lines": [
+            1146
+          ]
+        },
+        {
+          "unit": "169.2.c",
+          "match": "thủ đoạn nguy hiểm",
+          "lines": [
+            1167
+          ]
+        },
+        {
+          "unit": "171.2.d",
+          "match": "thủ đoạn nguy hiểm",
+          "lines": [
+            1205
+          ]
+        }
+      ]
+    },
+    "Xd8776e29": {
+      "terms": [
+        "phạm tội đối với người dưới 16 tuổi"
+      ],
+      "hints": [
+        "hại trẻ em nhỏ",
+        "phạm tội với trẻ em"
+      ],
+      "mentions": [
+        {
+          "unit": "168.2.e",
+          "match": "phạm tội đối với người dưới 16 tuổi",
+          "lines": [
+            1148
+          ]
+        }
+      ]
+    },
+    "Xf6ae6624": {
+      "terms": [],
+      "hints": [
+        "làm mất khả năng lao động",
+        "đánh gây tổn hại sức khỏe",
+        "đánh làm bị thương"
+      ],
+      "mentions": [
+        {
+          "unit": "168.3.b",
+          "match": "Gây thương tích hoặc gây tổn hại cho sức khỏe",
+          "lines": [
+            1153
+          ]
+        },
+        {
+          "unit": "168.4.b",
+          "match": "Gây thương tích hoặc gây tổn hại cho sức khỏe",
+          "lines": [
+            1157
+          ]
+        }
+      ]
+    },
+    "Xa561bc3a": {
+      "terms": [
+        "lợi dụng thiên tai, dịch bệnh"
+      ],
+      "hints": [
+        "lợi dụng dịch bệnh",
+        "lợi dụng lũ lụt"
+      ],
+      "mentions": [
+        {
+          "unit": "168.3.c",
+          "match": "Lợi dụng thiên tai, dịch bệnh",
+          "lines": [
+            1154
+          ]
+        },
+        {
+          "unit": "172.3.c",
+          "match": "lợi dụng thiên tai, dịch bệnh",
+          "lines": [
+            1236
+          ]
+        }
+      ]
+    },
+    "X7b9297bb": {
+      "terms": [
+        "làm chết người"
+      ],
+      "hints": [
+        "giết người"
+      ],
+      "mentions": [
+        {
+          "unit": "168.4.c",
+          "match": "Làm chết người",
+          "lines": [
+            1158
+          ]
+        },
+        {
+          "unit": "169.4.b",
+          "match": "làm chết người",
+          "lines": [
+            1179
+          ]
+        },
+        {
+          "unit": "171.4.c",
+          "match": "làm chết người",
+          "lines": [
+            1218
+          ]
+        }
+      ]
+    },
+    "X03e5fd39": {
+      "terms": [
+        "lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp"
+      ],
+      "hints": [
+        "lợi dụng thời chiến",
+        "tận dụng tình khẩn cấp"
+      ],
+      "mentions": [
+        {
+          "unit": "168.4.d",
+          "match": "Lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp",
+          "lines": [
+            1159
+          ]
+        },
+        {
+          "unit": "172.4.c",
+          "match": "lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp",
+          "lines": [
+            1240
+          ]
+        }
+      ]
+    },
+    "X808214d1": {
+      "terms": [
+        "chuẩn bị phạm tội"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "168.5",
+          "match": "Chuẩn bị phạm tội",
+          "lines": [
+            1160
+          ]
+        },
+        {
+          "unit": "169.5",
+          "match": "chuẩn bị phạm tội",
+          "lines": [
+            1181
+          ]
+        }
+      ]
+    },
+    "X141ba7ae": {
+      "terms": [
+        "phạt quản chế"
+      ],
+      "hints": [
+        "giám sát tự do",
+        "kiểm soát hành chính"
+      ],
+      "mentions": [
+        {
+          "unit": "168.6",
+          "match": "phạt quản chế",
+          "lines": [
+            1161
+          ]
+        },
+        {
+          "unit": "169.6",
+          "match": "phạt quản chế",
+          "lines": [
+            1182
+          ]
+        }
+      ]
+    },
+    "X747fdcc9": {
+      "terms": [
+        "tịch thu một phần hoặc toàn bộ tài sản"
+      ],
+      "hints": [
+        "thu giữ tiền bạc của",
+        "tịch thu tài sản"
+      ],
+      "mentions": [
+        {
+          "unit": "168.6",
+          "match": "tịch thu một phần hoặc toàn bộ tài sản",
+          "lines": [
+            1161
+          ]
+        }
+      ]
+    },
+    "Xdeb060e1": {
+      "terms": [
+        "bắt cóc nhằm chiếm đoạt tài sản"
+      ],
+      "hints": [
+        "bắt cóc để lấy tiền",
+        "giữ người để đòi tài sản"
+      ],
+      "mentions": [
+        {
+          "unit": "169",
+          "match": "bắt cóc nhằm chiếm đoạt tài sản",
+          "lines": [
+            1162
+          ]
+        }
+      ]
+    },
+    "X51d45ee9": {
+      "terms": [
+        "bắt cóc"
+      ],
+      "hints": [
+        "bắt người để lấy tiền"
+      ],
+      "mentions": [
+        {
+          "unit": "169",
+          "match": "bắt cóc",
+          "lines": [
+            1162
+          ]
+        },
+        {
+          "unit": "169.1",
+          "match": "bắt cóc",
+          "lines": [
+            1163
+          ]
+        }
+      ]
+    },
+    "Xb4ec1cba": {
+      "terms": [
+        "bắt cóc người khác làm con tin"
+      ],
+      "hints": [
+        "bắt cóc giữ tù",
+        "bắt làm con tin"
+      ],
+      "mentions": [
+        {
+          "unit": "169.1",
+          "match": "bắt cóc người khác làm con tin",
+          "lines": [
+            1163
+          ]
+        }
+      ]
+    },
+    "Xc8b5099c": {
+      "terms": [
+        "con tin"
+      ],
+      "hints": [
+        "bắt giữ làm con tin",
+        "giữ để đòi tiền"
+      ],
+      "mentions": [
+        {
+          "unit": "169.1",
+          "match": "con tin",
+          "lines": [
+            1163
+          ]
+        }
+      ]
+    },
+    "Xafe270ef": {
+      "terms": [
+        "vũ khí"
+      ],
+      "hints": [
+        "dao kiếm",
+        "hung khí",
+        "súng"
+      ],
+      "mentions": [
+        {
+          "unit": "169.2.c",
+          "match": "vũ khí",
+          "lines": [
+            1167
+          ]
+        }
+      ]
+    },
+    "X2c9822aa": {
+      "terms": [
+        "gây rối loạn tâm thần và hành vi"
+      ],
+      "hints": [
+        "gây tổn hại tâm lý",
+        "gây ảnh hưởng tâm thần"
+      ],
+      "mentions": [
+        {
+          "unit": "169.2.g",
+          "match": "gây rối loạn tâm thần và hành vi",
+          "lines": [
+            1171
+          ]
+        },
+        {
+          "unit": "169.3.b",
+          "match": "gây rối loạn tâm thần và hành vi",
+          "lines": [
+            1176
+          ]
+        },
+        {
+          "unit": "169.4.c",
+          "match": "gây rối loạn tâm thần và hành vi",
+          "lines": [
+            1180
+          ]
+        }
+      ]
+    },
+    "Xb3d5b8d4": {
+      "terms": [
+        "gây ảnh hưởng xấu"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "169.2.h",
+          "match": "gây ảnh hưởng xấu",
+          "lines": [
+            1172
+          ]
+        },
+        {
+          "unit": "171.2.h",
+          "match": "gây ảnh hưởng xấu",
+          "lines": [
+            1209
+          ]
+        },
+        {
+          "unit": "173.1.c",
+          "match": "gây ảnh hưởng xấu",
+          "lines": [
+            1246
+          ]
+        },
+        {
+          "unit": "174.1.c",
+          "match": "gây ảnh hưởng xấu",
+          "lines": [
+            1268
+          ]
+        }
+      ]
+    },
+    "X28160886": {
+      "terms": [
+        "an ninh, trật tự, an toàn xã hội"
+      ],
+      "hints": [
+        "rối loạn trật tự",
+        "ảnh hưởng an ninh"
+      ],
+      "mentions": [
+        {
+          "unit": "169.2.h",
+          "match": "an ninh, trật tự, an toàn xã hội",
+          "lines": [
+            1172
+          ]
+        },
+        {
+          "unit": "173.1.c",
+          "match": "an ninh, trật tự, an toàn xã hội",
+          "lines": [
+            1246
+          ]
+        }
+      ]
+    },
+    "Xbef4d1dc": {
+      "terms": [
+        "cưỡng đoạt",
+        "cưỡng đoạt tài sản"
+      ],
+      "hints": [
+        "cướp",
+        "cướp bóc",
+        "cứ ép lấy tài sản"
+      ],
+      "mentions": [
+        {
+          "unit": "170",
+          "match": "cưỡng đoạt tài sản",
+          "lines": [
+            1183
+          ]
+        }
+      ]
+    },
+    "X96ac013b": {
+      "terms": [
+        "đe dọa"
+      ],
+      "hints": [
+        "dọa sẽ đánh",
+        "dọa, dừa"
+      ],
+      "mentions": [
+        {
+          "unit": "170.1",
+          "match": "đe dọa",
+          "lines": [
+            1184
+          ]
+        }
+      ]
+    },
+    "Xbc39f9f9": {
+      "terms": [
+        "thủ đoạn khác"
+      ],
+      "hints": [
+        "uy hiếp bằng thủ đoạn"
+      ],
+      "mentions": [
+        {
+          "unit": "170.1",
+          "match": "thủ đoạn khác",
+          "lines": [
+            1184
+          ]
+        }
+      ]
+    },
+    "X5ef2f6dc": {
+      "terms": [
+        "uy hiếp tinh thần"
+      ],
+      "hints": [
+        "đe dọa sẽ dùng bạo lực"
+      ],
+      "mentions": [
+        {
+          "unit": "170.1",
+          "match": "uy hiếp tinh thần",
+          "lines": [
+            1184
+          ]
+        }
+      ]
+    },
+    "X85e61ea1": {
+      "terms": [
+        "người già yếu"
+      ],
+      "hints": [
+        "người già",
+        "người yếu ớt"
+      ],
+      "mentions": [
+        {
+          "unit": "170.2.c",
+          "match": "người già yếu",
+          "lines": [
+            1188
+          ]
+        },
+        {
+          "unit": "171.2.g",
+          "match": "người già yếu",
+          "lines": [
+            1208
+          ]
+        }
+      ]
+    },
+    "Xc05a13ce": {
+      "terms": [
+        "người không có khả năng tự vệ"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "170.2.c",
+          "match": "người không có khả năng tự vệ",
+          "lines": [
+            1188
+          ]
+        },
+        {
+          "unit": "171.2.g",
+          "match": "người không có khả năng tự vệ",
+          "lines": [
+            1208
+          ]
+        }
+      ]
+    },
+    "Xc81c1138": {
+      "terms": [
+        "lợi dụng thiên tai"
+      ],
+      "hints": [
+        "lợi dụng thời xảy ra thảm họa",
+        "tận dụng lúc thiên tai"
+      ],
+      "mentions": [
+        {
+          "unit": "170.3.b",
+          "match": "lợi dụng thiên tai",
+          "lines": [
+            1194
+          ]
+        },
+        {
+          "unit": "171.3.c",
+          "match": "lợi dụng thiên tai",
+          "lines": [
+            1214
+          ]
+        },
+        {
+          "unit": "173.3.b",
+          "match": "lợi dụng thiên tai",
+          "lines": [
+            1259
+          ]
+        },
+        {
+          "unit": "174.3.c",
+          "match": "lợi dụng thiên tai",
+          "lines": [
+            1281
+          ]
+        }
+      ]
+    },
+    "X6a5d9d97": {
+      "terms": [
+        "lợi dụng hoàn cảnh chiến tranh"
+      ],
+      "hints": [
+        "lợi dụng thời chiến tranh"
+      ],
+      "mentions": [
+        {
+          "unit": "170.4.b",
+          "match": "lợi dụng hoàn cảnh chiến tranh",
+          "lines": [
+            1197
+          ]
+        },
+        {
+          "unit": "171.4.d",
+          "match": "lợi dụng hoàn cảnh chiến tranh",
+          "lines": [
+            1219
+          ]
+        },
+        {
+          "unit": "173.4.b",
+          "match": "lợi dụng hoàn cảnh chiến tranh",
+          "lines": [
+            1262
+          ]
+        },
+        {
+          "unit": "174.4.c",
+          "match": "lợi dụng hoàn cảnh chiến tranh",
+          "lines": [
+            1285
+          ]
+        }
+      ]
+    },
+    "X7ae96fce": {
+      "terms": [
+        "cướp giật",
+        "cướp giật tài sản"
+      ],
+      "hints": [
+        "cướp điện thoại",
+        "giật túi xách"
+      ],
+      "mentions": [
+        {
+          "unit": "171",
+          "match": "cướp giật tài sản",
+          "lines": [
+            1199
+          ]
+        },
+        {
+          "unit": "171.1",
+          "match": "cướp giật tài sản",
+          "lines": [
+            1200
+          ]
+        }
+      ]
+    },
+    "X0d5148ae": {
+      "terms": [
+        "hành hung"
+      ],
+      "hints": [
+        "bạo hành",
+        "dùng bạo lực",
+        "đánh đập"
+      ],
+      "mentions": [
+        {
+          "unit": "171.2.đ",
+          "match": "hành hung",
+          "lines": [
+            1206
+          ]
+        },
+        {
+          "unit": "173.2.đ",
+          "match": "hành hung",
+          "lines": [
+            1254
+          ]
+        }
+      ]
+    },
+    "X350eaa88": {
+      "terms": [
+        "tẩu thoát"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "171.2.đ",
+          "match": "tẩu thoát",
+          "lines": [
+            1206
+          ]
+        },
+        {
+          "unit": "172.2.b",
+          "match": "tẩu thoát",
+          "lines": [
+            1229
+          ]
+        }
+      ]
+    },
+    "Xab51ba09": {
+      "terms": [
+        "hành hung để tẩu thoát"
+      ],
+      "hints": [
+        "dùng vũ lực thoát thân",
+        "đánh để chạy trốn"
+      ],
+      "mentions": [
+        {
+          "unit": "171.2.đ",
+          "match": "hành hung để tẩu thoát",
+          "lines": [
+            1206
+          ]
+        },
+        {
+          "unit": "172.2.b",
+          "match": "hành hung để tẩu thoát",
+          "lines": [
+            1229
+          ]
+        }
+      ]
+    },
+    "Xa9c3a502": {
+      "terms": [
+        "an ninh"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "171.2.h",
+          "match": "an ninh",
+          "lines": [
+            1209
+          ]
+        },
+        {
+          "unit": "174.1.c",
+          "match": "an ninh",
+          "lines": [
+            1268
+          ]
+        }
+      ]
+    },
+    "Xd530cd7b": {
+      "terms": [
+        "trật tự"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "171.2.h",
+          "match": "trật tự",
+          "lines": [
+            1209
+          ]
+        },
+        {
+          "unit": "174.1.c",
+          "match": "trật tự",
+          "lines": [
+            1268
+          ]
+        }
+      ]
+    },
+    "Xae5c24c6": {
+      "terms": [
+        "an toàn xã hội"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "171.2.h",
+          "match": "an toàn xã hội",
+          "lines": [
+            1209
+          ]
+        },
+        {
+          "unit": "174.1.c",
+          "match": "an toàn xã hội",
+          "lines": [
+            1268
+          ]
+        }
+      ]
+    },
+    "Xbde87ac9": {
+      "terms": [
+        "công nhiên chiếm đoạt tài sản"
+      ],
+      "hints": [
+        "chiếm đoạt tài sản công khai",
+        "cướp công khai"
+      ],
+      "mentions": [
+        {
+          "unit": "172",
+          "match": "công nhiên chiếm đoạt tài sản",
+          "lines": [
+            1221
+          ]
+        },
+        {
+          "unit": "172.1",
+          "match": "công nhiên chiếm đoạt tài sản",
+          "lines": [
+            1222
+          ]
+        }
+      ]
+    },
+    "Xc7af8f2f": {
+      "terms": [
+        "đã bị xử phạt vi phạm hành chính"
+      ],
+      "hints": [
+        "từng bị phạt về hành chính"
+      ],
+      "mentions": [
+        {
+          "unit": "172.1.a",
+          "match": "đã bị xử phạt vi phạm hành chính",
+          "lines": [
+            1223
+          ]
+        }
+      ]
+    },
+    "Xcff19c1f": {
+      "terms": [
+        "phương tiện kiếm sống chính"
+      ],
+      "hints": [
+        "đồ dùng để kiếm sống"
+      ],
+      "mentions": [
+        {
+          "unit": "172.1.d",
+          "match": "phương tiện kiếm sống chính",
+          "lines": [
+            1226
+          ]
+        },
+        {
+          "unit": "173.1.d",
+          "match": "phương tiện kiếm sống chính",
+          "lines": [
+            1247
+          ]
+        },
+        {
+          "unit": "174.1.d",
+          "match": "phương tiện kiếm sống chính",
+          "lines": [
+            1269
+          ]
+        },
+        {
+          "unit": "175.1",
+          "match": "phương tiện kiếm sống chính",
+          "lines": [
+            1288
+          ]
+        }
+      ]
+    },
+    "X26cabcab": {
+      "terms": [
+        "hàng cứu trợ"
+      ],
+      "hints": [
+        "hàng cứu trợ thảm họa",
+        "vật phẩm hỗ trợ"
+      ],
+      "mentions": [
+        {
+          "unit": "172.2.d",
+          "match": "hàng cứu trợ",
+          "lines": [
+            1231
+          ]
+        }
+      ]
+    },
+    "Xc47193fb": {
+      "terms": [
+        "trộm cắp tài sản"
+      ],
+      "hints": [
+        "cuỗm đồ",
+        "lấy đồ của người khác",
+        "ăn cắp"
+      ],
+      "mentions": [
+        {
+          "unit": "173",
+          "match": "trộm cắp tài sản",
+          "lines": [
+            1242
+          ]
+        },
+        {
+          "unit": "173.1",
+          "match": "trộm cắp tài sản",
+          "lines": [
+            1243
+          ]
+        }
+      ]
+    },
+    "X06c8ecbb": {
+      "terms": [
+        "tài sản của người khác"
+      ],
+      "hints": [
+        "của người khác",
+        "của qúy vị"
+      ],
+      "mentions": [
+        {
+          "unit": "173.1",
+          "match": "tài sản của người khác",
+          "lines": [
+            1243
+          ]
+        }
+      ]
+    },
+    "C0012": {
+      "terms": [
+        "xử phạt vi phạm hành chính"
+      ],
+      "hints": [
+        "bị phạt hành chính trước",
+        "từng bị xử phạt vẻ hành chính"
+      ],
+      "mentions": [
+        {
+          "unit": "173.1.a",
+          "match": "xử phạt vi phạm hành chính",
+          "lines": [
+            1244
+          ]
+        },
+        {
+          "unit": "174.1.a",
+          "match": "xử phạt vi phạm hành chính",
+          "lines": [
+            1266
+          ]
+        }
+      ]
+    },
+    "Xd0c35b98": {
+      "terms": [
+        "mà còn vi phạm"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "173.1.a",
+          "match": "mà còn vi phạm",
+          "lines": [
+            1244
+          ]
+        },
+        {
+          "unit": "173.1.b",
+          "match": "mà còn vi phạm",
+          "lines": [
+            1245
+          ]
+        }
+      ]
+    },
+    "Xdf91091d": {
+      "terms": [
+        "kết án về tội này"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "173.1.b",
+          "match": "kết án về tội này",
+          "lines": [
+            1245
+          ]
+        }
+      ]
+    },
+    "X416c4eb5": {
+      "terms": [
+        "di vật"
+      ],
+      "hints": [
+        "vật di sản"
+      ],
+      "mentions": [
+        {
+          "unit": "173.1.đ",
+          "match": "di vật",
+          "lines": [
+            1248
+          ]
+        }
+      ]
+    },
+    "Xe9db32e8": {
+      "terms": [
+        "cổ vật"
+      ],
+      "hints": [
+        "di vật cổ xưa",
+        "đồ cổ"
+      ],
+      "mentions": [
+        {
+          "unit": "173.1.đ",
+          "match": "cổ vật",
+          "lines": [
+            1248
+          ]
+        }
+      ]
+    },
+    "Xf9eb6af8": {
+      "terms": [
+        "thủ đoạn xảo quyệt"
+      ],
+      "hints": [
+        "dùng mẹo lừa"
+      ],
+      "mentions": [
+        {
+          "unit": "173.2.d",
+          "match": "thủ đoạn xảo quyệt",
+          "lines": [
+            1253
+          ]
+        },
+        {
+          "unit": "174.2.e",
+          "match": "thủ đoạn xảo quyệt",
+          "lines": [
+            1276
+          ]
+        },
+        {
+          "unit": "175.2.đ",
+          "match": "thủ đoạn xảo quyệt",
+          "lines": [
+            1294
+          ]
+        }
+      ]
+    },
+    "Xf883a3e9": {
+      "terms": [
+        "để tẩu thoát"
+      ],
+      "hints": [
+        "để bỏ chạy",
+        "để chạy trốn",
+        "để thoát khỏi"
+      ],
+      "mentions": [
+        {
+          "unit": "173.2.đ",
+          "match": "để tẩu thoát",
+          "lines": [
+            1254
+          ]
+        }
+      ]
+    },
+    "Xe3b31fe2": {
+      "terms": [
+        "bảo vật quốc gia"
+      ],
+      "hints": [
+        "tài sản quốc gia",
+        "vật qúy hiếm của đất nước"
+      ],
+      "mentions": [
+        {
+          "unit": "173.2.e",
+          "match": "bảo vật quốc gia",
+          "lines": [
+            1255
+          ]
+        }
+      ]
+    },
+    "Xe097db9a": {
+      "terms": [
+        "lừa đảo chiếm đoạt tài sản",
+        "tội lừa đảo chiếm đoạt tài sản"
+      ],
+      "hints": [
+        "lừa gạt chiếm đoạt tiền",
+        "lừa đảo để lấy tiền"
+      ],
+      "mentions": [
+        {
+          "unit": "174",
+          "match": "Tội lừa đảo chiếm đoạt tài sản",
+          "lines": [
+            1264
+          ]
+        }
+      ]
+    },
+    "Xf46711c7": {
+      "terms": [
+        "thủ đoạn gian dối"
+      ],
+      "hints": [
+        "dùng thủ đoạn lừa",
+        "giả mạo để lấy tiền",
+        "lừa gạt chiếm đoạt tài sản"
+      ],
+      "mentions": [
+        {
+          "unit": "174.1",
+          "match": "thủ đoạn gian dối",
+          "lines": [
+            1265
+          ]
+        },
+        {
+          "unit": "175.1.a",
+          "match": "thủ đoạn gian dối",
+          "lines": [
+            1289
+          ]
+        }
+      ]
+    },
+    "X887ffa75": {
+      "terms": [
+        "lợi dụng danh nghĩa cơ quan, tổ chức"
+      ],
+      "hints": [
+        "mạo danh tổ chức"
+      ],
+      "mentions": [
+        {
+          "unit": "174.2.đ",
+          "match": "lợi dụng danh nghĩa cơ quan, tổ chức",
+          "lines": [
+            1275
+          ]
+        }
+      ]
+    },
+    "Xea01329f": {
+      "terms": [
+        "lạm dụng tín nhiệm chiếm đoạt tài sản"
+      ],
+      "hints": [
+        "chiếm đoạt bằng cách xỉn",
+        "lợi dụng lòng tin chiếm tiền"
+      ],
+      "mentions": [
+        {
+          "unit": "175",
+          "match": "lạm dụng tín nhiệm chiếm đoạt tài sản",
+          "lines": [
+            1287
+          ]
+        }
+      ]
+    },
+    "X249189f5": {
+      "terms": [
+        "bị xử phạt vi phạm hành chính"
+      ],
+      "hints": [
+        "có tiền xử phạt",
+        "từng bị phạt hành chính"
+      ],
+      "mentions": [
+        {
+          "unit": "175.1",
+          "match": "bị xử phạt vi phạm hành chính",
+          "lines": [
+            1288
+          ]
+        }
+      ]
+    },
+    "Xd6a8e385": {
+      "terms": [
+        "bị kết án về tội này"
+      ],
+      "hints": [],
+      "mentions": [
+        {
+          "unit": "175.1",
+          "match": "bị kết án về tội này",
+          "lines": [
+            1288
+          ]
+        }
+      ]
+    },
+    "X69a9bfb3": {
+      "terms": [
+        "thuê tài sản"
+      ],
+      "hints": [
+        "thuê đồ vật của người khác"
+      ],
+      "mentions": [
+        {
+          "unit": "175.1.a",
+          "match": "thuê tài sản",
+          "lines": [
+            1289
+          ]
+        },
+        {
+          "unit": "175.1.b",
+          "match": "thuê tài sản",
+          "lines": [
+            1290
+          ]
+        }
+      ]
+    },
+    "Xaa6bda7d": {
+      "terms": [
+        "bỏ trốn"
+      ],
+      "hints": [
+        "chạy trốn",
+        "lẩn trốn",
+        "trốn chạy"
+      ],
+      "mentions": [
+        {
+          "unit": "175.1.a",
+          "match": "bỏ trốn",
+          "lines": [
+            1289
+          ]
+        }
+      ]
+    },
+    "Xde2600e6": {
+      "terms": [
+        "cố tình không trả"
+      ],
+      "hints": [
+        "cố ý không trả nợ",
+        "từ chối trả lại tài sản"
+      ],
+      "mentions": [
+        {
+          "unit": "175.1.a",
+          "match": "cố tình không trả",
+          "lines": [
+            1289
+          ]
+        }
+      ]
+    },
+    "X48ff702a": {
+      "terms": [
+        "không có khả năng trả lại tài sản"
+      ],
+      "hints": [
+        "không còn tiền để trả lại"
+      ],
+      "mentions": [
+        {
+          "unit": "175.1.b",
+          "match": "không có khả năng trả lại tài sản",
+          "lines": [
+            1290
+          ]
+        }
+      ]
+    },
+    "X82e800a6": {
+      "terms": [
+        "lợi dụng danh nghĩa cơ quan"
+      ],
+      "hints": [
+        "mạo danh cơ quan"
+      ],
+      "mentions": [
+        {
+          "unit": "175.2.d",
+          "match": "lợi dụng danh nghĩa cơ quan",
+          "lines": [
+            1294
+          ]
+        }
+      ]
+    },
+    "Xd4dcabe4": {
+      "terms": [
+        "gây ảnh hưởng xấu đến an ninh"
+      ],
+      "hints": [
+        "làm ảnh hưởng xấu đến an ninh"
+      ],
+      "mentions": [
+        {
+          "unit": "175.2.e",
+          "match": "gây ảnh hưởng xấu đến an ninh",
+          "lines": [
+            1295
+          ]
+        }
+      ]
+    }
+  },
+  "links": [
+    {
+      "source": "C0002",
+      "target": "X06d2a781",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "C0002",
+      "target": "Xb10bb19a",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "C0002",
+      "target": "Xba167147",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "C0002",
+      "target": "Xfea5de91",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X15bc6f6b",
+      "target": "C0018",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X15bc6f6b",
+      "target": "X0d0acee7",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X15bc6f6b",
+      "target": "X60a41830",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X15bc6f6b",
+      "target": "X638b2612",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X15bc6f6b",
+      "target": "Xa81c8e8f",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X1b517d95",
+      "target": "Xb9b5d06b",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X41d6ce72",
+      "target": "X89fd9ebc",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X41d6ce72",
+      "target": "Xa13d66b9",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X41d6ce72",
+      "target": "Xd969cac3",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X41d6ce72",
+      "target": "Xee369af5",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X4d6e81c3",
+      "target": "Xed117e58",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X51d45ee9",
+      "target": "Xb4ec1cba",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X51d45ee9",
+      "target": "Xdeb060e1",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X7ae96fce",
+      "target": "X0d5148ae",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X7b406b03",
+      "target": "C0015",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X7b406b03",
+      "target": "X7ed7205e",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X7b406b03",
+      "target": "Xb10bb19a",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X7b406b03",
+      "target": "Xfe6cf847",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X84eae8cf",
+      "target": "X0b20a404",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X8ba8d4e6",
+      "target": "X75bff842",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X8ba8d4e6",
+      "target": "X9f33ca12",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "X8ba8d4e6",
+      "target": "Xabeb6959",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xbd76d0b6",
+      "target": "X8305c2d9",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xbd76d0b6",
+      "target": "Xa9b86b95",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xbd76d0b6",
+      "target": "Xd7080635",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xbd76d0b6",
+      "target": "Xeee83fb9",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xcb218160",
+      "target": "X0757ef52",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xcb218160",
+      "target": "X4c9a7a58",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xcb218160",
+      "target": "X95a8dc86",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xcb218160",
+      "target": "Xa10924ba",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xea9949b9",
+      "target": "X136f79ab",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xea9949b9",
+      "target": "X22ecfce9",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xea9949b9",
+      "target": "X34aa68f0",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xea9949b9",
+      "target": "X3a818129",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xf43a4c36",
+      "target": "X9f5eb607",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    },
+    {
+      "source": "Xfdcdfa1a",
+      "target": "X0d700ed9",
+      "relation": "related_for_retrieval",
+      "status": "cần xác nhận"
+    }
+  ]
+}

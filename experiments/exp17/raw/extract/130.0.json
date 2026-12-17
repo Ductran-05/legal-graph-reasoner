@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 60.1,
+  "prompt_sha256": "6715ffdd45b388ae291f1e39c02f338df3f3105a015a22847949effe977d2b98",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 5629,
+    "total_tokens": 5631,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2151
+  },
+  "content": "```json\n{\n  \"130\": [\n    {\"span\": \"Tội bức tử\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"bức tử\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"130.1\": [\n    {\"span\": \"đối xử tàn ác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"ức hiếp\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"ngược đãi\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"làm nhục\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"người lệ thuộc\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tự sát\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"130.2\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"130.2.a\": [],\n  \"130.2.b\": [\n    {\"span\": \"người dưới 16 tuổi\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phụ nữ có thai\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"}\n  ]\n}\n```"
+}

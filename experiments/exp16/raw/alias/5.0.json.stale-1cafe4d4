@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 11.9,
+  "prompt_sha256": "1cafe4d41d1357159faf5d4f2e7796ca78c6b12a8ec3adb158cca1be0bd4b5b4",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1989,
+    "total_tokens": 1991,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2096
+  },
+  "content": "```json\n{\n  \"Xf071715f\": [\"được xoá hồ sơ án tích\", \"không còn tiền án\"],\n  \"Xf0b98448\": [\"bị tù nhưng hoãn chấp hành\", \"tù nhưng được tạm hoãn\"],\n  \"Xf13e45a0\": [\"gây hại vừa phải\", \"thiệt hại nhỏ\"],\n  \"Xf43a4c36\": [\"bị bắt\", \"bị tạm giữ\", \"bị bắt giam\"],\n  \"Xf46711c7\": [\"lừa gạt chiếm đoạt tài sản\", \"giả mạo để lấy tiền\", \"dùng thủ đoạn lừa\"],\n  \"Xf5a20f23\": [\"lúc khẩn cấp\", \"khi có sự cố lớn\", \"thời kỳ thiên tai dịch bệnh\"],\n  \"Xf6ae6624\": [\"đánh làm bị thương\", \"đánh gây tổn hại sức khỏe\", \"làm mất khả năng lao động\"],\n  \"Xf883a3e9\": [\"để chạy trốn\", \"để thoát khỏi\", \"để bỏ chạy\"],\n  \"Xf9eb6af8\": [\"dùng thủ đoạn tinh vi\", \"dùng mẹo lừa\"],\n  \"Xfb7faf40\": [\"phạm tội theo nhóm\", \"phạm tội có thống nhất\"],\n  \"Xfccacd99\": [\"bị tước quyền công dân\", \"mất một số quyền\"],\n  \"Xfdcdfa1a\": [\"xoá hồ sơ tội án\", \"được tẩy sạch án tích\"],\n  \"Xfe6cf847\": [\"ngồi tù suốt đời\"],\n  \"Xfea5de91\": [\"được hoãn thi hành hình phạt\", \"bị phạt nhưng được hoãn\"],\n  \"Xff0eeec2\": [\"lúc xảy ra chiến tranh\", \"trong thời kỳ khẩn cấp\"],\n  \"Xff1356d9\": [\"được giảm án vì có công\", \"được ân xá vì có công\"]\n}\n```"
+}

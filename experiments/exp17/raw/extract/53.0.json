@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 11.6,
+  "prompt_sha256": "385b488573f2022c852baff5692dea09c7274c667f883cd29b585802cad03e20",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2892,
+    "total_tokens": 2894,
+    "prompt_tokens_details": {
+      "cached_tokens": 2303
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "```json\n{\n  \"53\": [\n    {\"span\": \"Tái phạm\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"Tái phạm nguy hiểm\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"53.1\": [\n    {\"span\": \"Tái phạm\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"đã bị kết án\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"chưa được xóa án tích\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"thực hiện hành vi phạm tội\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"do cố ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tội phạm rất nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tội phạm đặc biệt nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"do vô ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"53.2\": [\n    {\"span\": \"Tái phạm nguy hiểm\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"53.2.a\": [\n    {\"span\": \"đã bị kết án\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tội phạm rất nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tội phạm đặc biệt nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"do cố ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"chưa được xóa án tích\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"thực hiện hành vi phạm tội\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"53.2.b\": [\n    {\"span\": \"Đã tái phạm\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"chưa được xóa án tích\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"thực hiện hành vi phạm tội\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"do cố ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"MENTIONS\"}\n  ]\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 24.9,
+  "prompt_sha256": "95c4ff250303f12c4c8cd3a1d175fcbd6cc6e0cac3bf6b91120fc5cddb3155d1",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 5531,
+    "total_tokens": 5533,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2604
+  },
+  "content": "```json\n{\n  \"155\": [\n    {\"span\": \"Tội làm nhục người khác\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"làm nhục\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"155.1\": [\n    {\"span\": \"xúc phạm nghiêm trọng nhân phẩm, danh dự\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"nhân phẩm\", \"type\": \"OBJECT\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"danh dự\", \"type\": \"OBJECT\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt cảnh cáo\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"155.2\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"155.2.a\": [\n    {\"span\": \"phạm tội 02 lần trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"155.2.b\": [\n    {\"span\": \"đối với 02 người trở lên\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"}\n  ],\n  \"155.2.c\": [\n    {\"span\": \"lợi dụng chức vụ, quyền hạn\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"}\n  ],\n  \"155.2.d\": [\n    {\"span\": \"người đang thi hành công vụ\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"}\n  ],\n  \"155.2.đ\": [\n    {\"span\": \"người dạy dỗ, nuôi dưỡng, chăm sóc, chữa bệnh\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"}\n  ],\n  \"155.2.e\": [\n    {\"span\": \"sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"}\n  ],\n  \"155.2.g\": [\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tổn thương cơ thể từ 31% đến 60%\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"155.3\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"155.3.a\": [\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tổn thương cơ thể 61% trở lên\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"155.3.b\": [\n    {\"span\": \"làm nạn nhân tự sát\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"155.4\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

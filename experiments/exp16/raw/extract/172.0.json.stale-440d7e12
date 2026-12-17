@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 35.4,
+  "prompt_sha256": "440d7e122044cf7bb5118c4b7dc78c548a743039b305b81b5c736c8d622f2013",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 8660,
+    "total_tokens": 8662,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2763
+  },
+  "content": "```json\n{\n  \"172\": [\n    {\"span\": \"công nhiên chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"172.1\": [\n    {\"span\": \"công nhiên chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"172.1.a\": [\n    {\"span\": \"đã bị xử phạt vi phạm hành chính\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"172.1.b\": [\n    {\"span\": \"đã bị kết án\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"chưa được xóa án tích\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"172.1.c\": [\n    {\"span\": \"ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"172.1.d\": [\n    {\"span\": \"phương tiện kiếm sống chính\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"172.2\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"172.2.a\": [\n    {\"span\": \"chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"172.2.b\": [\n    {\"span\": \"hành hung để tẩu thoát\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tẩu thoát\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"172.2.c\": [\n    {\"span\": \"tái phạm nguy hiểm\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"172.2.d\": [\n    {\"span\": \"chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"hàng cứu trợ\", \"type\": \"OBJECT\", \"rel\": \"MENTIONS\"}\n  ],\n  \"172.3\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"172.3.a\": [\n    {\"span\": \"chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"172.3.c\": [\n    {\"span\": \"lợi dụng thiên tai, dịch bệnh\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"}\n  ],\n  \"172.4\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"172.4.a\": [\n    {\"span\": \"chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"172.4.c\": [\n    {\"span\": \"lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"}\n  ],\n  \"172.5\": [\n    {\"span\": \"phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

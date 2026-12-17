@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 13.9,
+  "prompt_sha256": "d250cdbe0b6bba24ce891327ec687e9b4a41a549e581d02a62fcc746e14283fc",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2379,
+    "total_tokens": 2381,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 814
+  },
+  "content": "```json\n{\n  \"1\": \"DIFFERENT\",\n  \"2\": \"DIFFERENT\"\n}\n```\n\n**Giải thích:**\n\n**Cặp 1 - \"tự thú\" vs \"đầu thú\"**: Hai khái niệm pháp lý khác biệt rõ ràng:\n- *Tự thú*: người phạm tội chủ động khai báo, thừa nhận tội lỗi **trước khi bị phát hiện hay bị truy cứu**\n- *Đầu thú*: người **đã bị truy nã, đã bị theo dõi** chủ động nộp mình cho cơ quan công an\n\nĐiều kiện áp dụng, phạm vi, vai trò pháp lý hoàn toàn khác nhau.\n\n**Cặp 2 - \"xin xóa án tích\" vs \"xóa án tích\"**: Hai biểu thức khác phạm vi:\n- *Xin xóa án tích*: hành động/quy trình đề nghị (chủ thể chủ động xin)\n- *Xóa án tích* (Điều 69): khái niệm pháp lý chung về thể chế, bao gồm cả điều kiện, thủ tục, lý do bác đơn\n\nTừ \"xin\" thêm ý nghĩa \"yêu cầu, đề nghị\" không chỉ là khác cách viết. Hai thuật ngữ có phạm vi áp dụng và vai trò khác nhau trong hệ thống pháp luật. Vì hướng dẫn ưu tiên chính xác hơn sự gộp nhóm, nên chọn DIFFERENT."
+}

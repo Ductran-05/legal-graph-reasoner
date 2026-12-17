@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 17.1,
+  "prompt_sha256": "b1fccefd7e91224f8fefbb7dd53183e15d4175f7c93d79de69bcf595606760d6",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3085,
+    "total_tokens": 3087,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4681
+  },
+  "content": "```json\n{\n  \"X6c504b19\": [\"không có tiền án\", \"sạch sẽ\", \"lần đầu bị kết án\"],\n  \"X6d6e4097\": [\"tâm thần không ổn\", \"không tỉnh táo\"],\n  \"X6eec61cb\": [],\n  \"X70d40f82\": [\"tàn tật nặng\", \"khuyết tật nặng lắm\"],\n  \"X7242718f\": [\"bị quản thúc\", \"bị giám sát\"],\n  \"X7356337b\": [\"vô tình\", \"không cố ý\"],\n  \"X735b054d\": [\"lũ lụt\", \"bão tố\", \"động đất\", \"thiên tai\"],\n  \"X747fdcc9\": [\"tịch thu tài sản\", \"thu giữ tiền bạc của\"],\n  \"X74aa8df0\": [],\n  \"X75bff842\": [\"đe dọa\", \"đe dọa dùng bạo lực\"],\n  \"X76819935\": [\"tâm thần không tỉnh táo\"],\n  \"X7784b6bd\": [],\n  \"X792198d2\": [\"bị ép buộc\", \"bị đe dọa\"],\n  \"X796bf4e4\": [\"dùng mưu kế\", \"dùng thủ đoạn xảo trá\"],\n  \"X79c4580f\": [\"cướp tiền của\", \"lấy cắp tài sản\"],\n  \"X79cca828\": [\"xóa án tích\", \"bỏ tiền án\"],\n  \"X79e2b413\": [\"xúi trẻ em phạm tội\"],\n  \"X7ae96fce\": [\"giật túi xách\", \"cướp điện thoại\"],\n  \"X7b406b03\": [],\n  \"X7b9297bb\": [\"giết người\", \"làm chết người\"],\n  \"X7ba6ae91\": [\"bị bất lực\", \"không thể chống cự\"],\n  \"X7e1124ea\": [\"giảm hình phạt\", \"được ân xá\"],\n  \"X7ed7205e\": [\"xử tử\"],\n  \"X8071f636\": [\"không phạm tội lần nữa\"],\n  \"X808214d1\": [\"chuẩn bị phạm tội\"],\n  \"X817904fa\": [\"hoàn cảnh khó khăn\", \"cơ cực\"],\n  \"X818f8ab2\": [],\n  \"X82e800a6\": [\"lợi dụng chức vụ\", \"mạo danh cơ quan\"],\n  \"X8305c2d9\": [\"đồng bọn\", \"giúp phạm tội\"],\n  \"X84eae8cf\": [\"tái phạm\", \"phạm tội lại\"],\n  \"X85e61ea1\": [\"người già\", \"người yếu ớt\"],\n  \"X86070a9b\": [\"dịch bệnh\", \"bệnh lây\"],\n  \"X887ffa75\": [\"lợi dụng chức vụ\", \"mạo danh tổ chức\"],\n  \"X89fd9ebc\": [],\n  \"X8ba8d4e6\": [\"cướp của\"],\n  \"X8c66475e\": [\"phụ nữ mang thai\"],\n  \"X90e51efa\": [\"còn tiền án\"],\n  \"X93007159\": [\"lần đầu tiên\", \"chưa phạm tội\"],\n  \"X936f35f5\": [\"cấm làm nghề\", \"cấm kinh doanh\"],\n  \"X9457edaa\": [\"thi hành xong hình phạt\"]\n}\n```"
+}

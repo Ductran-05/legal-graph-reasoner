@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 13.2,
+  "prompt_sha256": "1f338c88acc4a13e389c4c48393559f34ea0a161496065316f5eeabe4cf8362b",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2192,
+    "total_tokens": 2194,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2152
+  },
+  "content": "```json\n{\n  \"Xfa432b41\": [\n    \"thuê người giết người\",\n    \"giết người được thuê\"\n  ],\n  \"Xfb73fd22\": [\n    \"hành hạ gia đình thường xuyên\",\n    \"bạo hành làm nhục người thân\"\n  ],\n  \"Xfb7faf40\": [\n    \"phạm tội theo nhóm có kế hoạch\",\n    \"liên kết nhiều người thực hiện tội\"\n  ],\n  \"Xfc1f15c5\": [\n    \"bỏ mặc người gặp nguy hiểm\",\n    \"không giúp người nguy kịch tính mạng\",\n    \"không can thiệp khi thấy người sắp chết\"\n  ],\n  \"Xfc4a7b00\": [],\n  \"Xfc5968f3\": [\n    \"hết tội, coi như chưa bị kết án\",\n    \"xóa dấu vết bản án trước\"\n  ],\n  \"Xfcbf3479\": [\n    \"chất nổ, thuốc phát nổ\",\n    \"dùng vật liệu gây nổ\"\n  ],\n  \"Xfccacd99\": [\n    \"mất một số quyền công dân\",\n    \"cấm hành nghề hoặc quyền lợi nào đó\"\n  ],\n  \"Xfce20829\": [\n    \"chuyển người để lấy tiền\",\n    \"mua bán con người\",\n    \"giao nhận người lấy tiền tài sản\"\n  ],\n  \"Xfdcdfa1a\": [\n    \"hết tội, phục chức\",\n    \"xóa dấu vết bản án\"\n  ],\n  \"Xfe2e220c\": [\n    \"xâm hại bé dưới 16 tuổi\",\n    \"hiếp dâm trẻ em\",\n    \"xâm hại trẻ nhỏ\"\n  ],\n  \"Xfe3336df\": [\n    \"gia nhập nhóm tội phạm\",\n    \"tham gia đảng phái gây sát thương\"\n  ],\n  \"Xfe6cf847\": [\n    \"tù suốt đời\",\n    \"tù từ lúc này đến khi chết\"\n  ],\n  \"Xfecc215a\": [\n    \"cứu giúp trẻ em vì lý do nhân đạo\",\n    \"tiếp nhận trẻ để nuôi dạy\"\n  ],\n  \"Xff0eeec2\": [\n    \"lợi dụng thời kỳ chiến tranh\",\n    \"lợi dụng thiên tai dịch bệnh phạm tội\",\n    \"lợi dụng hoàn cảnh khó khăn đặc biệt\"\n  ],\n  \"Xff1356d9\": [\n    \"khai báo tội lỗi để giảm hình phạt\",\n    \"lập công để bù tội\"\n  ]\n}\n```"
+}

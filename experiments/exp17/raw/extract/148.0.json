@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 98.2,
+  "prompt_sha256": "0a553b6e876b69906860d6673fddf49ff9e720e37df3e72ad7a3b17c65667926",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 16541,
+    "total_tokens": 16543,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2344
+  },
+  "content": "```json\n{\n  \"148\": [\n    {\"span\": \"lây truyền HIV cho người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"lây truyền HIV\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"148.1\": [\n    {\"span\": \"biết mình bị nhiễm HIV\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"cố ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"nạn nhân đã biết về tình trạng nhiễm HIV\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tự nguyện quan hệ tình dục\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"148.2\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"148.2.a\": [\n    {\"span\": \"02 người trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"MENTIONS\"}\n  ],\n  \"148.2.b\": [\n    {\"span\": \"người dưới 18 tuổi\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"không thuộc trường hợp quy định tại Điều 142 và Điều 145\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"148.2.c\": [\n    {\"span\": \"phụ nữ có thai\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"biết là có thai\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"148.2.d\": [\n    {\"span\": \"thầy thuốc hoặc nhân viên y tế\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"trực tiếp chữa bệnh\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"148.2.đ\": [\n    {\"span\": \"người đang thi hành công vụ\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"vì lý do công vụ\", \"type\": \"PURPOSE\", \"rel\": \"MENTIONS\"}\n  ]\n}\n```"
+}

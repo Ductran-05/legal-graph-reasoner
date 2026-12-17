@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 9.3,
+  "prompt_sha256": "496c70aa334ec909d1448943d8d99e8f7cb878b434a1e658319e395e2f2c337f",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1841,
+    "total_tokens": 1843,
+    "prompt_tokens_details": {
+      "cached_tokens": 2818
+    },
+    "cache_creation_input_tokens": 0
+  },
+  "content": "```json\n{\n  \"71\": [\n    {\"span\": \"Xóa án tích\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"MENTIONS\"}\n  ],\n  \"71.1\": [\n    {\"span\": \"bị kết án\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tính chất của tội phạm\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"thái độ chấp hành pháp luật\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"thái độ lao động\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"71.2\": [\n    {\"span\": \"chấp hành xong hình phạt chính\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"hình phạt bổ sung\", \"type\": \"CATEGORY\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"không thực hiện hành vi phạm tội mới\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"71.2.a\": [\n    {\"span\": \"phạt cảnh cáo\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"được hưởng án treo\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"71.2.b\": [\n    {\"span\": \"phạt tù đến 05 năm\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"71.2.c\": [\n    {\"span\": \"phạt tù từ trên 05 năm đến 15 năm\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"71.2.d\": [\n    {\"span\": \"phạt tù trên 15 năm\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tù chung thân\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tử hình\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"giảm án\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"quản chế\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"cấm cư trú\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tước một số quyền công dân\", \"type\": \"SANCTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"71.3\": [\n    {\"span\": \"bác đơn xin xóa án tích\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"xóa án tích\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"MENTIONS\"}\n  ]\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 57.1,
+  "prompt_sha256": "0cb92051830e26d881083e8504d4c6bfcd5841bf0e7d1ceb94c226189bc1cc09",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 5403,
+    "total_tokens": 5405,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2520
+  },
+  "content": "```json\n{\n  \"136\": [\n    {\"span\": \"cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây thương tích hoặc gây tổn hại cho sức khỏe\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"vượt quá giới hạn phòng vệ chính đáng\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"vượt quá mức cần thiết khi bắt giữ\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"bắt giữ người phạm tội\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"136.1\": [\n    {\"span\": \"cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây thương tích hoặc gây tổn hại cho sức khỏe\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể từ 31% đến 60%\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"vượt quá giới hạn phòng vệ chính đáng\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"vượt quá mức cần thiết khi bắt giữ\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"136.2\": [\n    {\"span\": \"phạm tội\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"136.2.a\": [\n    {\"span\": \"02 người trở lên\", \"type\": \"QUANTITY\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể của mỗi người từ 31% đến 60%\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"136.2.b\": [\n    {\"span\": \"gây thương tích hoặc gây tổn hại cho sức khỏe của người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể 61% trở lên\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"136.3\": [\n    {\"span\": \"phạm tội dẫn đến chết người\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"chết người\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây thương tích hoặc gây tổn hại sức khỏe của 02 người trở lên\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể của mỗi người 61% trở lên\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

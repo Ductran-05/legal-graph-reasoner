@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 19.2,
+  "prompt_sha256": "af1ea96f8b95f56d2b6dbfe6bd04c6a1b232cacfe1fe183ddceb2955e6da4d2c",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3574,
+    "total_tokens": 3576,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4822
+  },
+  "content": "```json\n{\n  \"X6ae794e7\": [],\n  \"X6c504b19\": [\"chưa có án tích\", \"lần đầu bị xử lý\"],\n  \"X6d6e4097\": [\"bệnh tâm thần ảnh hưởng\", \"mất khả năng nhận thức do bệnh\"],\n  \"X6eec61cb\": [],\n  \"X70d40f82\": [\"tàn tật nặng\", \"khuyết tật rất nặng\"],\n  \"X7242718f\": [\"bị giám sát tại nhà\", \"hạn chế tự do hoạt động\"],\n  \"X7356337b\": [\"vô tình gây ra\", \"không cố ý\"],\n  \"X735b054d\": [\"thời bão lụt\", \"lúc xảy ra tai nạn thiên nhiên\"],\n  \"X747fdcc9\": [\"tịch thu tài sản\", \"buộc nộp lại tiền của\"],\n  \"X74aa8df0\": [],\n  \"X75bff842\": [\"dọa đánh\", \"dọa dùng bạo lực\"],\n  \"X76819935\": [\"bệnh ảnh hưởng tâm thần\", \"mất khả năng suy xét\"],\n  \"X7784b6bd\": [],\n  \"X792198d2\": [\"bị ép buộc\", \"bị người khác bắt làm\"],\n  \"X796bf4e4\": [\"dùng mưu kế xảo quyệt\", \"lừa lọc giả tạo\"],\n  \"X79cca828\": [\"xin xoá tiền án\", \"đơn xin xoá hồ sơ tội phạm\"],\n  \"X79e2b413\": [\"xúi trẻ em phạm tội\", \"kích động thanh niên làm sai\"],\n  \"X7b406b03\": [],\n  \"X7b9297bb\": [\"gây chết người\", \"làm thương vong\"],\n  \"X7ba6ae91\": [\"không thể chống cự\", \"tây liệt hoàn toàn\"],\n  \"X7e1124ea\": [\"giảm thời gian tù\", \"bị giảm hình phạt\"],\n  \"X7ed7205e\": [\"xử tử\", \"hình phạt tử hình\"],\n  \"X8071f636\": [\"không phạm tội lại\", \"không tái phạm\"],\n  \"X808214d1\": [\"lên kế hoạch phạm tội\", \"chuẩn bị điều kiện gây tội\"],\n  \"X817904fa\": [\"tình cảnh rất khó khăn\", \"áp lực kinh tế xã hội\"],\n  \"X818f8ab2\": [\"tinh thần lao động\", \"tác phong kỷ luật\"],\n  \"X82e800a6\": [\"lợi dụng chức vụ\", \"lạm dụng danh nghĩa công quyền\"],\n  \"X8305c2d9\": [\"đồng bọn giúp việc\", \"người hỗ trợ phạm tội\"],\n  \"X84eae8cf\": [\"phạm tội lại\", \"tái phạm sau kết án\"],\n  \"X86070a9b\": [\"thời dịch bệnh\", \"lúc xảy ra dịch\"],\n  \"X887ffa75\": [\"lạm dụng chức vụ quyền\", \"lợi dụng vị trí công quyền\"],\n  \"X89fd9ebc\": [],\n  \"X8ba8d4e6\": [\"cướp của\", \"giật cắp tài sản\"],\n  \"X8c66475e\": [\"mẹ bầu\", \"phụ nữ đang mang thai\"],\n  \"X90e51efa\": [\"vẫn còn tiền án\", \"hồ sơ tội phạm chưa xoá\"],\n  \"X93007159\": [\"phạm tội lần đầu\", \"lần đầu có hành vi sai\"],\n  \"X936f35f5\": [\"cấm làm nghề\", \"không được hoạt động nghề\"],\n  \"X9457edaa\": [\"thi hành xong tù\", \"chấp hành đủ án phạt\"],\n  \"X95a8dc86\": [],\n  \"X9eb82cf6\": []\n}\n```"
+}

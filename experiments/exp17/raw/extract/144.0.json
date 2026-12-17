@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 91.5,
+  "prompt_sha256": "99f94e5e7e8c532fc9a26f7ad1df319a9beb57de10baa57489b91367dfa90c73",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 16555,
+    "total_tokens": 16557,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2711
+  },
+  "content": "```json\n{\n  \"144\": [\n    {\"span\": \"cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"cưỡng dâm\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"144.1\": [\n    {\"span\": \"dùng mọi thủ đoạn\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tình trạng lệ thuộc\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tình trạng quẫn bách\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"miễn cưỡng giao cấu\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"hành vi quan hệ tình dục khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"144.2\": [],\n  \"144.2.a\": [\n    {\"span\": \"tính chất loạn luân\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"144.2.b\": [\n    {\"span\": \"làm nạn nhân có thai\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"144.2.c\": [\n    {\"span\": \"gây thương tích\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"gây tổn hại cho sức khỏe\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"}\n  ],\n  \"144.2.d\": [],\n  \"144.2.đ\": [],\n  \"144.2.e\": [\n    {\"span\": \"tái phạm nguy hiểm\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"144.3\": [],\n  \"144.3.a\": [\n    {\"span\": \"nhiều người cưỡng dâm một người\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"}\n  ],\n  \"144.3.b\": [\n    {\"span\": \"gây thương tích\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"gây tổn hại cho sức khỏe\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"}\n  ],\n  \"144.3.c\": [\n    {\"span\": \"bị nhiễm HIV\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"144.3.d\": [\n    {\"span\": \"làm nạn nhân chết\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"làm nạn nhân tự sát\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"144.4\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

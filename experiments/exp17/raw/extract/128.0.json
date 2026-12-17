@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 62.7,
+  "prompt_sha256": "fa14f6b1137bef292baf970b79bc2a41fe6a4c8aa48be35e870f9a5af5510eca",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 6346,
+    "total_tokens": 6348,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2068
+  },
+  "content": "```json\n{\n  \"128\": [\n    {\"span\": \"vô ý làm chết người\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"làm chết người\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"}\n  ],\n  \"128.1\": [\n    {\"span\": \"vô ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"làm chết người\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"128.2\": [\n    {\"span\": \"làm chết 02 người trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

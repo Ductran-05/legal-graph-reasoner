@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 20.3,
+  "prompt_sha256": "ec5a2d717b7cbcf4e58abb6b3e5ce3db8252638f88b883295ad6f7104206e91d",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3819,
+    "total_tokens": 3821,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4196
+  },
+  "content": "```json\n{\n  \"Xc70af673\": [\"phạm tội như một nghề\", \"phạm tội thường xuyên\"],\n  \"Xc7af8f2f\": [\"bị phạt về chiếm đoạt tài sản trước\"],\n  \"Xc7c7329b\": [\"không thể tự vệ\", \"yếu ớt bất lực\"],\n  \"Xc81c1138\": [\"tận dụng lũ lụt\", \"lợi dụng thảm họa tự nhiên\"],\n  \"Xc90bedba\": [],\n  \"Xc983aba9\": [\"cấm làm công chức\", \"bị cấm chức vụ\"],\n  \"Xcc1f2327\": [\"bị bắt tay không vùng vẫy\", \"mất khả năng tự vệ\"],\n  \"Xcff19c1f\": [\"tiền sống hàng ngày\", \"công cụ kiếm sống\"],\n  \"Xd0401bd2\": [\"làm nặng hình phạt\"],\n  \"Xd2900583\": [],\n  \"Xd369f7fb\": [\"dùng dao kiếm\", \"dùng súng\", \"dùng vũ khí\"],\n  \"Xd4dcabe4\": [\"đe dọa an ninh đất nước\", \"làm rối loạn xã hội\"],\n  \"Xd530cd7b\": [],\n  \"Xd5f4289a\": [\"hình phạt tạm hoãn\", \"được tha tù\"],\n  \"Xd63664e3\": [\"tái phạm\", \"phạm tội lặp lại\"],\n  \"Xd69ac375\": [\"trẻ em dưới 18\", \"thanh thiếu niên\"],\n  \"Xd7080635\": [\"người trực tiếp gây ra\", \"kẻ trực tiếp thực hiện\"],\n  \"Xd8776e29\": [\"tấn công trẻ em\", \"làm hại bé nhỏ\"],\n  \"Xd8a307e8\": [\"hành động côn đồ\", \"gây rối côn đồ\"],\n  \"Xd98d5fe5\": [\"tuổi từ 14 đến 15\", \"thiếu niên 14-15 tuổi\"],\n  \"Xdbe64e53\": [\"hết thời gian theo dõi\", \"vượt thời gian thử thách\"],\n  \"Xde2600e6\": [\"vay mà không trả\", \"mượn rồi biến mất\"],\n  \"Xde4534ff\": [\"giấu dấu vết\", \"xóa sạch chứng cứ\"],\n  \"Xdeb060e1\": [\"bắt người để lấy tiền\", \"cưỡng bức tặc\"],\n  \"Xe097db9a\": [\"lừa cược tiền\", \"lừa tình để lấy tiền\"],\n  \"Xe20d3255\": [],\n  \"Xe3b31fe2\": [\"tài sản quốc gia\", \"vật cổ quý báu\"],\n  \"Xe4d5053e\": [\"tận dụng quyền hạn\", \"lạm dụng chức vụ\"],\n  \"Xe5bd296d\": [\"xin lỗi hối hận\", \"nhận lỗi thành thật\"],\n  \"Xe6ac77d6\": [\"giật tài sản\", \"cướp đoạt\"],\n  \"Xe9aa69af\": [\"vượt quá giới hạn\", \"quá mức cần thiết\"],\n  \"Xe9db32e8\": [\"di sản cổ\", \"bảo tàng quý\"],\n  \"Xea01329f\": [\"lợi dụng lòng tin để lấy tiền\", \"phản bội tín dụng\"],\n  \"Xed117e58\": [\"tự vệ quá tay\", \"phòng vệ vượt mức\"],\n  \"Xeee83fb9\": [\"xúi giục làm tội\", \"kích động làm hại\"],\n  \"Xf13e45a0\": [\"gây thiệt hại nhỏ\", \"tổn thất chưa đáng kể\"],\n  \"Xf46711c7\": [\"dùng mưu kế lừa\", \"dùng thủ đoạn gian\"],\n  \"Xf5a20f23\": [\"lúc xảy ra thảm họa\", \"lúc khó khăn đặc biệt\"],\n  \"Xf771144c\": [\"bị giảm hình phạt\"],\n  \"Xf883a3e9\": [\"để chạy trốn\", \"để bỏ chạy\"]\n}\n```"
+}

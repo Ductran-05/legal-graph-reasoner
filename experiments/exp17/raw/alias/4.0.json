@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 22.7,
+  "prompt_sha256": "e2a2bac46720a8431c6d869162a690a8aa74bd2e41152a81b31d4dea3f82b7c7",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3918,
+    "total_tokens": 3920,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4664
+  },
+  "content": "```json\n{\n  \"X7c00c4aa\": [],\n  \"X7cbe19f3\": [\"trong lúc công an thực hiện công vụ\", \"khi cảnh sát đang giữ trật tự\"],\n  \"X7ed7205e\": [\"hạ bớt mức phạt\", \"giảm thời gian tù\"],\n  \"X7e1124ea\": [\"xử tử\", \"phạt chết\"],\n  \"X8071f636\": [\"không tiếp tục phạm tội\", \"không còn tái phạm\"],\n  \"X808214d1\": [\"mua dụng cụ để phạm tội\", \"chuẩn bị điều kiện phạm tội\"],\n  \"X817904fa\": [\"cảnh khó khăn\", \"hoàn cảnh éo le\"],\n  \"X818f8ab2\": [],\n  \"X820d0727\": [\"diễu dâm\", \"biểu diễn tục tĩu\"],\n  \"X824d2dff\": [\"lây nhiễm HIV\", \"truyền HIV cho người khác\"],\n  \"X8305c2d9\": [\"đồng lõa\", \"cộng phạm\"],\n  \"X830cfeba\": [\"đối xử độc ác\", \"ngược đãi tàn nhẫn\"],\n  \"X8411b175\": [\"không tuân thủ quy tắc nghề\", \"làm sai quy trình chuyên môn\"],\n  \"X84435eba\": [\"nạn nhân sẵn biết về HIV\", \"người bị lây biết trước\"],\n  \"X84eaa8a7\": [\"bệnh tật\", \"yếu ốm\"],\n  \"X84eae8cf\": [\"phạm tội lần hai\", \"phạm tội lại\"],\n  \"X85e61ea1\": [\"người cao tuổi\", \"lão niên\"],\n  \"X86070a9b\": [\"bệnh dịch\", \"đại dịch\"],\n  \"X86cb7743\": [\"cám dỗ\", \"dụ dỗ\"],\n  \"X8782ca01\": [\"mua bán trẻ em\", \"buôn người nhỏ\"],\n  \"X87b9990e\": [\"trong cơn tức giận\", \"khi bị kích thích mạnh\"],\n  \"X88b4d69f\": [\"thúc giục ai tự tử\", \"hỗ trợ ai tự sát\"],\n  \"X89fd9ebc\": [],\n  \"X8a520656\": [],\n  \"X8aa99ffb\": [],\n  \"X8bc12b32\": [\"gây ra tổn thất\", \"làm tổn hại\"],\n  \"X8c66475e\": [\"phụ nữ mang thai\", \"mẹ có thai\"],\n  \"X8e9a7ef1\": [],\n  \"X90e51efa\": [\"lý lịch tư pháp chưa sạch\", \"còn lưu án\"],\n  \"X9174c85f\": [\"bỏ rơi trẻ sơ sinh\", \"vứt con lơ lửng\"],\n  \"X930aabf5\": [],\n  \"X936f35f5\": [\"cấm hoạt động nghề nghiệp\", \"không được làm ngành\"],\n  \"X9457edaa\": [\"thi hành xong tiền án\", \"chấp hành xong mức phạt\"],\n  \"X95105865\": [\"che giấu\", \"tiếp ứng\", \"cắp vác\"],\n  \"X95a8dc86\": [],\n  \"X95c522da\": [\"phạm tội lần đầu tiên\", \"lần đầu làm chuyện này\"],\n  \"X96ff28ef\": [\"thay đổi em bé\", \"tráo đổi trẻ sơ sinh\"],\n  \"X978ad2e2\": [\"qua mạng internet\", \"dùng điện thoại\"],\n  \"X97df4b88\": [\"cắt lấy bộ phận cơ thể\", \"lấy nội tạng\"],\n  \"X9af3deb5\": [\"đe dọa sẽ giết\", \"hăm dọa chết\"]\n}\n```"
+}

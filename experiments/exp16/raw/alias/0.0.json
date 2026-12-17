@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 19.2,
+  "prompt_sha256": "499aa2a3abe4b69beba8fa201b86757e5c57787ffe17ee62b98706f83749053e",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3850,
+    "total_tokens": 3852,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4370
+  },
+  "content": "```json\n{\n  \"C0002\": [\"bị tuyên phạt\", \"mức phạt tòa quyết định\"],\n  \"C0003\": [\"bị phạt thêm\", \"phạt kèm theo\"],\n  \"C0012\": [],\n  \"C0015\": [\"phạt tiền\", \"bị buộc nộp tiền\"],\n  \"C0018\": [\"khắc phục hậu quả\", \"giảm thiểu thiệt hại\"],\n  \"X01113c73\": [\"tội nhẹ\", \"không quá nặng\"],\n  \"X03e5fd39\": [\"phạm tội lúc chiến tranh\", \"tình trạng khẩn cấp\"],\n  \"X04806f9b\": [\"độ tuổi chịu trách nhiệm\", \"tuổi có thể bị xử\"],\n  \"X04a4a191\": [\"làm hành vi phạm tội\", \"tiến hành phạm tội\"],\n  \"X0530540d\": [\"phạm tội chuyên nghiệp\", \"làm nghề phạm tội\"],\n  \"X06d2a781\": [\"cải tạo ngoài trại\", \"phạt cải tạo tự do\"],\n  \"X0757ef52\": [\"tội nặng\", \"tội rất nghiêm trọng\"],\n  \"X0b20a404\": [\"phạm tội lại\", \"tái phạm\"],\n  \"X0d0acee7\": [\"tự thú\", \"ra đầu thú tự mình\"],\n  \"X0d5148ae\": [\"đánh người\", \"bạo hành\"],\n  \"X0d700ed9\": [],\n  \"X0e79f0ed\": [\"xảo quyệt\", \"dùng thủ đoạn lừa\"],\n  \"X11f285e4\": [\"từng bị tuyên án\", \"có tiền sử tội phạm\"],\n  \"X125ba623\": [\"chưa gây thiệt hại\", \"gây hại nhỏ\"],\n  \"X136f79ab\": [\"xúi giục\", \"dụ dỗ\", \"kích động người khác\"],\n  \"X141ba7ae\": [\"bị quản chế\", \"phạt quản chế\"],\n  \"X15311768\": [],\n  \"X1538dec6\": [\"gây thương tích\", \"làm bị thương\"],\n  \"X1584e571\": [],\n  \"X15bc6f6b\": [],\n  \"X16befc14\": [\"cố ý\", \"cố tình làm\"],\n  \"X172046d9\": [\"bị cảnh cáo\", \"phạt cảnh cáo\"],\n  \"X1c2a9df1\": [\"có hồ sơ tội phạm\", \"bị ghi lý lịch\"],\n  \"X1d0471c4\": [\"có thành tích tốt\", \"lao động xuất sắc\"],\n  \"X1d3b3052\": [\"lợi dụng chức vụ\", \"dùng quyền hạn để phạm tội\"],\n  \"X1f372c40\": [],\n  \"X1f74a7a3\": [\"vì động cơ hèn kém\", \"lý do đê tiện\"],\n  \"X22ecfce9\": [\"chủ mưu\", \"cầm đầu\", \"chỉ huy\"],\n  \"X2607e3af\": [\"đe dọa dùng vũ lực\", \"đe dọa\"],\n  \"X26cabcab\": [],\n  \"X276bb4df\": [\"thủ đoạn tinh vi\", \"thủ đoạn xảo quyệt\"],\n  \"X28160886\": [],\n  \"X28fb7d44\": [\"bị tuyên án\", \"bị xử phạt\"],\n  \"X2909f040\": [\"gây thương tích\", \"làm bị thương\"],\n  \"X2a70c236\": [\"bị kích động\", \"bị xúi giục\"]\n}\n```"
+}

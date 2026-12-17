@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 27.2,
+  "prompt_sha256": "359f4ff14eb7730f69b22168c89fd8fc74e738b323a5fd3feccb168a3daf1fdb",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1928,
+    "total_tokens": 1930,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2508
+  },
+  "content": "```json\n{\n  \"6964\": [\n    \"mua dâm người dưới 18 tuổi\",\n    \"giao cấu người từ 13 đến dưới 16 tuổi\",\n    \"người chưa thành niên\",\n    \"hành vi phạm tội lặp lại\",\n    \"tình tiết tăng nặng\",\n    \"nhân dân sự không thành niên\"\n  ],\n  \"6479\": [\n    \"bức tử\",\n    \"xúc phạm danh dự\",\n    \"áp bức\",\n    \"hậu quả cái chết\",\n    \"nhân quả pháp lý\",\n    \"bỏ mặc dẫn đến kết quả\",\n    \"giáo dục sư phạm\"\n  ],\n  \"6427\": [\n    \"chiếm đoạt trẻ em dưới 16 tuổi\",\n    \"phạm tội chuyên nghiệp\",\n    \"hành vi phạm tội lặp lại\",\n    \"tình tiết tăng nặng\",\n    \"cơ quan công an phát hiện\"\n  ],\n  \"6394\": [\n    \"cố ý gây thương tích\",\n    \"tính chất côn đồ\",\n    \"xô xát đánh nhau\",\n    \"tố giác hành vi phạm tội\",\n    \"tình tiết giảm nhẹ\",\n    \"bạo lực\"\n  ],\n  \"6392\": [\n    \"cố ý gây thương tích\",\n    \"bảo vệ quyền lợi chính đáng\",\n    \"phòng chống xâm hại\",\n    \"tình tiết giảm nhẹ\",\n    \"bảo vệ trẻ em\"\n  ],\n  \"5154\": [\n    \"cướp tài sản\",\n    \"giết người\",\n    \"xâm phạm thi thể\",\n    \"xâm phạm mồ mả\",\n    \"hậu quả cái chết\",\n    \"nhân quả pháp lý\",\n    \"xích mích cá nhân\"\n  ],\n  \"6131\": [\n    \"bắt cóc\",\n    \"bị ép buộc\",\n    \"giết người\",\n    \"tình thế bắt buộc\",\n    \"trách nhiệm hình sự\",\n    \"tự vệ chính đáng\"\n  ],\n  \"5945\": [\n    \"tự tử\",\n    \"bỏ mặc trẻ em\",\n    \"nghĩa vụ chăm sóc\",\n    \"bỏ mặc dẫn đến hậu quả\",\n    \"trách nhiệm hình sự\",\n    \"mâu thuẫn gia đình\"\n  ]\n}\n```"
+}

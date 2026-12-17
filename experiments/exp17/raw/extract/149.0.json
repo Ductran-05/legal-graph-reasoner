@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 49.3,
+  "prompt_sha256": "1f2df8a1dd5c33fad3d4b984b285d149509f349bca3d2a46dc10a8e58d48c55f",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 13426,
+    "total_tokens": 13428,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2579
+  },
+  "content": "```json\n{\n  \"149\": [\n    {\"span\": \"cố ý truyền HIV cho người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"cố ý truyền HIV\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"149.1\": [\n    {\"span\": \"cố ý truyền HIV cho người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"cố ý truyền HIV\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"149.2\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"149.2.a\": [\n    {\"span\": \"Có tổ chức\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"149.2.b\": [\n    {\"span\": \"đang thi hành công vụ\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"vì lý do công vụ\", \"type\": \"PURPOSE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"149.2.c\": [\n    {\"span\": \"dưới 18 tuổi\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"149.2.d\": [\n    {\"span\": \"từ 02 người đến 05 người\", \"type\": \"QUANTITY\", \"rel\": \"REQUIRES\"}\n  ],\n  \"149.2.đ\": [\n    {\"span\": \"Lợi dụng nghề nghiệp\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"}\n  ],\n  \"149.2.e\": [\n    {\"span\": \"Gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể từ 31% đến 60%\", \"type\": \"QUANTITY\", \"rel\": \"REQUIRES\"}\n  ],\n  \"149.3\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"tù chung thân\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"149.3.a\": [\n    {\"span\": \"biết là có thai\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"có thai\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"149.3.b\": [\n    {\"span\": \"06 người trở lên\", \"type\": \"QUANTITY\", \"rel\": \"REQUIRES\"}\n  ],\n  \"149.3.c\": [\n    {\"span\": \"Gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể 61% trở lên\", \"type\": \"QUANTITY\", \"rel\": \"REQUIRES\"}\n  ],\n  \"149.3.d\": [\n    {\"span\": \"Làm nạn nhân tự sát\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"149.4\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

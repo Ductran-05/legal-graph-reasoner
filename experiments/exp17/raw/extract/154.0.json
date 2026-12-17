@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 21.1,
+  "prompt_sha256": "ee6a1c2376ae3f05cdf198122d65650a1f08c28bb91d06d00d38a0a8c25bd0fc",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 5211,
+    "total_tokens": 5213,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2637
+  },
+  "content": "```json\n{\n  \"154\": [\n    {\n      \"span\": \"mua bán, chiếm đoạt mô hoặc bộ phận cơ thể người\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"mua bán\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"chiếm đoạt\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"mô hoặc bộ phận cơ thể người\",\n      \"type\": \"OBJECT\",\n      \"rel\": \"MENTIONS\"\n    }\n  ],\n  \"154.1\": [\n    {\n      \"span\": \"mua bán, chiếm đoạt mô hoặc bộ phận cơ thể người khác\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"phạt tù\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    }\n  ],\n  \"154.2\": [\n    {\n      \"span\": \"phạt tù\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    }\n  ],\n  \"154.2.a\": [\n    {\n      \"span\": \"có tổ chức\",\n      \"type\": \"CHARACTERISTIC\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"154.2.b\": [\n    {\n      \"span\": \"vì mục đích thương mại\",\n      \"type\": \"PURPOSE\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"154.2.c\": [\n    {\n      \"span\": \"lợi dụng chức vụ, quyền hạn, nghề nghiệp\",\n      \"type\": \"METHOD\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"154.2.d\": [],\n  \"154.2.đ\": [],\n  \"154.2.e\": [\n    {\n      \"span\": \"gây thương tích hoặc gây tổn hại cho sức khỏe của người khác\",\n      \"type\": \"CONSEQUENCE\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"154.3\": [\n    {\n      \"span\": \"phạt tù\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    },\n    {\n      \"span\": \"tù chung thân\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    }\n  ],\n  \"154.3.a\": [\n    {\n      \"span\": \"có tính chất chuyên nghiệp\",\n      \"type\": \"CHARACTERISTIC\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"154.3.b\": [\n    {\n      \"span\": \"gây thương tích hoặc gây tổn hại cho sức khỏe của người khác\",\n      \"type\": \"CONSEQUENCE\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"154.3.c\": [],\n  \"154.3.d\": [\n    {\n      \"span\": \"gây chết người\",\n      \"type\": \"CONSEQUENCE\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"154.3.đ\": [\n    {\n      \"span\": \"tái phạm nguy hiểm\",\n      \"type\": \"CHARACTERISTIC\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"154.4\": [\n    {\n      \"span\": \"phạt tiền\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    },\n    {\n      \"span\": \"cấm đảm nhiệm chức vụ\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    },\n    {\n      \"span\": \"cấm hành nghề\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    }\n  ]\n}\n```"
+}

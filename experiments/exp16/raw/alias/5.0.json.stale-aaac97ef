@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 9.0,
+  "prompt_sha256": "aaac97efaf97ac1d4a7882bf959883c18cfabb9c7572aaec837b360debbb25dc",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1416,
+    "total_tokens": 1418,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1405
+  },
+  "content": "```json\n{\n  \"Xf883a3e9\": [\n    \"đánh người để bỏ chạy\",\n    \"dùng sức mạnh khi tẩu thoát\"\n  ],\n  \"Xf9eb6af8\": [\n    \"lừa đảo tinh vi\",\n    \"dùng mưu kế lách luật\"\n  ],\n  \"Xfb7faf40\": [\n    \"tập hợp nhóm để phạm tội\",\n    \"gang nhóm có sự cấu kết\"\n  ],\n  \"Xfccacd99\": [\n    \"mất quyền công dân\",\n    \"bị cấm quyền làm điều gì\"\n  ],\n  \"Xfdcdfa1a\": [\n    \"gỡ bỏ hồ sơ án\",\n    \"xoá bỏ hình ảnh tội phạm\"\n  ],\n  \"Xfe6cf847\": [\n    \"tù đời\",\n    \"bản án chung thân\"\n  ],\n  \"Xfea5de91\": [\n    \"án tạm hoãn\",\n    \"bản án có điều kiện\"\n  ],\n  \"Xff0eeec2\": [\n    \"lúc chiến tranh hoặc khẩn cấp\",\n    \"khi thiên tai dịch bệnh xảy ra\"\n  ],\n  \"Xff1356d9\": [\n    \"tố cáo người khác để giảm tội\",\n    \"khai báo hợp tác được giảm án\",\n    \"lập công khai báo\"\n  ]\n}\n```"
+}

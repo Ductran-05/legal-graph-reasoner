@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 23.3,
+  "prompt_sha256": "71dca9920f151db824ada1aafee33999aea9f299786416293efc3d77ff581028",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 4793,
+    "total_tokens": 4795,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4440
+  },
+  "content": "```json\n{\n  \"X193a1d81\": [],\n  \"X1965e8dc\": [\"vì mục đích tàn bạo\", \"vì mục đích độc ác\"],\n  \"X19b81366\": [\"tìm người kéo vào\", \"dụ dỗ người khác\"],\n  \"X1aba8ae9\": [\"làm trùm đầu\", \"chỉ huy\", \"dẫn đầu nhóm\"],\n  \"X1c0b89f3\": [],\n  \"X1d0471c4\": [\"có công lao\", \"được đánh giá cao\"],\n  \"X1ee5cc49\": [\"nguy hiểm đến nhiều người\", \"gây tổn hại rộng rãi\"],\n  \"X1f74a7a3\": [\"vì mục đích xấu xa\", \"động cơ nham hiểm\"],\n  \"X1faf2272\": [\"kiếm tiền từ đó\", \"vì lợi nhuận\"],\n  \"X216ae7dc\": [\"cướp mạng\", \"gây chết người\", \"hạ sát\"],\n  \"X21866d59\": [\"tìm kiếm vũ khí\", \"sửa soạn hung khí\"],\n  \"X2187867e\": [\"tố cáo giả dối\", \"bịa tội cho người khác\"],\n  \"X22cb8dbd\": [\"tấn công người bất lực\", \"lợi dụng lúc không thể chống cự\"],\n  \"X236c5307\": [\"tố cáo giả dối\", \"vu khống tội danh\"],\n  \"X24d54c20\": [\"bỏ rơi con\", \"vứt bỏ bé sơ sinh\"],\n  \"X25b54c70\": [\"dùng nghề mà phạm tội\", \"lợi dụng công việc\"],\n  \"X25bb9694\": [\"quan hệ tình dục\", \"ngủ chung với\"],\n  \"X25e82dc0\": [],\n  \"X276bb4df\": [\"xảo quyệt\", \"tinh vi xảo trá\"],\n  \"X2818a5e1\": [\"lạm dụng quyền hạn\", \"vì công vụ mà làm sai\"],\n  \"X2874164e\": [],\n  \"X28fb7d44\": [],\n  \"X2909f040\": [\"làm bị thương\", \"đánh người bị thương\"],\n  \"X29536a13\": [\"xem trình diễn tục tĩu\", \"chứng kiến trình diễn không lành mạnh\"],\n  \"X29c0671a\": [\"hành vi sai trái của nạn nhân\"],\n  \"X2a70c236\": [\"bị kích động tức giận\", \"bị phẫn nộ\"],\n  \"X2ba9c482\": [\"trẻ em\", \"bé dưới 16 tuổi\"],\n  \"X2c9822aa\": [\"làm tâm thần\", \"gây loạn thần kinh\"],\n  \"X2d1956d4\": [],\n  \"X2e6d710a\": [\"vì công vụ\", \"liên quan công vụ\"],\n  \"X2f40e922\": [],\n  \"X30494c1e\": [],\n  \"X312ae74a\": [\"không muốn\", \"chống lại\"],\n  \"X31518e37\": [],\n  \"X324dde66\": [\"thiếu niên\", \"trẻ vị thành niên\"],\n  \"X325af845\": [\"ngồi tù\", \"chấp hành hình phạt\"],\n  \"X32fab59a\": [\"tự động sửa chữa\", \"chủ động bồi thường\"],\n  \"X33593411\": [\"liên kết chặt chẽ\", \"kết nối mật thiết\"],\n  \"X33becab9\": [\"hành động như côn đồ\"],\n  \"X33e7c31d\": [\"cầm giữ\", \"bắt giữ\", \"giữ lại người\"]\n}\n```"
+}

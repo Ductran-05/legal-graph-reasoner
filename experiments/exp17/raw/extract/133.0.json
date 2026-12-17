@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 25.1,
+  "prompt_sha256": "90901ae303dcc42cbc2caf2f37a365bc7a094fc41511961a8c7412ce4dce75f0",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1880,
+    "total_tokens": 1882,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2297
+  },
+  "content": "```json\n{\n  \"133\": [\n    {\"span\": \"tội đe dọa giết người\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"đe dọa giết người\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"133.1\": [\n    {\"span\": \"đe dọa giết người\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"có căn cứ làm cho người bị đe dọa lo sợ\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"133.2\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"133.2.a\": [\n    {\"span\": \"nhiều người\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"133.2.b\": [\n    {\"span\": \"lợi dụng chức vụ, quyền hạn\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"}\n  ],\n  \"133.2.c\": [\n    {\"span\": \"đang thi hành công vụ\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"vì lý do công vụ\", \"type\": \"PURPOSE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"133.2.d\": [\n    {\"span\": \"người dưới 16 tuổi\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"}\n  ],\n  \"133.2.đ\": [\n    {\"span\": \"để che giấu hoặc trốn tránh việc bị xử lý\", \"type\": \"PURPOSE\", \"rel\": \"MENTIONS\"}\n  ]\n}\n```"
+}

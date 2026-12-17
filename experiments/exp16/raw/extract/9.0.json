@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 23.9,
+  "prompt_sha256": "379345da32531f0d011a46a8a5b80318dc0f7774918c74f2cb99bdc32ac05868",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 6015,
+    "total_tokens": 6017,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2693
+  },
+  "content": "```json\n{\n  \"9\": [\n    {\"span\": \"phân loại tội phạm\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"9.1\": [\n    {\"span\": \"hành vi phạm tội\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tội phạm\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"MENTIONS\"}\n  ],\n  \"9.1.a\": [\n    {\"span\": \"Tội phạm ít nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"9.1.b\": [\n    {\"span\": \"Tội phạm nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"9.1.c\": [\n    {\"span\": \"Tội phạm rất nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"9.1.d\": [\n    {\"span\": \"Tội phạm đặc biệt nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"tù chung thân\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"tử hình\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"9.2\": [\n    {\"span\": \"pháp nhân thương mại\", \"type\": \"ORGANIZATION\", \"rel\": \"MENTIONS\"}\n  ]\n}\n```"
+}

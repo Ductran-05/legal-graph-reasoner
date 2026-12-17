@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 9.8,
+  "prompt_sha256": "f5a645ebf8237d822d39be5d227cc4ecd13d76d8a7298110a532f607851d5c4e",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1620,
+    "total_tokens": 1622,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2404
+  },
+  "content": "```json\n{\n  \"9689\": [\n    \"xâm hại tình dục trẻ em\",\n    \"quan hệ tình dục với người chưa đủ 16 tuổi\",\n    \"hành vi sờ sàng\",\n    \"sự đồng ý của nạn nhân\",\n    \"trẻ em\",\n    \"hành vi tình dục\"\n  ],\n  \"9651\": [\n    \"cưỡng bức quan hệ tình dục\",\n    \"xâm hại tình dục trẻ em\",\n    \"khống chế người trái pháp luật\",\n    \"bắt giữ người trái pháp luật\",\n    \"hành vi chưa hoàn thành\",\n    \"say rượu\",\n    \"trẻ em dưới 16 tuổi\",\n    \"hành vi chuẩn bị phạm tội\"\n  ],\n  \"8671\": [\n    \"vu khống\",\n    \"tố cáo sai sự thật\",\n    \"bịa đặt\",\n    \"tham nhũng\",\n    \"công chức nhà nước\",\n    \"tội danh không có căn cứ\",\n    \"hành vi cấu kỳ\"\n  ],\n  \"7881\": [\n    \"trộm cắp tài sản\",\n    \"cầm cố\",\n    \"xe ô tô\",\n    \"lẻn vào nhà\",\n    \"tài sản của người khác\",\n    \"chiếm giữ trái phép\",\n    \"ý thức phạm tội\"\n  ],\n  \"7650\": [\n    \"giam giữ người trái pháp luật\",\n    \"khóa cổng\",\n    \"hạn chế tự do cá nhân\",\n    \"cách ly bắt buộc\",\n    \"hành vi của công an nhân dân\",\n    \"vi phạm pháp luật\"\n  ],\n  \"7614\": [\n    \"giết người\",\n    \"cố ý gây thương tích\",\n    \"hung khí\",\n    \"mâu thuẫn đất đai\",\n    \"can ngăn\",\n    \"mất máu quá nhiều\",\n    \"giết nhiều người\",\n    \"thai nhi\"\n  ],\n  \"7519\": [\n    \"cố ý gây thương tích\",\n    \"tại ngoại\",\n    \"bảo lĩnh\",\n    \"khởi tố vụ án\",\n    \"biện pháp đảm bảo tố tụng\",\n    \"số tiền bảo lĩnh\"\n  ],\n  \"7081\": [\n    \"giết người\",\n    \"xâm phạm thi thể\",\n    \"phi tang\",\n    \"đốt xác\",\n    \"mồ mả\",\n    \"cố ý\",\n    \"tội danh kép\"\n  ]\n}\n```"
+}

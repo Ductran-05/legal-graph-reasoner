@@ -1,0 +1,65 @@
+{
+  "recall5": {
+    "core": {
+      "B": 0.4931,
+      "rewrite_B": 0.6458,
+      "exp16_D": 0.6389,
+      "rewrite_exp16_D": 0.7708,
+      "exp14_D": 0.5764,
+      "rewrite_exp14_D": 0.7917,
+      "hand_D": 0.6597,
+      "rewrite_hand_D": 0.8333
+    },
+    "general": {
+      "B": 0.7765,
+      "rewrite_B": 0.7917,
+      "exp16_D": 0.8333,
+      "rewrite_exp16_D": 0.8485,
+      "exp14_D": 0.822,
+      "rewrite_exp14_D": 0.8371,
+      "hand_D": 0.822,
+      "rewrite_hand_D": 0.8371
+    },
+    "synthetic": {
+      "B": 0.3667,
+      "rewrite_B": 0.5333,
+      "exp16_D": 0.5,
+      "rewrite_exp16_D": 0.8,
+      "exp14_D": 0.45,
+      "rewrite_exp14_D": 0.7167,
+      "hand_D": 0.95,
+      "rewrite_hand_D": 1.0
+    }
+  },
+  "ci95_core": {
+    "rewrite_exp16_D − rewrite_exp14_D": [
+      -0.0208,
+      -0.0833,
+      0.0417
+    ],
+    "exp16_D − exp14_D": [
+      0.0625,
+      -0.0833,
+      0.2083
+    ],
+    "rewrite_exp16_D − rewrite_B": [
+      0.125,
+      0.0,
+      0.2708
+    ],
+    "rewrite_exp16_D − rewrite_hand_D": [
+      -0.0625,
+      -0.1667,
+      0.0
+    ]
+  },
+  "api": {
+    "calls": 28,
+    "usage": {
+      "prompt_tokens": 56,
+      "completion_tokens": 139705,
+      "total_tokens": 139761,
+      "cache_creation_input_tokens": 94090
+    }
+  }
+}

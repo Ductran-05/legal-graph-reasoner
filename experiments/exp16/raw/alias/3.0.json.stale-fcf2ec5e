@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 15.0,
+  "prompt_sha256": "fcf2ec5e25c379cd964d5003cc908ee5e12afec04d9fb66bc9a83d52ed2d7877",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2337,
+    "total_tokens": 2339,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4144
+  },
+  "content": "```json\n{\n  \"X9f33ca12\": [\"dùng súng\", \"dùng dao kiếm\", \"dùng vũ khí\"],\n  \"X9f5eb607\": [],\n  \"Xa012defc\": [],\n  \"Xa05f40dd\": [\"tổ chức nhóm phạm tội\", \"bọn phạm tội có kế hoạch\"],\n  \"Xa10924ba\": [],\n  \"Xa13d66b9\": [],\n  \"Xa34969be\": [],\n  \"Xa561bc3a\": [\"lợi dụng bão lũ lụt\", \"tận dụng dịch bệnh\"],\n  \"Xa5fe09f5\": [],\n  \"Xa81c8e8f\": [\"sửa chữa thiệt hại\", \"bồi thường cho nạn nhân\"],\n  \"Xa852f633\": [],\n  \"Xa9910ae6\": [],\n  \"Xa9b86b95\": [\"chủ mưu tội phạm\", \"cầm đầu nhóm phạm tội\", \"chỉ huy thực hiện tội\"],\n  \"Xa9c3a502\": [],\n  \"Xaa6bda7d\": [\"lẩn trốn\", \"bỏ chạy\"],\n  \"Xab44233c\": [\"cư xử xảo quyệt\", \"hành động hung hãn\"],\n  \"Xabeb6959\": [\"đánh người\", \"hành hung\", \"dùng bạo lực\"],\n  \"Xacdcbc1f\": [],\n  \"Xae5c24c6\": [],\n  \"Xafe270ef\": [\"súng\", \"dao\", \"kiếm\"],\n  \"Xb0de9f6c\": [],\n  \"Xb10bb19a\": [\"bị tù giam\", \"bị bỏ tù\"],\n  \"Xb213faa0\": [],\n  \"Xb3d5b8d4\": [\"gây ảnh hưởng tiêu cực\"],\n  \"Xb4ec1cba\": [\"bắt giữ làm con tin\", \"nhốt làm con rể\"],\n  \"Xb9b5d06b\": [],\n  \"Xba167147\": [],\n  \"Xbaa4a2f7\": [],\n  \"Xbcbe69f3\": [],\n  \"Xbd76d0b6\": [\"cùng phạm tội\", \"bọn phạm tội\"],\n  \"Xbde87ac9\": [\"cướp công khai\", \"cướp tài sản\"],\n  \"Xbe43029f\": [],\n  \"Xc4454dbf\": [\"tái phạm tội\", \"phạm tội lần hai\"],\n  \"Xc4669b14\": [],\n  \"Xc47193fb\": [\"ăn cắp\", \"trộm đồ\", \"lấy cắp\"],\n  \"Xc5cbb8f9\": [],\n  \"Xc65641cd\": [],\n  \"Xc70af673\": [\"phạm tội theo nghề\", \"phạm tội chuyên nghiệp\"],\n  \"Xc81c1138\": [\"tận dụng thảm họa\", \"lợi dụng bão lụt\"],\n  \"Xc8b5099c\": [\"nhân chứng\", \"con rể\"]\n}\n```"
+}

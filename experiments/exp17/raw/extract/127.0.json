@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 57.4,
+  "prompt_sha256": "3adaf5ba87527e3b7ff15c5054fd06d3946e9f53eec38b344907c77a6f466767",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 14062,
+    "total_tokens": 14064,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2238
+  },
+  "content": "```json\n{\n  \"127\": [\n    {\"span\": \"làm chết người trong khi thi hành công vụ\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"làm chết người\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"127.1\": [\n    {\"span\": \"làm chết người\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"dùng vũ lực\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"ngoài những trường hợp pháp luật cho phép\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"127.2\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"127.2.a\": [\n    {\"span\": \"Làm chết\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"127.2.b\": [\n    {\"span\": \"người dưới 16 tuổi\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phụ nữ\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"biết là có thai\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"127.3\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

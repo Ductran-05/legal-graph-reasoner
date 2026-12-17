@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 14.6,
+  "prompt_sha256": "a8eb9aaaade20f93b58a139b106b18f92e9dc2162642c576f4280ed4e1e5d1d8",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3483,
+    "total_tokens": 3485,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2470
+  },
+  "content": "```json\n{\n  \"137\": [\n    {\n      \"span\": \"gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong khi thi hành công vụ\",\n      \"type\": \"ACTION\",\n      \"rel\": \"DEFINED_IN\"\n    },\n    {\n      \"span\": \"gây thương tích\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"gây tổn hại cho sức khỏe\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"trong khi thi hành công vụ\",\n      \"type\": \"STATE\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"137.1\": [\n    {\n      \"span\": \"dùng vũ lực\",\n      \"type\": \"METHOD\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"ngoài những trường hợp pháp luật cho phép\",\n      \"type\": \"STATE\",\n      \"rel\": \"REQUIRES\"\n    },\n    {\n      \"span\": \"tỷ lệ tổn thương cơ thể từ 31% đến 60%\",\n      \"type\": \"CHARACTERISTIC\",\n      \"rel\": \"REQUIRES\"\n    },\n    {\n      \"span\": \"phạt cải tạo không giam giữ\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    },\n    {\n      \"span\": \"phạt tù\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    }\n  ],\n  \"137.2\": [],\n  \"137.2.a\": [\n    {\n      \"span\": \"tỷ lệ tổn thương cơ thể của mỗi người 31% trở lên\",\n      \"type\": \"CHARACTERISTIC\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"137.2.b\": [\n    {\n      \"span\": \"gây thương tích hoặc gây tổn hại cho sức khỏe của người khác\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"tỷ lệ tổn thương cơ thể 61% trở lên\",\n      \"type\": \"CHARACTERISTIC\",\n      \"rel\": \"REQUIRES\"\n    }\n  ],\n  \"137.2.c\": [\n    {\n      \"span\": \"người dưới 16 tuổi\",\n      \"type\": \"PERSON\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"phụ nữ có thai\",\n      \"type\": \"PERSON\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"người già yếu\",\n      \"type\": \"PERSON\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"ốm đau\",\n      \"type\": \"STATE\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"không có khả năng tự vệ\",\n      \"type\": \"STATE\",\n      \"rel\": \"MENTIONS\"\n    }\n  ],\n  \"137.3\": [\n    {\n      \"span\": \"cấm đảm nhiệm chức vụ\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    },\n    {\n      \"span\": \"cấm hành nghề\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    },\n    {\n      \"span\": \"cấm làm công việc nhất định\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    }\n  ]\n}\n```"
+}

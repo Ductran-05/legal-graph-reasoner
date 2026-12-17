@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 21.4,
+  "prompt_sha256": "f148bbb2f06e38ce1a4559141549dde3aef0e26fb182b5016474f38c6051f441",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 4057,
+    "total_tokens": 4059,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4482
+  },
+  "content": "```json\n{\n  \"C0003\": [\"phạt thêm sau\", \"xử phạt kèm theo\"],\n  \"C0015\": [\"mức phạt bằng tiền\", \"nộp tiền phạt\"],\n  \"C0018\": [\"hạn chế thiệt hại\", \"giảm bớt hậu quả\"],\n  \"X009b30c0\": [\"bác sĩ chữa trực tiếp\", \"nhân viên y tế điều trị\"],\n  \"X014d20d0\": [\"mẹ\", \"người mẹ\"],\n  \"X0154f879\": [\"ông bà cha mẹ\", \"cha mẹ ruột\"],\n  \"X03243d99\": [\"dùng vũ lực vượt quyền\", \"vô tư khi thi công vụ\"],\n  \"X0345ca37\": [\"hai người trở lên chết\", \"gây chết hàng loạt\"],\n  \"X041cc4e1\": [\"thiếu niên từ 16 đến 18\", \"tuổi vị thành niên\"],\n  \"X04806f9b\": [],\n  \"X0530540d\": [\"tội phạm theo nghề\", \"phạm tội chuyên nghiệp\"],\n  \"X056ff9d2\": [\"bác sĩ\", \"y bác sĩ\"],\n  \"X05b192ef\": [\"giấu tội lỗi khác\", \"trốn xử lý về tội khác\"],\n  \"X05ee9528\": [\"xúi giục\", \"khích lệ tự tước tính mạng\"],\n  \"X060561fb\": [\"người bị nuôi dưỡng\", \"người có người chăm sóc\"],\n  \"X066bf359\": [\"sàm sỡ không giao cấu\", \"dâm ô không quan hệ\"],\n  \"X06d2a781\": [\"phạt không vào tù\", \"xử phạt mà tự do\"],\n  \"X07521f3f\": [\"chở người\", \"đưa đi\"],\n  \"X0757ef52\": [\"tội nặng\", \"tội phạm lớn\"],\n  \"X0b20a404\": [\"tái phạm hành vi nguy hiểm\", \"phạm tội lại công phá\"],\n  \"X0c4471ca\": [\"vì tư tưởng lạc hậu\", \"do suy nghĩ cổ hủ\"],\n  \"X0c5225f6\": [\"thiệt hại nhỏ\", \"gây tổn thất ít\"],\n  \"X0d0acee7\": [\"tự thú với công an\", \"thừa nhận tội tự động\"],\n  \"X0d700ed9\": [\"xóa sạch tiền án\", \"hết án tích\"],\n  \"X11834cfd\": [\"quan hệ ác trong gia đình\", \"làm chuyện hỗn loạn\"],\n  \"X11ee64ae\": [\"cha mẹ nuôi\", \"người lớn lên cùng\"],\n  \"X11f285e4\": [\"từng bị xử phạt\", \"có tiền án\"],\n  \"X125ba623\": [\"chưa gây tổn thất\", \"không gây hậu quả\"],\n  \"X12904d06\": [\"danh dự\", \"uy tín\", \"thể diện\"],\n  \"X141ba7ae\": [\"bị quản thúc\", \"bị giám sát hành động\"],\n  \"X1538dec6\": [\"làm bệnh người\", \"gây chấn thương\"],\n  \"X1584e571\": [\"tổn thương trung bình\", \"bị thương mức vừa\"],\n  \"X15bc6f6b\": [\"lý do nên giảm phạt\", \"căn cứ giảm hình phạt\"],\n  \"X16befc14\": [\"cố ý thực hiện\", \"cố tình làm đến cùng\"],\n  \"X170811b2\": [\"phạm tội nhiều người\", \"làm xấu với nhóm\"],\n  \"X172046d9\": [\"nhận cảnh báo\", \"được khiển trách\"],\n  \"X17c3cf22\": [\"mức tổn thương\", \"phần trăm tổn hại cơ thể\"],\n  \"X18b26beb\": [\"người ấy tử vong\", \"dẫn đến chết người\"],\n  \"X18ea5079\": [\"bắt làm việc\", \"ép lao động\"],\n  \"X19199748\": [\"vì tư tưởng cổ hủ\", \"do suy nghĩ lạc hậu\"]\n}\n```"
+}

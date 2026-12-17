@@ -1,0 +1,162 @@
+{
+  "n": 31,
+  "recall": {
+    "B": {
+      "recall5": 0.3857,
+      "recall10": 0.4866,
+      "mrr10": 0.6001
+    },
+    "auto_D": {
+      "recall5": 0.4207,
+      "recall10": 0.5143,
+      "mrr10": 0.6399
+    },
+    "rewrite_B": {
+      "recall5": 0.3899,
+      "recall10": 0.5293,
+      "mrr10": 0.5569
+    },
+    "rewrite_auto_C": {
+      "recall5": 0.4706,
+      "recall10": 0.5578,
+      "mrr10": 0.6782
+    },
+    "rewrite_auto_D": {
+      "recall5": 0.4706,
+      "recall10": 0.5578,
+      "mrr10": 0.6782
+    },
+    "rewrite_only_B": {
+      "recall5": 0.4872,
+      "recall10": 0.5512,
+      "mrr10": 0.6207
+    },
+    "rewrite_only_auto_D": {
+      "recall5": 0.5297,
+      "recall10": 0.5351,
+      "mrr10": 0.6478
+    }
+  },
+  "ci95": {
+    "auto_D − B": [
+      0.0349,
+      -0.0376,
+      0.1263
+    ],
+    "rewrite_B − B": [
+      0.0042,
+      -0.0737,
+      0.0941
+    ],
+    "rewrite_auto_D − B": [
+      0.0849,
+      -0.0411,
+      0.2193
+    ],
+    "rewrite_auto_D − rewrite_B": [
+      0.0806,
+      -0.0108,
+      0.1882
+    ],
+    "rewrite_only_auto_D − rewrite_only_B": [
+      0.0425,
+      0.0065,
+      0.0883
+    ]
+  },
+  "build": {
+    "articles": 43,
+    "extract_attempt": {
+      "9": 0,
+      "12": 0,
+      "17": 0,
+      "51": 1,
+      "52": 0,
+      "53": 0,
+      "69": 0,
+      "70": 0,
+      "71": 0,
+      "123": 0,
+      "124": 0,
+      "125": 0,
+      "126": 0,
+      "127": 0,
+      "128": 0,
+      "129": 0,
+      "130": 0,
+      "131": 0,
+      "132": 0,
+      "133": 0,
+      "134": 0,
+      "135": 0,
+      "136": 0,
+      "137": 0,
+      "138": 0,
+      "139": 0,
+      "140": 0,
+      "141": 0,
+      "142": 0,
+      "143": 0,
+      "144": 0,
+      "145": 0,
+      "146": 0,
+      "147": 0,
+      "148": 0,
+      "149": 0,
+      "150": 0,
+      "151": 0,
+      "152": 0,
+      "153": 0,
+      "154": 0,
+      "155": 0,
+      "156": 0
+    },
+    "extract_failed": [],
+    "mentions": 876,
+    "keys": 374,
+    "issues": {
+      "not_in_source": 59,
+      "clause": 56
+    },
+    "concepts": 336,
+    "nodes": 331,
+    "concepts_2plus_articles": 114,
+    "seed_linked": 3,
+    "type_conflicts": 43,
+    "pairs": {
+      "DIFFERENT": 47,
+      "SAME": 39,
+      "UNSURE": 2
+    },
+    "alias_attempt": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "hints": 436,
+    "links": 36,
+    "dropped": {
+      "alias_reassigned": 9,
+      "generic_term": 12,
+      "alias_is_other_term": 10,
+      "alias_inside_other_term": 11,
+      "generic_alias": 1
+    },
+    "review_items": 892
+  },
+  "api": {
+    "calls": 60,
+    "usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 365819,
+      "total_tokens": 365939,
+      "cache_creation_input_tokens": 170915
+    }
+  }
+}

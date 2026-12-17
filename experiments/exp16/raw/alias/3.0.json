@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 18.0,
+  "prompt_sha256": "af8701502a7bccbccd1eb9a89dd12a7521ab0ae6cc3b8821470dde572e710fd2",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2962,
+    "total_tokens": 2964,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4302
+  },
+  "content": "```json\n{\n  \"X936f35f5\": [],\n  \"X9457edaa\": [],\n  \"X95a8dc86\": [\"tội nặng\", \"tội rất nặng\"],\n  \"X95c522da\": [\"phạm tội lần đầu tiên\"],\n  \"X9da4a57b\": [],\n  \"X9f5eb607\": [],\n  \"Xa012defc\": [],\n  \"Xa03e90c7\": [\"lợi dụng quyền lực để phạm tội\", \"dùng chức vụ làm tội\"],\n  \"Xa05f40dd\": [\"nhóm tội phạm có tổ chức\", \"hoạt động tội phạm có cầm đầu\"],\n  \"Xa10924ba\": [\"tội đặc biệt nặng\", \"tội rất nặng nhất\"],\n  \"Xa34969be\": [\"gia đình liệt sĩ\", \"thân nhân liệt sĩ\"],\n  \"Xa5288d1a\": [\"bắt làm con tin\", \"giữ làm con tin chiếm tài sản\"],\n  \"Xa561bc3a\": [],\n  \"Xa5fe09f5\": [],\n  \"Xa81c8e8f\": [\"sửa chữa thiệt hại\", \"bồi thường tổn thất\"],\n  \"Xa9910ae6\": [\"bản lý lịch\", \"giấy xác nhận không có án tích\"],\n  \"Xa9b86b95\": [\"chủ mưu\", \"cầm đầu, chỉ huy\"],\n  \"Xa9c3a502\": [],\n  \"Xaa6bda7d\": [\"trốn chạy\", \"lẩn trốn để không trả nợ\"],\n  \"Xabeb6959\": [\"dùng bạo lực cướp tài sản\", \"cưỡng chế chiếm đoạt\"],\n  \"Xacdcbc1f\": [],\n  \"Xae5c24c6\": [],\n  \"Xafe270ef\": [],\n  \"Xb0de9f6c\": [],\n  \"Xb10bb19a\": [],\n  \"Xb213faa0\": [\"người cao tuổi trên 70\"],\n  \"Xb3d5b8d4\": [],\n  \"Xb9b5d06b\": [],\n  \"Xba167147\": [],\n  \"Xbaa4a2f7\": [],\n  \"Xbd76d0b6\": [\"cùng phạm tội\", \"đồng lõa phạm tội\"],\n  \"Xbde87ac9\": [\"cướp giật công khai\", \"cuỗi công nhiên chiếm tài sản\"],\n  \"Xbef4d1dc\": [\"cưỡng chế chiếm tài sản\", \"cải chiếm tài sản bằng vũ lực\"],\n  \"Xc05a13ce\": [\"người yếu thế\", \"người bất lực tự vệ\"],\n  \"Xc2c2877c\": [\"phụ nữ đang mang thai\", \"bà bầu có thai\"],\n  \"Xc4454dbf\": [\"phạm tội lần thứ hai\", \"tái phạm sau khi bị kết tội\"],\n  \"Xc4669b14\": [],\n  \"Xc65641cd\": [\"cách thức nguy hiểm\", \"dùng công cụ nguy hiểm\"],\n  \"Xc6e539ed\": [\"bệnh tâm thần\", \"mất trí nhận thức\"]\n}\n```"
+}

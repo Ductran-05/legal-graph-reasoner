@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 74.6,
+  "prompt_sha256": "4c13f4561eab5bb44f992688c0fde20c1fd2d9c4ab7338d30803216c96d19ed0",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 13868,
+    "total_tokens": 13870,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2411
+  },
+  "content": "```json\n{\n  \"152\": [\n    {\"span\": \"Tội đánh tráo người dưới 01 tuổi\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"đánh tráo\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"người dưới 01 tuổi\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"}\n  ],\n  \"152.1\": [\n    {\"span\": \"đánh tráo\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"người dưới 01 tuổi\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"152.2\": [],\n  \"152.2.a\": [\n    {\"span\": \"có tổ chức\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"152.2.b\": [\n    {\"span\": \"lợi dụng chức vụ\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"lợi dụng quyền hạn\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"lợi dụng nghề nghiệp\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"}\n  ],\n  \"152.2.c\": [\n    {\"span\": \"có trách nhiệm chăm sóc\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"có trách nhiệm nuôi dưỡng\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"152.2.d\": [\n    {\"span\": \"lần trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"152.3\": [],\n  \"152.3.a\": [\n    {\"span\": \"có tính chất chuyên nghiệp\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"152.3.b\": [\n    {\"span\": \"Tái phạm nguy hiểm\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"Tái phạm\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"}\n  ],\n  \"152.4\": [\n    {\"span\": \"phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

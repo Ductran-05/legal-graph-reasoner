@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 17.9,
+  "prompt_sha256": "5146524d815b816e79fbc9020a3f3cc41a292841a2eff57c8f57d829d563d5c4",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2770,
+    "total_tokens": 2772,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4447
+  },
+  "content": "```json\n{\n  \"Xbb444702\": [\"không tự vệ được\", \"yếu không bảo vệ được\"],\n  \"Xbb71faab\": [\"để bán kiếm lợi\", \"mục đích làm ăn\"],\n  \"Xbc39f9f9\": [],\n  \"Xbe7263ab\": [\"nói bịa tố cáo\", \"vu khống ai đó\", \"buộc tội sai\"],\n  \"Xbed17927\": [\"lôi kéo bày vé\", \"dụ dỗ buộc\"],\n  \"Xbf9b6c32\": [],\n  \"Xc0b4ad68\": [\"cố ý lây HIV\", \"truyền HIV cố ý\"],\n  \"Xc2c2877c\": [\"phụ nữ mang thai\", \"biết là đang có thai\"],\n  \"Xc2eb3de7\": [\"nói bịa chuyện\", \"loan truyền sai sự thật\"],\n  \"Xc4454dbf\": [\"phạm tội lần hai\", \"tái phạm sau khi bị xử\"],\n  \"Xc4669b14\": [],\n  \"Xc5ea32cf\": [\"sắp chết nguy kịch\", \"ở tình trạng nguy hiểm chết\"],\n  \"Xc682d3a1\": [],\n  \"Xc70af673\": [\"làm nghề phạm tội\", \"phạm tội có tính chuyên nghiệp\"],\n  \"Xc714edda\": [\"lệ thuộc người khác\", \"bị chi phối không tự do\"],\n  \"Xc7c7329b\": [],\n  \"Xc8dc5c5c\": [\"bị cưỡng bức tình dục\", \"ép buộc giao cấu\"],\n  \"Xc983aba9\": [],\n  \"Xca085cd5\": [\"người dưới sự chăm sóc\", \"phụ thuộc nuôi dưỡng\"],\n  \"Xcc64aeef\": [\"lây HIV\", \"truyền HIV\"],\n  \"Xce18a26d\": [],\n  \"Xce32addb\": [\"giúp sức\", \"tạo điều kiện\"],\n  \"Xce4dbbf1\": [],\n  \"Xce936a7c\": [],\n  \"Xcf1009d0\": [\"sống hay chết\", \"cuộc sống mạng sống\"],\n  \"Xcf2ba8e0\": [],\n  \"Xcf456a52\": [],\n  \"Xd1912794\": [\"không đồng ý\", \"trái ý muốn người khác\"],\n  \"Xd2767e39\": [],\n  \"Xd2f5be6e\": [],\n  \"Xd3661471\": [],\n  \"Xd380fe7d\": [],\n  \"Xd43596e2\": [\"đánh đập tra tấn\", \"bạo hành người khác\"],\n  \"Xd5f4289a\": [],\n  \"Xd63664e3\": [],\n  \"Xd7080635\": [],\n  \"Xd8776e29\": [],\n  \"Xd8a307e8\": [\"côn đồ hành hung\", \"tấn công tập thể bạo lực\"],\n  \"Xd969cac3\": [],\n  \"Xd98e6fda\": [\"cưỡng bức ép buộc\", \"bắt buộc người khác\"]\n}\n```"
+}

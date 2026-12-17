@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 9.2,
+  "prompt_sha256": "c1050cc3585118db2de2f4474bd91efdf81db8cc8459e0ac7b73de6efac15d23",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1256,
+    "total_tokens": 1258,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2392
+  },
+  "content": "```json\n{\n  \"5967\": [\"cố ý gây thương tích\", \"chấn thương cơ thể\", \"hành vi phạm tội\", \"khởi tố hình sự\", \"hành vi cố ý gây tổn hại sức khỏe\", \"ác ý\"],\n  \"5917\": [\"hiếp dâm\", \"xâm phạm thi thể mồ mả\", \"không có khả năng chống cự\", \"hành vi phạm tội\", \"xâm phạm danh dự\"],\n  \"5790\": [\"hành hạ\", \"ngược đãi vợ chồng\", \"xúc phạm danh dự nhân phẩm\", \"hành hạ người khác\", \"chứng minh hành vi\"],\n  \"5115\": [\"lừa đảo chiếm đoạt tài sản\", \"mua bán trái phép chất ma túy\", \"buôn bán hàng giả\", \"truy tố\"],\n  \"1440\": [\"bảo kê\", \"cưỡng đoạt tài sản\", \"hành hung\", \"gây thương tích\", \"tình tiết tăng nặng\", \"tội phạm hình sự\"],\n  \"207\": [\"hành hung\", \"đe doạ\", \"uy hiếp\", \"giết người\", \"tình tiết giảm nhẹ\", \"chính đáng phòng vệ\"],\n  \"121\": [\"bắt giữ người trái pháp luật\", \"lợi ích chính đáng\", \"tình tiết giảm nhẹ\", \"khởi tố bị can\", \"hành vi phạm tội\"]\n}\n```"
+}

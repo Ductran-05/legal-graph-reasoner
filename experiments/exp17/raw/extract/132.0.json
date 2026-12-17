@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 81.1,
+  "prompt_sha256": "9cbe0c477b262004d243ac5c5d59c3229b076550b81093819afe28f75cae54e6",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 12629,
+    "total_tokens": 12631,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2417
+  },
+  "content": "```json\n{\n  \"132\": [\n    {\"span\": \"không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"không cứu giúp\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"132.1\": [\n    {\"span\": \"tình trạng nguy hiểm đến tính mạng\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tuy có điều kiện\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"người đó chết\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt cảnh cáo\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"132.2\": [],\n  \"132.2.a\": [\n    {\"span\": \"vô ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"132.2.b\": [\n    {\"span\": \"theo pháp luật hay nghề nghiệp có nghĩa vụ\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"REQUIRES\"}\n  ],\n  \"132.3\": [\n    {\"span\": \"người trở lên chết\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"132.4\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

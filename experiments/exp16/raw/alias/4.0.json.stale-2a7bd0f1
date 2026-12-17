@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 20.7,
+  "prompt_sha256": "2a7bd0f1dc183e3afd3fd8621c7150f88a5b8130b7d2cc29668ee60bdd04d3cb",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3496,
+    "total_tokens": 3498,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4449
+  },
+  "content": "```json\n{\n  \"Xc90bedba\": [\"phạt vào tù\", \"ngồi tù\", \"bị kết án tù\"],\n  \"Xc983aba9\": [\"cấm giữ chức\", \"không được công tác\", \"cấm làm cán bộ\"],\n  \"Xcb218160\": [],\n  \"Xcff19c1f\": [\"tiền sống của gia đình\", \"tài sản chính kiếm sống\", \"nguồn thu nhập chính\"],\n  \"Xd0401bd2\": [],\n  \"Xd2900583\": [],\n  \"Xd4dcabe4\": [\"phá hoại an ninh\", \"làm mất trật tự xã hội\", \"gây bất ổn\"],\n  \"Xd530cd7b\": [],\n  \"Xd5f4289a\": [\"án tù có điều kiện\", \"phạt tù nhưng không ngồi\", \"án tù được treo\"],\n  \"Xd69ac375\": [\"trẻ em\", \"thiếu niên\", \"người chưa thành niên\"],\n  \"Xd6a8e385\": [],\n  \"Xd7080635\": [\"thủ phạm chính\", \"kẻ trực tiếp gây tội\", \"người thực thi\"],\n  \"Xd8776e29\": [\"làm hại trẻ nhỏ\", \"tấn công người bé tuổi\", \"phạm tội lên trẻ dưới 16\"],\n  \"Xd8a307e8\": [\"phạm tội hung hãn\", \"hành động côn đồ tập thể\", \"phạm tội liều lĩnh\"],\n  \"Xd969cac3\": [],\n  \"Xd98d5fe5\": [\"tuổi 14 đến 16 tuổi\", \"thiếu niên từ 14 đến 16\"],\n  \"Xdbe64e53\": [\"hết thời gian theo dõi án treo\", \"ngôn tiếp thành công\"],\n  \"Xde2600e6\": [\"quay lưng không trả tiền\", \"chiếm đoạt tài sản vay mượn\", \"bỏ trốn không hoàn trả\"],\n  \"Xde4534ff\": [\"giấu tội\", \"che dấu hành vi phạm pháp\", \"bao che người phạm tội\"],\n  \"Xdeb060e1\": [\"bắt người để lấy tiền\", \"cưỡng đoạt qua bắt cóc\"],\n  \"Xdf91091d\": [],\n  \"Xe097db9a\": [\"lừa tình lừa tiền\", \"gian lận chiếm đoạt tài sản\"],\n  \"Xe20d3255\": [],\n  \"Xe3b31fe2\": [\"tài sản văn hóa quốc gia\", \"vật quý quốc gia\"],\n  \"Xe4d5053e\": [\"lợi dụng quyền hạn\", \"dùng chức vụ để phạm tội\", \"tham nhũng quyền lực\"],\n  \"Xe5bd296d\": [\"hối hận\", \"thành khẩn khai báo\", \"xin lỗi chân thành\"],\n  \"Xe9aa69af\": [],\n  \"Xe9db32e8\": [\"đồ cổ\", \"di vật cổ xưa\"],\n  \"Xea01329f\": [\"xài tiền bạn tin tưởng\", \"chiếm tài sản được giao\", \"phản bội lòng tin\"],\n  \"Xea9949b9\": [],\n  \"Xed117e58\": [\"tự vệ quá mức\", \"phòng vệ vượt quá cần thiết\"],\n  \"Xee369af5\": [],\n  \"Xeee83fb9\": [\"kẻ xui khiến\", \"người khiến phạm tội\", \"bọn tất cả cùng tội\"],\n  \"Xf071715f\": [],\n  \"Xf0b98448\": [\"án tù có điều kiện\", \"phạt tù nhưng không giam\"],\n  \"Xf13e45a0\": [\"gây hại không nhiều\", \"thiệt hại nhỏ nhặt\"],\n  \"Xf43a4c36\": [\"bắt tạm thời\", \"giữ người bị nghi ngờ\"],\n  \"Xf46711c7\": [\"lừa tình lừa tiền\", \"dùng mẹo gian trá\", \"lừa gạt chiếm đoạt\"],\n  \"Xf5a20f23\": [\"thời bình khẩn cấp\", \"tình huống cấp bách\"],\n  \"Xf6ae6624\": [\"đánh người bị thương\", \"gây tổn thương cơ thể\", \"làm thương tích\"]\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 29.6,
+  "prompt_sha256": "107cdf01118b28bd66afe68f901d56c404c6dda7e62e0be35375eb95de44d130",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 8095,
+    "total_tokens": 8097,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2652
+  },
+  "content": "```json\n{\n  \"145\": [\n    {\"span\": \"giao cấu hoặc thực hiện hành vi quan hệ tình dục khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"giao cấu\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"hành vi quan hệ tình dục khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"người từ đủ 13 tuổi đến dưới 16 tuổi\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"}\n  ],\n  \"145.1\": [\n    {\"span\": \"đủ 18 tuổi trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"giao cấu hoặc thực hiện hành vi quan hệ tình dục khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"không thuộc trường hợp quy định tại Điều 142 và Điều 144\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"145.2\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"145.2.a\": [\n    {\"span\": \"phạm tội 02 lần trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"145.2.b\": [\n    {\"span\": \"đối với 02 người trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"145.2.c\": [\n    {\"span\": \"tính chất loạn luân\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"145.2.d\": [\n    {\"span\": \"làm nạn nhân có thai\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"145.2.đ\": [\n    {\"span\": \"gây thương tích\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây tổn hại cho sức khỏe\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"145.2.e\": [\n    {\"span\": \"có trách nhiệm chăm sóc, giáo dục, chữa bệnh\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"145.3\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"145.3.a\": [\n    {\"span\": \"gây thương tích\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây tổn hại cho sức khỏe\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"145.3.b\": [\n    {\"span\": \"biết mình bị nhiễm HIV\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"bị nhiễm HIV\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"145.4\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

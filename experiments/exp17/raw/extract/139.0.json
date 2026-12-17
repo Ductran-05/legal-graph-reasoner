@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 30.0,
+  "prompt_sha256": "a05b0ab1b383a45006d2231b0c192afacab153dfb4efa6c20efcc08b1f682e7b",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 6331,
+    "total_tokens": 6333,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2570
+  },
+  "content": "```json\n{\n  \"139\": [\n    {\"span\": \"vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây thương tích\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây tổn hại cho sức khỏe của người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"vi phạm quy tắc nghề nghiệp\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"vi phạm quy tắc hành chính\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"vô ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"139.1\": [\n    {\"span\": \"vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"139.2\": [\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"139.2.a\": [],\n  \"139.2.b\": [\n    {\"span\": \"gây thương tích hoặc gây tổn hại cho sức khỏe của người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"139.3\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"139.4\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

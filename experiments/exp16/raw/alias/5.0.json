@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 18.4,
+  "prompt_sha256": "dd864ecffdf3de812194e21df3e08177909b4fcf02e4c48ec6fa9cd20f0fc20a",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3912,
+    "total_tokens": 3914,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1614
+  },
+  "content": "```json\n{\n  \"Xf94bc8f1\": [\"không bị xử phạt\", \"được tha hình phạt\"],\n  \"Xf9eb6af8\": [\"dùng mẹo gian dối\", \"lừa bịp bằng mưu kế\"],\n  \"Xfa486292\": [\"lấy trộm đồ người khác\", \"ăn trộm tài sản\", \"lấy không xin phép\"],\n  \"Xfb7faf40\": [\"theo nhóm có phân công\", \"bọn người cùng thực hiện\"],\n  \"Xfc5968f3\": [\"xóa sạch tiền án\", \"được gỡ bỏ án tích\", \"hủy bỏ ghi chép kết án\"],\n  \"Xfccacd99\": [\"mất quyền công dân\", \"hạn chế quyền lợi công dân\", \"tước quyền một số lĩnh vực\"],\n  \"Xfdcdfa1a\": [\"gỡ bỏ án tích\", \"xóa ghi chép kết án\"],\n  \"Xfe6cf847\": [\"đi tù suốt đời\", \"bị tuyên bố tù còn sống\"],\n  \"Xff0eeec2\": [\"lúc xảy ra chiến tranh\", \"trong tình trạng khẩn cấp\"],\n  \"Xff1356d9\": [\"làm công để chuộc tội\", \"có công để bù đắp\"]\n}\n```"
+}

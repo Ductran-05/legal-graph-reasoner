@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 30.5,
+  "prompt_sha256": "255ba81a490a92b46d2e52abcd5401cb0bf1ad724dc589ff2cf73746119cfcc7",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3079,
+    "total_tokens": 3081,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4501
+  },
+  "content": "```json\n{\n  \"X5722c61e\": [],\n  \"X578125e9\": [\"người phụ thuộc\", \"người được chăm sóc\"],\n  \"X589b2ba4\": [\"bức ép người tự tử\", \"làm người khác tự sát\"],\n  \"X5a3f1707\": [\"tòa án không chấp nhận xóa án tích\"],\n  \"X5b46c84f\": [\"biểu diễn tính dục\", \"khiêu dâm trước mặt trẻ\"],\n  \"X5dc204b1\": [\"gia đình\", \"người thân\"],\n  \"X5e4e329c\": [\"trẻ nhỏ dưới 13 tuổi\"],\n  \"X5e6aa257\": [\"không thể tự bảo vệ\", \"bất lực\"],\n  \"X60a41830\": [\"đền tiền thiệt hại\", \"bồi tiền cho nạn nhân\"],\n  \"X637d8293\": [\"tàn tật nặng\"],\n  \"X638b2612\": [\"tự mình ra đầu thú\", \"khai báo tội lỗi với công an\"],\n  \"X653e2187\": [],\n  \"X66e7163d\": [\"đang ở trong trại giam\", \"đang bị tạm giữ\"],\n  \"X66fa7e1b\": [],\n  \"X6a5d9d97\": [],\n  \"X6ab8f62e\": [\"hết hạn chấp hành án\"],\n  \"X6ae794e7\": [],\n  \"X6b64dbba\": [\"chức vụ\", \"quyền lực\"],\n  \"X6e0b1a78\": [\"đối xử tàn ác\", \"bạo hành thường xuyên\"],\n  \"X6e17329e\": [\"tiền bạc\", \"tài sản\", \"lợi ích kinh tế\"],\n  \"X6eec61cb\": [],\n  \"X70d40f82\": [\"tàn tật rất nặng\"],\n  \"X716c3d5a\": [\"giáo viên\"],\n  \"X7242718f\": [],\n  \"X7356337b\": [],\n  \"X735b054d\": [],\n  \"X73842dcb\": [],\n  \"X749bff2e\": [],\n  \"X74aa8df0\": [],\n  \"X75055611\": [],\n  \"X75e7d397\": [],\n  \"X76819935\": [\"suy yếu trí tuệ\", \"khả năng nhận thức bị giới hạn\"],\n  \"X77ee9f7f\": [\"bắt cóc trẻ em\", \"cuốn đi trẻ nhỏ\"],\n  \"X78bdb64d\": [],\n  \"X78f97b81\": [\"suy yếu trí tuệ\"],\n  \"X795b1d26\": [],\n  \"X798ecae0\": [],\n  \"X79c4580f\": [\"bắt cóc\"],\n  \"X79e2b413\": [\"lôi kéo trẻ em phạm tội\"],\n  \"X7b406b03\": []\n}\n```"
+}

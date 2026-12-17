@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 17.9,
+  "prompt_sha256": "18a1303d1b69c128800efab2c1ddeb74e07aea782ee6780d77595458280147aa",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3313,
+    "total_tokens": 3315,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4294
+  },
+  "content": "```json\n{\n  \"C0002\": [\"hoàn thành xong bản án\", \"chấp hành xong hình phạt\"],\n  \"C0003\": [\"phạt thêm cộng thêm\", \"tiền phạt cộng vào\"],\n  \"C0012\": [\"bị phạt hành chính\", \"xử phạt lỗi vi phạm\"],\n  \"C0015\": [\"bị phạt tiền bạc\", \"nộp tiền phạt\"],\n  \"C0018\": [\"cứu chữa giảm thiểu hậu quả\", \"khắc phục tổn hại\"],\n  \"X01113c73\": [\"tội nhẹ lần đầu\", \"tội không nghiêm trọng\"],\n  \"X03e5fd39\": [],\n  \"X04806f9b\": [],\n  \"X04a4a191\": [\"phạm tội lần nữa\", \"tái phạm\"],\n  \"X052ea780\": [],\n  \"X0530540d\": [\"phạm tội có kinh nghiệm\", \"tội phạm chuyên môn\"],\n  \"X06c8ecbb\": [\"đồ của người khác\", \"tài sản người dân khác\"],\n  \"X06d2a781\": [\"lao động công ích\", \"phục vụ cộng đồng\"],\n  \"X0757ef52\": [\"tội nặng lớn\", \"tội rất nghiêm trọng\"],\n  \"X0b20a404\": [\"tái phạm nguy hiểm\", \"phạm tội lần n nguy hại\"],\n  \"X0d0acee7\": [\"tự đi dâu ơi\", \"tự thú\"],\n  \"X0d5148ae\": [\"đánh người\", \"hành hung xáo trổi\"],\n  \"X0d700ed9\": [],\n  \"X11f285e4\": [\"có tiền án\", \"từng bị kết tội\"],\n  \"X125ba623\": [\"chưa gây hại\", \"hư hỏng nhỏ\"],\n  \"X136f79ab\": [\"xúi bẩy dạy dỗ\", \"thuyết phục phạm tội\"],\n  \"X141ba7ae\": [],\n  \"X1538dec6\": [\"làm bị thương\", \"gây chấn thương\"],\n  \"X15bc6f6b\": [],\n  \"X16befc14\": [\"cố tình định làm\", \"dự định phạm tội\"],\n  \"X1b517d95\": [],\n  \"X1c2a9df1\": [\"có tiền sử phạm tội\", \"bị ghi sổ điểm\"],\n  \"X1d0471c4\": [],\n  \"X1f74a7a3\": [\"phạm tội vì tham lam\", \"phạm tội vì ganh tỵ\"],\n  \"X22ecfce9\": [\"người lãnh đạo chỉ huy\", \"kẻ chủ mưu chủ ý\"],\n  \"X249189f5\": [\"bị phạt lần trước\", \"từng bị phạt hành chính\"],\n  \"X26cabcab\": [\"lương thực viện trợ\", \"hàng cứu tế từ thiện\"],\n  \"X28160886\": [\"phá vỡ an toàn xã hội\", \"gây loạn trật tự\"],\n  \"X2818a5e1\": [\"lạm dụng quyền hạn\", \"dùng chức vụ làm xấu\"],\n  \"X28fb7d44\": [\"kẻ bị xử tử\", \"người phạm tội bị kết\"],\n  \"X2909f040\": [\"làm cho bị thương\", \"gây tổn thương cơ thể\"],\n  \"X2a70c236\": [\"bị kích động nổi nóng\", \"bị chích động từ nạn nhân\"],\n  \"X2ba9c482\": [],\n  \"X2c9822aa\": [\"làm điên loạn tinh thần\", \"gây suy sụp tâm lý\"],\n  \"X2d1956d4\": []\n}\n```"
+}

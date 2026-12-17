@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 23.2,
+  "prompt_sha256": "f40ddf708ef6fa68d806b00b209210e8706d71069628f735eea9e644a16c4e0c",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 5112,
+    "total_tokens": 5114,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2138
+  },
+  "content": "```json\n{\n  \"125\": [\n    {\"span\": \"giết người trong trạng thái tinh thần bị kích động mạnh\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"giết người\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"tinh thần bị kích động mạnh\", \"type\": \"MENTAL_STATE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"125.1\": [\n    {\"span\": \"giết người trong trạng thái tinh thần bị kích động mạnh\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"giết người\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"hành vi trái pháp luật nghiêm trọng\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"nạn nhân\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"người thân thích\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"125.2\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

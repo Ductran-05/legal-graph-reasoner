@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 8.9,
+  "prompt_sha256": "385b488573f2022c852baff5692dea09c7274c667f883cd29b585802cad03e20",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2340,
+    "total_tokens": 2342,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2303
+  },
+  "content": "```json\n{\n  \"53\": [\n    {\"span\": \"Tái phạm\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"Tái phạm nguy hiểm\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"53.1\": [\n    {\"span\": \"đã bị kết án\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"chưa được xóa án tích\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"thực hiện hành vi phạm tội\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"do cố ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tội phạm rất nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tội phạm đặc biệt nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"do vô ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"53.2\": [],\n  \"53.2.a\": [\n    {\"span\": \"đã bị kết án\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tội phạm rất nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tội phạm đặc biệt nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"do cố ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"chưa được xóa án tích\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"thực hiện hành vi phạm tội\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"}\n  ],\n  \"53.2.b\": [\n    {\"span\": \"đã tái phạm\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"chưa được xóa án tích\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"thực hiện hành vi phạm tội\", \"type\": \"ACTION\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"do cố ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"}\n  ]\n}\n```"
+}

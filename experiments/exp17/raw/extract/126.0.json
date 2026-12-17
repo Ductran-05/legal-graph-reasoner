@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 57.4,
+  "prompt_sha256": "537b49caa06963cb28a9ba0f869c5a0b891eee629eee8341e2fa54bb2cf55d29",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 6045,
+    "total_tokens": 6047,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2177
+  },
+  "content": "```json\n{\n  \"126\": [\n    {\n      \"span\": \"giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội\",\n      \"type\": \"ACTION\",\n      \"rel\": \"DEFINED_IN\"\n    },\n    {\n      \"span\": \"giết người\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"phòng vệ chính đáng\",\n      \"type\": \"LEGAL_CONCEPT\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"bắt giữ người phạm tội\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\"\n    }\n  ],\n  \"126.1\": [\n    {\n      \"span\": \"giết người\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"vượt quá giới hạn phòng vệ chính đáng\",\n      \"type\": \"STATE\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"vượt quá mức cần thiết khi bắt giữ người phạm tội\",\n      \"type\": \"STATE\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"cải tạo không giam giữ\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    },\n    {\n      \"span\": \"phạt tù\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    }\n  ],\n  \"126.2\": [\n    {\n      \"span\": \"phạm tội đối với 02 người trở lên\",\n      \"type\": \"STATE\",\n      \"rel\": \"MENTIONS\"\n    },\n    {\n      \"span\": \"phạt tù\",\n      \"type\": \"SANCTION\",\n      \"rel\": \"HAS_SANCTION\"\n    }\n  ]\n}\n```"
+}

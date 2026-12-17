@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 11.4,
+  "prompt_sha256": "8dd351f1497c4af070be0566c2165c5bd0ada82fa1a5aff7e2619f739c170b34",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1284,
+    "total_tokens": 1286,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4365
+  },
+  "content": "```json\n{\n  \"Xda1a683b\": [\"mặt bị biến dạng do bị đánh\", \"làm hỏng hình dáng mặt người\"],\n  \"Xdb05e7af\": [\"giúp người tự tử\", \"khuyến khích ai tự sát\"],\n  \"Xdb659436\": [\"nói xấu danh dự ai\", \"lan truyền tin giả xúc phạm\"],\n  \"Xdb6e3af5\": [\"ép quan hệ tình dục khi ai đó trong cảnh khó xử\"],\n  \"Xdbe64e53\": [],\n  \"Xdcf2471c\": [\"ép giao cấu\", \"cưỡng bức quan hệ tình dục\"],\n  \"Xdd0e57f5\": [],\n  \"Xde4534ff\": [\"che dấu dấu vết tội phạm\", \"giúp ai trốn tội\"],\n  \"Xdfc67f5a\": [],\n  \"Xdff6b721\": [\"làm cho ai tự tử\"],\n  \"Xe1f8080c\": [\"buôn bán trẻ em dưới 16 tuổi\"],\n  \"Xe22b870b\": [],\n  \"Xe278729d\": [\"tác động tình dục với trẻ em\"],\n  \"Xe4521263\": [],\n  \"Xe4d5053e\": [\"lợi dụng quyền lực để phạm tội\"],\n  \"Xe5bd296d\": [\"thành khẩn khai báo hành vi\"],\n  \"Xe626ab48\": [\"quan hệ tình dục trong gia đình\"],\n  \"Xe62d56ba\": [\"mua bán trẻ dưới 16 tuổi\"],\n  \"Xe6c718f0\": [\"mắc HIV mà vẫn lây nhiễm\"],\n  \"Xe77b4612\": [],\n  \"Xe7fb7f02\": [],\n  \"Xe8878e3a\": [\"tra tấn, đánh đập ai\"],\n  \"Xe8f8814b\": [\"làm nhục, xúc phạm ai\"],\n  \"Xe9aa69af\": [],\n  \"Xed117e58\": [\"phòng vệ vượt quá cần thiết\"],\n  \"Xedefbca3\": [],\n  \"Xee369af5\": [],\n  \"Xeecc9b17\": [\"phát tán tin sai sự thật\"],\n  \"Xeee83fb9\": [\"xúi dục, chỉ huy ai phạm tội\"],\n  \"Xef65d967\": [\"vô tình làm chết người\"],\n  \"Xf071715f\": [],\n  \"Xf0b98448\": [],\n  \"Xf1d8d7c0\": [\"cưỡng bức tình dục\", \"xâm phạm tình dục\"],\n  \"Xf389806b\": [],\n  \"Xf5a20f23\": [],\n  \"Xf68eb2f1\": [],\n  \"Xf6ae6624\": [\"đánh làm thương tích nặng\"],\n  \"Xf7693479\": [\"làm chết người khi thi hành công vụ\"],\n  \"Xf771144c\": [],\n  \"Xfa1e3d6e\": [\"thực hiện tội phạm một cách hung hãn\"]\n}\n```"
+}

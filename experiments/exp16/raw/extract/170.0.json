@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 60.0,
+  "prompt_sha256": "5c04317ce35b17886afa8f4402b6d68dfa55324e286789ee2c0c1ab60edf6fad",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 13958,
+    "total_tokens": 13960,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2698
+  },
+  "content": "```json\n{\n  \"170\": [\n    {\"span\": \"cưỡng đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"cưỡng đoạt\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"170.1\": [\n    {\"span\": \"đe dọa sẽ dùng vũ lực\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"uy hiếp tinh thần\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"170.2\": [],\n  \"170.2.a\": [\n    {\"span\": \"tổ chức\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.2.b\": [\n    {\"span\": \"tính chất chuyên nghiệp\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.2.c\": [\n    {\"span\": \"người dưới 16 tuổi\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phụ nữ mà biết là có thai\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"người già yếu\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"người không có khả năng tự vệ\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.2.d\": [],\n  \"170.2.đ\": [\n    {\"span\": \"ảnh hưởng xấu\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"an ninh\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"trật tự\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"an toàn xã hội\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.2.e\": [\n    {\"span\": \"tái phạm nguy hiểm\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.3\": [],\n  \"170.3.a\": [],\n  \"170.3.b\": [\n    {\"span\": \"lợi dụng thiên tai\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"dịch bệnh\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.4\": [],\n  \"170.4.a\": [],\n  \"170.4.b\": [\n    {\"span\": \"lợi dụng hoàn cảnh chiến tranh\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tình trạng khẩn cấp\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.5\": [\n    {\"span\": \"phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"tịch thu tài sản\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

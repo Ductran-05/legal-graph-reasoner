@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 19.1,
+  "prompt_sha256": "b9ade9681518866c31ad6f3a5a6dd41364f67b611207d597cf107792e47e6cdb",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 4570,
+    "total_tokens": 4572,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2277
+  },
+  "content": "```json\n{\n  \"140\": [\n    {\"span\": \"hành hạ người khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"hành hạ\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"140.1\": [\n    {\"span\": \"đối xử tàn ác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"làm nhục\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"người lệ thuộc\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"140.2\": [\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"140.2.a\": [\n    {\"span\": \"người dưới 16 tuổi\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phụ nữ có thai\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"người già yếu\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"ốm đau\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"không có khả năng tự vệ\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"140.2.b\": [\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"tổn thương cơ thể\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"140.2.c\": []\n}\n```"
+}

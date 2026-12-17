@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 38.3,
+  "prompt_sha256": "11a2ec164ac883a8b60b9b80a30e67037477c92ebc70147049b6741edc2ac454",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 8572,
+    "total_tokens": 8574,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2609
+  },
+  "content": "```json\n{\n  \"147\": [\n    {\"span\": \"sử dụng người dưới 16 tuổi vào mục đích khiêu dâm\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"khiêu dâm\", \"type\": \"PURPOSE\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"147.1\": [\n    {\"span\": \"đủ 18 tuổi trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"lôi kéo\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"dụ dỗ\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"ép buộc\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"trình diễn khiêu dâm\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"chứng kiến việc trình diễn khiêu dâm\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"147.2\": [],\n  \"147.2.a\": [\n    {\"span\": \"phạm tội có tổ chức\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"147.2.b\": [\n    {\"span\": \"lần trở lên\", \"type\": \"QUANTITY\", \"rel\": \"MENTIONS\"}\n  ],\n  \"147.2.c\": [\n    {\"span\": \"người trở lên\", \"type\": \"QUANTITY\", \"rel\": \"MENTIONS\"}\n  ],\n  \"147.2.d\": [\n    {\"span\": \"người mà người phạm tội có trách nhiệm chăm sóc, giáo dục, chữa bệnh\", \"type\": \"CHARACTERISTIC\", \"rel\": \"MENTIONS\"}\n  ],\n  \"147.2.đ\": [\n    {\"span\": \"mục đích thương mại\", \"type\": \"PURPOSE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"147.2.e\": [\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"147.2.g\": [\n    {\"span\": \"tái phạm nguy hiểm\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"147.3\": [],\n  \"147.3.a\": [\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tỷ lệ tổn thương cơ thể\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"147.3.b\": [\n    {\"span\": \"làm nạn nhân tự sát\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"147.4\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

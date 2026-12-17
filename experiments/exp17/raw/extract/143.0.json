@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 22.8,
+  "prompt_sha256": "894d524563b521c521cf29dce3dbf50b37abbe931a862da37bc83d6dcf83ee6d",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 5838,
+    "total_tokens": 5840,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2801
+  },
+  "content": "```json\n{\n  \"143\": [\n    {\"span\": \"Tội cưỡng dâm\", \"type\": \"CATEGORY\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"cưỡng dâm\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"143.1\": [\n    {\"span\": \"dùng mọi thủ đoạn\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"người lệ thuộc mình\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tình trạng quẫn bách\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"miễn cưỡng giao cấu\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"hành vi quan hệ tình dục khác\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"143.2\": [],\n  \"143.2.a\": [\n    {\"span\": \"nhiều người cưỡng dâm một người\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"143.2.b\": [\n    {\"span\": \"tái phạm\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"143.2.c\": [\n    {\"span\": \"đối với người trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"143.2.d\": [\n    {\"span\": \"tính chất loạn luân\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"143.2.đ\": [\n    {\"span\": \"làm nạn nhân có thai\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"143.2.e\": [\n    {\"span\": \"gây thương tích\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây tổn hại cho sức khỏe\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"143.2.g\": [\n    {\"span\": \"tái phạm nguy hiểm\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"143.3\": [],\n  \"143.3.a\": [\n    {\"span\": \"gây thương tích\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây tổn hại cho sức khỏe\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"143.3.b\": [\n    {\"span\": \"biết mình bị nhiễm HIV\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"bị nhiễm HIV\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"143.3.c\": [\n    {\"span\": \"làm nạn nhân chết\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tự sát\", \"type\": \"CONSEQUENCE\", \"rel\": \"MENTIONS\"}\n  ],\n  \"143.4\": [\n    {\"span\": \"cưỡng dâm người từ 16 tuổi đến 18 tuổi\", \"type\": \"CHARACTERISTIC\", \"rel\": \"MENTIONS\"}\n  ],\n  \"143.5\": [\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

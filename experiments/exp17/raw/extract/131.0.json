@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 21.3,
+  "prompt_sha256": "ed813193b646e5a103f34a947c9c59de29bf59a04af9f0d88d7b2930c6bb5298",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 5570,
+    "total_tokens": 5572,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2198
+  },
+  "content": "```json\n{\n  \"131\": [\n    {\"span\": \"xúi giục hoặc giúp người khác tự sát\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"xúi giục\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"giúp người khác tự sát\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"131.1\": [\n    {\"span\": \"phạt cải tạo không giam giữ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ],\n  \"131.1.a\": [\n    {\"span\": \"Kích động\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"dụ dỗ\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"thúc đẩy\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tự tước đoạt tính mạng\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tính mạng\", \"type\": \"OBJECT\", \"rel\": \"MENTIONS\"}\n  ],\n  \"131.1.b\": [\n    {\"span\": \"Tạo điều kiện\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"điều kiện vật chất\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"điều kiện tinh thần\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"tự tước đoạt tính mạng\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"131.2\": [\n    {\"span\": \"làm người tự sát\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phạt tù\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

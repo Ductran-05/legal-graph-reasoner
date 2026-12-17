@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 12.1,
+  "prompt_sha256": "03155344a3c5c535553423ff6d5999bd5ba47f345c2232243dcd5d1da5759325",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1566,
+    "total_tokens": 1568,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4579
+  },
+  "content": "```json\n{\n  \"X31518e37\": [\"quyết định của tòa án\", \"bản phán quyết\"],\n  \"X32fab59a\": [\"tự nguyện bồi thường\", \"chủ động sửa sai\"],\n  \"X33593411\": [\"kết bạn chặt chẽ trong tội phạm\", \"mối liên hệ chủng tộc\"],\n  \"X33becab9\": [\"đánh người bắt nạn\", \"hành vi côn đồ\"],\n  \"X34aa68f0\": [\"người thực hiện hành động tội phạm\", \"kẻ trực tiếp gây ra tội\"],\n  \"X350eaa88\": [\"chạy trốn\"],\n  \"X35a27e14\": [\"từ 16 tuổi trở lên\"],\n  \"X382a1afe\": [\"phạm tội vì lý do xấu xa\", \"động lực đê hèn\"],\n  \"X3a818129\": [\"tạo điều kiện thuận lợi\"],\n  \"X3d15ba26\": [\"khai báo thành thật\", \"thừa nhận lỗi\"],\n  \"X3da45e10\": [\"đã được giảm bớt hình phạt\"],\n  \"X416c4eb5\": [\"di vật cổ xưa\", \"vật di sản\"],\n  \"X41d6ce72\": [\"mức độ nguy hiểm\"],\n  \"X45dff89a\": [\"cấm sống ở một nơi\"],\n  \"X48ff702a\": [\"không còn tiền để trả lại\"],\n  \"X4ac665d5\": [\"hoàn thành xong hình phạt bổ sung\"],\n  \"X4aee3cc5\": [\"cố ý phạm tội đến cuối cùng\"],\n  \"X4b4f3be3\": [\"tình tiết làm nặng lên hình phạt\"],\n  \"X4c9a7a58\": [\"tội nhẹ\"],\n  \"X4d6e81c3\": [\"tự vệ vượt quá giới hạn\"],\n  \"X51373f02\": [\"phạm tội do ngu dốt\"],\n  \"X51378623\": [\"dấu chỉ để xác định tội phạm\"],\n  \"X51d45ee9\": [\"bắt người để lấy tiền\"],\n  \"X51f93be5\": [\"thời gian kiểm tra hình phạt\"],\n  \"X52152202\": [\"từ chối đơn xin xóa án tích\"],\n  \"X52dd2a89\": [\"không có tiền sử phạm tội\"],\n  \"X548d6d4a\": [\"cải tạo không phải đi tù\"],\n  \"X55d49375\": [\"giúp cơ quan điều tra phát hiện tội\"],\n  \"X5722c61e\": [\"xác định mức hình phạt\"],\n  \"X583446df\": [\"tội phạm của công ty\"],\n  \"X5ef2f6dc\": [\"đe dọa sẽ dùng bạo lực\"],\n  \"X60a41830\": [\"bồi thường tổn thất\"],\n  \"X62291600\": [\"lỗi không cố ý\"],\n  \"X637d8293\": [\"người khuyết tật nặng\"],\n  \"X638b2612\": [\"tự mình đến khai báo tội\"],\n  \"X653e2187\": [\"miễn được đi tù\"],\n  \"X69a9bfb3\": [\"thuê đồ vật của người khác\"],\n  \"X6a5d9d97\": [\"lợi dụng thời chiến tranh\"],\n  \"X6ab8f62e\": [\"hết hạn thi hành quyết định\"],\n  \"X6ae794e7\": [\"bản chất của hành vi phạm tội\"]\n}\n```"
+}

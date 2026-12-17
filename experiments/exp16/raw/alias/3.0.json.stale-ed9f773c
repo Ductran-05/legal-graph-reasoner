@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 17.9,
+  "prompt_sha256": "ed9f773cb79e08b40dca6d45877f74a23fc91ff8d6e15a5b889d56ede9f31ef2",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3259,
+    "total_tokens": 3261,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4290
+  },
+  "content": "```json\n{\n  \"X95a8dc86\": [\"tội rất nặng\", \"tội lớn nhất\", \"phạm tội lần lượt\"],\n  \"X96ac013b\": [\"dọa, dừa\", \"dọa sẽ đánh\", \"uy hiếp tinh thần\"],\n  \"X9eb82cf6\": [],\n  \"X9f33ca12\": [\"dùng súng\", \"dùng dao kiếm\", \"dùng hung khí\"],\n  \"X9f5eb607\": [\"bắt quá sức\", \"bắt bạo lực\", \"bắt tàn bạo\"],\n  \"Xa012defc\": [\"công ty, doanh nghiệp\", \"công ty tư nhân\"],\n  \"Xa05f40dd\": [\"bọn tội phạm chuyên nghiệp\", \"nhóm tội phạm có tổ chức\", \"bọn tội phạm\"],\n  \"Xa10924ba\": [\"tội tử hình\", \"tội nặng nhất\", \"phạm tội rất nặng\"],\n  \"Xa13d66b9\": [],\n  \"Xa34969be\": [\"gia đình liệt sĩ\", \"người thân liệt sĩ\"],\n  \"Xa561bc3a\": [\"lợi dụng lũ lụt\", \"lợi dụng thiên tai\", \"lợi dụng dịch bệnh\"],\n  \"Xa5fe09f5\": [],\n  \"Xa7dd0572\": [\"dùng dao\", \"dùng súng\", \"dùng hung khí\"],\n  \"Xa81c8e8f\": [\"sửa chữa hại\", \"bồi thường thiệt hại\", \"bồi hoàn tổn thất\"],\n  \"Xa852f633\": [],\n  \"Xa9910ae6\": [],\n  \"Xa9b86b95\": [\"kẻ chủ mưu\", \"thủ phạm\", \"đầu sỏ\"],\n  \"Xa9c3a502\": [],\n  \"Xaa6bda7d\": [\"chạy trốn\", \"lẩn trốn\", \"trốn chạy\"],\n  \"Xab44233c\": [\"che giấu tội lỗi\", \"giấu diếu\", \"xóa vết tích\"],\n  \"Xab51ba09\": [\"đánh để chạy trốn\", \"dùng vũ lực thoát thân\"],\n  \"Xabeb6959\": [\"dùng vũ lực cướp tài sản\", \"đánh cướp\", \"hành hung\"],\n  \"Xacdcbc1f\": [],\n  \"Xae5c24c6\": [],\n  \"Xafe270ef\": [\"súng\", \"dao kiếm\", \"hung khí\"],\n  \"Xb10bb19a\": [\"vào tù\", \"phạt giam giữ\", \"bị tù\"],\n  \"Xb213faa0\": [\"tuổi cao\", \"người già\", \"tuổi trên 70\"],\n  \"Xb3d5b8d4\": [],\n  \"Xb4ec1cba\": [\"bắt làm con tin\", \"bắt cóc giữ tù\"],\n  \"Xb9b5d06b\": [],\n  \"Xba167147\": [],\n  \"Xbaa4a2f7\": [],\n  \"Xbc39f9f9\": [\"dọa, dừa\", \"uy hiếp bằng thủ đoạn\"],\n  \"Xbcbe69f3\": [],\n  \"Xbd76d0b6\": [\"bọn tội phạm\", \"cộng sự phạm tội\", \"cùng phạm tội với người khác\"],\n  \"Xbde87ac9\": [\"cướp công khai\", \"cướp bóc\", \"chiếm đoạt tài sản công khai\"],\n  \"Xbe43029f\": [],\n  \"Xbef4d1dc\": [\"cướp\", \"cướp bóc\", \"cứ ép lấy tài sản\"],\n  \"Xc05a13ce\": [],\n  \"Xc4454dbf\": [\"tái phạm\", \"phạm tội lần thứ hai\"]\n}\n```"
+}

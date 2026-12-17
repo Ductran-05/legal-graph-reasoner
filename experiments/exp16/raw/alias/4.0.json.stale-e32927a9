@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 19.7,
+  "prompt_sha256": "e32927a96bd4aa360cd66d2b577d44aec71d666332fdeb6301a69ccc6d78d1db",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3655,
+    "total_tokens": 3657,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4243
+  },
+  "content": "```json\n{\n  \"Xc4669b14\": [\"tìm ra tội phạm\", \"phơi bày hành vi phạm tội\"],\n  \"Xc47193fb\": [\"lấy đồ của người khác\", \"ăn cắp\", \"cuỗm đồ\"],\n  \"Xc5cbb8f9\": [],\n  \"Xc70af673\": [\"phạm tội theo nghề\", \"tội phạm chuyên nghiệp\"],\n  \"Xc7af8f2f\": [\"từng bị phạt về hành chính\"],\n  \"Xc81c1138\": [\"tận dụng lúc thiên tai\", \"lợi dụng thời xảy ra thảm họa\"],\n  \"Xc8b5099c\": [\"bắt giữ làm con tin\", \"giữ để đòi tiền\"],\n  \"Xc90bedba\": [\"vào tù\", \"chấp hành hình phạt tù\"],\n  \"Xc983aba9\": [\"không được làm công chức\", \"bị cấm đảm nhiệm chức vụ\"],\n  \"Xcb218160\": [\"hành vi phạm pháp luật\", \"làm điều trái luật\"],\n  \"Xcff19c1f\": [\"đồ dùng để kiếm sống\"],\n  \"Xd0401bd2\": [],\n  \"Xd0c35b98\": [],\n  \"Xd4dcabe4\": [\"làm ảnh hưởng xấu đến an ninh\"],\n  \"Xd530cd7b\": [],\n  \"Xd5f4289a\": [\"được tạm hoãn chấp hành hình phạt\"],\n  \"Xd69ac375\": [\"trẻ em\", \"chưa thành niên\", \"thiếu niên\"],\n  \"Xd6a8e385\": [],\n  \"Xd7080635\": [\"người trực tiếp thực hiện tội phạm\"],\n  \"Xd8776e29\": [\"phạm tội với trẻ em\", \"hại trẻ em nhỏ\"],\n  \"Xd8a307e8\": [\"hành xử theo kiểu côn đồ\", \"phạm tội côn đồ\"],\n  \"Xd969cac3\": [],\n  \"Xd98d5fe5\": [],\n  \"Xdbe64e53\": [],\n  \"Xde2600e6\": [\"cố ý không trả nợ\", \"từ chối trả lại tài sản\"],\n  \"Xde4534ff\": [\"giấu giếm tội phạm\", \"che dấu hành vi phạm tội\"],\n  \"Xdeb060e1\": [\"bắt cóc để lấy tiền\", \"giữ người để đòi tài sản\"],\n  \"Xdf91091d\": [],\n  \"Xe097db9a\": [\"lừa gạt chiếm đoạt tiền\", \"lừa đảo để lấy tiền\"],\n  \"Xe20d3255\": [],\n  \"Xe3b31fe2\": [\"tài sản quốc gia\", \"vật quý hiếm của đất nước\"],\n  \"Xe4d5053e\": [\"lợi dụng quyền hạn để phạm tội\", \"dùng chức vụ làm xấu\"],\n  \"Xe5bd296d\": [\"thành khẩn khai báo\", \"tỏ ra hối hận\"],\n  \"Xe9aa69af\": [],\n  \"Xe9db32e8\": [\"đồ cổ\", \"di vật cổ xưa\"],\n  \"Xea01329f\": [\"lợi dụng lòng tin chiếm tiền\", \"chiếm đoạt bằng cách xỉn\"],\n  \"Xea9949b9\": [\"cùng thực hiện tội phạm có tổ chức\"],\n  \"Xed117e58\": [],\n  \"Xee369af5\": [],\n  \"Xeee83fb9\": [\"xui bẫy phạm tội\", \"xúi giục người khác phạm tội\"]\n}\n```"
+}

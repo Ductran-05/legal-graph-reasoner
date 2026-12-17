@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 11.3,
+  "prompt_sha256": "af53e7cce423306f7e7fa5c8004b86a970b28410217d7b72306bac23d71f4b68",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2945,
+    "total_tokens": 2947,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2337
+  },
+  "content": "```json\n{\n  \"17\": [\n    {\"span\": \"Đồng phạm\", \"type\": \"LEGAL_CONCEPT\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"17.1\": [\n    {\"span\": \"hai người trở lên\", \"type\": \"QUANTITY\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"cố ý\", \"type\": \"MENTAL_STATE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"cùng thực hiện một tội phạm\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"17.2\": [\n    {\"span\": \"Phạm tội có tổ chức\", \"type\": \"CATEGORY\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"câu kết chặt chẽ\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"}\n  ],\n  \"17.3\": [\n    {\"span\": \"người tổ chức\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"người thực hành\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"người xúi giục\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"người giúp sức\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"trực tiếp thực hiện tội phạm\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"chủ mưu, cầm đầu, chỉ huy\", \"type\": \"METHOD\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"kích động, dụ dỗ, thúc đẩy\", \"type\": \"METHOD\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"tạo điều kiện tinh thần hoặc vật chất\", \"type\": \"METHOD\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"17.4\": [\n    {\"span\": \"hành vi vượt quá\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"không phải chịu trách nhiệm hình sự\", \"type\": \"STATE\", \"rel\": \"MENTIONS\"}\n  ]\n}\n```"
+}

@@ -1,0 +1,1447 @@
+{
+  "articles": 43,
+  "extract_attempt": {
+    "9": 0,
+    "12": 0,
+    "17": 0,
+    "51": 1,
+    "52": 0,
+    "53": 0,
+    "69": 0,
+    "70": 0,
+    "71": 0,
+    "123": 0,
+    "124": 0,
+    "125": 0,
+    "126": 0,
+    "127": 0,
+    "128": 0,
+    "129": 0,
+    "130": 0,
+    "131": 0,
+    "132": 0,
+    "133": 0,
+    "134": 0,
+    "135": 0,
+    "136": 0,
+    "137": 0,
+    "138": 0,
+    "139": 0,
+    "140": 0,
+    "141": 0,
+    "142": 0,
+    "143": 0,
+    "144": 0,
+    "145": 0,
+    "146": 0,
+    "147": 0,
+    "148": 0,
+    "149": 0,
+    "150": 0,
+    "151": 0,
+    "152": 0,
+    "153": 0,
+    "154": 0,
+    "155": 0,
+    "156": 0
+  },
+  "extract_failed": [],
+  "mentions": 876,
+  "keys": 374,
+  "issues": {
+    "not_in_source": 59,
+    "clause": 56
+  },
+  "concepts": 336,
+  "nodes": 331,
+  "concepts_2plus_articles": 114,
+  "seed_linked": 3,
+  "type_conflicts": 43,
+  "pairs": {
+    "DIFFERENT": 47,
+    "SAME": 39,
+    "UNSURE": 2
+  },
+  "blocked": [
+    [
+      "bản án",
+      "bị kết án",
+      0.8592
+    ],
+    [
+      "bị hạn chế khả năng nhận thức",
+      "hạn chế khả năng nhận thức",
+      0.9111
+    ],
+    [
+      "bị kết án",
+      "đã bị kết án",
+      0.9154
+    ],
+    [
+      "giảm án",
+      "được giảm án",
+      0.9153
+    ],
+    [
+      "không có khả năng tự vệ",
+      "không thể tự vệ được",
+      0.9058
+    ],
+    [
+      "tái phạm",
+      "đã tái phạm",
+      0.8848
+    ],
+    [
+      "xóa án tích",
+      "được xóa án tích",
+      0.9314
+    ]
+  ],
+  "alias_attempt": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0
+  },
+  "hints": 436,
+  "links": 36,
+  "dropped": {
+    "alias_reassigned": 9,
+    "generic_term": 12,
+    "alias_is_other_term": 10,
+    "alias_inside_other_term": 11,
+    "generic_alias": 1
+  },
+  "review_items": 892,
+  "issues_detail": [
+    [
+      "not_in_source",
+      "9.1.b",
+      "phạt tù"
+    ],
+    [
+      "not_in_source",
+      "9.1.c",
+      "phạt tù"
+    ],
+    [
+      "not_in_source",
+      "9.1.d",
+      "phạt tù"
+    ],
+    [
+      "not_in_source",
+      "51.1.a",
+      "ngăn chặn tác hại của tội phạm"
+    ],
+    [
+      "not_in_source",
+      "51.1.k",
+      "bị đe dọa"
+    ],
+    [
+      "not_in_source",
+      "51.1.k",
+      "bị cưỡng bức"
+    ],
+    [
+      "not_in_source",
+      "51.1.q",
+      "bị hạn chế khả năng điều khiển hành vi"
+    ],
+    [
+      "not_in_source",
+      "52.1.g",
+      "phạm tội lần trở lên"
+    ],
+    [
+      "not_in_source",
+      "52.1.m",
+      "thủ đoạn xảo quyệt"
+    ],
+    [
+      "not_in_source",
+      "52.1.m",
+      "thủ đoạn tàn ác"
+    ],
+    [
+      "not_in_source",
+      "52.1.n",
+      "thủ đoạn có khả năng gây nguy hại cho nhiều người"
+    ],
+    [
+      "clause",
+      "52.1.n",
+      "phương tiện có khả năng gây nguy hại cho nhiều người"
+    ],
+    [
+      "not_in_source",
+      "52.1.p",
+      "trốn tránh tội phạm"
+    ],
+    [
+      "clause",
+      "70.4",
+      "Cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp"
+    ],
+    [
+      "not_in_source",
+      "123.1.a",
+      "giết người trở lên"
+    ],
+    [
+      "not_in_source",
+      "123.1.c",
+      "phụ nữ có thai"
+    ],
+    [
+      "not_in_source",
+      "123.1.g",
+      "để thực hiện tội phạm khác"
+    ],
+    [
+      "not_in_source",
+      "124",
+      "giết con mới đẻ"
+    ],
+    [
+      "clause",
+      "125",
+      "giết người trong trạng thái tinh thần bị kích động mạnh"
+    ],
+    [
+      "clause",
+      "125.1",
+      "giết người trong trạng thái tinh thần bị kích động mạnh"
+    ],
+    [
+      "clause",
+      "126",
+      "giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội"
+    ],
+    [
+      "clause",
+      "126.1",
+      "vượt quá mức cần thiết khi bắt giữ người phạm tội"
+    ],
+    [
+      "not_in_source",
+      "127.3",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "clause",
+      "129",
+      "vô ý làm chết người do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính"
+    ],
+    [
+      "not_in_source",
+      "129",
+      "vi phạm quy tắc hành chính"
+    ],
+    [
+      "not_in_source",
+      "129.1",
+      "vi phạm quy tắc hành chính"
+    ],
+    [
+      "not_in_source",
+      "129.2",
+      "làm chết người"
+    ],
+    [
+      "not_in_source",
+      "130.2.b",
+      "phụ nữ có thai"
+    ],
+    [
+      "not_in_source",
+      "131.1.b",
+      "điều kiện tinh thần"
+    ],
+    [
+      "not_in_source",
+      "131.2",
+      "làm người tự sát"
+    ],
+    [
+      "clause",
+      "132",
+      "không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng"
+    ],
+    [
+      "clause",
+      "133.1",
+      "có căn cứ làm cho người bị đe dọa lo sợ"
+    ],
+    [
+      "not_in_source",
+      "133.2.a",
+      "nhiều người"
+    ],
+    [
+      "clause",
+      "134",
+      "cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "clause",
+      "134.1",
+      "cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "not_in_source",
+      "134.1.c",
+      "người không có khả năng tự vệ"
+    ],
+    [
+      "not_in_source",
+      "134.1.d",
+      "người chữa bệnh cho mình"
+    ],
+    [
+      "clause",
+      "134.1.h",
+      "thuê gây thương tích hoặc gây tổn hại cho sức khỏe"
+    ],
+    [
+      "not_in_source",
+      "134.1.h",
+      "gây thương tích hoặc gây tổn hại do được thuê"
+    ],
+    [
+      "clause",
+      "134.2.b",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên"
+    ],
+    [
+      "clause",
+      "134.2.b",
+      "tỷ lệ tổn thương cơ thể của mỗi người từ 11% đến 30%"
+    ],
+    [
+      "clause",
+      "134.3.b",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên"
+    ],
+    [
+      "clause",
+      "134.3.b",
+      "tỷ lệ tổn thương cơ thể của mỗi người từ 31% đến 60%"
+    ],
+    [
+      "clause",
+      "134.3.d",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên"
+    ],
+    [
+      "clause",
+      "134.3.d",
+      "tỷ lệ tổn thương cơ thể của mỗi người từ 11% đến 30%"
+    ],
+    [
+      "clause",
+      "134.4.c",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên"
+    ],
+    [
+      "clause",
+      "134.4.c",
+      "tỷ lệ tổn thương cơ thể của mỗi người 61% trở lên"
+    ],
+    [
+      "clause",
+      "134.4.đ",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên"
+    ],
+    [
+      "clause",
+      "134.4.đ",
+      "tỷ lệ tổn thương cơ thể của mỗi người từ 31% đến 60%"
+    ],
+    [
+      "clause",
+      "134.5.b",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên"
+    ],
+    [
+      "clause",
+      "134.5.b",
+      "tỷ lệ tổn thương cơ thể của mỗi người 61% trở lên"
+    ],
+    [
+      "not_in_source",
+      "134.6",
+      "thành lập nhóm tội phạm"
+    ],
+    [
+      "clause",
+      "135",
+      "cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong trạng thái tinh thần bị kích động mạnh"
+    ],
+    [
+      "clause",
+      "135.1",
+      "cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "clause",
+      "136",
+      "cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "clause",
+      "136.1",
+      "cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "clause",
+      "136.2.a",
+      "tỷ lệ tổn thương cơ thể của mỗi người từ 31% đến 60%"
+    ],
+    [
+      "clause",
+      "136.2.b",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "clause",
+      "136.3",
+      "gây thương tích hoặc gây tổn hại sức khỏe của 02 người trở lên"
+    ],
+    [
+      "clause",
+      "136.3",
+      "tỷ lệ tổn thương cơ thể của mỗi người 61% trở lên"
+    ],
+    [
+      "clause",
+      "137",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong khi thi hành công vụ"
+    ],
+    [
+      "clause",
+      "137.2.a",
+      "tỷ lệ tổn thương cơ thể của mỗi người 31% trở lên"
+    ],
+    [
+      "clause",
+      "137.2.b",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "not_in_source",
+      "137.2.c",
+      "phụ nữ có thai"
+    ],
+    [
+      "not_in_source",
+      "137.3",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "clause",
+      "138",
+      "Tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "clause",
+      "139",
+      "vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính"
+    ],
+    [
+      "not_in_source",
+      "139",
+      "vi phạm quy tắc hành chính"
+    ],
+    [
+      "clause",
+      "139.1",
+      "vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "clause",
+      "139.1",
+      "vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính"
+    ],
+    [
+      "clause",
+      "139.2.b",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "not_in_source",
+      "139.4",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "not_in_source",
+      "140.2.a",
+      "phụ nữ có thai"
+    ],
+    [
+      "not_in_source",
+      "141.5",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "clause",
+      "142.1.a",
+      "giao cấu hoặc thực hiện hành vi quan hệ tình dục khác"
+    ],
+    [
+      "clause",
+      "142.1.b",
+      "giao cấu hoặc thực hiện hành vi quan hệ tình dục khác"
+    ],
+    [
+      "clause",
+      "142.2.d",
+      "người mà người phạm tội có trách nhiệm chăm sóc, giáo dục, chữa bệnh"
+    ],
+    [
+      "not_in_source",
+      "142.2.đ",
+      "phạm tội lần trở lên"
+    ],
+    [
+      "not_in_source",
+      "142.2.e",
+      "nhiều người"
+    ],
+    [
+      "not_in_source",
+      "142.3",
+      "phạt tù chung thân"
+    ],
+    [
+      "not_in_source",
+      "142.4",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "not_in_source",
+      "143.2.b",
+      "tái phạm"
+    ],
+    [
+      "not_in_source",
+      "143.2.c",
+      "đối với người trở lên"
+    ],
+    [
+      "not_in_source",
+      "143.4",
+      "cưỡng dâm người từ 16 tuổi đến 18 tuổi"
+    ],
+    [
+      "not_in_source",
+      "143.5",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "clause",
+      "144",
+      "cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi"
+    ],
+    [
+      "not_in_source",
+      "144.3.d",
+      "làm nạn nhân tự sát"
+    ],
+    [
+      "not_in_source",
+      "144.4",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "clause",
+      "145",
+      "giao cấu hoặc thực hiện hành vi quan hệ tình dục khác"
+    ],
+    [
+      "clause",
+      "145.1",
+      "giao cấu hoặc thực hiện hành vi quan hệ tình dục khác"
+    ],
+    [
+      "clause",
+      "145.1",
+      "không thuộc trường hợp quy định tại Điều 142 và Điều 144"
+    ],
+    [
+      "not_in_source",
+      "145.4",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "clause",
+      "146.1",
+      "không nhằm thực hiện các hành vi quan hệ tình dục khác"
+    ],
+    [
+      "not_in_source",
+      "146.2.d",
+      "có trách nhiệm giáo dục"
+    ],
+    [
+      "not_in_source",
+      "146.2.d",
+      "có trách nhiệm chữa bệnh"
+    ],
+    [
+      "not_in_source",
+      "146.4",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "clause",
+      "147",
+      "sử dụng người dưới 16 tuổi vào mục đích khiêu dâm"
+    ],
+    [
+      "clause",
+      "147.2.d",
+      "người mà người phạm tội có trách nhiệm chăm sóc, giáo dục, chữa bệnh"
+    ],
+    [
+      "not_in_source",
+      "147.4",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "clause",
+      "148.2.b",
+      "không thuộc trường hợp quy định tại Điều 142 và Điều 145"
+    ],
+    [
+      "not_in_source",
+      "148.2.c",
+      "phụ nữ có thai"
+    ],
+    [
+      "not_in_source",
+      "150.2.e",
+      "phạm tội lần trở lên"
+    ],
+    [
+      "not_in_source",
+      "150.4",
+      "tịch thu tài sản"
+    ],
+    [
+      "not_in_source",
+      "151.4",
+      "tịch thu tài sản"
+    ],
+    [
+      "not_in_source",
+      "152.2.b",
+      "lợi dụng quyền hạn"
+    ],
+    [
+      "not_in_source",
+      "152.2.b",
+      "lợi dụng nghề nghiệp"
+    ],
+    [
+      "not_in_source",
+      "152.2.c",
+      "có trách nhiệm nuôi dưỡng"
+    ],
+    [
+      "not_in_source",
+      "153.2.đ",
+      "Phạm tội lần trở lên"
+    ],
+    [
+      "clause",
+      "154",
+      "mua bán, chiếm đoạt mô hoặc bộ phận cơ thể người"
+    ],
+    [
+      "clause",
+      "154.1",
+      "mua bán, chiếm đoạt mô hoặc bộ phận cơ thể người khác"
+    ],
+    [
+      "clause",
+      "154.2.e",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "clause",
+      "154.3.b",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe của người khác"
+    ],
+    [
+      "not_in_source",
+      "155.2.e",
+      "sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử"
+    ],
+    [
+      "not_in_source",
+      "155.4",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "clause",
+      "156.2.d",
+      "người dạy dỗ, nuôi dưỡng, chăm sóc, giáo dục, chữa bệnh"
+    ]
+  ],
+  "decisions": [
+    {
+      "a": "02 người trở lên",
+      "b": "06 người trở lên",
+      "cosine": 0.8803,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "02 người trở lên",
+      "b": "đối với 02 người trở lên",
+      "cosine": 0.9172,
+      "decision": "SAME"
+    },
+    {
+      "a": "bị hạn chế khả năng nhận thức",
+      "b": "người bị hạn chế khả năng nhận thức",
+      "cosine": 0.9252,
+      "decision": "SAME"
+    },
+    {
+      "a": "bị kích động về tinh thần",
+      "b": "tinh thần bị kích động mạnh",
+      "cosine": 0.8993,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "bị kích động về tinh thần",
+      "b": "trong trạng thái tinh thần bị kích động mạnh",
+      "cosine": 0.8521,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "bị kết án",
+      "b": "người bị kết án",
+      "cosine": 0.8906,
+      "decision": "SAME"
+    },
+    {
+      "a": "bịa đặt người khác phạm tội",
+      "b": "vu khống người khác phạm tội",
+      "cosine": 0.9171,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "chiếm giữ",
+      "b": "chiếm đoạt",
+      "cosine": 0.9078,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "chết người",
+      "b": "làm chết người",
+      "cosine": 0.8558,
+      "decision": "SAME"
+    },
+    {
+      "a": "chứng kiến việc trình diễn khiêu dâm",
+      "b": "trình diễn khiêu dâm",
+      "cosine": 0.8515,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "có trách nhiệm chăm sóc",
+      "b": "có trách nhiệm chăm sóc, nuôi dưỡng",
+      "cosine": 0.8973,
+      "decision": "UNSURE"
+    },
+    {
+      "a": "có trách nhiệm chăm sóc, giáo dục, chữa bệnh",
+      "b": "có trách nhiệm chăm sóc, nuôi dưỡng",
+      "cosine": 0.8793,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "có trách nhiệm chăm sóc, nuôi dưỡng",
+      "b": "trách nhiệm chăm sóc, nuôi dưỡng",
+      "cosine": 0.9245,
+      "decision": "SAME"
+    },
+    {
+      "a": "có tính chất chuyên nghiệp",
+      "b": "tính chất chuyên nghiệp",
+      "cosine": 0.9167,
+      "decision": "SAME"
+    },
+    {
+      "a": "cưỡng dâm",
+      "b": "hiếp dâm",
+      "cosine": 0.9245,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "cưỡng dâm",
+      "b": "khiêu dâm",
+      "cosine": 0.8679,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "cưỡng dâm",
+      "b": "tội cưỡng dâm",
+      "cosine": 0.9101,
+      "decision": "SAME"
+    },
+    {
+      "a": "cưỡng dâm",
+      "b": "tội hiếp dâm",
+      "cosine": 0.8612,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "cố tình",
+      "b": "cố ý",
+      "cosine": 0.9291,
+      "decision": "UNSURE"
+    },
+    {
+      "a": "cố ý",
+      "b": "do cố ý",
+      "cosine": 0.8798,
+      "decision": "SAME"
+    },
+    {
+      "a": "cố ý truyền hiv",
+      "b": "cố ý truyền hiv cho người khác",
+      "cosine": 0.9535,
+      "decision": "SAME"
+    },
+    {
+      "a": "do vô ý",
+      "b": "vô ý",
+      "cosine": 0.8665,
+      "decision": "SAME"
+    },
+    {
+      "a": "dưới 18 tuổi",
+      "b": "người dưới 18 tuổi",
+      "cosine": 0.92,
+      "decision": "SAME"
+    },
+    {
+      "a": "dẫn đến chết người",
+      "b": "gây chết người",
+      "cosine": 0.8917,
+      "decision": "SAME"
+    },
+    {
+      "a": "giúp người khác tự sát",
+      "b": "xúi giục hoặc giúp người khác tự sát",
+      "cosine": 0.854,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "giết hoặc vứt bỏ con mới đẻ",
+      "b": "vứt bỏ con mới đẻ",
+      "cosine": 0.8803,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "giết người",
+      "b": "làm chết người",
+      "cosine": 0.8596,
+      "decision": "SAME"
+    },
+    {
+      "a": "giết người thuê",
+      "b": "thuê giết người",
+      "cosine": 0.9097,
+      "decision": "SAME"
+    },
+    {
+      "a": "gây chết người",
+      "b": "làm chết người",
+      "cosine": 0.8855,
+      "decision": "SAME"
+    },
+    {
+      "a": "gây thiệt hại",
+      "b": "gây thương tích",
+      "cosine": 0.9406,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "gây thiệt hại",
+      "b": "gây tổn hại cho sức khỏe",
+      "cosine": 0.8618,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "gây thương tích hoặc gây tổn hại cho sức khỏe",
+      "b": "gây tổn hại cho sức khỏe",
+      "cosine": 0.8526,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "gây tổn hại cho sức khỏe",
+      "b": "gây tổn hại cho sức khỏe của người khác",
+      "cosine": 0.8818,
+      "decision": "SAME"
+    },
+    {
+      "a": "hiếp dâm",
+      "b": "tội hiếp dâm",
+      "cosine": 0.9174,
+      "decision": "SAME"
+    },
+    {
+      "a": "hành vi phạm tội",
+      "b": "phạm tội",
+      "cosine": 0.9038,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "hành vi phạm tội",
+      "b": "thực hiện hành vi phạm tội",
+      "cosine": 0.878,
+      "decision": "SAME"
+    },
+    {
+      "a": "hành vi trái pháp luật",
+      "b": "hành vi trái pháp luật nghiêm trọng",
+      "cosine": 0.8659,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "khung hình phạt",
+      "b": "định khung hình phạt",
+      "cosine": 0.9341,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "khuyết tật nặng",
+      "b": "khuyết tật đặc biệt nặng",
+      "cosine": 0.923,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "khuyết tật nặng",
+      "b": "người khuyết tật nặng",
+      "cosine": 0.9301,
+      "decision": "SAME"
+    },
+    {
+      "a": "khuyết tật đặc biệt nặng",
+      "b": "người khuyết tật nặng",
+      "cosine": 0.863,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "làm chết",
+      "b": "làm chết người",
+      "cosine": 0.9014,
+      "decision": "SAME"
+    },
+    {
+      "a": "làm chết",
+      "b": "làm nạn nhân chết",
+      "cosine": 0.8505,
+      "decision": "SAME"
+    },
+    {
+      "a": "làm chết 02 người trở lên",
+      "b": "phạm tội làm chết 02 người trở lên",
+      "cosine": 0.9079,
+      "decision": "SAME"
+    },
+    {
+      "a": "làm chết người",
+      "b": "làm nạn nhân chết",
+      "cosine": 0.877,
+      "decision": "SAME"
+    },
+    {
+      "a": "làm nạn nhân chết",
+      "b": "làm nạn nhân tự sát",
+      "cosine": 0.8558,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "lý do công vụ",
+      "b": "vì lý do công vụ",
+      "cosine": 0.8804,
+      "decision": "SAME"
+    },
+    {
+      "a": "lỗi vô ý",
+      "b": "vô ý",
+      "cosine": 0.9096,
+      "decision": "SAME"
+    },
+    {
+      "a": "lợi dụng chức vụ",
+      "b": "lợi dụng chức vụ, quyền hạn",
+      "cosine": 0.9026,
+      "decision": "SAME"
+    },
+    {
+      "a": "lợi dụng chức vụ, quyền hạn",
+      "b": "lợi dụng chức vụ, quyền hạn, nghề nghiệp",
+      "cosine": 0.9126,
+      "decision": "SAME"
+    },
+    {
+      "a": "mức độ nguy hiểm cho xã hội lớn",
+      "b": "mức độ nguy hiểm cho xã hội rất lớn",
+      "cosine": 0.9392,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "mức độ nguy hiểm cho xã hội lớn",
+      "b": "mức độ nguy hiểm cho xã hội đặc biệt lớn",
+      "cosine": 0.929,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "mức độ nguy hiểm cho xã hội rất lớn",
+      "b": "mức độ nguy hiểm cho xã hội đặc biệt lớn",
+      "cosine": 0.9548,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "người dưới 10 tuổi",
+      "b": "người dưới 16 tuổi",
+      "cosine": 0.8652,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "người dưới 13 tuổi",
+      "b": "người dưới 16 tuổi",
+      "cosine": 0.8826,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "người dưới 16 tuổi",
+      "b": "người dưới 18 tuổi",
+      "cosine": 0.8837,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "người lệ thuộc",
+      "b": "người lệ thuộc mình",
+      "cosine": 0.909,
+      "decision": "SAME"
+    },
+    {
+      "a": "người từ đủ 13 tuổi đến dưới 16 tuổi",
+      "b": "người từ đủ 16 tuổi đến dưới 18 tuổi",
+      "cosine": 0.893,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "người xúi giục",
+      "b": "xúi giục",
+      "cosine": 0.8615,
+      "decision": "SAME"
+    },
+    {
+      "a": "người đang thi hành công vụ",
+      "b": "đang thi hành công vụ",
+      "cosine": 0.9042,
+      "decision": "SAME"
+    },
+    {
+      "a": "người đang thi hành công vụ",
+      "b": "đối với người đang thi hành công vụ",
+      "cosine": 0.8822,
+      "decision": "SAME"
+    },
+    {
+      "a": "người đồng phạm",
+      "b": "đồng phạm",
+      "cosine": 0.9192,
+      "decision": "SAME"
+    },
+    {
+      "a": "nhiều người cưỡng dâm một người",
+      "b": "nhiều người hiếp một người",
+      "cosine": 0.9448,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "phạm tội làm chết 02 người trở lên",
+      "b": "phạm tội đối với 02 người trở lên",
+      "cosine": 0.9202,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "phạm tội đối với người dưới 16 tuổi",
+      "b": "tội hiếp dâm người dưới 16 tuổi",
+      "cosine": 0.8647,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "phạt cảnh cáo",
+      "b": "phạt tiền",
+      "cosine": 0.8866,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "phạt tiền",
+      "b": "phạt tù",
+      "cosine": 0.8866,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "phạt tù trên 15 năm",
+      "b": "phạt tù từ trên 05 năm đến 15 năm",
+      "cosine": 0.8753,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "phạt tù từ trên 05 năm đến 15 năm",
+      "b": "phạt tù đến 05 năm",
+      "cosine": 0.8543,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tinh thần bị kích động mạnh",
+      "b": "trong trạng thái tinh thần bị kích động mạnh",
+      "cosine": 0.9157,
+      "decision": "SAME"
+    },
+    {
+      "a": "tạm giam",
+      "b": "tạm giữ",
+      "cosine": 0.9249,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tổn thương cơ thể 61% trở lên",
+      "b": "tổn thương cơ thể từ 31% đến 60%",
+      "cosine": 0.8575,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tổn thương cơ thể 61% trở lên",
+      "b": "tỷ lệ tổn thương cơ thể 61% trở lên",
+      "cosine": 0.9757,
+      "decision": "SAME"
+    },
+    {
+      "a": "tổn thương cơ thể từ 31% đến 60%",
+      "b": "tỷ lệ tổn thương cơ thể từ 11% đến 30%",
+      "cosine": 0.8707,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tổn thương cơ thể từ 31% đến 60%",
+      "b": "tỷ lệ tổn thương cơ thể từ 31% đến 60%",
+      "cosine": 0.9741,
+      "decision": "SAME"
+    },
+    {
+      "a": "tội cưỡng dâm",
+      "b": "tội hiếp dâm",
+      "cosine": 0.9409,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tội phạm nghiêm trọng",
+      "b": "tội phạm rất nghiêm trọng",
+      "cosine": 0.9285,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tội phạm nghiêm trọng",
+      "b": "tội phạm đặc biệt nghiêm trọng",
+      "cosine": 0.9044,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tội phạm rất nghiêm trọng",
+      "b": "tội phạm đặc biệt nghiêm trọng",
+      "cosine": 0.9315,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tội phạm rất nghiêm trọng",
+      "b": "tội rất nghiêm trọng hoặc đặc biệt nghiêm trọng",
+      "cosine": 0.8625,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tội phạm đặc biệt nghiêm trọng",
+      "b": "tội rất nghiêm trọng hoặc đặc biệt nghiêm trọng",
+      "cosine": 0.8643,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tội vu khống",
+      "b": "vu khống",
+      "cosine": 0.8903,
+      "decision": "SAME"
+    },
+    {
+      "a": "tội đe dọa giết người",
+      "b": "đe dọa giết người",
+      "cosine": 0.8843,
+      "decision": "SAME"
+    },
+    {
+      "a": "tự sát",
+      "b": "tự tước đoạt tính mạng",
+      "cosine": 0.863,
+      "decision": "SAME"
+    },
+    {
+      "a": "tự thú",
+      "b": "đầu thú",
+      "cosine": 0.9115,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tỷ lệ tổn thương cơ thể từ 11% đến 30%",
+      "b": "tỷ lệ tổn thương cơ thể từ 31% đến 60%",
+      "cosine": 0.865,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "ông, bà, cha, mẹ",
+      "b": "đối với ông, bà, cha, mẹ",
+      "cosine": 0.8789,
+      "decision": "SAME"
+    },
+    {
+      "a": "đương nhiên được xóa án tích",
+      "b": "được xóa án tích",
+      "cosine": 0.8753,
+      "decision": "DIFFERENT"
+    }
+  ],
+  "dropped_detail": [
+    [
+      "alias_reassigned",
+      "X236c5307",
+      "tố cáo giả dối"
+    ],
+    [
+      "alias_reassigned",
+      "X9c01e3fc",
+      "axit mạnh"
+    ],
+    [
+      "alias_reassigned",
+      "X3c65ce25",
+      "người chỉ huy"
+    ],
+    [
+      "alias_reassigned",
+      "X8305c2d9",
+      "cộng phạm"
+    ],
+    [
+      "alias_reassigned",
+      "X5574c926",
+      "dao kiếm"
+    ],
+    [
+      "alias_reassigned",
+      "X78f97b81",
+      "suy yếu trí tuệ"
+    ],
+    [
+      "alias_reassigned",
+      "Xc4454dbf",
+      "phạm tội lần hai"
+    ],
+    [
+      "alias_reassigned",
+      "Xc2c2877c",
+      "phụ nữ mang thai"
+    ],
+    [
+      "alias_reassigned",
+      "Xdcf2471c",
+      "cưỡng bức quan hệ tình dục"
+    ],
+    [
+      "generic_term",
+      "C0015",
+      "phạt tiền"
+    ],
+    [
+      "generic_term",
+      "Xb10bb19a",
+      "phạt tù"
+    ],
+    [
+      "generic_term",
+      "X8a520656",
+      "phạm tội"
+    ],
+    [
+      "alias_is_other_term",
+      "Xa9b86b95",
+      "chủ mưu"
+    ],
+    [
+      "alias_inside_other_term",
+      "X1aba8ae9",
+      "chỉ huy"
+    ],
+    [
+      "generic_term",
+      "Xce18a26d",
+      "chức vụ"
+    ],
+    [
+      "alias_is_other_term",
+      "X6b64dbba",
+      "chức vụ"
+    ],
+    [
+      "alias_inside_other_term",
+      "X276bb4df",
+      "xảo quyệt"
+    ],
+    [
+      "alias_is_other_term",
+      "X6e0b1a78",
+      "đối xử tàn ác"
+    ],
+    [
+      "alias_inside_other_term",
+      "X53c10e23",
+      "xúc phạm"
+    ],
+    [
+      "alias_is_other_term",
+      "X05ee9528",
+      "xúi giục"
+    ],
+    [
+      "alias_inside_other_term",
+      "Xce32addb",
+      "giúp sức"
+    ],
+    [
+      "alias_is_other_term",
+      "X18b26beb",
+      "dẫn đến chết người"
+    ],
+    [
+      "generic_term",
+      "X2909f040",
+      "gây thương tích"
+    ],
+    [
+      "generic_term",
+      "X1538dec6",
+      "gây tổn hại cho sức khỏe"
+    ],
+    [
+      "generic_term",
+      "Xf6ae6624",
+      "gây thương tích hoặc gây tổn hại cho sức khỏe"
+    ],
+    [
+      "generic_term",
+      "X17c3cf22",
+      "tỷ lệ tổn thương cơ thể"
+    ],
+    [
+      "alias_is_other_term",
+      "X33ec3906",
+      "gây chết người"
+    ],
+    [
+      "alias_is_other_term",
+      "X33ec3906",
+      "làm chết người"
+    ],
+    [
+      "generic_term",
+      "X3dac4616",
+      "tổn thương cơ thể"
+    ],
+    [
+      "alias_inside_other_term",
+      "X3dac4616",
+      "thương tích"
+    ],
+    [
+      "alias_inside_other_term",
+      "X25bb9694",
+      "quan hệ tình dục"
+    ],
+    [
+      "alias_is_other_term",
+      "Xa1b1ab22",
+      "hiếp dâm"
+    ],
+    [
+      "alias_is_other_term",
+      "X86cb7743",
+      "dụ dỗ"
+    ],
+    [
+      "generic_term",
+      "Xdfc67f5a",
+      "người trở lên"
+    ],
+    [
+      "alias_inside_other_term",
+      "X824d2dff",
+      "truyền hiv cho người khác"
+    ],
+    [
+      "alias_inside_other_term",
+      "Xcc64aeef",
+      "truyền hiv"
+    ],
+    [
+      "generic_term",
+      "Xcf456a52",
+      "tiền"
+    ],
+    [
+      "generic_alias",
+      "X6e17329e",
+      "tài sản"
+    ],
+    [
+      "alias_inside_other_term",
+      "X95105865",
+      "che giấu"
+    ],
+    [
+      "alias_inside_other_term",
+      "X33e7c31d",
+      "bắt giữ"
+    ],
+    [
+      "alias_inside_other_term",
+      "Xa07c4870",
+      "làm nhục người khác"
+    ],
+    [
+      "alias_is_other_term",
+      "X12904d06",
+      "danh dự"
+    ],
+    [
+      "generic_term",
+      "X8bc12b32",
+      "gây thiệt hại"
+    ]
+  ]
+}

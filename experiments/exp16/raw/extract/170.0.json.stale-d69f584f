@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 7.6,
+  "prompt_sha256": "d69f584f2d4154086edd3e8385010765f487404932d79e428e392f3a341af452",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1739,
+    "total_tokens": 1741,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2581
+  },
+  "content": "```json\n{\n  \"170\": [\n    {\"span\": \"cưỡng đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"cưỡng đoạt\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"170.1\": [\n    {\"span\": \"đe dọa\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"dùng vũ lực\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"thủ đoạn khác\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"uy hiếp tinh thần\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"chiếm đoạt tài sản\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"}\n  ],\n  \"170.2\": [],\n  \"170.2.a\": [\n    {\"span\": \"có tổ chức\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.2.b\": [\n    {\"span\": \"có tính chất chuyên nghiệp\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.2.c\": [\n    {\"span\": \"người dưới 16 tuổi\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"phụ nữ có thai\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"người già yếu\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"người không có khả năng tự vệ\", \"type\": \"PERSON\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.2.d\": [],\n  \"170.2.đ\": [\n    {\"span\": \"ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.2.e\": [\n    {\"span\": \"tái phạm nguy hiểm\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.3\": [],\n  \"170.3.a\": [],\n  \"170.3.b\": [\n    {\"span\": \"lợi dụng thiên tai\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"lợi dụng dịch bệnh\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.4\": [],\n  \"170.4.a\": [],\n  \"170.4.b\": [\n    {\"span\": \"lợi dụng hoàn cảnh chiến tranh\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"lợi dụng tình trạng khẩn cấp\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"}\n  ],\n  \"170.5\": [\n    {\"span\": \"phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"tịch thu tài sản\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 9.9,
+  "prompt_sha256": "e39cea886f9ce99f60fdad18449dd8fa0922a3db0a66f7fc607d578967976d84",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1957,
+    "total_tokens": 1959,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2055
+  },
+  "content": "```json\n{\n  \"12862\": [\n    \"nhóm thanh niên thiếu niên tụ tập gây rối\",\n    \"lái xe máy tốc độ cao\",\n    \"lạng lách đánh võng\",\n    \"mang theo hung khí nguy hiểm\",\n    \"tìm đánh nhau\",\n    \"cố ý gây thương tích\",\n    \"tranh chấp mâu thuẫn\"\n  ],\n  \"12685\": [\n    \"hiếp dâm người dưới 16 tuổi\",\n    \"giao cấu với người từ 13 đến dưới 16 tuổi\",\n    \"hành vi tình dục với trẻ em\",\n    \"người chưa đủ 13 tuổi\",\n    \"có sự đồng ý\",\n    \"tội danh kép\"\n  ],\n  \"12317\": [\n    \"phạm tội lần đầu\",\n    \"trường hợp ít nghiêm trọng\",\n    \"tình tiết giảm nhẹ\"\n  ],\n  \"12290\": [\n    \"hành hung\",\n    \"đe dọa\",\n    \"cố ý gây thương tích\",\n    \"bị ép buộc\",\n    \"bị đe dọa tính mạng\",\n    \"tình tiết giảm nhẹ\"\n  ],\n  \"12287\": [\n    \"cố ý gây thương tích\",\n    \"phạm tội lần đầu\",\n    \"tình tiết giảm nhẹ\"\n  ],\n  \"12102\": [\n    \"chuẩn bị phạm tội\",\n    \"mang theo hung khí nguy hiểm\",\n    \"cố ý gây thương tích\",\n    \"hành vi chuẩn bị\",\n    \"bị phát hiện trước khi thực hiện\"\n  ],\n  \"11895\": [\n    \"tội làm nhục người khác\",\n    \"gây gổ chửi bới\",\n    \"nhiếc móc\",\n    \"công khai\",\n    \"chỗ đông người\"\n  ],\n  \"10902\": [\n    \"giao cấu với người dưới 16 tuổi\",\n    \"quân nhân\",\n    \"bị kết án\",\n    \"hình phạt bổ sung\",\n    \"tước quân hàm\",\n    \"buộc thôi việc\"\n  ]\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 52.7,
+  "prompt_sha256": "52cbd287fb8a7fd8223ee636a14c89bf9e2f8bb48170528374e622672806c7b9",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 3173,
+    "total_tokens": 3175,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4520
+  },
+  "content": "```json\n{\n  \"X2ba9c482\": [],\n  \"X2c9822aa\": [],\n  \"X2d1956d4\": [],\n  \"X3143267c\": [],\n  \"X32a30148\": [],\n  \"X32fab59a\": [\"chủ động sửa chữa\", \"tự mình bồi thường\"],\n  \"X33593411\": [\"hoạt động có tổ chức\", \"liên kết với nhau\"],\n  \"X33becab9\": [\"hành động bạo lực tập thể\", \"cơn tấn công hồ hệ\"],\n  \"X34aa68f0\": [\"tay sai\", \"người thực hiện trực tiếp\"],\n  \"X350eaa88\": [\"bỏ chạy\", \"trốn thoát\"],\n  \"X35a27e14\": [],\n  \"X382a1afe\": [\"lý do nham hiểm\", \"mục đích hèn hạ\"],\n  \"X3a818129\": [\"hỗ trợ chuẩn bị\", \"giúp sức chuẩn bị\"],\n  \"X3d15ba26\": [\"thừa nhận lỗi\", \"khai thẳng thắn\"],\n  \"X3d80ae3b\": [\"cướp tài sản\", \"lấy đi của người khác\"],\n  \"X3e0849df\": [\"giật đồ\", \"cướp đồ\"],\n  \"X416c4eb5\": [],\n  \"X4347f997\": [],\n  \"X45dff89a\": [\"không được ở lại địa phương\", \"bị cấm cư trú\"],\n  \"X4638769d\": [],\n  \"X4a218796\": [],\n  \"X4ac665d5\": [],\n  \"X4aee3cc5\": [\"cố ý tiếp tục phạm tội\", \"quyết tâm thực hiện hành vi\"],\n  \"X4c9a7a58\": [],\n  \"X4da94e6b\": [\"có sự chuẩn bị\", \"được sắp xếp kỹ lưỡng\"],\n  \"X51373f02\": [\"thiếu hiểu biết\", \"chưa phát triển\"],\n  \"X51378623\": [],\n  \"X51d45ee9\": [\"bắt giữ trái phép\", \"làm mất tích người khác\"],\n  \"X52152202\": [\"từ chối yêu cầu\", \"không chấp nhận đơn\"],\n  \"X53735841\": [],\n  \"X548d6d4a\": [],\n  \"X55d49375\": [\"giúp điều tra\", \"cung cấp thông tin cho cảnh sát\"],\n  \"X560c593b\": [],\n  \"X5722c61e\": [],\n  \"X57a970a8\": [\"dùng mưu kế\", \"lừa dối tinh vi\"],\n  \"X57da4200\": [],\n  \"X5d9e7f86\": [],\n  \"X5ef2f6dc\": [\"đe dọa\", \"làm sợ hãi\"],\n  \"X60a41830\": [\"trả tiền bù đắp\", \"bồi thường thiệt hại\"],\n  \"X62291600\": [\"vô ý gây sai sót\", \"không cố tình phạm tội\"]\n}\n```"
+}

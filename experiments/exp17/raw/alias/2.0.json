@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 26.2,
+  "prompt_sha256": "f08d82f53dea43753a69bf6cfe2ee9486ed3959eb10ed9a8dec7687bf3ec5647",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 5478,
+    "total_tokens": 5480,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 4913
+  },
+  "content": "```json\n{\n  \"X33ec3906\": [\"làm chết người\", \"gây chết người\"],\n  \"X34aa68f0\": [\"tự tay thực hiện\", \"làm trực tiếp\"],\n  \"X382a1afe\": [\"lý do nham nhở\", \"mục đích xấu xa\"],\n  \"X38708f0f\": [\"học ở trường dạy dỗ\", \"chịu giáo dục tại trường\"],\n  \"X39127850\": [\"axit mạnh\", \"chất axit nguy hiểm\"],\n  \"X3990daa9\": [\"dùng việc nuôi con để lừa\", \"lợi dụng nhận con nuôi\"],\n  \"X3a818129\": [\"tạo điều kiện thuận lợi\", \"hỗ trợ tinh thần hoặc vật chất\"],\n  \"X3aa7bf8c\": [\"bịa chuyện\", \"tung tin sai sự thật\", \"nói dối biết rõ\"],\n  \"X3addbf71\": [\"buôn bán người\", \"mua bán lao động bất hợp pháp\"],\n  \"X3c4faa8c\": [],\n  \"X3c65ce25\": [\"người lên kế hoạch\", \"người cầm đầu\", \"người chỉ huy\"],\n  \"X3d15ba26\": [\"thừa nhận tội lỗi\", \"khai báo thành thực\"],\n  \"X3dac4616\": [\"chấn thương cơ thể\", \"tổn thương sức khỏe\", \"thương tích\"],\n  \"X3f2b95d6\": [\"tự tử\", \"tự kết liễu\"],\n  \"X4347f997\": [\"lý do giảm hình phạt\", \"tình tiết có lợi\"],\n  \"X446fff6a\": [],\n  \"X45d8de48\": [\"lừa dối\", \"nói dối để lấy\", \"dùng mưu kế\"],\n  \"X45dff89a\": [\"không được ở lại địa phương\", \"bị cấm cư trú nơi này\"],\n  \"X4638769d\": [\"cùng nhau làm chuyện xấu\", \"cùng thực hiện hành động\"],\n  \"X48abddb9\": [\"người sống dựa vào mình\", \"người ở trong quyền chỉ huy\"],\n  \"X499912b6\": [\"cộng phạm\", \"bạn phạm tội\"],\n  \"X4a89d1ce\": [\"cảnh sát\", \"công an\", \"người làm công vụ\"],\n  \"X4aee3cc5\": [\"cố ý gây hại\", \"quyết tâm thực hiện hành động\"],\n  \"X4b4f3be3\": [\"lý do tăng hình phạt\", \"tình tiết bất lợi\"],\n  \"X4c9a7a58\": [\"tội nhỏ\", \"tội ít nguy hiểm\"],\n  \"X4cee05ed\": [\"giết con sơ sinh\", \"vứt bỏ con mới sinh\"],\n  \"X4d28a3ee\": [\"mẹ giết con\", \"giết con ruột\"],\n  \"X4d6e81c3\": [\"tự vệ chính đáng\", \"phòng thân để bảo vệ\"],\n  \"X5076b075\": [],\n  \"X50c333c2\": [\"xóa sạch án tích\", \"không còn tiền án\"],\n  \"X50cd1116\": [\"bị tạm giam\", \"giam giữ tạm thời\"],\n  \"X51378623\": [],\n  \"X52dd2a89\": [\"sạch tiền án\", \"không có tiền sử phạm tội\"],\n  \"X53735841\": [\"hành động bất hợp pháp\", \"làm chuyện sai luật\"],\n  \"X53c10e23\": [\"xúc phạm\", \"làm mất thể diện\", \"sỉ nhục\"],\n  \"X54709e6f\": [\"đe dọa đánh\", \"nói sẽ động tay\"],\n  \"X548d6d4a\": [\"phạt lao động cộng đồng\", \"cải tạo ngoài trại\"],\n  \"X5574c926\": [\"dao kiếm\", \"dụng cụ nhọn nguy hiểm\"],\n  \"X55d49375\": [\"giúp công an\", \"khai báo rõ ràng\"],\n  \"X56b7dae0\": []\n}\n```"
+}

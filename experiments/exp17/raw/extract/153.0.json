@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 67.8,
+  "prompt_sha256": "a24cf263d708c245c99eb13dba7a54f905b7fe17799223f096ee0a216f7684fd",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 15770,
+    "total_tokens": 15772,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2707
+  },
+  "content": "```json\n{\n  \"153\": [\n    {\"span\": \"chiếm đoạt người dưới 16 tuổi\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"},\n    {\"span\": \"chiếm đoạt\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\"}\n  ],\n  \"153.1\": [\n    {\"span\": \"dùng vũ lực\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"đe dọa dùng vũ lực\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"thủ đoạn khác\", \"type\": \"METHOD\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"chiếm giữ\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"giao cho người khác chiếm giữ\", \"type\": \"ACTION\", \"rel\": \"MENTIONS\"},\n    {\"span\": \"người dưới 16 tuổi\", \"type\": \"PERSON\", \"rel\": \"MENTIONS\"}\n  ],\n  \"153.2\": [],\n  \"153.2.a\": [\n    {\"span\": \"có tổ chức\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"153.2.b\": [\n    {\"span\": \"Lợi dụng chức vụ, quyền hạn, nghề nghiệp\", \"type\": \"METHOD\", \"rel\": \"REQUIRES\"}\n  ],\n  \"153.2.c\": [\n    {\"span\": \"có trách nhiệm chăm sóc, nuôi dưỡng\", \"type\": \"STATE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"153.2.d\": [],\n  \"153.2.đ\": [\n    {\"span\": \"Phạm tội lần trở lên\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"153.2.e\": [\n    {\"span\": \"Gây thương tích\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"Gây tổn hại cho sức khỏe\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"Gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"153.3\": [],\n  \"153.3.a\": [\n    {\"span\": \"Có tính chất chuyên nghiệp\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"153.3.b\": [],\n  \"153.3.c\": [\n    {\"span\": \"Gây thương tích\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"Gây tổn hại cho sức khỏe\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"},\n    {\"span\": \"Gây rối loạn tâm thần và hành vi\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"153.3.d\": [\n    {\"span\": \"Làm nạn nhân chết\", \"type\": \"CONSEQUENCE\", \"rel\": \"REQUIRES\"}\n  ],\n  \"153.3.đ\": [\n    {\"span\": \"Tái phạm nguy hiểm\", \"type\": \"CHARACTERISTIC\", \"rel\": \"REQUIRES\"}\n  ],\n  \"153.4\": [\n    {\"span\": \"Phạt tiền\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm đảm nhiệm chức vụ\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"cấm hành nghề\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"},\n    {\"span\": \"làm công việc nhất định\", \"type\": \"SANCTION\", \"rel\": \"HAS_SANCTION\"}\n  ]\n}\n```"
+}

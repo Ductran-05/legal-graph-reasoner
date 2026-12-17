@@ -1,0 +1,764 @@
+{
+  "articles": 17,
+  "extract_attempt": {
+    "9": 0,
+    "12": 0,
+    "17": 0,
+    "51": 0,
+    "52": 0,
+    "53": 0,
+    "69": 0,
+    "70": 0,
+    "71": 0,
+    "168": 0,
+    "169": 0,
+    "170": 0,
+    "171": 0,
+    "172": 0,
+    "173": 0,
+    "174": 0,
+    "175": 0
+  },
+  "extract_failed": [],
+  "mentions": 440,
+  "keys": 223,
+  "issues": {
+    "not_in_source": 39,
+    "clause": 4
+  },
+  "concepts": 210,
+  "nodes": 207,
+  "concepts_2plus_articles": 63,
+  "seed_linked": 5,
+  "type_conflicts": 22,
+  "pairs": {
+    "DIFFERENT": 36,
+    "SAME": 13,
+    "UNSURE": 1
+  },
+  "blocked": [
+    [
+      "bị kết án",
+      "đã bị kết án",
+      0.9154
+    ],
+    [
+      "bị phạt tù",
+      "phạt tù",
+      0.9323
+    ],
+    [
+      "giảm án",
+      "được giảm án",
+      0.9153
+    ],
+    [
+      "người không có khả năng tự vệ",
+      "người ở trong tình trạng không thể tự vệ được",
+      0.9176
+    ],
+    [
+      "tái phạm",
+      "đã tái phạm",
+      0.8848
+    ],
+    [
+      "xóa án tích",
+      "được xóa án tích",
+      0.9314
+    ],
+    [
+      "xử phạt vi phạm hành chính",
+      "đã bị xử phạt vi phạm hành chính",
+      0.86
+    ]
+  ],
+  "alias_attempt": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "hints": 267,
+  "links": 37,
+  "dropped": {
+    "alias_reassigned": 6,
+    "generic_term": 6,
+    "alias_inside_other_term": 9,
+    "alias_is_other_term": 9
+  },
+  "review_items": 550,
+  "issues_detail": [
+    [
+      "not_in_source",
+      "51.1.a",
+      "ngăn chặn tác hại của tội phạm"
+    ],
+    [
+      "not_in_source",
+      "51.1.k",
+      "bị đe dọa"
+    ],
+    [
+      "not_in_source",
+      "51.1.k",
+      "bị cưỡng bức"
+    ],
+    [
+      "not_in_source",
+      "51.1.q",
+      "hạn chế khả năng điều khiển hành vi"
+    ],
+    [
+      "clause",
+      "52.1.k",
+      "Phạm tội đối với người ở trong tình trạng không thể tự vệ được"
+    ],
+    [
+      "not_in_source",
+      "52.1.m",
+      "thủ đoạn tàn ác"
+    ],
+    [
+      "clause",
+      "52.1.n",
+      "Dùng thủ đoạn hoặc phương tiện có khả năng gây nguy hại cho nhiều người"
+    ],
+    [
+      "not_in_source",
+      "52.1.n",
+      "phương tiện gây nguy hại"
+    ],
+    [
+      "not_in_source",
+      "52.1.p",
+      "hành động hung hãn"
+    ],
+    [
+      "not_in_source",
+      "52.1.p",
+      "trốn tránh tội phạm"
+    ],
+    [
+      "clause",
+      "70.4",
+      "Cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp"
+    ],
+    [
+      "not_in_source",
+      "71.2.d",
+      "tước quyền công dân"
+    ],
+    [
+      "not_in_source",
+      "168.2.d",
+      "sử dụng thủ đoạn nguy hiểm"
+    ],
+    [
+      "not_in_source",
+      "168.2.e",
+      "phụ nữ có thai"
+    ],
+    [
+      "clause",
+      "168.2.g",
+      "gây ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội"
+    ],
+    [
+      "not_in_source",
+      "168.3.c",
+      "lợi dụng dịch bệnh"
+    ],
+    [
+      "not_in_source",
+      "168.4.b",
+      "tỷ lệ tổn thương cơ thể 31% trở lên"
+    ],
+    [
+      "not_in_source",
+      "168.4.d",
+      "lợi dụng tình trạng khẩn cấp"
+    ],
+    [
+      "not_in_source",
+      "168.6",
+      "tịch thu tài sản"
+    ],
+    [
+      "not_in_source",
+      "169.2.c",
+      "phương tiện nguy hiểm"
+    ],
+    [
+      "not_in_source",
+      "169.6",
+      "tịch thu tài sản"
+    ],
+    [
+      "not_in_source",
+      "170.5",
+      "tịch thu tài sản"
+    ],
+    [
+      "not_in_source",
+      "172.3.c",
+      "lợi dụng dịch bệnh"
+    ],
+    [
+      "not_in_source",
+      "172.4.c",
+      "lợi dụng tình trạng khẩn cấp"
+    ],
+    [
+      "not_in_source",
+      "173.2.d",
+      "thủ đoạn nguy hiểm"
+    ],
+    [
+      "not_in_source",
+      "173.3.b",
+      "lợi dụng dịch bệnh"
+    ],
+    [
+      "not_in_source",
+      "173.4.b",
+      "lợi dụng tình trạng khẩn cấp"
+    ],
+    [
+      "not_in_source",
+      "174.2.đ",
+      "lợi dụng quyền hạn"
+    ],
+    [
+      "not_in_source",
+      "174.3.c",
+      "lợi dụng dịch bệnh"
+    ],
+    [
+      "not_in_source",
+      "174.4.c",
+      "lợi dụng tình trạng khẩn cấp"
+    ],
+    [
+      "not_in_source",
+      "174.5",
+      "cấm làm công việc nhất định"
+    ],
+    [
+      "not_in_source",
+      "174.5",
+      "tịch thu tài sản"
+    ],
+    [
+      "not_in_source",
+      "175.1.a",
+      "vay tài sản"
+    ],
+    [
+      "not_in_source",
+      "175.1.a",
+      "mượn tài sản"
+    ],
+    [
+      "not_in_source",
+      "175.1.a",
+      "nhận được tài sản bằng hình thức hợp đồng"
+    ],
+    [
+      "not_in_source",
+      "175.1.b",
+      "vay tài sản"
+    ],
+    [
+      "not_in_source",
+      "175.1.b",
+      "mượn tài sản"
+    ],
+    [
+      "not_in_source",
+      "175.1.b",
+      "nhận được tài sản bằng hình thức hợp đồng"
+    ],
+    [
+      "not_in_source",
+      "175.1.b",
+      "sử dụng tài sản vào mục đích bất hợp pháp"
+    ],
+    [
+      "not_in_source",
+      "175.2.d",
+      "lợi dụng quyền hạn"
+    ],
+    [
+      "not_in_source",
+      "175.2.e",
+      "gây ảnh hưởng xấu đến trật tự"
+    ],
+    [
+      "not_in_source",
+      "175.2.e",
+      "gây ảnh hưởng xấu đến an toàn xã hội"
+    ],
+    [
+      "not_in_source",
+      "175.5",
+      "cấm làm công việc nhất định"
+    ]
+  ],
+  "decisions": [
+    {
+      "a": "bệnh bị hạn chế khả năng nhận thức",
+      "b": "bị hạn chế khả năng nhận thức",
+      "cosine": 0.9431,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "bệnh bị hạn chế khả năng nhận thức",
+      "b": "người bị hạn chế khả năng nhận thức",
+      "cosine": 0.8825,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "bị hạn chế khả năng nhận thức",
+      "b": "người bị hạn chế khả năng nhận thức",
+      "cosine": 0.9252,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "bị kết án",
+      "b": "bị phạt tù",
+      "cosine": 0.8922,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "bị kết án",
+      "b": "người bị kết án",
+      "cosine": 0.8906,
+      "decision": "SAME"
+    },
+    {
+      "a": "bỏ trốn",
+      "b": "tẩu thoát",
+      "cosine": 0.9111,
+      "decision": "UNSURE"
+    },
+    {
+      "a": "chiếm đoạt",
+      "b": "chiếm đoạt tài sản",
+      "cosine": 0.8835,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "chiếm đoạt",
+      "b": "cưỡng đoạt",
+      "cosine": 0.8911,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "chiếm đoạt tài sản",
+      "b": "cướp tài sản",
+      "cosine": 0.8752,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "chiếm đoạt tài sản",
+      "b": "cưỡng đoạt tài sản",
+      "cosine": 0.9114,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "chiếm đoạt tài sản",
+      "b": "lừa đảo chiếm đoạt tài sản",
+      "cosine": 0.8572,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "chấp hành hình phạt bổ sung",
+      "b": "hình phạt bổ sung",
+      "cosine": 0.8798,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "chịu trách nhiệm hình sự",
+      "b": "trách nhiệm hình sự",
+      "cosine": 0.9359,
+      "decision": "SAME"
+    },
+    {
+      "a": "các tình tiết tăng nặng trách nhiệm hình sự",
+      "b": "tình tiết tăng nặng trách nhiệm hình sự",
+      "cosine": 0.9596,
+      "decision": "SAME"
+    },
+    {
+      "a": "có tính chất chuyên nghiệp",
+      "b": "tính chất chuyên nghiệp",
+      "cosine": 0.9167,
+      "decision": "SAME"
+    },
+    {
+      "a": "cướp",
+      "b": "cướp giật",
+      "cosine": 0.9044,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "cướp giật",
+      "b": "cướp giật tài sản",
+      "cosine": 0.8884,
+      "decision": "SAME"
+    },
+    {
+      "a": "cướp giật",
+      "b": "cướp tài sản",
+      "cosine": 0.8516,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "cướp giật",
+      "b": "trộm cắp",
+      "cosine": 0.8631,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "cướp giật tài sản",
+      "b": "cướp tài sản",
+      "cosine": 0.9535,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "cướp giật tài sản",
+      "b": "trộm cắp tài sản",
+      "cosine": 0.9165,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "cướp tài sản",
+      "b": "cưỡng đoạt tài sản",
+      "cosine": 0.8622,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "cướp tài sản",
+      "b": "trộm cắp tài sản",
+      "cosine": 0.895,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "cưỡng đoạt",
+      "b": "cưỡng đoạt tài sản",
+      "cosine": 0.8729,
+      "decision": "SAME"
+    },
+    {
+      "a": "cố tình",
+      "b": "cố ý",
+      "cosine": 0.9291,
+      "decision": "SAME"
+    },
+    {
+      "a": "cố ý",
+      "b": "do cố ý",
+      "cosine": 0.8798,
+      "decision": "SAME"
+    },
+    {
+      "a": "dùng vũ lực",
+      "b": "sử dụng vũ khí",
+      "cosine": 0.9045,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "gây thương tích",
+      "b": "gây ảnh hưởng xấu",
+      "cosine": 0.8587,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "gây ảnh hưởng xấu",
+      "b": "ảnh hưởng xấu",
+      "cosine": 0.8884,
+      "decision": "SAME"
+    },
+    {
+      "a": "hành vi phạm tội",
+      "b": "thực hiện hành vi phạm tội",
+      "cosine": 0.878,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "khuyết tật nặng",
+      "b": "khuyết tật đặc biệt nặng",
+      "cosine": 0.923,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "khuyết tật nặng",
+      "b": "người khuyết tật nặng",
+      "cosine": 0.9301,
+      "decision": "SAME"
+    },
+    {
+      "a": "khuyết tật đặc biệt nặng",
+      "b": "người khuyết tật nặng",
+      "cosine": 0.863,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "lợi dụng chức vụ",
+      "b": "lợi dụng chức vụ, quyền hạn",
+      "cosine": 0.9026,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "lợi dụng hoàn cảnh chiến tranh",
+      "b": "lợi dụng hoàn cảnh chiến tranh, tình trạng khẩn cấp",
+      "cosine": 0.8664,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "lợi dụng thiên tai",
+      "b": "lợi dụng thiên tai, dịch bệnh",
+      "cosine": 0.8632,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "người dưới 16 tuổi",
+      "b": "người dưới 18 tuổi",
+      "cosine": 0.8837,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "người đủ 70 tuổi trở lên",
+      "b": "đủ 70 tuổi trở lên",
+      "cosine": 0.9383,
+      "decision": "SAME"
+    },
+    {
+      "a": "phương tiện kiếm sống chính",
+      "b": "tài sản là phương tiện kiếm sống chính",
+      "cosine": 0.8633,
+      "decision": "SAME"
+    },
+    {
+      "a": "phạt cảnh cáo",
+      "b": "phạt tiền",
+      "cosine": 0.8866,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "phạt tiền",
+      "b": "phạt tù",
+      "cosine": 0.8866,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "phạt tiền",
+      "b": "xử phạt vi phạm hành chính",
+      "cosine": 0.8648,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "trộm cắp",
+      "b": "trộm cắp tài sản",
+      "cosine": 0.932,
+      "decision": "SAME"
+    },
+    {
+      "a": "tội phạm nghiêm trọng",
+      "b": "tội phạm rất nghiêm trọng",
+      "cosine": 0.9285,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tội phạm nghiêm trọng",
+      "b": "tội phạm đặc biệt nghiêm trọng",
+      "cosine": 0.9044,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tội phạm rất nghiêm trọng",
+      "b": "tội phạm đặc biệt nghiêm trọng",
+      "cosine": 0.9315,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "từ đủ 14 tuổi đến dưới 16 tuổi",
+      "b": "từ đủ 16 tuổi trở lên",
+      "cosine": 0.8703,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tự thú",
+      "b": "đầu thú",
+      "cosine": 0.9115,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "tỷ lệ tổn thương cơ thể từ 11% đến 30%",
+      "b": "tỷ lệ tổn thương cơ thể từ 31% đến 60%",
+      "cosine": 0.865,
+      "decision": "DIFFERENT"
+    },
+    {
+      "a": "đương nhiên được xóa án tích",
+      "b": "được xóa án tích",
+      "cosine": 0.8753,
+      "decision": "DIFFERENT"
+    }
+  ],
+  "dropped_detail": [
+    [
+      "alias_reassigned",
+      "X95a8dc86",
+      "tội nặng"
+    ],
+    [
+      "alias_reassigned",
+      "Xd63664e3",
+      "tái phạm"
+    ],
+    [
+      "alias_reassigned",
+      "X1538dec6",
+      "làm bị thương"
+    ],
+    [
+      "alias_reassigned",
+      "Xa9b86b95",
+      "chủ mưu"
+    ],
+    [
+      "alias_reassigned",
+      "X5ef2f6dc",
+      "đe dọa"
+    ],
+    [
+      "alias_reassigned",
+      "X6c504b19",
+      "không bị xử phạt"
+    ],
+    [
+      "generic_term",
+      "C0015",
+      "phạt tiền"
+    ],
+    [
+      "generic_term",
+      "Xb10bb19a",
+      "phạt tù"
+    ],
+    [
+      "alias_inside_other_term",
+      "Xa9b86b95",
+      "cầm đầu, chỉ huy"
+    ],
+    [
+      "alias_inside_other_term",
+      "X136f79ab",
+      "xúi giục"
+    ],
+    [
+      "alias_inside_other_term",
+      "Xe9aa69af",
+      "quá mức cần thiết"
+    ],
+    [
+      "alias_inside_other_term",
+      "Xe9aa69af",
+      "vượt quá giới hạn"
+    ],
+    [
+      "alias_is_other_term",
+      "C0018",
+      "khắc phục hậu quả"
+    ],
+    [
+      "alias_is_other_term",
+      "X0d0acee7",
+      "tự thú"
+    ],
+    [
+      "alias_is_other_term",
+      "X1d3b3052",
+      "lợi dụng chức vụ"
+    ],
+    [
+      "alias_is_other_term",
+      "X0b20a404",
+      "tái phạm"
+    ],
+    [
+      "alias_is_other_term",
+      "X276bb4df",
+      "thủ đoạn xảo quyệt"
+    ],
+    [
+      "alias_inside_other_term",
+      "X0e79f0ed",
+      "xảo quyệt"
+    ],
+    [
+      "alias_inside_other_term",
+      "X28fb7d44",
+      "bị xử phạt"
+    ],
+    [
+      "alias_is_other_term",
+      "X172046d9",
+      "phạt cảnh cáo"
+    ],
+    [
+      "generic_term",
+      "Xc90bedba",
+      "bị phạt tù"
+    ],
+    [
+      "alias_inside_other_term",
+      "Xe6ac77d6",
+      "giật tài sản"
+    ],
+    [
+      "alias_is_other_term",
+      "X3d80ae3b",
+      "cướp tài sản"
+    ],
+    [
+      "generic_term",
+      "X2909f040",
+      "gây thương tích"
+    ],
+    [
+      "generic_term",
+      "X1538dec6",
+      "gây tổn hại cho sức khỏe"
+    ],
+    [
+      "alias_is_other_term",
+      "X1538dec6",
+      "gây thương tích"
+    ],
+    [
+      "alias_inside_other_term",
+      "X2607e3af",
+      "đe dọa"
+    ],
+    [
+      "alias_inside_other_term",
+      "X2607e3af",
+      "đe dọa dùng vũ lực"
+    ],
+    [
+      "generic_term",
+      "X4da94e6b",
+      "tổ chức"
+    ],
+    [
+      "alias_is_other_term",
+      "X03e5fd39",
+      "tình trạng khẩn cấp"
+    ]
+  ]
+}
