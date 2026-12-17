@@ -1,0 +1,64 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exp18A · Rà dẫn chiếu</title>
+<style>
+body{max-width:1200px;margin:auto;padding:20px;background:#f3f6f7;color:#19334a;font:16px/1.55 system-ui}
+input,button,select,article,details{font:inherit;background:white;border:1px solid #cad6dd;border-radius:7px;padding:9px;color:inherit}
+button,summary,mark{cursor:pointer}button{text-align:left;width:100%;margin-bottom:5px}
+button:hover,.on{background:#194b62;color:white}main{display:grid;grid-template-columns:29% 1fr;gap:18px;margin-top:12px}
+nav,article{overflow:auto;height:72vh;box-sizing:border-box}article{padding:22px}p{white-space:pre-wrap}
+mark{background:#ffe1a3}.matched{background:#b1ebcf}.external{background:#ddd9f8}output{display:block;position:sticky;top:0;background:#19334a;color:white;padding:10px}
+details{overflow:auto;margin:10px 0}td,th{padding:5px;text-align:right;border-bottom:1px solid #ddd}td:first-child{text-align:left}
+@media(max-width:700px){main{display:block}nav{height:24vh}article{height:62vh}}
+</style>
+<h2>Exp18A · Rà dẫn chiếu trong đáp án</h2>
+<details><summary>Recall@5 trên 31 câu exp17 · cùng bảng xếp hạng</summary><table><thead><tr><th>Phương án<th>Nhãn cũ<th>Bỏ 19 ca nghi nhầm<th>BLHS khớp<th>Toàn kho khớp</thead><tbody id="scores"></tbody></table></details>
+<input id="query" placeholder="Mã câu hoặc nội dung"><select id="group"><option value="">Mọi nhóm</option></select>
+<select id="doc"><option value="">Văn bản khớp</option></select>
+<select id="state"><option value="">Mọi trạng thái</option></select> <b id="count"></b>
+<main><nav></nav><article></article></main>
+<script type="application/json" id="data">PAYLOAD</script>
+<script>
+const $=s=>document.querySelector(s),[Q,C,G,R]=JSON.parse($('#data').textContent)
+function put(parent,tag,text,cls=''){const e=document.createElement(tag);e.className=cls;e.textContent=text;parent.append(e);return e}
+for(const [k,m] of Object.entries(R.metrics))if(m.sensitivity){
+ const row=put($('#scores'),'tr','');put(row,'td',k.split('/')[1])
+ for(const l of ['old','sensitivity','blhs','all_docs'])put(row,'td',(100*m[l].R5).toFixed(1)+'%')
+}
+function options(id,values){for(const v of values)put($(id),'option',v).value=v}
+options('#group',['core','general','exp17','unused'])
+options('#doc',Object.keys(R.summary.total.docs))
+options('#state',[...Object.keys(R.summary.total.states),'no_citation','no_match','changed'])
+function show(i,btn){
+ $('nav .on')?.classList.remove('on');btn.className='on'
+ const a=$('article'),q=Q[i],g=G[i];a.replaceChildren();a.scrollTop=0
+ put(a,'small',i+' · '+g.group+' · '+q.date)
+ if(/^https?:\/\//i.test(q.url)){let link=put(a,'a',' · Nguồn');link.href=q.url;link.target='_blank';link.rel='noreferrer'}
+ put(a,'h3',q.title);put(a,'p',q.question)
+ put(a,'strong','Khớp địa chỉ trong kho · '+(g.matched.join(', ')||'Chưa có'))
+ const diff=R.changes[i]
+ if(diff)put(a,'p','So với nhãn BLHS cũ · bỏ '+(diff.removed.join(', ')||'∅')+' · thêm '+(diff.added.join(', ')||'∅'))
+ put(a,'p','Đáp án gốc · xanh lá khớp địa chỉ, tím ngoài kho, vàng cần rà. Chưa xác nhận nội dung pháp lý.')
+ const info=put(a,'output','Chọn đoạn tô màu để xem cách gán và dòng nguồn.')
+ const p=put(a,'p',''),chars=Array.from(q.answer),byStart=new Map()
+ for(const x of C[i]){if(!byStart.has(x.start))byStart.set(x.start,[]);byStart.get(x.start).push(x)}
+ let pos=0
+ for(const [start,rows] of byStart){
+ const x=rows[0];p.append(chars.slice(pos,start).join(''));pos=x.end
+ const m=put(p,'mark',x.evidence,rows.every(y=>y.state===x.state)?x.state:'review')
+ m.onclick=()=>info.textContent=rows.map(y=>[y.unit||'?',y.state,y.method,'dòng '+(y.line||'—')].join(' · ')).join(' | ')
+ }
+ p.append(chars.slice(pos).join(''))
+}
+function filter(){
+ let n=$('nav');n.replaceChildren();$('article').replaceChildren()
+ const s=$('#state').value,d=$('#doc').value,h=$('#group').value,t=$('#query').value.normalize().toLowerCase()
+ for(const [i,g] of Object.entries(G)){
+ if(h&&g.group!==h||d&&!g.matched.some(x=>x.startsWith(d+':')))continue
+ if(s&&!(s==='no_citation'?!C[i].length:s==='no_match'?!g.matched.length:s==='changed'?R.changes[i]?.removed.length||R.changes[i]?.added.length:g.states[s]))continue
+ if(t&&!Object.values(Q[i]).join(' ').toLowerCase().includes(t))continue
+ let b=put(n,'button',i+' · '+Q[i].title);b.onclick=()=>show(i,b)
+ }
+ $('#count').textContent=n.children.length+' câu';n.firstChild?.click()
+}
+document.querySelectorAll('input,select').forEach(e=>e.oninput=filter);filter()
+</script></html>

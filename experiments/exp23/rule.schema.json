@@ -1,0 +1,400 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Quy tắc kiểm tra một nhánh",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "exp23-v0.1"
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/rule"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "rules"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "rule": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "status": {
+          "const": "cần xác nhận"
+        },
+        "scope": {
+          "const": "partial"
+        },
+        "effective_from": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "effective_to": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "variables": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^\\$[a-z][a-z0-9_]*$"
+          },
+          "additionalProperties": {
+            "enum": [
+              "PERSON",
+              "EVENT",
+              "OBJECT"
+            ]
+          },
+          "minProperties": 1
+        },
+        "when": {
+          "$ref": "#/$defs/expr"
+        },
+        "unless": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/expr"
+          },
+          "minItems": 0
+        },
+        "omitted": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        },
+        "effect": {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "branch_match_only"
+            },
+            "modality": {
+              "const": "screening"
+            }
+          },
+          "required": [
+            "kind",
+            "modality"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "status",
+        "scope",
+        "effective_from",
+        "effective_to",
+        "variables",
+        "when",
+        "unless",
+        "omitted",
+        "effect"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "document": {
+          "const": "BLHS"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "^[0-9]+[a-z]?(\\.[0-9]+[a-z]?(\\.[a-zđ])?)?$"
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quote": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "document",
+        "sha256",
+        "unit",
+        "line",
+        "quote"
+      ],
+      "additionalProperties": false
+    },
+    "expr": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "AND"
+            },
+            "args": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/expr"
+              },
+              "minItems": 2
+            }
+          },
+          "required": [
+            "op",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "OR"
+            },
+            "args": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/expr"
+              },
+              "minItems": 2
+            }
+          },
+          "required": [
+            "op",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "EXACTLY_ONE"
+            },
+            "args": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/expr"
+              },
+              "minItems": 2
+            }
+          },
+          "required": [
+            "op",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "NOT"
+            },
+            "arg": {
+              "$ref": "#/$defs/expr"
+            }
+          },
+          "required": [
+            "op",
+            "arg"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "ATOM"
+            },
+            "atom": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "subject": {
+                      "type": "string",
+                      "pattern": "^\\$[a-z][a-z0-9_]*$"
+                    },
+                    "predicate": {
+                      "enum": [
+                        "HAS_ACTOR",
+                        "HAS_OBJECT",
+                        "OWNS"
+                      ]
+                    },
+                    "target": {
+                      "type": "string",
+                      "pattern": "^\\$[a-z][a-z0-9_]*$"
+                    }
+                  },
+                  "required": [
+                    "subject",
+                    "predicate",
+                    "target"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "subject": {
+                      "type": "string",
+                      "pattern": "^\\$[a-z][a-z0-9_]*$"
+                    },
+                    "predicate": {
+                      "enum": [
+                        "HAS_ACTION",
+                        "HAS_METHOD"
+                      ]
+                    },
+                    "concept": {
+                      "enum": [
+                        "theft",
+                        "take",
+                        "deceit"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "subject",
+                    "predicate",
+                    "concept"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "required": [
+            "op",
+            "atom"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "RANGE"
+            },
+            "bounds": {
+              "type": "object",
+              "properties": {
+                "subject": {
+                  "type": "string",
+                  "pattern": "^\\$[a-z][a-z0-9_]*$"
+                },
+                "measure": {
+                  "const": "asset_value"
+                },
+                "unit": {
+                  "const": "VND"
+                },
+                "lower": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "upper": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "lower_closed": {
+                  "type": "boolean"
+                },
+                "upper_closed": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "subject",
+                "measure",
+                "unit",
+                "lower",
+                "upper",
+                "lower_closed",
+                "upper_closed"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "op",
+            "bounds"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "DISTINCT"
+            },
+            "left": {
+              "type": "string",
+              "pattern": "^\\$[a-z][a-z0-9_]*$"
+            },
+            "right": {
+              "type": "string",
+              "pattern": "^\\$[a-z][a-z0-9_]*$"
+            }
+          },
+          "required": [
+            "op",
+            "left",
+            "right"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "CALL"
+            },
+            "rule": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*$"
+            }
+          },
+          "required": [
+            "op",
+            "rule"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

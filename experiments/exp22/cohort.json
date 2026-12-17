@@ -1,0 +1,772 @@
+{
+  "13105": {
+    "status": "review",
+    "nearest": "12862",
+    "dice": 0.0532
+  },
+  "13038": {
+    "status": "outside",
+    "nearest": "12344",
+    "dice": 0.044
+  },
+  "12663": {
+    "status": "outside",
+    "nearest": "12685",
+    "dice": 0.1556
+  },
+  "12454": {
+    "status": "review",
+    "nearest": "12349",
+    "dice": 0.0441
+  },
+  "12420": {
+    "status": "outside",
+    "nearest": "10902",
+    "dice": 0.0706
+  },
+  "12393": {
+    "status": "no_match",
+    "nearest": "12349",
+    "dice": 0.0769
+  },
+  "12357": {
+    "status": "no_match",
+    "nearest": "12330",
+    "dice": 0.1707
+  },
+  "12156": {
+    "status": "no_match",
+    "nearest": "12663",
+    "dice": 0.1471
+  },
+  "12144": {
+    "status": "no_match",
+    "nearest": "12317",
+    "dice": 0.125
+  },
+  "12134": {
+    "status": "outside",
+    "nearest": "12393",
+    "dice": 0.0833
+  },
+  "12133": {
+    "status": "no_match",
+    "nearest": "11895",
+    "dice": 0.0421
+  },
+  "12131": {
+    "status": "no_match",
+    "nearest": "12330",
+    "dice": 0.087
+  },
+  "12130": {
+    "status": "outside",
+    "nearest": "6484",
+    "dice": 0.1096
+  },
+  "12111": {
+    "status": "review",
+    "nearest": "12287",
+    "dice": 0.177
+  },
+  "12110": {
+    "status": "outside",
+    "nearest": "6396",
+    "dice": 0.0889
+  },
+  "12108": {
+    "status": "review",
+    "nearest": "12287",
+    "dice": 0.2449
+  },
+  "12101": {
+    "status": "no_match",
+    "nearest": "7108",
+    "dice": 0.0513
+  },
+  "12100": {
+    "status": "review",
+    "nearest": "12663",
+    "dice": 0.094
+  },
+  "12090": {
+    "status": "outside",
+    "nearest": "12862",
+    "dice": 0.097
+  },
+  "12089": {
+    "status": "duplicate",
+    "nearest": "12090",
+    "dice": 1.0
+  },
+  "12088": {
+    "status": "outside",
+    "nearest": "12357",
+    "dice": 0.1852
+  },
+  "12087": {
+    "status": "outside",
+    "nearest": "12090",
+    "dice": 0.1685
+  },
+  "12054": {
+    "status": "review",
+    "nearest": "6392",
+    "dice": 0.1829
+  },
+  "12043": {
+    "status": "outside",
+    "nearest": "12156",
+    "dice": 0.155
+  },
+  "12015": {
+    "status": "outside",
+    "nearest": "12054",
+    "dice": 0.2
+  },
+  "12010": {
+    "status": "outside",
+    "nearest": "11896",
+    "dice": 0.1053
+  },
+  "11978": {
+    "status": "no_match",
+    "nearest": "12363",
+    "dice": 0.0714
+  },
+  "11940": {
+    "status": "no_match",
+    "nearest": "12420",
+    "dice": 0.0727
+  },
+  "11950": {
+    "status": "review",
+    "nearest": "11940",
+    "dice": 0.0784
+  },
+  "11929": {
+    "status": "outside",
+    "nearest": "12088",
+    "dice": 0.0566
+  },
+  "11926": {
+    "status": "outside",
+    "nearest": "12015",
+    "dice": 0.172
+  },
+  "11920": {
+    "status": "outside",
+    "nearest": "12393",
+    "dice": 0.0971
+  },
+  "11919": {
+    "status": "outside",
+    "nearest": "11920",
+    "dice": 0.1538
+  },
+  "11915": {
+    "status": "review",
+    "nearest": "12054",
+    "dice": 0.1626
+  },
+  "11907": {
+    "status": "outside",
+    "nearest": "11896",
+    "dice": 0.0851
+  },
+  "11903": {
+    "status": "empty",
+    "nearest": "9906",
+    "dice": 0.0
+  },
+  "11901": {
+    "status": "no_match",
+    "nearest": "11907",
+    "dice": 0.1786
+  },
+  "11899": {
+    "status": "outside",
+    "nearest": "5945",
+    "dice": 0.124
+  },
+  "11892": {
+    "status": "no_match",
+    "nearest": "11926",
+    "dice": 0.0588
+  },
+  "11890": {
+    "status": "outside",
+    "nearest": "11899",
+    "dice": 0.1935
+  },
+  "11888": {
+    "status": "no_match",
+    "nearest": "1298",
+    "dice": 0.0193
+  },
+  "11876": {
+    "status": "review",
+    "nearest": "5115",
+    "dice": 0.0984
+  },
+  "11804": {
+    "status": "review",
+    "nearest": "11890",
+    "dice": 0.101
+  },
+  "11703": {
+    "status": "review",
+    "nearest": "12110",
+    "dice": 0.12
+  },
+  "11694": {
+    "status": "no_match",
+    "nearest": "12393",
+    "dice": 0.102
+  },
+  "11588": {
+    "status": "no_match",
+    "nearest": "12156",
+    "dice": 0.1957
+  },
+  "11661": {
+    "status": "review",
+    "nearest": "6391",
+    "dice": 0.0935
+  },
+  "11635": {
+    "status": "review",
+    "nearest": "6427",
+    "dice": 0.0753
+  },
+  "11653": {
+    "status": "no_match",
+    "nearest": "11635",
+    "dice": 0.1341
+  },
+  "11622": {
+    "status": "no_match",
+    "nearest": "11895",
+    "dice": 0.1319
+  },
+  "11615": {
+    "status": "no_match",
+    "nearest": "12393",
+    "dice": 0.0971
+  },
+  "11587": {
+    "status": "no_match",
+    "nearest": "11902",
+    "dice": 0.129
+  },
+  "11577": {
+    "status": "outside",
+    "nearest": "11622",
+    "dice": 0.2697
+  },
+  "11520": {
+    "status": "outside",
+    "nearest": "11577",
+    "dice": 0.2308
+  },
+  "10796": {
+    "status": "no_match",
+    "nearest": "12352",
+    "dice": 0.0896
+  },
+  "10437": {
+    "status": "outside",
+    "nearest": "11901",
+    "dice": 0.0862
+  },
+  "10274": {
+    "status": "review",
+    "nearest": "11615",
+    "dice": 0.0889
+  },
+  "10258": {
+    "status": "outside",
+    "nearest": "12087",
+    "dice": 0.1139
+  },
+  "9688": {
+    "status": "outside",
+    "nearest": "12156",
+    "dice": 0.1006
+  },
+  "10091": {
+    "status": "review",
+    "nearest": "12087",
+    "dice": 0.1517
+  },
+  "10055": {
+    "status": "outside",
+    "nearest": "11622",
+    "dice": 0.0897
+  },
+  "9663": {
+    "status": "review",
+    "nearest": "12277",
+    "dice": 0.1132
+  },
+  "9662": {
+    "status": "no_match",
+    "nearest": "12110",
+    "dice": 0.1304
+  },
+  "9866": {
+    "status": "no_match",
+    "nearest": "7519",
+    "dice": 0.1622
+  },
+  "8999": {
+    "status": "outside",
+    "nearest": "12357",
+    "dice": 0.0625
+  },
+  "9000": {
+    "status": "outside",
+    "nearest": "11587",
+    "dice": 0.1029
+  },
+  "6546": {
+    "status": "outside",
+    "nearest": "6391",
+    "dice": 0.1413
+  },
+  "8353": {
+    "status": "outside",
+    "nearest": "6396",
+    "dice": 0.1775
+  },
+  "8080": {
+    "status": "review",
+    "nearest": "12083",
+    "dice": 0.092
+  },
+  "8079": {
+    "status": "no_match",
+    "nearest": "8017",
+    "dice": 0.1139
+  },
+  "7853": {
+    "status": "no_match",
+    "nearest": "11635",
+    "dice": 0.0639
+  },
+  "7849": {
+    "status": "review",
+    "nearest": "8081",
+    "dice": 0.069
+  },
+  "7649": {
+    "status": "review",
+    "nearest": "10465",
+    "dice": 0.0822
+  },
+  "7110": {
+    "status": "no_match",
+    "nearest": "7108",
+    "dice": 0.1228
+  },
+  "6820": {
+    "status": "review",
+    "nearest": "12102",
+    "dice": 0.0921
+  },
+  "7249": {
+    "status": "outside",
+    "nearest": "5967",
+    "dice": 0.2143
+  },
+  "7241": {
+    "status": "no_match",
+    "nearest": "7110",
+    "dice": 0.1504
+  },
+  "7071": {
+    "status": "no_match",
+    "nearest": "8353",
+    "dice": 0.1143
+  },
+  "7106": {
+    "status": "outside",
+    "nearest": "12010",
+    "dice": 0.0725
+  },
+  "6715": {
+    "status": "outside",
+    "nearest": "6396",
+    "dice": 0.1317
+  },
+  "6884": {
+    "status": "outside",
+    "nearest": "8353",
+    "dice": 0.1739
+  },
+  "6711": {
+    "status": "no_match",
+    "nearest": "11622",
+    "dice": 0.0513
+  },
+  "6706": {
+    "status": "outside",
+    "nearest": "11520",
+    "dice": 0.0536
+  },
+  "6802": {
+    "status": "outside",
+    "nearest": "7249",
+    "dice": 0.1806
+  },
+  "6799": {
+    "status": "outside",
+    "nearest": "7249",
+    "dice": 0.1395
+  },
+  "6638": {
+    "status": "outside",
+    "nearest": "6546",
+    "dice": 0.1034
+  },
+  "6636": {
+    "status": "review",
+    "nearest": "6638",
+    "dice": 0.1075
+  },
+  "6501": {
+    "status": "outside",
+    "nearest": "6392",
+    "dice": 0.1641
+  },
+  "6482": {
+    "status": "outside",
+    "nearest": "6298",
+    "dice": 0.1151
+  },
+  "6595": {
+    "status": "outside",
+    "nearest": "12083",
+    "dice": 0.1176
+  },
+  "6514": {
+    "status": "outside",
+    "nearest": "6392",
+    "dice": 0.2013
+  },
+  "6513": {
+    "status": "outside",
+    "nearest": "6514",
+    "dice": 0.2041
+  },
+  "6296": {
+    "status": "outside",
+    "nearest": "12344",
+    "dice": 0.1607
+  },
+  "6481": {
+    "status": "outside",
+    "nearest": "12861",
+    "dice": 0.1407
+  },
+  "6490": {
+    "status": "outside",
+    "nearest": "12861",
+    "dice": 0.1556
+  },
+  "6489": {
+    "status": "duplicate",
+    "nearest": "6490",
+    "dice": 1.0
+  },
+  "6208": {
+    "status": "outside",
+    "nearest": "12352",
+    "dice": 0.0662
+  },
+  "6397": {
+    "status": "review",
+    "nearest": "6392",
+    "dice": 0.1538
+  },
+  "6287": {
+    "status": "no_match",
+    "nearest": "6799",
+    "dice": 0.036
+  },
+  "6290": {
+    "status": "outside",
+    "nearest": "11899",
+    "dice": 0.1029
+  },
+  "6326": {
+    "status": "no_match",
+    "nearest": "11588",
+    "dice": 0.0732
+  },
+  "6327": {
+    "status": "outside",
+    "nearest": "6390",
+    "dice": 0.082
+  },
+  "6325": {
+    "status": "no_match",
+    "nearest": "6392",
+    "dice": 0.1463
+  },
+  "6284": {
+    "status": "outside",
+    "nearest": "8079",
+    "dice": 0.0645
+  },
+  "6286": {
+    "status": "outside",
+    "nearest": "12156",
+    "dice": 0.129
+  },
+  "6338": {
+    "status": "no_match",
+    "nearest": "11892",
+    "dice": 0.0531
+  },
+  "6321": {
+    "status": "review",
+    "nearest": "12393",
+    "dice": 0.1695
+  },
+  "6294": {
+    "status": "outside",
+    "nearest": "11950",
+    "dice": 0.0588
+  },
+  "6237": {
+    "status": "review",
+    "nearest": "7108",
+    "dice": 0.183
+  },
+  "6204": {
+    "status": "outside",
+    "nearest": "5106",
+    "dice": 0.1325
+  },
+  "6013": {
+    "status": "outside",
+    "nearest": "11577",
+    "dice": 0.1607
+  },
+  "5684": {
+    "status": "no_match",
+    "nearest": "12110",
+    "dice": 0.0702
+  },
+  "5789": {
+    "status": "outside",
+    "nearest": "9662",
+    "dice": 0.1404
+  },
+  "5677": {
+    "status": "outside",
+    "nearest": "6514",
+    "dice": 0.1667
+  },
+  "5166": {
+    "status": "review",
+    "nearest": "6514",
+    "dice": 0.0633
+  },
+  "5494": {
+    "status": "outside",
+    "nearest": "5967",
+    "dice": 0.1212
+  },
+  "5496": {
+    "status": "review",
+    "nearest": "6321",
+    "dice": 0.1538
+  },
+  "5415": {
+    "status": "no_match",
+    "nearest": "11588",
+    "dice": 0.0721
+  },
+  "5139": {
+    "status": "outside",
+    "nearest": "6884",
+    "dice": 0.1502
+  },
+  "5118": {
+    "status": "outside",
+    "nearest": "12663",
+    "dice": 0.1585
+  },
+  "5288": {
+    "status": "no_match",
+    "nearest": "12853",
+    "dice": 0.027
+  },
+  "3703": {
+    "status": "review",
+    "nearest": "5118",
+    "dice": 0.078
+  },
+  "3701": {
+    "status": "outside",
+    "nearest": "6013",
+    "dice": 0.0923
+  },
+  "3689": {
+    "status": "outside",
+    "nearest": "11588",
+    "dice": 0.1
+  },
+  "3610": {
+    "status": "no_match",
+    "nearest": "7249",
+    "dice": 0.0874
+  },
+  "3314": {
+    "status": "review",
+    "nearest": "3703",
+    "dice": 0.0639
+  },
+  "3352": {
+    "status": "no_match",
+    "nearest": "12015",
+    "dice": 0.2292
+  },
+  "3311": {
+    "status": "no_match",
+    "nearest": "12357",
+    "dice": 0.0787
+  },
+  "2294": {
+    "status": "outside",
+    "nearest": "5115",
+    "dice": 0.099
+  },
+  "2215": {
+    "status": "no_match",
+    "nearest": "6595",
+    "dice": 0.0448
+  },
+  "2217": {
+    "status": "outside",
+    "nearest": "6638",
+    "dice": 0.0942
+  },
+  "2221": {
+    "status": "outside",
+    "nearest": "12156",
+    "dice": 0.1584
+  },
+  "2053": {
+    "status": "review",
+    "nearest": "11915",
+    "dice": 0.0233
+  },
+  "2052": {
+    "status": "outside",
+    "nearest": "6799",
+    "dice": 0.0565
+  },
+  "2054": {
+    "status": "review",
+    "nearest": "6514",
+    "dice": 0.163
+  },
+  "2029": {
+    "status": "no_match",
+    "nearest": "121",
+    "dice": 0.0495
+  },
+  "1836": {
+    "status": "outside",
+    "nearest": "7108",
+    "dice": 0.1414
+  },
+  "1368": {
+    "status": "review",
+    "nearest": "11895",
+    "dice": 0.0364
+  },
+  "1247": {
+    "status": "outside",
+    "nearest": "1368",
+    "dice": 0.0396
+  },
+  "1276": {
+    "status": "no_match",
+    "nearest": "6326",
+    "dice": 0.0367
+  },
+  "1287": {
+    "status": "no_match",
+    "nearest": "3703",
+    "dice": 0.0642
+  },
+  "1118": {
+    "status": "review",
+    "nearest": "8353",
+    "dice": 0.037
+  },
+  "1190": {
+    "status": "no_match",
+    "nearest": "8079",
+    "dice": 0.0451
+  },
+  "1181": {
+    "status": "outside",
+    "nearest": "6321",
+    "dice": 0.1053
+  },
+  "1130": {
+    "status": "no_match",
+    "nearest": "12054",
+    "dice": 0.0903
+  },
+  "1129": {
+    "status": "no_match",
+    "nearest": "1130",
+    "dice": 0.1135
+  },
+  "1078": {
+    "status": "outside",
+    "nearest": "7080",
+    "dice": 0.0276
+  },
+  "852": {
+    "status": "no_match",
+    "nearest": "5115",
+    "dice": 0.0333
+  },
+  "464": {
+    "status": "no_match",
+    "nearest": "8353",
+    "dice": 0.0952
+  },
+  "550": {
+    "status": "review",
+    "nearest": "1368",
+    "dice": 0.0462
+  },
+  "434": {
+    "status": "outside",
+    "nearest": "5115",
+    "dice": 0.0926
+  },
+  "280": {
+    "status": "review",
+    "nearest": "5106",
+    "dice": 0.0364
+  },
+  "145": {
+    "status": "outside",
+    "nearest": "5118",
+    "dice": 0.0606
+  },
+  "111": {
+    "status": "review",
+    "nearest": "3689",
+    "dice": 0.0404
+  }
+}

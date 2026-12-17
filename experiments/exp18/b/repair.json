@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4-1-flash",
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 308,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "total_tokens": 391
+  },
+  "sha": "1e28bf4b0684442b30eb6a519d1d86708b063afbeb99a762c11db1e13d94ea4c",
+  "content": "{\"9651\":{\"BLHS:141\":\"M\",\"BLHS:142\":\"R\",\"BLHS:143\":\"M\",\"BLHS:144\":\"M\",\"BLHS:145\":\"M\",\"NQ06-2019:3\":\"R\"},\"1440\":{\"BLHS:134\":\"A\",\"BLHS:135\":\"A\",\"BLHS:136\":\"A\",\"BLHS:65\":\"A\"}}"
+}

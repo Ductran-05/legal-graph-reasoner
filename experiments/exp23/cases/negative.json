@@ -1,0 +1,142 @@
+{
+  "schema_version": "exp23-v0.1",
+  "case_id": "negative",
+  "question": "A chiếm đoạt tài sản là chiếc máy của B trị giá 3000000 đồng. A không dùng thủ đoạn gian dối.",
+  "entities": [
+    {
+      "id": "a",
+      "type": "PERSON"
+    },
+    {
+      "id": "b",
+      "type": "PERSON"
+    },
+    {
+      "id": "x",
+      "type": "OBJECT"
+    },
+    {
+      "id": "e",
+      "type": "EVENT"
+    }
+  ],
+  "events": [
+    {
+      "id": "e",
+      "occurred_on": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "actor",
+      "event": "e",
+      "atom": {
+        "subject": "e",
+        "predicate": "HAS_ACTOR",
+        "target": "a"
+      },
+      "evidence": {
+        "truth": "TRUE",
+        "origin": "stated",
+        "span": {
+          "start": 0,
+          "end": 60,
+          "quote": "A chiếm đoạt tài sản là chiếc máy của B trị giá 3000000 đồng"
+        }
+      }
+    },
+    {
+      "id": "asset",
+      "event": "e",
+      "atom": {
+        "subject": "e",
+        "predicate": "HAS_OBJECT",
+        "target": "x"
+      },
+      "evidence": {
+        "truth": "TRUE",
+        "origin": "stated",
+        "span": {
+          "start": 24,
+          "end": 33,
+          "quote": "chiếc máy"
+        }
+      }
+    },
+    {
+      "id": "owner",
+      "event": "e",
+      "atom": {
+        "subject": "b",
+        "predicate": "OWNS",
+        "target": "x"
+      },
+      "evidence": {
+        "truth": "TRUE",
+        "origin": "stated",
+        "span": {
+          "start": 24,
+          "end": 39,
+          "quote": "chiếc máy của B"
+        }
+      }
+    },
+    {
+      "id": "action",
+      "event": "e",
+      "atom": {
+        "subject": "e",
+        "predicate": "HAS_ACTION",
+        "concept": "take"
+      },
+      "evidence": {
+        "truth": "TRUE",
+        "origin": "stated",
+        "span": {
+          "start": 2,
+          "end": 20,
+          "quote": "chiếm đoạt tài sản"
+        }
+      }
+    },
+    {
+      "id": "method",
+      "event": "e",
+      "atom": {
+        "subject": "e",
+        "predicate": "HAS_METHOD",
+        "concept": "deceit"
+      },
+      "evidence": {
+        "truth": "FALSE",
+        "origin": "stated",
+        "span": {
+          "start": 64,
+          "end": 92,
+          "quote": "không dùng thủ đoạn gian dối"
+        }
+      }
+    },
+    {
+      "id": "amount",
+      "event": "e",
+      "atom": {
+        "subject": "x",
+        "predicate": "HAS_VALUE",
+        "measure": "asset_value",
+        "unit": "VND",
+        "value": 3000000,
+        "approximate": false
+      },
+      "evidence": {
+        "truth": "TRUE",
+        "origin": "stated",
+        "span": {
+          "start": 48,
+          "end": 60,
+          "quote": "3000000 đồng"
+        }
+      }
+    }
+  ]
+}

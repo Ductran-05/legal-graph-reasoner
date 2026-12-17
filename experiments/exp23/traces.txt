@@ -1,0 +1,63 @@
+### lower × branch_173_1: ĐẠT (kỳ vọng TRUE, nhận TRUE)
+Câu hỏi: A trộm cắp chiếc máy của B trị giá 2000000 đồng.
+branch_173_1 = TRUE  [BLHS 173.1, dòng 1243; cần xác nhận]
+  AND = TRUE
+    HAS_ACTOR(e, a) = TRUE  actor: «A trộm cắp chiếc máy của B trị giá 2000000 đồng»
+    HAS_OBJECT(e, x) = TRUE  asset: «chiếc máy»
+    OWNS(b, x) = TRUE  owner: «chiếc máy của B»
+    DISTINCT(a, b) = TRUE  (giả định: ID khác nhau trong cùng phiếu là thực thể khác nhau)
+    HAS_ACTION(e, theft) = TRUE  action: «trộm cắp»
+    asset_value(x) ∈ [2.000.000; 50.000.000) VND = TRUE  amount: «2000000 đồng»
+
+### upper × branch_174_1: ĐẠT (kỳ vọng FALSE, nhận FALSE)
+Câu hỏi: A dùng thủ đoạn gian dối chiếm đoạt tài sản là chiếc máy của B trị giá 50000000 đồng.
+branch_174_1 = FALSE  [BLHS 174.1, dòng 1265; cần xác nhận]
+  AND = FALSE
+    HAS_ACTOR(e, a) = TRUE  actor: «A dùng thủ đoạn gian dối chiếm đoạt tài sản là chiếc máy của B trị giá 50000000 đồng»
+    HAS_OBJECT(e, x) = TRUE  asset: «chiếc máy»
+    OWNS(b, x) = TRUE  owner: «chiếc máy của B»
+    DISTINCT(a, b) = TRUE  (giả định: ID khác nhau trong cùng phiếu là thực thể khác nhau)
+    HAS_ACTION(e, take) = TRUE  action: «chiếm đoạt tài sản»
+    HAS_METHOD(e, deceit) = TRUE  method: «dùng thủ đoạn gian dối»
+    asset_value(x) ∈ [2.000.000; 50.000.000) VND = FALSE  amount: «50000000 đồng»
+
+### negative × branch_174_1: ĐẠT (kỳ vọng FALSE, nhận FALSE)
+Câu hỏi: A chiếm đoạt tài sản là chiếc máy của B trị giá 3000000 đồng. A không dùng thủ đoạn gian dối.
+branch_174_1 = FALSE  [BLHS 174.1, dòng 1265; cần xác nhận]
+  AND = FALSE
+    HAS_ACTOR(e, a) = TRUE  actor: «A chiếm đoạt tài sản là chiếc máy của B trị giá 3000000 đồng»
+    HAS_OBJECT(e, x) = TRUE  asset: «chiếc máy»
+    OWNS(b, x) = TRUE  owner: «chiếc máy của B»
+    DISTINCT(a, b) = TRUE  (giả định: ID khác nhau trong cùng phiếu là thực thể khác nhau)
+    HAS_ACTION(e, take) = TRUE  action: «chiếm đoạt tài sản»
+    HAS_METHOD(e, deceit) = FALSE  method: «không dùng thủ đoạn gian dối»
+    asset_value(x) ∈ [2.000.000; 50.000.000) VND = TRUE  amount: «3000000 đồng»
+
+### unknown × branch_173_1: ĐẠT (kỳ vọng UNKNOWN, nhận UNKNOWN)
+Câu hỏi: A lấy chiếc máy của B. Chưa rõ giá trị.
+branch_173_1 = UNKNOWN  [BLHS 173.1, dòng 1243; cần xác nhận]
+  AND = UNKNOWN
+    HAS_ACTOR(e, a) = TRUE  actor: «A lấy chiếc máy của B»
+    HAS_OBJECT(e, x) = TRUE  asset: «chiếc máy»
+    OWNS(b, x) = TRUE  owner: «chiếc máy của B»
+    DISTINCT(a, b) = TRUE  (giả định: ID khác nhau trong cùng phiếu là thực thể khác nhau)
+    HAS_ACTION(e, theft) = UNKNOWN  action: «lấy»
+    asset_value(x) ∈ [2.000.000; 50.000.000) VND = UNKNOWN  amount: missing  ← Chưa rõ giá trị
+Còn thiếu:
+  - HAS_ACTION(e, theft): Cần làm rõ cách lấy và mục đích nào?
+  - asset_value(x) ∈ [2.000.000; 50.000.000) VND: Chiếc máy có giá trị bao nhiêu tại thời điểm xảy ra sự việc?
+
+### lower × branch_174_1: ĐẠT (kỳ vọng UNKNOWN, nhận UNKNOWN)
+Câu hỏi: A trộm cắp chiếc máy của B trị giá 2000000 đồng.
+branch_174_1 = UNKNOWN  [BLHS 174.1, dòng 1265; cần xác nhận]
+  AND = UNKNOWN
+    HAS_ACTOR(e, a) = TRUE  actor: «A trộm cắp chiếc máy của B trị giá 2000000 đồng»
+    HAS_OBJECT(e, x) = TRUE  asset: «chiếc máy»
+    OWNS(b, x) = TRUE  owner: «chiếc máy của B»
+    DISTINCT(a, b) = TRUE  (giả định: ID khác nhau trong cùng phiếu là thực thể khác nhau)
+    HAS_ACTION(e, take) = UNKNOWN    ← Không có dữ kiện
+    HAS_METHOD(e, deceit) = UNKNOWN    ← Không có dữ kiện
+    asset_value(x) ∈ [2.000.000; 50.000.000) VND = TRUE  amount: «2000000 đồng»
+Còn thiếu:
+  - HAS_ACTION(e, take): Cần làm rõ HAS_ACTION(e, take)
+  - HAS_METHOD(e, deceit): Cần làm rõ HAS_METHOD(e, deceit)

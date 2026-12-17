@@ -1,0 +1,156 @@
+﻿qid,rank,article,unit,span,linked,missing_proposed,required
+12862,1,318,318.2.b,"[115, 143]",True,True,False
+12862,2,134,134.6,"[115, 157]",True,True,True
+12862,3,52,52.1.a,"[11, 44]",True,True,False
+12862,4,260,260,"[46, 113]",True,True,False
+12862,5,261,261.2.b,"[46, 113]",True,True,False
+12685,1,142,142.1.b,,False,False,True
+12685,2,145,145.1,"[331, 425]",True,True,True
+12685,3,52,52.1.g,,False,False,False
+12685,4,141,141.1,,False,True,False
+12685,5,146,146.1,,False,True,False
+12317,1,51,51.1.i,"[24, 76]",True,False,True
+12317,2,66,66.1.a,"[24, 40]",True,True,False
+12317,3,34,34,,False,True,False
+12317,4,119,119.2,,False,True,False
+12317,5,116,116.2,,False,True,False
+12290,1,134,134.1,,False,True,True
+12290,2,51,51.1.k,,False,True,True
+12290,3,135,,,False,True,False
+12290,4,133,,"[140, 212]",False,True,False
+12290,5,52,,,False,True,False
+12287,1,51,51.1.i,"[84, 134]",True,False,True
+12287,2,134,134.2.a,,False,True,True
+12287,3,135,135.2.a,,False,True,False
+12287,4,52,52.1.h,"[84, 134]",True,True,False
+12287,5,53,53.1,"[84, 134]",True,True,False
+12102,1,134,134.6,"[61, 164]",True,True,True
+12102,2,14,14.1,"[61, 164]",True,True,False
+12102,3,57,57.1,"[177, 238]",True,True,False
+12102,4,51,51.1.h,"[218, 252]",True,True,False
+12102,5,52,52.1.a,"[29, 69]",True,True,False
+11895,1,155,155.1,"[0, 45]",True,True,True
+11895,2,130,130.1,,False,True,False
+11895,3,397,397.1,,False,True,False
+11895,4,140,140.1,,False,True,False
+11895,5,318,318.2,,False,True,False
+10902,1,145,145,"[58, 91]",True,True,False
+10902,2,146,146.4,"[167, 222]",True,True,False
+10902,3,142,142.1.a,"[36, 91]",True,True,False
+10902,4,52,52.1.i,"[72, 91]",True,True,False
+10902,5,32,32.1.đ,"[146, 162]",True,True,False
+9689,1,146,146.1,"[188, 212]",True,True,True
+9689,2,145,145,"[233, 258]",True,True,False
+9689,3,142,142.1.b,"[22, 50]",True,True,False
+9689,4,144,144,"[223, 258]",True,True,False
+9689,5,141,,"[310, 326]",False,True,False
+9651,1,142,142.1.a,,False,True,True
+9651,2,145,,,False,True,False
+9651,3,144,,,False,True,False
+9651,4,157,,,False,True,False
+9651,5,134,,,False,True,False
+8671,1,156,156.1.b,"[206, 281]",True,True,True
+8671,2,166,166.3,"[67, 139]",True,True,False
+8671,3,382,382.4,"[309, 355]",True,True,False
+8671,4,408,408.2,"[206, 258]",True,True,False
+8671,5,374,,,False,True,False
+7881,1,173,173.1,,False,True,False
+7881,2,176,176.1,,False,True,False
+7881,3,175,175.1.a,,False,True,False
+7881,4,51,51.1.c,,False,True,False
+7881,5,153,,,False,True,False
+7650,1,157,157.2.b,"[97, 165]",True,True,True
+7650,2,377,377.3.a,"[134, 229]",True,True,False
+7650,3,51,51.1.g,"[253, 311]",True,True,False
+7650,4,24,24.1,"[134, 165]",True,True,False
+7650,5,134,134.1.c,"[263, 311]",True,True,False
+7614,1,123,123.1.a,,False,True,True
+7614,2,134,134.5.a,,False,True,False
+7614,3,125,125.2,,False,True,False
+7614,4,126,126.2,,False,True,False
+7614,5,52,52.1.m,,False,True,False
+7519,1,134,134.2,"[15, 44]",True,True,True
+7519,2,135,135.2,,False,True,False
+7519,3,136,136.2,,False,True,False
+7519,4,53,53.1,,False,True,False
+7519,5,138,138.2,,False,True,False
+7081,1,123,123.1.g,"[79, 135]",True,False,True
+7081,2,319,319.2.d,"[119, 135]",True,False,False
+7081,3,52,52.1.m,"[119, 135]",True,False,False
+7081,4,10,10.2,"[50, 89]",True,True,False
+7081,5,125,125.1,"[50, 89]",True,True,False
+6964,1,145,145,"[168, 222]",True,False,True
+6964,2,329,329,"[24, 83]",True,True,True
+6964,3,142,142,"[51, 66]",True,True,False
+6964,4,144,144,"[204, 222]",True,True,False
+6964,5,52,52.1.i,,False,False,False
+6479,1,130,130.1,"[192, 266]",True,True,True
+6479,2,374,374.3.a,"[268, 338]",True,True,False
+6479,3,155,155.2.c,"[188, 238]",True,True,False
+6479,4,134,134.1.c,"[106, 126]",True,True,False
+6479,5,397,397.2.h,"[208, 257]",True,True,False
+6427,1,153,153.3.a,"[156, 213]",True,True,True
+6427,2,52,52.1.b,"[156, 213]",True,True,False
+6427,3,9,9.1.c,"[294, 339]",True,False,False
+6427,4,174,174.2.b,"[123, 213]",True,True,False
+6427,5,173,173.2.b,"[123, 213]",True,True,False
+6394,1,134,134.1.i,"[343, 362]",True,False,True
+6394,2,52,52.1.d,,False,False,True
+6394,3,51,51.1.e,,False,True,False
+6394,4,3,3.1.c,,False,True,False
+6394,5,9,9.1.a,,False,True,False
+6392,1,134,134.1,,False,True,True
+6392,2,22,22.1,,False,True,False
+6392,3,51,51.1.c,"[69, 113]",True,True,False
+6392,4,136,136.2,,False,True,False
+6392,5,135,,"[128, 158]",False,True,False
+5154,1,123,123,"[306, 340]",True,True,True
+5154,2,128,128.1,"[306, 340]",True,True,False
+5154,3,319,319,,False,True,True
+5154,4,126,126.1,,False,True,False
+5154,5,125,125.1,,False,True,False
+6131,1,123,123,"[187, 212]",True,True,True
+6131,2,51,51.1.k,"[38, 150]",True,True,False
+6131,3,23,23.1,"[129, 212]",True,True,False
+6131,4,22,22.1,"[16, 51]",True,True,False
+6131,5,125,125.1,,False,True,False
+5945,1,131,131,,False,True,False
+5945,2,51,51.1.a,,False,False,False
+5945,3,125,125,,False,True,False
+5945,4,12,12.1,,False,False,False
+5945,5,2,2.1,,False,False,False
+5967,1,134,134,"[105, 161]",True,True,True
+5967,2,135,135,"[105, 161]",True,True,False
+5967,3,136,136,"[105, 144]",True,True,False
+5967,4,138,138,"[105, 161]",True,True,False
+5967,5,140,140,"[105, 161]",True,True,False
+5917,1,319,319,"[280, 302]",True,True,True
+5917,2,141,141,"[167, 193]",True,True,False
+5917,3,142,142,"[231, 243]",True,True,False
+5917,4,21,21,"[47, 80]",True,True,False
+5917,5,52,52.1.đ,"[167, 203]",True,True,False
+5790,1,140,140,"[177, 218]",True,True,True
+5790,2,185,185,"[117, 140]",True,True,True
+5790,3,155,155,"[222, 248]",True,True,False
+5790,4,130,130,"[177, 218]",True,True,False
+5790,5,181,181,"[15, 88]",True,True,False
+5115,1,174,174,"[7, 35]",True,True,False
+5115,2,192,192,"[7, 35]",True,True,False
+5115,3,194,194,"[7, 35]",True,True,False
+5115,4,251,251,"[7, 35]",True,True,False
+5115,5,249,249,"[7, 35]",True,True,False
+1440,1,170,170.2.a,"[59, 86]",True,True,False
+1440,2,52,52.1.d,"[59, 86]",True,True,False
+1440,3,172,172.1.c,"[501, 524]",True,True,False
+1440,4,174,,,False,True,False
+1440,5,173,,,False,True,False
+207,1,126,126.1,,False,True,False
+207,2,125,125.1,,False,True,True
+207,3,123,123,,False,True,False
+207,4,133,133.2,"[253, 371]",True,True,False
+207,5,51,51.1.c,,False,False,False
+121,1,157,157.3,"[347, 363]",True,True,True
+121,2,51,51.1.c,"[182, 323]",True,True,False
+121,3,22,22.1,"[18, 109]",True,True,False
+121,4,24,24.1,"[182, 281]",True,True,False
+121,5,126,126,"[347, 363]",True,True,False

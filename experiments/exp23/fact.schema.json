@@ -1,0 +1,333 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phiếu sự kiện vụ việc",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "exp23-v0.1"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "question": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "type": {
+            "enum": [
+              "PERSON",
+              "EVENT",
+              "OBJECT"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "type"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "occurred_on": {
+            "oneOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "const": null
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "occurred_on"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/fact"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "case_id",
+    "question",
+    "entities",
+    "events",
+    "facts"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "event": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "atom": {
+          "$ref": "#/$defs/atom"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      },
+      "required": [
+        "id",
+        "event",
+        "atom",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "atom": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "subject": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*$"
+            },
+            "predicate": {
+              "enum": [
+                "HAS_ACTOR",
+                "HAS_OBJECT",
+                "OWNS"
+              ]
+            },
+            "target": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*$"
+            }
+          },
+          "required": [
+            "subject",
+            "predicate",
+            "target"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "subject": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*$"
+            },
+            "predicate": {
+              "enum": [
+                "HAS_ACTION",
+                "HAS_METHOD"
+              ]
+            },
+            "concept": {
+              "enum": [
+                "theft",
+                "take",
+                "deceit"
+              ]
+            }
+          },
+          "required": [
+            "subject",
+            "predicate",
+            "concept"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "subject": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*$"
+            },
+            "predicate": {
+              "const": "HAS_VALUE"
+            },
+            "measure": {
+              "const": "asset_value"
+            },
+            "unit": {
+              "const": "VND"
+            },
+            "value": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": null
+                }
+              ]
+            },
+            "approximate": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "subject",
+            "predicate",
+            "measure",
+            "unit",
+            "value",
+            "approximate"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "evidence": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "truth": {
+              "enum": [
+                "TRUE",
+                "FALSE"
+              ]
+            },
+            "origin": {
+              "const": "stated"
+            },
+            "span": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "end": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "quote": {
+                  "type": "string",
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "truth",
+            "origin",
+            "span"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "truth": {
+              "const": "UNKNOWN"
+            },
+            "origin": {
+              "const": "missing"
+            },
+            "ask": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "truth",
+            "origin",
+            "ask"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "truth": {
+              "const": "UNKNOWN"
+            },
+            "origin": {
+              "const": "assessment"
+            },
+            "span": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "end": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "quote": {
+                  "type": "string",
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "quote"
+              ],
+              "additionalProperties": false
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "ask": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "truth",
+            "origin",
+            "span",
+            "reason",
+            "ask"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

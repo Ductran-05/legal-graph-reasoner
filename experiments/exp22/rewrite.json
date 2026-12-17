@@ -1,0 +1,274 @@
+{
+  "13105": [
+    "bắt quỳ",
+    "đánh đập",
+    "làm nhục",
+    "đe dọa",
+    "cưỡng chế",
+    "ký cam kết",
+    "không khởi tố vụ án",
+    "rút đơn tố cáo",
+    "tội hành hạ người khác"
+  ],
+  "12454": [
+    "vũ phu",
+    "đánh đập vợ con",
+    "hành hạ",
+    "ngược đãi",
+    "lăng mạ",
+    "đe dọa giết người",
+    "tội hành hạ người thân",
+    "tội đe dọa"
+  ],
+  "12111": [
+    "hạ dưới mức thấp nhất khung hình phạt",
+    "phạm tội lần đầu",
+    "đầu thú",
+    "tình tiết giảm nhẹ",
+    "cá nhân phạm tội"
+  ],
+  "12108": [
+    "phạm tội lần đầu",
+    "tình tiết giảm nhẹ",
+    "trường hợp ít nghiêm trọng"
+  ],
+  "12100": [
+    "đưa ma túy",
+    "cung cấp ma túy",
+    "tổ chức sử dụng trái phép chất ma túy",
+    "chỉ huy đưa ma túy"
+  ],
+  "12054": [
+    "người chưa thành niên",
+    "loạn luân",
+    "giao cấu",
+    "trách nhiệm hình sự",
+    "khung hình phạt"
+  ],
+  "11950": [
+    "đi tù thay người khác",
+    "trách nhiệm hình sự cá nhân"
+  ],
+  "11915": [
+    "người chưa thành niên",
+    "quan hệ tình dục",
+    "trách nhiệm hình sự",
+    "phạt hành chính",
+    "tự nguyện",
+    "không tự nguyện"
+  ],
+  "11876": [
+    "buôn bán trái phép chất ma túy",
+    "hình phạt tù",
+    "mang thai",
+    "hoãn chấp hành án",
+    "tiếp tục phạm tội",
+    "tội danh lặp lại",
+    "xử lý kỷ luật"
+  ],
+  "11804": [
+    "ném vật nổ",
+    "bom xăng tự chế",
+    "thiệt hại tài sản",
+    "hành vi phạm tội",
+    "không gây hậu quả về người",
+    "tội danh"
+  ],
+  "11703": [
+    "trộm cắp tài sản",
+    "hình phạt tù",
+    "án treo",
+    "tạm giam",
+    "tính vào thời hạn chấp hành",
+    "thời gian tạm giam"
+  ],
+  "11661": [
+    "tai nạn giao thông",
+    "vượt đèn đỏ",
+    "chết người",
+    "hậu quả xảy ra",
+    "bồi thường dân sự",
+    "hòa giải",
+    "khởi tố hình sự"
+  ],
+  "11635": [
+    "đánh bạc",
+    "tái phạm",
+    "hình phạt tù",
+    "án treo",
+    "tính chất cải tạo",
+    "liệt sĩ",
+    "hoàn cảnh gia đình"
+  ],
+  "10274": [
+    "cưỡng bức quan hệ tình dục",
+    "lạm dụng tình dục",
+    "hành vi phạm tội",
+    "bạo hành gia đình"
+  ],
+  "10091": [
+    "hôn nhân chưa đủ tuổi",
+    "sinh con dưới tuổi",
+    "độ tuổi hôn nhân pháp lý",
+    "trách nhiệm hình sự",
+    "hành vi phạm tội"
+  ],
+  "9663": [
+    "nhân thân",
+    "hưởng án treo",
+    "căn cứ hưởng án treo",
+    "nhân thân tốt",
+    "nhân thân xấu"
+  ],
+  "8080": [
+    "xâm phạm quyền riêng tư",
+    "xâm phạm danh dự",
+    "phát tán nội dung không có sự đồng ý",
+    "ghi hình hình ảnh người khác",
+    "mạng xã hội",
+    "hành vi xâm phạm quyền con người"
+  ],
+  "7849": [
+    "cố ý gây thương tích",
+    "giám định pháp y",
+    "hòa giải",
+    "thương tật",
+    "quyền của người bị hại",
+    "quyết định trưng cầu giám định"
+  ],
+  "7649": [
+    "bệnh tâm thần",
+    "không nhận thức được hành vi",
+    "không làm chủ hành vi",
+    "cố ý gây thương tích",
+    "gẫy xương",
+    "trách nhiệm hình sự"
+  ],
+  "6820": [
+    "cố ý gây thương tích",
+    "cố ý làm hư hỏng tài sản",
+    "vẩy xăng",
+    "gây cháy",
+    "thiệt hại tài sản",
+    "hành vi gây cháy"
+  ],
+  "6636": [
+    "giết người",
+    "tinh thần kích động mạnh",
+    "xỉ nhục",
+    "chửi bới",
+    "tình tiết giảm nhẹ",
+    "hậu quả của hành vi"
+  ],
+  "6397": [
+    "cố ý gây thương tích",
+    "chấn động não",
+    "tỷ lệ thương tật",
+    "tình tiết gây cố tật",
+    "hậu quả lâu dài",
+    "tấn công vào vùng đầu"
+  ],
+  "6321": [
+    "buôn bán thuốc giả",
+    "sản xuất thuốc giả",
+    "thuốc điều trị giả",
+    "hàng giả",
+    "nguy hiểm đến sức khỏe",
+    "lừa dối"
+  ],
+  "6237": [
+    "cấp cứu",
+    "tình tiết bắt buộc",
+    "tình tiế bất khiCC",
+    "bác sĩ",
+    "nguy cấp",
+    "cần thiết để cứu người"
+  ],
+  "5166": [
+    "tội lỗi vô ý gây chết người",
+    "lái xe không phù hợp độ tuổi",
+    "bồi thường dân sự",
+    "từ bỏ truy cứu hình sự",
+    "miễn trách nhiệm hình sự",
+    "thương tích",
+    "tình tiết giảm nhẹ",
+    "hòa giải"
+  ],
+  "5496": [
+    "vận chuyển trái phép chất ma túy",
+    "người chưa thành niên",
+    "bị lợi dụng",
+    "độc lập trách nhiệm hình sự",
+    "tuổi chịu trách nhiệm hình sự"
+  ],
+  "3703": [
+    "vận chuyển trái phép chất ma túy",
+    "người có công với cách mạng",
+    "con của thương binh",
+    "con của thanh niên xung phong",
+    "tình tiết giảm nhẹ",
+    "cải trang tội phạm khác"
+  ],
+  "3314": [
+    "tái phạm nguy hiểm",
+    "xóa án tích",
+    "tiền án",
+    "vận chuyển trái phép chất ma túy",
+    "chất ma túy loại II",
+    "tăng nặng hình phạt"
+  ],
+  "2053": [
+    "hiếp dâm",
+    "quay video đồi trụy",
+    "tống tiền",
+    "đe dọa",
+    "lạm dụng tình dục",
+    "hành vi tái phạm"
+  ],
+  "2054": [
+    "quan hệ tình dục với người chưa thành niên",
+    "dưới 16 tuổi",
+    "được đồng ý của gia đình",
+    "trách nhiệm hình sự"
+  ],
+  "1368": [
+    "giả mạo chứng thực",
+    "sử dụng chứng minh thư của người khác",
+    "làm nhục người khác",
+    "lợi dụng chứng minh thư"
+  ],
+  "1118": [
+    "tín dụng đen",
+    "đe dọa",
+    "quấy rối",
+    "công khai hình ảnh cá nhân",
+    "bôi nhọ nhân phẩm",
+    "lạm dụng quyền lực kinh tế"
+  ],
+  "550": [
+    "xúc phạm danh dự",
+    "xúc phạm nhân phẩm",
+    "bôi nhọ uy tín",
+    "vu khống",
+    "công kích",
+    "tin nhắn"
+  ],
+  "280": [
+    "phá hoại tài sản",
+    "xô xát",
+    "gây thương tích",
+    "tính chính đương quyền",
+    "chống lại hành vi trái pháp luật",
+    "tranh chấp đất đai"
+  ],
+  "111": [
+    "vu khống",
+    "bôi nhọ nhân phẩm",
+    "bôi nhọ danh dự",
+    "giả mạo thông tin",
+    "lợi dụng công nghệ thông tin",
+    "tung tin thất thiệt",
+    "công kích",
+    "xúc phạm danh dự"
+  ]
+}

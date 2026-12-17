@@ -1,0 +1,12 @@
+{
+  "model": "AITeamVN/Vietnamese_Embedding_v2",
+  "revision": "18b44161e041bf1d3a333ab5144b5b7b93f914d2",
+  "device": "mps",
+  "transformers": "4.57.6",
+  "torch": "2.8.0",
+  "sha": "a07611178c879ce5ed41baf429977310f7d0b9a20304b75368eb5b5f228ad3de",
+  "windows": 934,
+  "texts": 878,
+  "articles": 151,
+  "concept_articles": 41
+}

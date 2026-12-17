@@ -1,0 +1,124 @@
+{
+  "schema_version": "exp23-v0.1",
+  "case_id": "lower",
+  "question": "A trộm cắp chiếc máy của B trị giá 2000000 đồng.",
+  "entities": [
+    {
+      "id": "a",
+      "type": "PERSON"
+    },
+    {
+      "id": "b",
+      "type": "PERSON"
+    },
+    {
+      "id": "x",
+      "type": "OBJECT"
+    },
+    {
+      "id": "e",
+      "type": "EVENT"
+    }
+  ],
+  "events": [
+    {
+      "id": "e",
+      "occurred_on": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "actor",
+      "event": "e",
+      "atom": {
+        "subject": "e",
+        "predicate": "HAS_ACTOR",
+        "target": "a"
+      },
+      "evidence": {
+        "truth": "TRUE",
+        "origin": "stated",
+        "span": {
+          "start": 0,
+          "end": 47,
+          "quote": "A trộm cắp chiếc máy của B trị giá 2000000 đồng"
+        }
+      }
+    },
+    {
+      "id": "asset",
+      "event": "e",
+      "atom": {
+        "subject": "e",
+        "predicate": "HAS_OBJECT",
+        "target": "x"
+      },
+      "evidence": {
+        "truth": "TRUE",
+        "origin": "stated",
+        "span": {
+          "start": 11,
+          "end": 20,
+          "quote": "chiếc máy"
+        }
+      }
+    },
+    {
+      "id": "owner",
+      "event": "e",
+      "atom": {
+        "subject": "b",
+        "predicate": "OWNS",
+        "target": "x"
+      },
+      "evidence": {
+        "truth": "TRUE",
+        "origin": "stated",
+        "span": {
+          "start": 11,
+          "end": 26,
+          "quote": "chiếc máy của B"
+        }
+      }
+    },
+    {
+      "id": "action",
+      "event": "e",
+      "atom": {
+        "subject": "e",
+        "predicate": "HAS_ACTION",
+        "concept": "theft"
+      },
+      "evidence": {
+        "truth": "TRUE",
+        "origin": "stated",
+        "span": {
+          "start": 2,
+          "end": 10,
+          "quote": "trộm cắp"
+        }
+      }
+    },
+    {
+      "id": "amount",
+      "event": "e",
+      "atom": {
+        "subject": "x",
+        "predicate": "HAS_VALUE",
+        "measure": "asset_value",
+        "unit": "VND",
+        "value": 2000000,
+        "approximate": false
+      },
+      "evidence": {
+        "truth": "TRUE",
+        "origin": "stated",
+        "span": {
+          "start": 35,
+          "end": 47,
+          "quote": "2000000 đồng"
+        }
+      }
+    }
+  ]
+}

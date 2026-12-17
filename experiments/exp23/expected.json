@@ -1,0 +1,7 @@
+[
+  {"case":"lower","rule":"branch_173_1","range":"TRUE","branch":"TRUE","note":"Đúng cận dưới, gồm cận. Chỉ xét nhánh mô phỏng."},
+  {"case":"upper","rule":"branch_174_1","range":"FALSE","branch":"FALSE","note":"Đúng cận trên, loại cận. Không suy ra kết quả của nhánh khác."},
+  {"case":"negative","rule":"branch_174_1","range":"TRUE","branch":"FALSE","note":"Có phủ định tường minh về phương thức."},
+  {"case":"unknown","rule":"branch_173_1","range":"UNKNOWN","branch":"UNKNOWN","note":"Chưa rõ giá trị và chưa thể chuẩn hóa hành vi."},
+  {"case":"lower","rule":"branch_174_1","range":"TRUE","branch":"UNKNOWN","note":"Không suy ra hành vi và phương thức của nhánh khác từ cùng một khoảng giá trị."}
+]

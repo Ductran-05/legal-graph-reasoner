@@ -1,0 +1,1788 @@
+[
+  {
+    "qid": "12862",
+    "key": "BLHS:134",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Tụ tập mang hung khí bị tội gì? Đáp án xét gây thương tích 134 và thêm 304 nếu đủ yếu tố về vũ khí.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+    "spans": [
+      [
+        190,
+        206
+      ],
+      [
+        572,
+        588
+      ],
+      [
+        1209,
+        1226
+      ]
+    ]
+  },
+  {
+    "qid": "12862",
+    "key": "BLHS:304",
+    "model": "REQUIRED",
+    "review": "ALTERNATIVE",
+    "changed": true,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Tụ tập mang hung khí bị tội gì? Đáp án xét gây thương tích 134 và thêm 304 nếu đủ yếu tố về vũ khí.",
+    "title": "tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự",
+    "spans": [
+      [
+        918,
+        926
+      ],
+      [
+        1397,
+        1405
+      ]
+    ]
+  },
+  {
+    "qid": "12685",
+    "key": "BLHS:142",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Hỏi có xử lý cả hai tội qua các độ tuổi? 142 và 145 trực tiếp đối chiếu, 50 chỉ nói thêm cách quyết định hình phạt.",
+    "title": "tội hiếp dâm người dưới 16 tuổi",
+    "spans": [
+      [
+        211,
+        219
+      ],
+      [
+        584,
+        592
+      ]
+    ]
+  },
+  {
+    "qid": "12685",
+    "key": "BLHS:145",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Hỏi có xử lý cả hai tội qua các độ tuổi? 142 và 145 trực tiếp đối chiếu, 50 chỉ nói thêm cách quyết định hình phạt.",
+    "title": "tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi",
+    "spans": [
+      [
+        442,
+        450
+      ],
+      [
+        733,
+        741
+      ]
+    ]
+  },
+  {
+    "qid": "12685",
+    "key": "BLHS:50",
+    "model": "MENTIONED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Hỏi có xử lý cả hai tội qua các độ tuổi? 142 và 145 trực tiếp đối chiếu, 50 chỉ nói thêm cách quyết định hình phạt.",
+    "title": "căn cứ quyết định hình phạt",
+    "spans": [
+      [
+        868,
+        875
+      ]
+    ]
+  },
+  {
+    "qid": "12317",
+    "key": "BLHS:146",
+    "model": "SUPPORTING",
+    "review": "MENTIONED",
+    "changed": true,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Điều kiện giảm nhẹ lần đầu theo 51 và NQ04-2025:2. 52 xuất hiện trong tên hướng dẫn, 146 làm ví dụ.",
+    "title": "tội dâm ô đối với người dưới 16 tuổi",
+    "spans": [
+      [
+        2100,
+        2116
+      ]
+    ]
+  },
+  {
+    "qid": "12317",
+    "key": "BLHS:51",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Điều kiện giảm nhẹ lần đầu theo 51 và NQ04-2025:2. 52 xuất hiện trong tên hướng dẫn, 146 làm ví dụ.",
+    "title": "các tình tiết giảm nhẹ trách nhiệm hình sự",
+    "spans": [
+      [
+        195,
+        213
+      ],
+      [
+        380,
+        402
+      ],
+      [
+        1328,
+        1350
+      ],
+      [
+        1666,
+        1688
+      ],
+      [
+        2276,
+        2298
+      ],
+      [
+        2388,
+        2395
+      ]
+    ]
+  },
+  {
+    "qid": "12317",
+    "key": "BLHS:52",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Điều kiện giảm nhẹ lần đầu theo 51 và NQ04-2025:2. 52 xuất hiện trong tên hướng dẫn, 146 làm ví dụ.",
+    "title": "các tình tiết tăng nặng trách nhiệm hình sự",
+    "spans": [
+      [
+        195,
+        213
+      ]
+    ]
+  },
+  {
+    "qid": "12317",
+    "key": "NQ04-2025:2",
+    "model": "MENTIONED",
+    "review": "REQUIRED",
+    "changed": true,
+    "status": "matched",
+    "old_removed": true,
+    "reason": "Điều kiện giảm nhẹ lần đầu theo 51 và NQ04-2025:2. 52 xuất hiện trong tên hướng dẫn, 146 làm ví dụ.",
+    "title": "về các tình tiết giảm nhẹ trách nhiệm hình sự quy định tại khoản 1 điều 51 của bộ luật hình sự",
+    "spans": [
+      [
+        7,
+        22
+      ]
+    ]
+  },
+  {
+    "qid": "12290",
+    "key": "BLHS:134",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Đánh chủ nợ vì bị đe dọa. Đáp án xét tội theo 134 và giảm nhẹ 51, dùng NQ04-2025:2 giải thích đe dọa.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+    "spans": [
+      [
+        174,
+        182
+      ]
+    ]
+  },
+  {
+    "qid": "12290",
+    "key": "BLHS:51",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Đánh chủ nợ vì bị đe dọa. Đáp án xét tội theo 134 và giảm nhẹ 51, dùng NQ04-2025:2 giải thích đe dọa.",
+    "title": "các tình tiết giảm nhẹ trách nhiệm hình sự",
+    "spans": [
+      [
+        612,
+        636
+      ],
+      [
+        845,
+        867
+      ]
+    ]
+  },
+  {
+    "qid": "12290",
+    "key": "NQ04-2025:2",
+    "model": "SUPPORTING",
+    "review": "REQUIRED",
+    "changed": true,
+    "status": "matched",
+    "old_removed": true,
+    "reason": "Đánh chủ nợ vì bị đe dọa. Đáp án xét tội theo 134 và giảm nhẹ 51, dùng NQ04-2025:2 giải thích đe dọa.",
+    "title": "về các tình tiết giảm nhẹ trách nhiệm hình sự quy định tại khoản 1 điều 51 của bộ luật hình sự",
+    "spans": [
+      [
+        679,
+        695
+      ]
+    ]
+  },
+  {
+    "qid": "12287",
+    "key": "BLHS:134",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Có giảm nhẹ lần đầu? 51 và NQ04-2025:2 nêu điều kiện, 134 dùng xác định khung để áp vào tình huống.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+    "spans": [
+      [
+        2099,
+        2116
+      ]
+    ]
+  },
+  {
+    "qid": "12287",
+    "key": "BLHS:51",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Có giảm nhẹ lần đầu? 51 và NQ04-2025:2 nêu điều kiện, 134 dùng xác định khung để áp vào tình huống.",
+    "title": "các tình tiết giảm nhẹ trách nhiệm hình sự",
+    "spans": [
+      [
+        929,
+        953
+      ],
+      [
+        1269,
+        1293
+      ]
+    ]
+  },
+  {
+    "qid": "12287",
+    "key": "NQ04-2025:2",
+    "model": "SUPPORTING",
+    "review": "REQUIRED",
+    "changed": true,
+    "status": "matched",
+    "old_removed": true,
+    "reason": "Có giảm nhẹ lần đầu? 51 và NQ04-2025:2 nêu điều kiện, 134 dùng xác định khung để áp vào tình huống.",
+    "title": "về các tình tiết giảm nhẹ trách nhiệm hình sự quy định tại khoản 1 điều 51 của bộ luật hình sự",
+    "spans": [
+      [
+        18,
+        33
+      ]
+    ]
+  },
+  {
+    "qid": "12102",
+    "key": "BLHS:134",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Chuẩn bị hung khí chưa đánh, đáp án áp dụng 134.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+    "spans": [
+      [
+        18,
+        35
+      ],
+      [
+        1464,
+        1481
+      ]
+    ]
+  },
+  {
+    "qid": "11895",
+    "key": "BLHS-AMEND-2017:2",
+    "model": "SUPPORTING",
+    "review": "SUPPORTING",
+    "changed": false,
+    "status": "hold",
+    "old_removed": true,
+    "reason": "Văn bản sửa đổi chưa xác định chắc chắn",
+    "title": "",
+    "spans": [
+      [
+        512,
+        527
+      ],
+      [
+        4476,
+        4491
+      ],
+      [
+        5252,
+        5266
+      ],
+      [
+        5959,
+        5973
+      ],
+      [
+        6359,
+        6373
+      ],
+      [
+        6764,
+        6778
+      ]
+    ]
+  },
+  {
+    "qid": "11895",
+    "key": "BLHS:155",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Dấu hiệu và hình phạt làm nhục theo 155. Văn bản sửa đổi 2017 điều 2 được nhắc để giải thích thay đổi.",
+    "title": "tội làm nhục người khác",
+    "spans": [
+      [
+        477,
+        485
+      ],
+      [
+        567,
+        575
+      ],
+      [
+        4443,
+        4451
+      ],
+      [
+        5213,
+        5229
+      ],
+      [
+        5920,
+        5936
+      ],
+      [
+        6320,
+        6336
+      ],
+      [
+        6725,
+        6741
+      ]
+    ]
+  },
+  {
+    "qid": "10902",
+    "key": "BLHS:142",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "context",
+    "old_removed": true,
+    "reason": "145 là bối cảnh của câu hỏi về kỷ luật.",
+    "title": "tội hiếp dâm người dưới 16 tuổi",
+    "spans": [
+      [
+        366,
+        386
+      ]
+    ]
+  },
+  {
+    "qid": "10902",
+    "key": "BLHS:144",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "context",
+    "old_removed": true,
+    "reason": "145 là bối cảnh của câu hỏi về kỷ luật.",
+    "title": "tội cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi",
+    "spans": [
+      [
+        366,
+        386
+      ]
+    ]
+  },
+  {
+    "qid": "10902",
+    "key": "BLHS:145",
+    "model": "MENTIONED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "145 là bối cảnh của câu hỏi về kỷ luật.",
+    "title": "tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi",
+    "spans": [
+      [
+        25,
+        33
+      ],
+      [
+        89,
+        97
+      ]
+    ]
+  },
+  {
+    "qid": "10902",
+    "key": "BLHS:45",
+    "model": "REQUIRED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "hold",
+    "old_removed": false,
+    "reason": "Tiêu đề khác nội dung phạt tù",
+    "title": "tịch thu tài sản",
+    "spans": [
+      [
+        1913,
+        1920
+      ]
+    ]
+  },
+  {
+    "qid": "10902",
+    "key": "TT16-2020:40",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "external",
+    "old_removed": true,
+    "reason": "145 là bối cảnh của câu hỏi về kỷ luật.",
+    "title": "",
+    "spans": [
+      [
+        1196,
+        1203
+      ],
+      [
+        1939,
+        1946
+      ]
+    ]
+  },
+  {
+    "qid": "9689",
+    "key": "BLHS:146",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Hành vi thân mật có bị phạt? 146 mô tả tội, NQ06-2019:3 định nghĩa để áp dụng. 246 nhắc lại nội dung 146 ở kết luận.",
+    "title": "tội dâm ô đối với người dưới 16 tuổi",
+    "spans": [
+      [
+        241,
+        258
+      ],
+      [
+        573,
+        589
+      ]
+    ]
+  },
+  {
+    "qid": "9689",
+    "key": "BLHS:246",
+    "model": "REQUIRED",
+    "review": "MENTIONED",
+    "changed": true,
+    "status": "hold",
+    "old_removed": false,
+    "reason": "Nội dung lặp 146, tiêu đề khác",
+    "title": "tội nhập khẩu, phát tán các loài ngoại lai xâm hại",
+    "spans": [
+      [
+        3685,
+        3701
+      ]
+    ]
+  },
+  {
+    "qid": "9689",
+    "key": "NQ06-2019:3",
+    "model": "MENTIONED",
+    "review": "REQUIRED",
+    "changed": true,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Hành vi thân mật có bị phạt? 146 mô tả tội, NQ06-2019:3 định nghĩa để áp dụng. 246 nhắc lại nội dung 146 ở kết luận.",
+    "title": "",
+    "spans": [
+      [
+        503,
+        518
+      ]
+    ]
+  },
+  {
+    "qid": "9651",
+    "key": "BLHS:141",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Chưa giao cấu có bị xử lý? 142 được áp dụng cùng định nghĩa tại NQ06-2019:3. 141,143,144,145 chỉ liệt kê trong định nghĩa.",
+    "title": "tội hiếp dâm",
+    "spans": [
+      [
+        862,
+        878
+      ]
+    ]
+  },
+  {
+    "qid": "9651",
+    "key": "BLHS:142",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Chưa giao cấu có bị xử lý? 142 được áp dụng cùng định nghĩa tại NQ06-2019:3. 141,143,144,145 chỉ liệt kê trong định nghĩa.",
+    "title": "tội hiếp dâm người dưới 16 tuổi",
+    "spans": [
+      [
+        28,
+        36
+      ],
+      [
+        96,
+        104
+      ],
+      [
+        880,
+        896
+      ]
+    ]
+  },
+  {
+    "qid": "9651",
+    "key": "BLHS:143",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Chưa giao cấu có bị xử lý? 142 được áp dụng cùng định nghĩa tại NQ06-2019:3. 141,143,144,145 chỉ liệt kê trong định nghĩa.",
+    "title": "tội cưỡng dâm",
+    "spans": [
+      [
+        898,
+        914
+      ]
+    ]
+  },
+  {
+    "qid": "9651",
+    "key": "BLHS:144",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Chưa giao cấu có bị xử lý? 142 được áp dụng cùng định nghĩa tại NQ06-2019:3. 141,143,144,145 chỉ liệt kê trong định nghĩa.",
+    "title": "tội cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi",
+    "spans": [
+      [
+        916,
+        932
+      ]
+    ]
+  },
+  {
+    "qid": "9651",
+    "key": "BLHS:145",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Chưa giao cấu có bị xử lý? 142 được áp dụng cùng định nghĩa tại NQ06-2019:3. 141,143,144,145 chỉ liệt kê trong định nghĩa.",
+    "title": "tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi",
+    "spans": [
+      [
+        936,
+        952
+      ]
+    ]
+  },
+  {
+    "qid": "9651",
+    "key": "NQ06-2019:3",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Chưa giao cấu có bị xử lý? 142 được áp dụng cùng định nghĩa tại NQ06-2019:3. 141,143,144,145 chỉ liệt kê trong định nghĩa.",
+    "title": "",
+    "spans": [
+      [
+        767,
+        781
+      ]
+    ]
+  },
+  {
+    "qid": "8671",
+    "key": "BLHS:156",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Điều 8 nối với Luật Tố cáo ở câu trước.",
+    "title": "tội vu khống",
+    "spans": [
+      [
+        1820,
+        1843
+      ]
+    ]
+  },
+  {
+    "qid": "8671",
+    "key": "hiến pháp:30",
+    "model": "REQUIRED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Điều 8 nối với Luật Tố cáo ở câu trước.",
+    "title": "",
+    "spans": [
+      [
+        0,
+        7
+      ]
+    ]
+  },
+  {
+    "qid": "8671",
+    "key": "luật tố cáo:10",
+    "model": "REQUIRED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Điều 8 nối với Luật Tố cáo ở câu trước.",
+    "title": "",
+    "spans": [
+      [
+        1594,
+        1609
+      ]
+    ]
+  },
+  {
+    "qid": "8671",
+    "key": "luật tố cáo:2",
+    "model": "REQUIRED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Điều 8 nối với Luật Tố cáo ở câu trước.",
+    "title": "",
+    "spans": [
+      [
+        198,
+        212
+      ]
+    ]
+  },
+  {
+    "qid": "8671",
+    "key": "luật tố cáo:63",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Điều 8 nối với Luật Tố cáo ở câu trước.",
+    "title": "",
+    "spans": [
+      [
+        1759,
+        1766
+      ]
+    ]
+  },
+  {
+    "qid": "8671",
+    "key": "luật tố cáo:8",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Điều 8 nối với Luật Tố cáo ở câu trước.",
+    "title": "",
+    "spans": [
+      [
+        1142,
+        1157
+      ]
+    ]
+  },
+  {
+    "qid": "8671",
+    "key": "luật tố cáo:9",
+    "model": "REQUIRED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Điều 8 nối với Luật Tố cáo ở câu trước.",
+    "title": "",
+    "spans": [
+      [
+        751,
+        765
+      ]
+    ]
+  },
+  {
+    "qid": "7881",
+    "key": "BLHS:138",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "hold",
+    "old_removed": false,
+    "reason": "Tiêu đề khác chủ đề trộm cắp",
+    "title": "tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+    "spans": [
+      [
+        25,
+        33
+      ]
+    ]
+  },
+  {
+    "qid": "7650",
+    "key": "BLHS:153",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "context",
+    "old_removed": true,
+    "reason": "Giam người trong nhà áp dụng 157. 153 và 377 chỉ nằm ở phần loại trừ trong trích dẫn.",
+    "title": "tội chiếm đoạt người dưới 16 tuổi",
+    "spans": [
+      [
+        1405,
+        1425
+      ]
+    ]
+  },
+  {
+    "qid": "7650",
+    "key": "BLHS:157",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Giam người trong nhà áp dụng 157. 153 và 377 chỉ nằm ở phần loại trừ trong trích dẫn.",
+    "title": "tội bắt, giữ hoặc giam người trái pháp luật",
+    "spans": [
+      [
+        1210,
+        1218
+      ],
+      [
+        1258,
+        1266
+      ]
+    ]
+  },
+  {
+    "qid": "7650",
+    "key": "BLHS:377",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "context",
+    "old_removed": true,
+    "reason": "Giam người trong nhà áp dụng 157. 153 và 377 chỉ nằm ở phần loại trừ trong trích dẫn.",
+    "title": "tội lợi dụng chức vụ, quyền hạn bắt, giữ, giam người trái pháp luật",
+    "spans": [
+      [
+        1405,
+        1425
+      ]
+    ]
+  },
+  {
+    "qid": "7614",
+    "key": "BLHS:123",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Mang thai đôi có tính hai người và mức phạt? 123 xác định khung, 52 giải thích về tình tiết tăng nặng.",
+    "title": "tội giết người",
+    "spans": [
+      [
+        1187,
+        1210
+      ],
+      [
+        3138,
+        3154
+      ]
+    ]
+  },
+  {
+    "qid": "7614",
+    "key": "BLHS:52",
+    "model": "SUPPORTING",
+    "review": "SUPPORTING",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Mang thai đôi có tính hai người và mức phạt? 123 xác định khung, 52 giải thích về tình tiết tăng nặng.",
+    "title": "các tình tiết tăng nặng trách nhiệm hình sự",
+    "spans": [
+      [
+        928,
+        950
+      ],
+      [
+        2774,
+        2789
+      ]
+    ]
+  },
+  {
+    "qid": "7519",
+    "key": "BLHS:122",
+    "model": "REQUIRED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "hold",
+    "old_removed": false,
+    "reason": "Tiêu đề khác chủ đề đặt tiền",
+    "title": "hình phạt bổ sung",
+    "spans": [
+      [
+        3864,
+        3872
+      ]
+    ]
+  },
+  {
+    "qid": "7519",
+    "key": "BLHS:134",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Mức tiền tại ngoại do TTLT06-2018:4 quy định, dùng 9 và 134 xác định loại tội và mức tiền. 122 và TTLT06-2018:22 nêu thêm điều kiện áp dụng.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+    "spans": [
+      [
+        2497,
+        2505
+      ],
+      [
+        2592,
+        2600
+      ]
+    ]
+  },
+  {
+    "qid": "7519",
+    "key": "BLHS:9",
+    "model": "SUPPORTING",
+    "review": "REQUIRED",
+    "changed": true,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Mức tiền tại ngoại do TTLT06-2018:4 quy định, dùng 9 và 134 xác định loại tội và mức tiền. 122 và TTLT06-2018:22 nêu thêm điều kiện áp dụng.",
+    "title": "phân loại tội phạm",
+    "spans": [
+      [
+        1353,
+        1359
+      ],
+      [
+        1440,
+        1446
+      ]
+    ]
+  },
+  {
+    "qid": "7519",
+    "key": "TTLT06-2018:22",
+    "model": "MENTIONED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Mức tiền tại ngoại do TTLT06-2018:4 quy định, dùng 9 và 134 xác định loại tội và mức tiền. 122 và TTLT06-2018:22 nêu thêm điều kiện áp dụng.",
+    "title": "",
+    "spans": [
+      [
+        3915,
+        3922
+      ]
+    ]
+  },
+  {
+    "qid": "7519",
+    "key": "TTLT06-2018:4",
+    "model": "MENTIONED",
+    "review": "REQUIRED",
+    "changed": true,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Mức tiền tại ngoại do TTLT06-2018:4 quy định, dùng 9 và 134 xác định loại tội và mức tiền. 122 và TTLT06-2018:22 nêu thêm điều kiện áp dụng.",
+    "title": "",
+    "spans": [
+      [
+        42,
+        48
+      ],
+      [
+        118,
+        124
+      ]
+    ]
+  },
+  {
+    "qid": "7081",
+    "key": "BLHS:123",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "319 chỉ xét khi có hành vi bổ sung.",
+    "title": "tội giết người",
+    "spans": [
+      [
+        73,
+        89
+      ]
+    ]
+  },
+  {
+    "qid": "7081",
+    "key": "BLHS:319",
+    "model": "REQUIRED",
+    "review": "ALTERNATIVE",
+    "changed": true,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "319 chỉ xét khi có hành vi bổ sung.",
+    "title": "tội xâm phạm thi thể, mồ mả, hài cốt",
+    "spans": [
+      [
+        421,
+        429
+      ]
+    ]
+  },
+  {
+    "qid": "6964",
+    "key": "BLHS:145",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Có xử lý đồng thời 329 và 145? Đối chiếu cả hai, pháp lệnh điều 3 giải thích mua dâm.",
+    "title": "tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi",
+    "spans": [
+      [
+        1338,
+        1346
+      ]
+    ]
+  },
+  {
+    "qid": "6964",
+    "key": "BLHS:329",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Có xử lý đồng thời 329 và 145? Đối chiếu cả hai, pháp lệnh điều 3 giải thích mua dâm.",
+    "title": "tội mua dâm người dưới 18 tuổi",
+    "spans": [
+      [
+        586,
+        594
+      ],
+      [
+        637,
+        645
+      ]
+    ]
+  },
+  {
+    "qid": "6964",
+    "key": "pháp lệnh phòng, chống mại dâm:3",
+    "model": "SUPPORTING",
+    "review": "SUPPORTING",
+    "changed": false,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Có xử lý đồng thời 329 và 145? Đối chiếu cả hai, pháp lệnh điều 3 giải thích mua dâm.",
+    "title": "",
+    "spans": [
+      [
+        26,
+        51
+      ],
+      [
+        26,
+        51
+      ]
+    ]
+  },
+  {
+    "qid": "6479",
+    "key": "BLHS:130",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Chê bai dẫn tới tự sát, xét dấu hiệu 130.",
+    "title": "tội bức tử",
+    "spans": [
+      [
+        25,
+        41
+      ],
+      [
+        110,
+        118
+      ]
+    ]
+  },
+  {
+    "qid": "6427",
+    "key": "BLHS:153",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Chiếm đoạt người dưới 16 tuổi, áp dụng 153.",
+    "title": "tội chiếm đoạt người dưới 16 tuổi",
+    "spans": [
+      [
+        241,
+        249
+      ],
+      [
+        318,
+        326
+      ]
+    ]
+  },
+  {
+    "qid": "6394",
+    "key": "BLHS:134",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Tính côn đồ và xử lý, 52 nêu tăng nặng, 134 áp dụng định khung.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+    "spans": [
+      [
+        1006,
+        1031
+      ]
+    ]
+  },
+  {
+    "qid": "6394",
+    "key": "BLHS:52",
+    "model": "SUPPORTING",
+    "review": "REQUIRED",
+    "changed": true,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Tính côn đồ và xử lý, 52 nêu tăng nặng, 134 áp dụng định khung.",
+    "title": "các tình tiết tăng nặng trách nhiệm hình sự",
+    "spans": [
+      [
+        947,
+        971
+      ]
+    ]
+  },
+  {
+    "qid": "6392",
+    "key": "BLHS:134",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Đánh giáo viên thương tích nhẹ xét 134.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+    "spans": [
+      [
+        14,
+        37
+      ],
+      [
+        136,
+        144
+      ],
+      [
+        1338,
+        1354
+      ]
+    ]
+  },
+  {
+    "qid": "5154",
+    "key": "BLHS:123",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Hỏi phân biệt 123 và 319, 8 bổ sung khái niệm tội phạm.",
+    "title": "tội giết người",
+    "spans": [
+      [
+        24,
+        32
+      ],
+      [
+        2277,
+        2300
+      ]
+    ]
+  },
+  {
+    "qid": "5154",
+    "key": "BLHS:319",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Hỏi phân biệt 123 và 319, 8 bổ sung khái niệm tội phạm.",
+    "title": "tội xâm phạm thi thể, mồ mả, hài cốt",
+    "spans": [
+      [
+        2117,
+        2125
+      ]
+    ]
+  },
+  {
+    "qid": "5154",
+    "key": "BLHS:8",
+    "model": "SUPPORTING",
+    "review": "SUPPORTING",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Hỏi phân biệt 123 và 319, 8 bổ sung khái niệm tội phạm.",
+    "title": "khái niệm tội phạm",
+    "spans": [
+      [
+        571,
+        585
+      ]
+    ]
+  },
+  {
+    "qid": "6131",
+    "key": "BLHS:123",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Ép người khác giết người, đáp án phân tích 123.",
+    "title": "tội giết người",
+    "spans": [
+      [
+        359,
+        367
+      ],
+      [
+        870,
+        878
+      ],
+      [
+        918,
+        926
+      ]
+    ]
+  },
+  {
+    "qid": "5945",
+    "key": "BLHS:123",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Mẹ và con sống sót, xét 123 và chưa đạt 15, bổ sung cách lượng hình 57. Luật trẻ em 9, Hiến pháp 19 giải thích quyền sống.",
+    "title": "tội giết người",
+    "spans": [
+      [
+        650,
+        658
+      ],
+      [
+        1300,
+        1323
+      ]
+    ]
+  },
+  {
+    "qid": "5945",
+    "key": "BLHS:15",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Mẹ và con sống sót, xét 123 và chưa đạt 15, bổ sung cách lượng hình 57. Luật trẻ em 9, Hiến pháp 19 giải thích quyền sống.",
+    "title": "phạm tội chưa đạt",
+    "spans": [
+      [
+        1848,
+        1855
+      ]
+    ]
+  },
+  {
+    "qid": "5945",
+    "key": "BLHS:57",
+    "model": "SUPPORTING",
+    "review": "SUPPORTING",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Mẹ và con sống sót, xét 123 và chưa đạt 15, bổ sung cách lượng hình 57. Luật trẻ em 9, Hiến pháp 19 giải thích quyền sống.",
+    "title": "quyết định hình phạt trong trường hợp chuẩn bị phạm tội, phạm tội chưa đạt",
+    "spans": [
+      [
+        2667,
+        2693
+      ],
+      [
+        2667,
+        2693
+      ]
+    ]
+  },
+  {
+    "qid": "5945",
+    "key": "hiến pháp:19",
+    "model": "MENTIONED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Mẹ và con sống sót, xét 123 và chưa đạt 15, bổ sung cách lượng hình 57. Luật trẻ em 9, Hiến pháp 19 giải thích quyền sống.",
+    "title": "",
+    "spans": [
+      [
+        1019,
+        1026
+      ]
+    ]
+  },
+  {
+    "qid": "5945",
+    "key": "luật trẻ em:9",
+    "model": "MENTIONED",
+    "review": "SUPPORTING",
+    "changed": true,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Mẹ và con sống sót, xét 123 và chưa đạt 15, bổ sung cách lượng hình 57. Luật trẻ em 9, Hiến pháp 19 giải thích quyền sống.",
+    "title": "",
+    "spans": [
+      [
+        840,
+        846
+      ]
+    ]
+  },
+  {
+    "qid": "5967",
+    "key": "BLHS:134",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Cố ý gây chấn thương trong thi đấu xét 134.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+    "spans": [
+      [
+        855,
+        863
+      ],
+      [
+        933,
+        941
+      ]
+    ]
+  },
+  {
+    "qid": "5917",
+    "key": "BLHS:104",
+    "model": "SUPPORTING",
+    "review": "REQUIRED",
+    "changed": true,
+    "status": "hold",
+    "old_removed": false,
+    "reason": "Không có mốc trong chỉ mục",
+    "title": "",
+    "spans": [
+      [
+        18,
+        34
+      ]
+    ]
+  },
+  {
+    "qid": "5917",
+    "key": "BLHS:141",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Không tự thay 104 bằng 141 trong danh sách định nghĩa.",
+    "title": "tội hiếp dâm",
+    "spans": [
+      [
+        488,
+        504
+      ],
+      [
+        865,
+        881
+      ],
+      [
+        1576,
+        1592
+      ],
+      [
+        2292,
+        2308
+      ],
+      [
+        2804,
+        2820
+      ]
+    ]
+  },
+  {
+    "qid": "5917",
+    "key": "BLHS:142",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Không tự thay 104 bằng 141 trong danh sách định nghĩa.",
+    "title": "tội hiếp dâm người dưới 16 tuổi",
+    "spans": [
+      [
+        506,
+        522
+      ],
+      [
+        883,
+        899
+      ],
+      [
+        1596,
+        1612
+      ],
+      [
+        2312,
+        2328
+      ],
+      [
+        2824,
+        2847
+      ]
+    ]
+  },
+  {
+    "qid": "5917",
+    "key": "BLHS:143",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Không tự thay 104 bằng 141 trong danh sách định nghĩa.",
+    "title": "tội cưỡng dâm",
+    "spans": [
+      [
+        524,
+        540
+      ],
+      [
+        901,
+        917
+      ]
+    ]
+  },
+  {
+    "qid": "5917",
+    "key": "BLHS:144",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Không tự thay 104 bằng 141 trong danh sách định nghĩa.",
+    "title": "tội cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi",
+    "spans": [
+      [
+        542,
+        558
+      ],
+      [
+        919,
+        935
+      ]
+    ]
+  },
+  {
+    "qid": "5917",
+    "key": "BLHS:145",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Không tự thay 104 bằng 141 trong danh sách định nghĩa.",
+    "title": "tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi",
+    "spans": [
+      [
+        562,
+        578
+      ],
+      [
+        939,
+        955
+      ]
+    ]
+  },
+  {
+    "qid": "5917",
+    "key": "BLHS:319",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Không tự thay 104 bằng 141 trong danh sách định nghĩa.",
+    "title": "tội xâm phạm thi thể, mồ mả, hài cốt",
+    "spans": [
+      [
+        3015,
+        3031
+      ]
+    ]
+  },
+  {
+    "qid": "5917",
+    "key": "NQ06-2019:3",
+    "model": "MENTIONED",
+    "review": "REQUIRED",
+    "changed": true,
+    "status": "external",
+    "old_removed": true,
+    "reason": "Không tự thay 104 bằng 141 trong danh sách định nghĩa.",
+    "title": "",
+    "spans": [
+      [
+        382,
+        388
+      ],
+      [
+        426,
+        432
+      ]
+    ]
+  },
+  {
+    "qid": "5790",
+    "key": "BLHS:140",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "So sánh trực tiếp 140 và 185.",
+    "title": "tội hành hạ người khác",
+    "spans": [
+      [
+        36,
+        44
+      ]
+    ]
+  },
+  {
+    "qid": "5790",
+    "key": "BLHS:185",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "So sánh trực tiếp 140 và 185.",
+    "title": "tội ngược đãi hoặc hành hạ ông bà, cha mẹ, vợ chồng, con, cháu hoặc người có công nuôi dưỡng mình",
+    "spans": [
+      [
+        181,
+        189
+      ],
+      [
+        1625,
+        1633
+      ],
+      [
+        1662,
+        1670
+      ]
+    ]
+  },
+  {
+    "qid": "5115",
+    "key": "BLHS:139",
+    "model": "REQUIRED",
+    "review": "ALTERNATIVE",
+    "changed": true,
+    "status": "hold",
+    "old_removed": false,
+    "reason": "Có dấu hiệu khác phiên bản",
+    "title": "tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính",
+    "spans": [
+      [
+        905,
+        913
+      ]
+    ]
+  },
+  {
+    "qid": "5115",
+    "key": "TTLT08-2015:1",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "external",
+    "old_removed": true,
+    "reason": "139 chỉ xuất hiện ở nhánh lừa đảo.",
+    "title": "",
+    "spans": [
+      [
+        461,
+        475
+      ],
+      [
+        931,
+        945
+      ]
+    ]
+  },
+  {
+    "qid": "1440",
+    "key": "BLHS:134",
+    "model": "ALTERNATIVE",
+    "review": "ALTERNATIVE",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Ba nhánh chưa đủ thông tin để chọn. 65 trả lời riêng về án treo.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+    "spans": [
+      [
+        1884,
+        1892
+      ]
+    ]
+  },
+  {
+    "qid": "1440",
+    "key": "BLHS:135",
+    "model": "ALTERNATIVE",
+    "review": "ALTERNATIVE",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Ba nhánh chưa đủ thông tin để chọn. 65 trả lời riêng về án treo.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong trạng thái tinh thần bị kích động mạnh",
+    "spans": [
+      [
+        1054,
+        1062
+      ]
+    ]
+  },
+  {
+    "qid": "1440",
+    "key": "BLHS:136",
+    "model": "ALTERNATIVE",
+    "review": "ALTERNATIVE",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Ba nhánh chưa đủ thông tin để chọn. 65 trả lời riêng về án treo.",
+    "title": "tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội",
+    "spans": [
+      [
+        309,
+        317
+      ]
+    ]
+  },
+  {
+    "qid": "1440",
+    "key": "BLHS:65",
+    "model": "ALTERNATIVE",
+    "review": "REQUIRED",
+    "changed": true,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Ba nhánh chưa đủ thông tin để chọn. 65 trả lời riêng về án treo.",
+    "title": "án treo",
+    "spans": [
+      [
+        2847,
+        2854
+      ]
+    ]
+  },
+  {
+    "qid": "207",
+    "key": "BLHS:125",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Giết người khi bị kích động mạnh xét 125.",
+    "title": "tội giết người trong trạng thái tinh thần bị kích động mạnh",
+    "spans": [
+      [
+        425,
+        441
+      ],
+      [
+        497,
+        505
+      ],
+      [
+        1684,
+        1700
+      ]
+    ]
+  },
+  {
+    "qid": "121",
+    "key": "BLHS:153",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "context",
+    "old_removed": true,
+    "reason": "Bắt giữ người trái luật, áp dụng 157, 153 và 377 chỉ được nhắc là ngoại lệ.",
+    "title": "tội chiếm đoạt người dưới 16 tuổi",
+    "spans": [
+      [
+        504,
+        512
+      ]
+    ]
+  },
+  {
+    "qid": "121",
+    "key": "BLHS:157",
+    "model": "REQUIRED",
+    "review": "REQUIRED",
+    "changed": false,
+    "status": "matched",
+    "old_removed": false,
+    "reason": "Bắt giữ người trái luật, áp dụng 157, 153 và 377 chỉ được nhắc là ngoại lệ.",
+    "title": "tội bắt, giữ hoặc giam người trái pháp luật",
+    "spans": [
+      [
+        244,
+        252
+      ]
+    ]
+  },
+  {
+    "qid": "121",
+    "key": "BLHS:377",
+    "model": "MENTIONED",
+    "review": "MENTIONED",
+    "changed": false,
+    "status": "context",
+    "old_removed": true,
+    "reason": "Bắt giữ người trái luật, áp dụng 157, 153 và 377 chỉ được nhắc là ngoại lệ.",
+    "title": "tội lợi dụng chức vụ, quyền hạn bắt, giữ, giam người trái pháp luật",
+    "spans": [
+      [
+        554,
+        562
+      ]
+    ]
+  }
+]

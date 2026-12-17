@@ -1,0 +1,694 @@
+{
+  "total": 5,
+  "passed": 5,
+  "rows": [
+    {
+      "case": "lower",
+      "rule": "branch_173_1",
+      "expected": {
+        "range": "TRUE",
+        "branch": "TRUE"
+      },
+      "got": {
+        "range": "TRUE",
+        "branch": "TRUE"
+      },
+      "ok": true,
+      "missing": [],
+      "trace": {
+        "op": "RULE",
+        "rule": "branch_173_1",
+        "source": {
+          "document": "BLHS",
+          "unit": "173.1",
+          "line": 1243,
+          "quote": "1.[94] Người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm:"
+        },
+        "status": "cần xác nhận",
+        "effect": "branch_match_only",
+        "when": {
+          "op": "AND",
+          "result": "TRUE",
+          "args": [
+            {
+              "op": "ATOM",
+              "pattern": "HAS_ACTOR(e, a)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "actor",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "A trộm cắp chiếc máy của B trị giá 2000000 đồng",
+                  "span": [
+                    0,
+                    47
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_OBJECT(e, x)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "asset",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếc máy",
+                  "span": [
+                    11,
+                    20
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "OWNS(b, x)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "owner",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếc máy của B",
+                  "span": [
+                    11,
+                    26
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "DISTINCT",
+              "result": "TRUE",
+              "left": "a",
+              "right": "b",
+              "assumption": "ID khác nhau trong cùng phiếu là thực thể khác nhau"
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_ACTION(e, theft)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "action",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "trộm cắp",
+                  "span": [
+                    2,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "RANGE",
+              "pattern": "asset_value(x) ∈ [2.000.000; 50.000.000) VND",
+              "evidence": [
+                {
+                  "fact": "amount",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "2000000 đồng",
+                  "span": [
+                    35,
+                    47
+                  ]
+                }
+              ],
+              "value": 2000000,
+              "result": "TRUE"
+            }
+          ]
+        },
+        "result": "TRUE"
+      }
+    },
+    {
+      "case": "upper",
+      "rule": "branch_174_1",
+      "expected": {
+        "range": "FALSE",
+        "branch": "FALSE"
+      },
+      "got": {
+        "range": "FALSE",
+        "branch": "FALSE"
+      },
+      "ok": true,
+      "missing": [],
+      "trace": {
+        "op": "RULE",
+        "rule": "branch_174_1",
+        "source": {
+          "document": "BLHS",
+          "unit": "174.1",
+          "line": 1265,
+          "quote": "1. Người nào bằng thủ đoạn gian dối chiếm đoạt tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm:"
+        },
+        "status": "cần xác nhận",
+        "effect": "branch_match_only",
+        "when": {
+          "op": "AND",
+          "result": "FALSE",
+          "args": [
+            {
+              "op": "ATOM",
+              "pattern": "HAS_ACTOR(e, a)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "actor",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "A dùng thủ đoạn gian dối chiếm đoạt tài sản là chiếc máy của B trị giá 50000000 đồng",
+                  "span": [
+                    0,
+                    84
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_OBJECT(e, x)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "asset",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếc máy",
+                  "span": [
+                    47,
+                    56
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "OWNS(b, x)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "owner",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếc máy của B",
+                  "span": [
+                    47,
+                    62
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "DISTINCT",
+              "result": "TRUE",
+              "left": "a",
+              "right": "b",
+              "assumption": "ID khác nhau trong cùng phiếu là thực thể khác nhau"
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_ACTION(e, take)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "action",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếm đoạt tài sản",
+                  "span": [
+                    25,
+                    43
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_METHOD(e, deceit)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "method",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "dùng thủ đoạn gian dối",
+                  "span": [
+                    2,
+                    24
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "RANGE",
+              "pattern": "asset_value(x) ∈ [2.000.000; 50.000.000) VND",
+              "evidence": [
+                {
+                  "fact": "amount",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "50000000 đồng",
+                  "span": [
+                    71,
+                    84
+                  ]
+                }
+              ],
+              "value": 50000000,
+              "result": "FALSE"
+            }
+          ]
+        },
+        "result": "FALSE"
+      }
+    },
+    {
+      "case": "negative",
+      "rule": "branch_174_1",
+      "expected": {
+        "range": "TRUE",
+        "branch": "FALSE"
+      },
+      "got": {
+        "range": "TRUE",
+        "branch": "FALSE"
+      },
+      "ok": true,
+      "missing": [],
+      "trace": {
+        "op": "RULE",
+        "rule": "branch_174_1",
+        "source": {
+          "document": "BLHS",
+          "unit": "174.1",
+          "line": 1265,
+          "quote": "1. Người nào bằng thủ đoạn gian dối chiếm đoạt tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm:"
+        },
+        "status": "cần xác nhận",
+        "effect": "branch_match_only",
+        "when": {
+          "op": "AND",
+          "result": "FALSE",
+          "args": [
+            {
+              "op": "ATOM",
+              "pattern": "HAS_ACTOR(e, a)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "actor",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "A chiếm đoạt tài sản là chiếc máy của B trị giá 3000000 đồng",
+                  "span": [
+                    0,
+                    60
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_OBJECT(e, x)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "asset",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếc máy",
+                  "span": [
+                    24,
+                    33
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "OWNS(b, x)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "owner",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếc máy của B",
+                  "span": [
+                    24,
+                    39
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "DISTINCT",
+              "result": "TRUE",
+              "left": "a",
+              "right": "b",
+              "assumption": "ID khác nhau trong cùng phiếu là thực thể khác nhau"
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_ACTION(e, take)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "action",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếm đoạt tài sản",
+                  "span": [
+                    2,
+                    20
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_METHOD(e, deceit)",
+              "result": "FALSE",
+              "evidence": [
+                {
+                  "fact": "method",
+                  "truth": "FALSE",
+                  "origin": "stated",
+                  "quote": "không dùng thủ đoạn gian dối",
+                  "span": [
+                    64,
+                    92
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "RANGE",
+              "pattern": "asset_value(x) ∈ [2.000.000; 50.000.000) VND",
+              "evidence": [
+                {
+                  "fact": "amount",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "3000000 đồng",
+                  "span": [
+                    48,
+                    60
+                  ]
+                }
+              ],
+              "value": 3000000,
+              "result": "TRUE"
+            }
+          ]
+        },
+        "result": "FALSE"
+      }
+    },
+    {
+      "case": "unknown",
+      "rule": "branch_173_1",
+      "expected": {
+        "range": "UNKNOWN",
+        "branch": "UNKNOWN"
+      },
+      "got": {
+        "range": "UNKNOWN",
+        "branch": "UNKNOWN"
+      },
+      "ok": true,
+      "missing": [
+        {
+          "pattern": "HAS_ACTION(e, theft)",
+          "gap": "Từ lấy chưa đủ để gắn nhãn hành vi.",
+          "fact": "action",
+          "ask": "Cần làm rõ cách lấy và mục đích nào?"
+        },
+        {
+          "pattern": "asset_value(x) ∈ [2.000.000; 50.000.000) VND",
+          "gap": "Chưa rõ giá trị",
+          "fact": "amount",
+          "ask": "Chiếc máy có giá trị bao nhiêu tại thời điểm xảy ra sự việc?"
+        }
+      ],
+      "trace": {
+        "op": "RULE",
+        "rule": "branch_173_1",
+        "source": {
+          "document": "BLHS",
+          "unit": "173.1",
+          "line": 1243,
+          "quote": "1.[94] Người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm:"
+        },
+        "status": "cần xác nhận",
+        "effect": "branch_match_only",
+        "when": {
+          "op": "AND",
+          "result": "UNKNOWN",
+          "args": [
+            {
+              "op": "ATOM",
+              "pattern": "HAS_ACTOR(e, a)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "actor",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "A lấy chiếc máy của B",
+                  "span": [
+                    0,
+                    21
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_OBJECT(e, x)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "asset",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếc máy",
+                  "span": [
+                    6,
+                    15
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "OWNS(b, x)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "owner",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếc máy của B",
+                  "span": [
+                    6,
+                    21
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "DISTINCT",
+              "result": "TRUE",
+              "left": "a",
+              "right": "b",
+              "assumption": "ID khác nhau trong cùng phiếu là thực thể khác nhau"
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_ACTION(e, theft)",
+              "result": "UNKNOWN",
+              "evidence": [
+                {
+                  "fact": "action",
+                  "truth": "UNKNOWN",
+                  "origin": "assessment",
+                  "quote": "lấy",
+                  "span": [
+                    2,
+                    5
+                  ],
+                  "reason": "Từ lấy chưa đủ để gắn nhãn hành vi.",
+                  "ask": "Cần làm rõ cách lấy và mục đích nào?"
+                }
+              ]
+            },
+            {
+              "op": "RANGE",
+              "pattern": "asset_value(x) ∈ [2.000.000; 50.000.000) VND",
+              "evidence": [
+                {
+                  "fact": "amount",
+                  "truth": "UNKNOWN",
+                  "origin": "missing",
+                  "ask": "Chiếc máy có giá trị bao nhiêu tại thời điểm xảy ra sự việc?"
+                }
+              ],
+              "value": null,
+              "result": "UNKNOWN",
+              "gap": "Chưa rõ giá trị"
+            }
+          ]
+        },
+        "result": "UNKNOWN"
+      }
+    },
+    {
+      "case": "lower",
+      "rule": "branch_174_1",
+      "expected": {
+        "range": "TRUE",
+        "branch": "UNKNOWN"
+      },
+      "got": {
+        "range": "TRUE",
+        "branch": "UNKNOWN"
+      },
+      "ok": true,
+      "missing": [
+        {
+          "pattern": "HAS_ACTION(e, take)",
+          "gap": "Không có dữ kiện",
+          "fact": null,
+          "ask": "Cần làm rõ HAS_ACTION(e, take)"
+        },
+        {
+          "pattern": "HAS_METHOD(e, deceit)",
+          "gap": "Không có dữ kiện",
+          "fact": null,
+          "ask": "Cần làm rõ HAS_METHOD(e, deceit)"
+        }
+      ],
+      "trace": {
+        "op": "RULE",
+        "rule": "branch_174_1",
+        "source": {
+          "document": "BLHS",
+          "unit": "174.1",
+          "line": 1265,
+          "quote": "1. Người nào bằng thủ đoạn gian dối chiếm đoạt tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm:"
+        },
+        "status": "cần xác nhận",
+        "effect": "branch_match_only",
+        "when": {
+          "op": "AND",
+          "result": "UNKNOWN",
+          "args": [
+            {
+              "op": "ATOM",
+              "pattern": "HAS_ACTOR(e, a)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "actor",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "A trộm cắp chiếc máy của B trị giá 2000000 đồng",
+                  "span": [
+                    0,
+                    47
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_OBJECT(e, x)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "asset",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếc máy",
+                  "span": [
+                    11,
+                    20
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "ATOM",
+              "pattern": "OWNS(b, x)",
+              "result": "TRUE",
+              "evidence": [
+                {
+                  "fact": "owner",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "chiếc máy của B",
+                  "span": [
+                    11,
+                    26
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "DISTINCT",
+              "result": "TRUE",
+              "left": "a",
+              "right": "b",
+              "assumption": "ID khác nhau trong cùng phiếu là thực thể khác nhau"
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_ACTION(e, take)",
+              "result": "UNKNOWN",
+              "evidence": [],
+              "gap": "Không có dữ kiện",
+              "ask": "Cần làm rõ HAS_ACTION(e, take)"
+            },
+            {
+              "op": "ATOM",
+              "pattern": "HAS_METHOD(e, deceit)",
+              "result": "UNKNOWN",
+              "evidence": [],
+              "gap": "Không có dữ kiện",
+              "ask": "Cần làm rõ HAS_METHOD(e, deceit)"
+            },
+            {
+              "op": "RANGE",
+              "pattern": "asset_value(x) ∈ [2.000.000; 50.000.000) VND",
+              "evidence": [
+                {
+                  "fact": "amount",
+                  "truth": "TRUE",
+                  "origin": "stated",
+                  "quote": "2000000 đồng",
+                  "span": [
+                    35,
+                    47
+                  ]
+                }
+              ],
+              "value": 2000000,
+              "result": "TRUE"
+            }
+          ]
+        },
+        "result": "UNKNOWN"
+      }
+    }
+  ]
+}

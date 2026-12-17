@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4-1-flash",
+  "usage": {
+    "completion_tokens": 4000,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4000
+    },
+    "prompt_tokens": 2438,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 6438
+  },
+  "sha": "08319000c509fe9a534c96e3f0ecebbcf8b84e6cb97060b923722c2a3e3a6390",
+  "content": ""
+}
