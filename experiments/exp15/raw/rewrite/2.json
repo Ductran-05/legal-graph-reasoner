@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 8.6,
+  "prompt_sha256": "48815eb10ab59446d17ef2552e4b8f21448c85a73c3c3cadd50707904b2a5e69",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1577,
+    "total_tokens": 1579,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1969
+  },
+  "content": "```json\n{\n  \"12262\": [\"tai nạn giao thương\", \"chết người\", \"thương tích\", \"ngăn chặn tác hại\", \"làm giảm bớt tác hại\", \"tình tiết giảm nhẹ\", \"trách nhiệm hình sự\", \"cấp cứu\"],\n  \"12167\": [\"trộm cắp tài sản\", \"hành vi lặp lại\", \"giá trị tài sản\", \"tổng cộng\", \"nhiều lần\"],\n  \"12160\": [\"tình tiết giảm nhẹ\", \"người bị hại\", \"đại diện hợp pháp\", \"tổn hại sức khỏe\", \"thiệt hại tài sản\", \"nhân thân bị cáo\", \"lao động chính\"],\n  \"12083\": [\"đòi tiền\", \"hành vi cưỡng bức\", \"hành vi quấy rối\", \"xúc phạm danh dự\", \"hành vi đe dọa\"],\n  \"12077\": [\"chiếm đoạt tài sản\", \"lạm dụng thẩm quyền\", \"tham ô\", \"nhân viên\", \"tài sản công ty\"],\n  \"11902\": [\"lừa đảo\", \"chiếm đoạt tài sản\", \"việc nhẹ lương cao\", \"tuyển dụng\", \"hành vi lừa\"],\n  \"11896\": [\"chiếm đoạt tài sản\", \"tham ô\", \"lạm dụng thẩm quyền\", \"tiền ủng hộ\", \"tổ chức xã hội\", \"từ thiện\"],\n  \"10465\": [\"cố ý gây thương tích\", \"án treo\", \"giết người\", \"giết người cố ý\", \"vi phạm điều kiện hưởng án treo\", \"tử hình\"]\n}\n```"
+}

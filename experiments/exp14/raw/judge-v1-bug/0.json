@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 12.2,
+  "prompt_sha256": "7b57f31d1e2ea536a054963962762aee75b469d6039f2ea2b8bfb5f3d03e5846",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2517,
+    "total_tokens": 2519,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 5073
+  },
+  "content": "```json\n{\n  \"1\": \"DIFFERENT\",\n  \"2\": \"SAME\",\n  \"3\": \"DIFFERENT\",\n  \"4\": \"SAME\",\n  \"5\": \"SAME\",\n  \"6\": \"SAME\",\n  \"7\": \"DIFFERENT\",\n  \"8\": \"SAME\",\n  \"9\": \"DIFFERENT\",\n  \"10\": \"DIFFERENT\",\n  \"11\": \"DIFFERENT\",\n  \"12\": \"SAME\",\n  \"13\": \"DIFFERENT\",\n  \"14\": \"DIFFERENT\",\n  \"15\": \"DIFFERENT\",\n  \"16\": \"DIFFERENT\",\n  \"17\": \"SAME\",\n  \"18\": \"DIFFERENT\",\n  \"19\": \"DIFFERENT\",\n  \"20\": \"DIFFERENT\",\n  \"21\": \"DIFFERENT\",\n  \"22\": \"DIFFERENT\",\n  \"23\": \"SAME\"\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 6.7,
+  "prompt_sha256": "643618424c0cc2e97c209b18c9a95ef4de6d7aa3e6bfe741bc9054f6088f4f8c",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1394,
+    "total_tokens": 1396,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 989
+  },
+  "content": "```json\n{\n  \"S03\": [\"trộm cắp tài sản\", \"giật cướp\", \"độ tuổi 15\", \"trẻ em\", \"hành vi phạm tội\", \"trốn chốn\"],\n  \"S04\": [\"lừa dối\", \"giả mạo giấy tờ\", \"chiếm đoạt tài sản\", \"tự nguyện bồi thường\", \"tình tiết giảm nhẹ\"],\n  \"S05\": [\"chiếm đoạt tài sản\", \"mượn rồi không trả\", \"trốn chốn\", \"đồng phạm\", \"vai trò đồng phạm\"],\n  \"S06\": [\"bắt giữ trái phép\", \"đòi tiền chuộc\", \"con tin\", \"tái phạm\", \"tình tiết tăng nặng\"],\n  \"S07\": [\"cướp\", \"đe dọa\", \"cưỡng bức\", \"bắt buộc giao tài sản\", \"mức độ nghiêm trọng\"],\n  \"S08\": [\"xóa án tích\", \"xóa hình sự\", \"bản án\", \"quyết định của tòa\", \"nguyên tắc chung\"],\n  \"S09\": [\"cướp\", \"bạo lực\", \"lấy tài sản\", \"xúi giục\", \"đồng phạm\", \"vai trò thực hiện\"],\n  \"S10\": [\"cướp\", \"giật tài sản\", \"hành vi ngang nhiên\", \"tự thú\", \"tình tiết giảm nhẹ\"]\n}\n```"
+}

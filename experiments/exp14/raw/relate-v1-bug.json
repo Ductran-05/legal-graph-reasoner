@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 15.9,
+  "prompt_sha256": "3f5466b596cf3658387702f82ba9c5fe096d2406b4f1fb15a652974dba4772a3",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2472,
+    "total_tokens": 2474,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 7249
+  },
+  "content": "```json\n[\n  {\"source\": \"Xd98d5fe5\", \"target\": \"Xbaa4a2f7\"},\n  {\"source\": \"X35a27e14\", \"target\": \"Xbaa4a2f7\"},\n  {\"source\": \"Xabeb6959\", \"target\": \"Xfb26f23a\"},\n  {\"source\": \"X75bff842\", \"target\": \"Xfb26f23a\"},\n  {\"source\": \"X22ae0656\", \"target\": \"Xabeb6959\"},\n  {\"source\": \"Xafe270ef\", \"target\": \"Xabeb6959\"},\n  {\"source\": \"X0c3b49b3\", \"target\": \"Xfb26f23a\"},\n  {\"source\": \"Xc47193fb\", \"target\": \"Xfb26f23a\"},\n  {\"source\": \"X68bd6282\", \"target\": \"Xfb26f23a\"},\n  {\"source\": \"X51d45ee9\", \"target\": \"Xfb26f23a\"},\n  {\"source\": \"Xa5288d1a\", \"target\": \"X51d45ee9\"},\n  {\"source\": \"X427db8ac\", \"target\": \"X68bd6282\"},\n  {\"source\": \"X2495db26\", \"target\": \"Xc47193fb\"},\n  {\"source\": \"Xa03e90c7\", \"target\": \"X68bd6282\"},\n  {\"source\": \"X887ffa75\", \"target\": \"X68bd6282\"},\n  {\"source\": \"Xa9b86b95\", \"target\": \"Xbd76d0b6\"},\n  {\"source\": \"Xd7080635\", \"target\": \"Xbd76d0b6\"},\n  {\"source\": \"Xeee83fb9\", \"target\": \"Xbd76d0b6\"},\n  {\"source\": \"X8305c2d9\", \"target\": \"Xbd76d0b6\"},\n  {\"source\": \"Xfb7faf40\", \"target\": \"Xa05f40dd\"},\n  {\"source\": \"X0530540d\", \"target\": \"Xc70af673\"},\n  {\"source\": \"X84eae8cf\", \"target\": \"X0b20a404\"},\n  {\"source\": \"X0b20a404\", \"target\": \"X95a8dc86\"},\n  {\"source\": \"X8853ba9b\", \"target\": \"Xa10924ba\"},\n  {\"source\": \"Xe61ad890\", \"target\": \"X8853ba9b\"},\n  {\"source\": \"X2ba9c482\", \"target\": \"Xd8776e29\"},\n  {\"source\": \"X85e61ea1\", \"target\": \"Xd8776e29\"},\n  {\"source\": \"Xc05a13ce\", \"target\": \"Xd8776e29\"},\n  {\"source\": \"X2607e3af\", \"target\": \"X2607e3af\"},\n  {\"source\": \"X1e596794\", \"target\": \"X2607e3af\"},\n  {\"source\": \"Xc2c2877c\", \"target\": \"Xd8776e29\"},\n  {\"source\": \"Xc81c1138\", \"target\": \"X516b39d7\"},\n  {\"source\": \"Xa6caff5e\", \"target\": \"X516b39d7\"},\n  {\"source\": \"Xc3ee8bba\", \"target\": \"Xe000e044\"},\n  {\"source\": \"X11f285e4\", \"target\": \"Xfdcdfa1a\"},\n  {\"source\": \"X90e51efa\", \"target\": \"Xfdcdfa1a\"},\n  {\"source\": \"X28fb7d44\", \"target\": \"X0d700ed9\"},\n  {\"source\": \"X73842dcb\", \"target\": \"X0d700ed9\"},\n  {\"source\": \"X8071f636\", \"target\": \"Xdbe64e53\"},\n  {\"source\": \"X4c9a7a58\", \"target\": \"X0757ef52\"}\n]\n```"
+}

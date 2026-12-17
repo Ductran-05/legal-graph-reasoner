@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 22.2,
+  "prompt_sha256": "dc8a5825acce53e33dccf9ddc54959f923a88c5758c76b56309089b2a73c61ac",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 4622,
+    "total_tokens": 4624,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2086
+  },
+  "content": "```json\n{\n  \"12\": [],\n  \"12.1\": [\n    {\n      \"span\": \"từ đủ 16 tuổi trở lên\",\n      \"type\": \"STATE\",\n      \"rel\": \"REQUIRES\",\n      \"aliases\": [\"đủ 16 tuổi\", \"từ 16 tuổi\"]\n    },\n    {\n      \"span\": \"chịu trách nhiệm hình sự\",\n      \"type\": \"LEGAL_CONCEPT\",\n      \"rel\": \"DEFINED_IN\",\n      \"aliases\": [\"bị truy cứu hình sự\", \"phải chịu xử phạt hình sự\"]\n    }\n  ],\n  \"12.2\": [\n    {\n      \"span\": \"từ đủ 14 tuổi đến dưới 16 tuổi\",\n      \"type\": \"STATE\",\n      \"rel\": \"REQUIRES\",\n      \"aliases\": [\"tuổi từ 14 đến 16\", \"14 đến 16 tuổi\"]\n    },\n    {\n      \"span\": \"chịu trách nhiệm hình sự\",\n      \"type\": \"LEGAL_CONCEPT\",\n      \"rel\": \"MENTIONS\",\n      \"aliases\": []\n    },\n    {\n      \"span\": \"tội phạm rất nghiêm trọng\",\n      \"type\": \"CATEGORY\",\n      \"rel\": \"REQUIRES\",\n      \"aliases\": [\"tội rất nặng\"]\n    },\n    {\n      \"span\": \"tội phạm đặc biệt nghiêm trọng\",\n      \"type\": \"CATEGORY\",\n      \"rel\": \"REQUIRES\",\n      \"aliases\": [\"tội đặc biệt nặng\"]\n    }\n  ]\n}\n```"
+}

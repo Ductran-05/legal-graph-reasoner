@@ -1,0 +1,310 @@
+{
+  "full": {
+    "nodes": 137,
+    "links": 39,
+    "dropped": [
+      [
+        "alias_collision",
+        "Xfb26f23a",
+        "chiếm đọat"
+      ],
+      [
+        "generic_term",
+        "Xb10bb19a",
+        "phạt tù"
+      ],
+      [
+        "generic_alias",
+        "Xb10bb19a",
+        "giam"
+      ],
+      [
+        "alias_collision",
+        "Xfb7faf40",
+        "phạm tội có tổ chức"
+      ],
+      [
+        "alias_collision",
+        "Xfb7faf40",
+        "tổ chức để phạm tội"
+      ],
+      [
+        "alias_collision",
+        "Xfb7faf40",
+        "tội phạm có tổ chức"
+      ],
+      [
+        "generic_term",
+        "X2909f040",
+        "gây thương tích"
+      ],
+      [
+        "generic_term",
+        "X1538dec6",
+        "gây tổn hại cho sức khỏe"
+      ],
+      [
+        "alias_collision",
+        "X0b20a404",
+        "phạm tội lần hai"
+      ],
+      [
+        "alias_collision",
+        "X0b20a404",
+        "phạm tội lặp lại"
+      ],
+      [
+        "alias_collision",
+        "X0b20a404",
+        "tái phạm"
+      ],
+      [
+        "generic_term",
+        "C0015",
+        "phạt tiền"
+      ],
+      [
+        "alias_collision",
+        "X141ba7ae",
+        "quản chế"
+      ],
+      [
+        "alias_collision",
+        "Xa05f40dd",
+        "tổ chức để phạm tội"
+      ],
+      [
+        "alias_collision",
+        "Xa05f40dd",
+        "tội phạm có tổ chức"
+      ],
+      [
+        "alias_collision",
+        "X46e2d413",
+        "tình trạng khẩn cấp"
+      ],
+      [
+        "alias_collision",
+        "X01bb45ef",
+        "bỏ trốn"
+      ],
+      [
+        "alias_collision",
+        "Xb0de9f6c",
+        "tái phạm"
+      ],
+      [
+        "alias_collision",
+        "Xc47193fb",
+        "chiếm đọat"
+      ],
+      [
+        "alias_collision",
+        "X84eae8cf",
+        "phạm tội lần hai"
+      ],
+      [
+        "alias_collision",
+        "X84eae8cf",
+        "phạm tội lặp lại"
+      ],
+      [
+        "alias_collision",
+        "X0d700ed9",
+        "xóa án tích"
+      ],
+      [
+        "alias_collision",
+        "Xf0b98448",
+        "án treo"
+      ],
+      [
+        "alias_collision",
+        "Xd5f4289a",
+        "án treo"
+      ]
+    ]
+  },
+  "nomerge": {
+    "nodes": 145,
+    "links": 39,
+    "dropped": [
+      [
+        "alias_collision",
+        "Xfb26f23a",
+        "chiếm đọat"
+      ],
+      [
+        "generic_term",
+        "Xb10bb19a",
+        "phạt tù"
+      ],
+      [
+        "generic_alias",
+        "Xb10bb19a",
+        "giam"
+      ],
+      [
+        "alias_collision",
+        "Xfb7faf40",
+        "phạm tội có tổ chức"
+      ],
+      [
+        "alias_collision",
+        "Xfb7faf40",
+        "tổ chức để phạm tội"
+      ],
+      [
+        "alias_collision",
+        "Xfb7faf40",
+        "tội phạm có tổ chức"
+      ],
+      [
+        "generic_term",
+        "X2909f040",
+        "gây thương tích"
+      ],
+      [
+        "generic_term",
+        "X1538dec6",
+        "gây tổn hại cho sức khỏe"
+      ],
+      [
+        "alias_collision",
+        "X0b20a404",
+        "phạm tội lần hai"
+      ],
+      [
+        "alias_collision",
+        "X0b20a404",
+        "phạm tội lặp lại"
+      ],
+      [
+        "alias_collision",
+        "X0b20a404",
+        "tái phạm"
+      ],
+      [
+        "generic_term",
+        "C0015",
+        "phạt tiền"
+      ],
+      [
+        "alias_collision",
+        "X141ba7ae",
+        "quản chế"
+      ],
+      [
+        "alias_collision",
+        "Xa05f40dd",
+        "tổ chức để phạm tội"
+      ],
+      [
+        "alias_collision",
+        "Xa05f40dd",
+        "tội phạm có tổ chức"
+      ],
+      [
+        "alias_collision",
+        "X46e2d413",
+        "tình trạng khẩn cấp"
+      ],
+      [
+        "alias_collision",
+        "X01bb45ef",
+        "bỏ trốn"
+      ],
+      [
+        "alias_collision",
+        "Xb0de9f6c",
+        "tái phạm"
+      ],
+      [
+        "alias_collision",
+        "X11f285e4",
+        "có tiền án"
+      ],
+      [
+        "alias_collision",
+        "X11f285e4",
+        "từng bị kết án"
+      ],
+      [
+        "alias_collision",
+        "X1588db33",
+        "trộm cắp tài sản"
+      ],
+      [
+        "alias_collision",
+        "Xc47193fb",
+        "chiếm đọat"
+      ],
+      [
+        "alias_collision",
+        "Xc76afb42",
+        "có tiền án"
+      ],
+      [
+        "alias_collision",
+        "Xc76afb42",
+        "từng bị kết án"
+      ],
+      [
+        "alias_collision",
+        "X629791f0",
+        "thủ đọan xảo quyệt"
+      ],
+      [
+        "alias_collision",
+        "X84eae8cf",
+        "phạm tội lần hai"
+      ],
+      [
+        "alias_collision",
+        "X84eae8cf",
+        "phạm tội lặp lại"
+      ],
+      [
+        "alias_collision",
+        "X0d700ed9",
+        "xóa án tích"
+      ],
+      [
+        "alias_collision",
+        "Xf0b98448",
+        "án treo"
+      ],
+      [
+        "alias_collision",
+        "Xd5f4289a",
+        "án treo"
+      ]
+    ]
+  },
+  "nohints": {
+    "nodes": 133,
+    "links": 39,
+    "dropped": [
+      [
+        "generic_term",
+        "Xb10bb19a",
+        "phạt tù"
+      ],
+      [
+        "generic_term",
+        "X2909f040",
+        "gây thương tích"
+      ],
+      [
+        "generic_term",
+        "X1538dec6",
+        "gây tổn hại cho sức khỏe"
+      ],
+      [
+        "generic_term",
+        "C0015",
+        "phạt tiền"
+      ]
+    ]
+  }
+}

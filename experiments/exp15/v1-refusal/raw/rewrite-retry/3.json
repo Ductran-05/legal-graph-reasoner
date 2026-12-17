@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 8.1,
+  "prompt_sha256": "9b4c20414b2c4e8bf42f0a9c5a6bd701a7480be9d2e5d88a37d52426c957b764",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 956,
+    "total_tokens": 958,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2362
+  },
+  "content": "```json\n{\n  \"9906\": [\"đánh bạc\", \"xóa án tích\", \"chấp hành hình phạt\", \"tiền án phí\", \"phiếu lý lịch tư pháp\", \"thủ tục xóa án tích\"],\n  \"8081\": [\"đồng phạm\", \"trách nhiệm hình sự\", \"giới thiệu tội phạm\", \"hành vi giúp sức\", \"cấu kết\"],\n  \"8017\": [\"đồng phạm\", \"lừa đảo chiếm đoạt tài sản\", \"đặc biệt tính\", \"giao dịch ngân hàng\", \"cung cấp phương tiện\"],\n  \"7111\": [\"cướp tài sản\", \"dùng vũ khí\", \"uy hiếp\", \"bắt đầu thực hiện tội phạm\", \"tội phạm sơ khởi\"],\n  \"7108\": [\"cướp tài sản\", \"dùng hung khí\", \"đe dọa\", \"chiếm đoạt tài sản\", \"trách nhiệm hình sự\"],\n  \"7080\": [\"giết người\", \"trầm cảm sau sinh\", \"tình tiết giảm nhẹ\", \"đồng phạm\", \"che giấu tội phạm\"],\n  \"6703\": [\"giả chữ ký\", \"lừa dối\", \"vay tiền bằng giả mạo\", \"xâm phạm quyền sở hữu\", \"làm giả tài liệu\"],\n  \"6503\": [\"làm giả chứng thư\", \"lừa đảo\", \"giả mạo tài liệu\", \"hành vi phạm tội\", \"thiệt hại kinh tế\"]\n}\n```"
+}

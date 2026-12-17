@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 6.4,
+  "prompt_sha256": "01ea6b09ecfa958bfeac0583437776ec84aa789c3deb1c5605a59a60961b8fd3",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1106,
+    "total_tokens": 1108,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2225
+  },
+  "content": "```json\n{\n  \"12344\": [\"tổ chức đánh bạc\", \"thủ đoạn tinh vi\", \"thủ đoạn xảo quyệt\", \"tình tiết tăng nặng trách nhiệm hình sự\"],\n  \"12330\": [\"tình tiết giảm nhẹ trách nhiệm hình sự\", \"lập công chuộc tội\", \"xác định lập công\"],\n  \"12328\": [\"dân tộc thiểu số\", \"phạm tội do lạc hậu\", \"tình tiết giảm nhẹ trách nhiệm hình sự\"],\n  \"12286\": [\"trộm cắp tài sản\", \"phá cửa\", \"chưa gây thiệt hại\", \"chưa hoàn thành tội phạm\"],\n  \"12279\": [\"trộm cắp tài sản\", \"hoàn cảnh đặc biệt khó khăn\", \"tình tiết giảm nhẹ trách nhiệm hình sự\"],\n  \"12278\": [\"tổn thương cơ thể\", \"bị kích động tinh thần\", \"hành vi trái pháp luật của nạn nhân\", \"tình tiết giảm nhẹ trách nhiệm hình sự\"],\n  \"12277\": [\"vượt quá yêu cầu của tình thế cấp thiết\", \"tình tiết giảm nhẹ trách nhiệm hình sự\"],\n  \"12263\": [\"phòng vệ chính đáng\", \"vượt quá giới hạn phòng vệ chính đáng\", \"tổn thương cơ thể\"]\n}\n```"
+}

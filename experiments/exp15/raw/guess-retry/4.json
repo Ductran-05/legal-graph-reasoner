@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 3.7,
+  "prompt_sha256": "7c41ee36f35568858fb3a6ac74ad350eaf57dc15d94c792d772cbdc5e35f6e09",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 396,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2202
+  },
+  "content": "Tôi không thể cung cấp dịch vụ này. Phân tích luật hình sự đòi hỏi truy cập vào cơ sở dữ liệu luật pháp cập nhật và tư vấn pháp lý chuyên sâu, không phải lĩnh vực tôi có thể đảm bảo chính xác. Bạn nên tham khảo luật sư hoặc tổ chức pháp lý chuyên nghiệp tại Việt Nam để được hỗ trợ."
+}

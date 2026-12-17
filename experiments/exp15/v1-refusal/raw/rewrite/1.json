@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 8.1,
+  "prompt_sha256": "a569caac2aebc1a145dbab4196a13736daa4885553acbb015735b51790366edc",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1592,
+    "total_tokens": 1594,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2212
+  },
+  "content": "```json\n{\n  \"12344\": [\"tổ chức đánh bạc\", \"thủ đoạn tinh vi\", \"thủ đoạn xảo quyệt\", \"tình tiết tăng nặng trách nhiệm hình sự\", \"khởi tố bị can\"],\n  \"12330\": [\"tình tiết giảm nhẹ trách nhiệm hình sự\", \"lập công chuộc tội\", \"xác định lập công\"],\n  \"12328\": [\"dân tộc thiểu số\", \"phạm tội do lạc hậu\", \"tình tiết giảm nhẹ trách nhiệm hình sự\", \"điều kiện học hành\"],\n  \"12286\": [\"trộm cắp\", \"phá cửa nhà\", \"chưa gây thiệt hại\", \"ngăn chặn bắt giữ\"],\n  \"12279\": [\"trộm cắp tài sản\", \"tình tiết giảm nhẹ trách nhiệm hình sự\", \"hoàn cảnh đặc biệt khó khăn\", \"không do mình tự gây ra\"],\n  \"12278\": [\"gây thương tích\", \"tổn thương cơ thể\", \"tình tiết giảm nhẹ trách nhiệm hình sự\", \"bị kích động tinh thần\", \"hành vi trái pháp luật của nạn nhân\"],\n  \"12277\": [\"vượt quá yêu cầu của tình thế cấp thiết\", \"tình tiết giảm nhẹ trách nhiệm hình sự\", \"tình thế cấp thiết\"],\n  \"12263\": [\"phòng vệ chính đáng\", \"vượt quá giới hạn phòng vệ chính đáng\", \"tổn thương cơ thể\", \"phạm tội\", \"khởi tố bị can\"]\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 8.7,
+  "prompt_sha256": "a42692bba213456e58e8d4d3c25e93e2583efbf6b4d68bd32856fb687a6c0c3b",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1487,
+    "total_tokens": 1489,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2523
+  },
+  "content": "```json\n{\n  \"5108\": [\"chiếm đoạt tài sản\", \"lạm dụng chức vụ\", \"thủ quỹ\", \"không trả lại tiền\", \"tiền của công ty\", \"hành vi phạm tội\", \"nhân viên\", \"công ty\"],\n  \"5106\": [\"hiếp dâm\", \"độ tuổi chịu trách nhiệm hình sự\", \"14 tuổi\", \"giao cấu với vị thành niên\", \"không thể chống cự\", \"19 tuổi\"],\n  \"3697\": [\"lừa đảo\", \"chiếm đoạt tài sản\", \"không trả xe\", \"hợp đồng thuê\", \"vượt quá hạn\"],\n  \"1298\": [],\n  \"727\": [\"lừa đảo\", \"chiếm đoạt tài sản\", \"hợp đồng qua mạng\", \"chuyển tiền trước\", \"không gửi hàng\", \"từ chối thực hiện\"],\n  \"138\": [\"trộm cắp\", \"trả lại tiền\", \"tình tiết giảm nhẹ\", \"nhân nhượng\", \"được bảo lãnh\"],\n  \"S01\": [\"lấy xe trái phép\", \"đồng phạm\", \"phân công hành vi\", \"hỗ trợ gián tiếp\", \"người giúp sức\"],\n  \"S02\": [\"trộm cắp\", \"tái phạm\", \"chưa xóa án tích\", \"tình tiết tăng nặng\", \"từng bị kết án\"]\n}\n```"
+}

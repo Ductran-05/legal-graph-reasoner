@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 9.8,
+  "prompt_sha256": "a27290891c505db836407aa0a729c287de8e0d5f60b1c8002e9ce1aad9882554",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2461,
+    "total_tokens": 2463,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2160
+  },
+  "content": "```json\n{\n  \"53\": [\n    {\n      \"span\": \"Tái phạm\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\",\n      \"aliases\": [\"phạm tội lặp lại\", \"phạm tội lần hai\"]\n    },\n    {\n      \"span\": \"Tái phạm nguy hiểm\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\",\n      \"aliases\": [\"tái phạm nặng\"]\n    }\n  ],\n  \"53.1\": [\n    {\n      \"span\": \"Tái phạm\",\n      \"type\": \"ACTION\",\n      \"rel\": \"DEFINED_IN\",\n      \"aliases\": [\"phạm tội lặp lại\"]\n    },\n    {\n      \"span\": \"đã bị kết án\",\n      \"type\": \"STATE\",\n      \"rel\": \"REQUIRES\",\n      \"aliases\": [\"có tiền án\", \"bị xét xử trước đây\"]\n    },\n    {\n      \"span\": \"chưa được xóa án tích\",\n      \"type\": \"STATE\",\n      \"rel\": \"REQUIRES\",\n      \"aliases\": [\"tiền án chưa được xóa\", \"vẫn chưa xóa tiền án\"]\n    },\n    {\n      \"span\": \"hành vi phạm tội do cố ý\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\",\n      \"aliases\": [\"phạm tội có chủ ý\", \"phạm tội cố ý\"]\n    },\n    {\n      \"span\": \"tội phạm rất nghiêm trọng\",\n      \"type\": \"CATEGORY\",\n      \"rel\": \"MENTIONS\",\n      \"aliases\": []\n    },\n    {\n      \"span\": \"tội phạm đặc biệt nghiêm trọng\",\n      \"type\": \"CATEGORY\",\n      \"rel\": \"MENTIONS\",\n      \"aliases\": []\n    }\n  ],\n  \"53.2\": [],\n  \"53.2.a\": [\n    {\n      \"span\": \"đã bị kết án\",\n      \"type\": \"STATE\",\n      \"rel\": \"REQUIRES\",\n      \"aliases\": [\"có tiền án\", \"bị xét xử trước đây\"]\n    },\n    {\n      \"span\": \"tội phạm rất nghiêm trọng\",\n      \"type\": \"CATEGORY\",\n      \"rel\": \"MENTIONS\",\n      \"aliases\": []\n    },\n    {\n      \"span\": \"tội phạm đặc biệt nghiêm trọng\",\n      \"type\": \"CATEGORY\",\n      \"rel\": \"MENTIONS\",\n      \"aliases\": []\n    },\n    {\n      \"span\": \"do cố ý\",\n      \"type\": \"MENTAL_STATE\",\n      \"rel\": \"MENTIONS\",\n      \"aliases\": [\"có chủ ý\", \"cố tình\"]\n    },\n    {\n      \"span\": \"chưa được xóa án tích\",\n      \"type\": \"STATE\",\n      \"rel\": \"REQUIRES\",\n      \"aliases\": [\"tiền án chưa được xóa\"]\n    }\n  ],\n  \"53.2.b\": [\n    {\n      \"span\": \"đã tái phạm\",\n      \"type\": \"STATE\",\n      \"rel\": \"REQUIRES\",\n      \"aliases\": [\"đã phạm tội lặp lại\"]\n    },\n    {\n      \"span\": \"chưa được xóa án tích\",\n      \"type\": \"STATE\",\n      \"rel\": \"REQUIRES\",\n      \"aliases\": [\"tiền án chưa xóa\"]\n    },\n    {\n      \"span\": \"hành vi phạm tội do cố ý\",\n      \"type\": \"ACTION\",\n      \"rel\": \"MENTIONS\",\n      \"aliases\": [\"phạm tội có chủ ý\"]\n    }\n  ]\n}\n```"
+}

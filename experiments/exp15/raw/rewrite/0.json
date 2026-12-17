@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 8.5,
+  "prompt_sha256": "776562d86aa90c42b4e0b69c7ab4a4286bd93f8f4204bac6a7a0de811a0ea8c8",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1667,
+    "total_tokens": 1669,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1922
+  },
+  "content": "```json\n{\n  \"12861\": [\"làm giả con dấu tài liệu\", \"tài liệu giấy tờ cơ quan\", \"hành vi giả mạo\", \"lừa đảo chiếm đoạt tài sản\", \"tài sản\", \"thủ đoạn lừa đảo\", \"xâm phạm quyền sở hữu\", \"đồng phạm\"],\n  \"12856\": [\"tham ô tài sản\", \"chiếm đoạt tài sản\", \"lạm dụng chức vụ\", \"quản lý tài sản\", \"lợi dụng vị trí công tác\"],\n  \"12853\": [\"trộm cắp tài sản\", \"phá hoại tài sản\", \"xâm phạm quyền sở hữu\", \"mục đích chiếm đoạt\", \"hành vi phá hoại\"],\n  \"12451\": [\"lừa đảo chiếm đoạt tài sản\", \"xâm phạm quyền sở hữu\", \"hợp đồng vay\", \"bỏ trốn\"],\n  \"12363\": [\"phạm tội có tính chất chuyên nghiệp\", \"trộm cắp tài sản\", \"tình tiết tái phạm\", \"hành vi lặp lại\", \"nhiều lần\"],\n  \"12352\": [\"phạm tội có tính chất côn đồ\", \"cố ý gây thương tích\", \"cố ý gây tổn hại sức khỏe\", \"dùng vũ khí\", \"hành vi hung hãn\"],\n  \"12349\": [\"giết người\", \"cố ý gây chết người\", \"động cơ đê hèn\", \"tình tiết tăng nặng\", \"mục đích phạm tội\"],\n  \"12345\": [\"cố ý gây chết người\", \"phạm tội đến cùng\", \"cố tình thực hiện hành vi phạm tội\", \"phương tiện gây chết\", \"hành vi liên tục\"]\n}\n```"
+}

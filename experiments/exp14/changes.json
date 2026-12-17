@@ -1,0 +1,338 @@
+[
+  {
+    "id": "8017",
+    "group": "general",
+    "gold": [
+      "17"
+    ],
+    "gain_vs_B": [
+      "17"
+    ],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [],
+    "active": {
+      "X3d80ae3b": [
+        1,
+        "chiếm đoạt tài sản"
+      ],
+      "Xbd76d0b6": [
+        1,
+        "đồng phạm"
+      ],
+      "Xc14d0e30": [
+        1,
+        "tội lừa đảo chiếm đoạt tài sản"
+      ],
+      "Xf46711c7": [
+        0.85,
+        "lừa đảo"
+      ]
+    }
+  },
+  {
+    "id": "7111",
+    "group": "core",
+    "gold": [
+      "168"
+    ],
+    "gain_vs_B": [],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "168"
+    ],
+    "active": {
+      "Xbaa4a2f7": [
+        1,
+        "chịu trách nhiệm hình sự"
+      ]
+    }
+  },
+  {
+    "id": "6503",
+    "group": "core",
+    "gold": [
+      "174",
+      "341"
+    ],
+    "gain_vs_B": [],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "174"
+    ],
+    "active": {}
+  },
+  {
+    "id": "6393",
+    "group": "core",
+    "gold": [
+      "173",
+      "52"
+    ],
+    "gain_vs_B": [
+      "173"
+    ],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [],
+    "active": {
+      "X0530540d": [
+        1,
+        "có tính chất chuyên nghiệp"
+      ],
+      "Xc47193fb": [
+        1,
+        "trộm cắp tài sản"
+      ],
+      "X8fc00cd8": [
+        0.85,
+        "tình tiết tăng nặng"
+      ],
+      "Xc70af673": [
+        1,
+        "phạm tội có tính chất chuyên nghiệp"
+      ]
+    }
+  },
+  {
+    "id": "5495",
+    "group": "core",
+    "gold": [
+      "169",
+      "170"
+    ],
+    "gain_vs_B": [
+      "170"
+    ],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [],
+    "active": {
+      "X3d80ae3b": [
+        1,
+        "chiếm đoạt tài sản"
+      ],
+      "X51d45ee9": [
+        1,
+        "bắt cóc"
+      ]
+    }
+  },
+  {
+    "id": "727",
+    "group": "core",
+    "gold": [
+      "174"
+    ],
+    "gain_vs_B": [
+      "174"
+    ],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [],
+    "active": {
+      "Xf46711c7": [
+        0.85,
+        "lừa đảo"
+      ]
+    }
+  },
+  {
+    "id": "138",
+    "group": "core",
+    "gold": [
+      "173",
+      "51"
+    ],
+    "gain_vs_B": [],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "173"
+    ],
+    "active": {}
+  },
+  {
+    "id": "S01",
+    "group": "synthetic",
+    "gold": [
+      "17",
+      "173"
+    ],
+    "gain_vs_B": [],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "17",
+      "173"
+    ],
+    "active": {}
+  },
+  {
+    "id": "S02",
+    "group": "synthetic",
+    "gold": [
+      "173",
+      "53"
+    ],
+    "gain_vs_B": [
+      "53"
+    ],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "173"
+    ],
+    "active": {
+      "X90e51efa": [
+        1,
+        "chưa được xóa án tích"
+      ],
+      "X84eae8cf": [
+        1,
+        "tái phạm"
+      ],
+      "X28fb7d44": [
+        1,
+        "bị kết án"
+      ],
+      "Xfdcdfa1a": [
+        1,
+        "xóa án tích"
+      ]
+    }
+  },
+  {
+    "id": "S03",
+    "group": "synthetic",
+    "gold": [
+      "12",
+      "171"
+    ],
+    "gain_vs_B": [],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "12",
+      "171"
+    ],
+    "active": {}
+  },
+  {
+    "id": "S05",
+    "group": "synthetic",
+    "gold": [
+      "17",
+      "175"
+    ],
+    "gain_vs_B": [],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "17"
+    ],
+    "active": {
+      "Xaa6bda7d": [
+        1,
+        "bỏ trốn"
+      ]
+    }
+  },
+  {
+    "id": "S06",
+    "group": "synthetic",
+    "gold": [
+      "169",
+      "52"
+    ],
+    "gain_vs_B": [],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "169"
+    ],
+    "active": {
+      "X8fc00cd8": [
+        0.85,
+        "tình tiết tăng nặng"
+      ]
+    }
+  },
+  {
+    "id": "S07",
+    "group": "synthetic",
+    "gold": [
+      "170",
+      "9"
+    ],
+    "gain_vs_B": [],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "170"
+    ],
+    "active": {}
+  },
+  {
+    "id": "S08",
+    "group": "synthetic",
+    "gold": [
+      "69",
+      "70",
+      "71"
+    ],
+    "gain_vs_B": [
+      "69"
+    ],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [],
+    "active": {
+      "Xfdcdfa1a": [
+        1,
+        "xóa án tích"
+      ]
+    }
+  },
+  {
+    "id": "S09",
+    "group": "synthetic",
+    "gold": [
+      "168",
+      "17"
+    ],
+    "gain_vs_B": [],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "17"
+    ],
+    "active": {
+      "Xabeb6959": [
+        1,
+        "dùng vũ lực"
+      ],
+      "X3d80ae3b": [
+        0.85,
+        "lấy tài sản người khác"
+      ]
+    }
+  },
+  {
+    "id": "S10",
+    "group": "synthetic",
+    "gold": [
+      "172",
+      "51"
+    ],
+    "gain_vs_B": [],
+    "loss_vs_B": [],
+    "gain_vs_hand": [],
+    "loss_vs_hand": [
+      "172"
+    ],
+    "active": {}
+  }
+]

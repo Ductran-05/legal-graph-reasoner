@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 7.2,
+  "prompt_sha256": "b61f791acc938071caa20cacbf4cffd92f07e805bcc0954feda3c8973082c535",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1349,
+    "total_tokens": 1351,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2297
+  },
+  "content": "```json\n{\n  \"6484\": [\"lạm dụng tín nhiệm chiếm đoạt tài sản\", \"chiếm đoạt tài sản\", \"tín nhiệm\", \"hành vi phạm tội\", \"thiệt hại dân sự\"],\n  \"6298\": [\"cố ý gây thương tích\", \"bồi thường dân sự\", \"tình tiết giảm nhẹ\", \"khắc phục hậu quả\", \"thương tích\"],\n  \"6213\": [\"lừa đảo chiếm đoạt tài sản\", \"hoàn trả tài sản\", \"rút đơn\", \"tình tiết giảm nhẹ\", \"miễn trách nhiệm hình sự\"],\n  \"6393\": [\"trộm cắp tài sản\", \"phạm tội có tính chất chuyên nghiệp\", \"tình tiết tăng nặng\", \"tái phạm liên tiếp\", \"hành vi phạm tội lặp lại\"],\n  \"6396\": [\"trộm cắp tài sản\", \"cứu người trong hoàn cảnh nguy hiểm\", \"lập công lớn\", \"miễn chấp hành hình phạt\", \"giảm nhẹ hình phạt\"],\n  \"6390\": [\"sử dụng tiền giả\", \"lừa đảo chiếm đoạt tài sản\", \"chiếm đoạt\", \"hành vi phạm tội\"],\n  \"6391\": [\"vi phạm quy định tham gia giao thông\", \"gây tai nạn\", \"người đang mang thai\", \"tình tiết tăng nặng\", \"thương tích\"],\n  \"5495\": [\"bắt cóc\", \"chiếm đoạt tài sản\", \"thỏa thuận phạm tội\", \"đồng phạm\", \"giả mạo hành vi phạm tội\"]\n}\n```"
+}

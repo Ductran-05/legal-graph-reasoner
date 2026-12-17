@@ -1,0 +1,98 @@
+{
+  "C0001": [
+    "Phạt tiền",
+    "SANCTION"
+  ],
+  "C0002": [
+    "Hình phạt chính",
+    "CATEGORY"
+  ],
+  "C0003": [
+    "Hình phạt bổ sung",
+    "CATEGORY"
+  ],
+  "C0004": [
+    "Người tham gia tố tụng",
+    "LEGAL_CONCEPT"
+  ],
+  "C0005": [
+    "Nguồn tin về tội phạm",
+    "LEGAL_CONCEPT"
+  ],
+  "C0006": [
+    "Tài sản",
+    "OBJECT"
+  ],
+  "C0007": [
+    "Quyền sở hữu",
+    "RIGHT"
+  ],
+  "C0008": [
+    "Quyền chiếm hữu",
+    "RIGHT"
+  ],
+  "C0009": [
+    "Quyền sử dụng",
+    "RIGHT"
+  ],
+  "C0010": [
+    "Quyền định đoạt",
+    "RIGHT"
+  ],
+  "C0011": [
+    "Vi phạm hành chính",
+    "ACTION"
+  ],
+  "C0012": [
+    "Xử phạt vi phạm hành chính",
+    "ACTION"
+  ],
+  "C0013": [
+    "Hội đồng định giá tài sản",
+    "ORGANIZATION"
+  ],
+  "C0014": [
+    "Văn bản yêu cầu định giá tài sản",
+    "OBJECT"
+  ],
+  "C0015": [
+    "Phạt tiền",
+    "SANCTION"
+  ],
+  "C0016": [
+    "Các hình thức xử phạt chính",
+    "CATEGORY"
+  ],
+  "C0017": [
+    "Ngăn chặn tác hại của tội phạm",
+    "ACTION"
+  ],
+  "C0018": [
+    "Làm giảm bớt tác hại của tội phạm",
+    "ACTION"
+  ],
+  "C0019": [
+    "Cơ quan, tổ chức",
+    "LEGAL_CONCEPT"
+  ],
+  "C0020": [
+    "Doanh nghiệp, tổ chức ngoài nhà nước",
+    "LEGAL_CONCEPT"
+  ],
+  "C0021": [
+    "Hành vi xâm phạm",
+    "ACTION"
+  ],
+  "C0022": [
+    "Thiệt hại",
+    "CONSEQUENCE"
+  ],
+  "C0023": [
+    "Cơ quan điều tra",
+    "ORGANIZATION"
+  ],
+  "C0024": [
+    "Giải quyết tố giác, tin báo về tội phạm",
+    "ACTION"
+  ]
+}

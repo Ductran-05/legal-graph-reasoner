@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 11.2,
+  "prompt_sha256": "eb6f21e0798d71a239770fc20dde90a219ab63e1e3f620c90ac93ccda8502393",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 2019,
+    "total_tokens": 2021,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 975
+  },
+  "content": "```json\n{\n  \"S03\": [\"Tuổi chưa đủ 18 tuổi\", \"Giật cướp\", \"Trộm cắp tài sản\", \"Hành vi trốn chạy\", \"Trách nhiệm hình sự của người chưa đủ 18 tuổi\", \"Biện pháp giáo dục, cải tạo\"],\n  \"S04\": [\"Giả mạo tài liệu, giấy tờ\", \"Lừa đảo chiếm đoạt tài sản\", \"Tự nguyện bồi thường\", \"Tình tiết giảm nhẹ\", \"Khắc phục hậu quả\"],\n  \"S05\": [\"Chiếm đoạt tài sản\", \"Lợi dụng tín nhiệm\", \"Đồng phạm\", \"Vai trò người trực tiếp thực hiện\", \"Vai trò người giúp sức\"],\n  \"S06\": [\"Giữ con tin\", \"Tòng tạo bạo lực\", \"Tình tiết tăng nặng\", \"Tái phạm\", \"Phạm tội nhiều lần\", \"Hành vi liên tiếp\"],\n  \"S07\": [\"Đe dọa\", \"Cướp giật\", \"Phương tiện thực hiện\", \"Hành vi sử dụng bạo lực hoặc đe dọa\", \"Mức độ nghiêm trọng của hành vi\"],\n  \"S08\": [\"Xóa án tích\", \"Thời hạn xóa án tích\", \"Quyết định của tòa án\", \"Nguyên tắc chung về xóa án tích\", \"Cơ chế tự động xóa\", \"Cơ chế xóa do tòa quyết định\"],\n  \"S09\": [\"Cướp giật\", \"Sử dụng vũ lực\", \"Xúi giục\", \"Vai trò người xúi giục\", \"Đồng phạm\", \"Vai trò người trực tiếp thực hiện\"],\n  \"S10\": [\"Trộm cắp tài sản\", \"Cướp giật\", \"Tự thú\", \"Tình tiết giảm nhẹ\", \"Khắc phục hậu quả\", \"Hành vi tự phát hiện và tự khai báo\"]\n}\n```"
+}

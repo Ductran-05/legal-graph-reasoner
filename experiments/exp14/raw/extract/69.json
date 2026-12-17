@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 8.8,
+  "prompt_sha256": "7a7a8a7cc8758a98e3f483d030915115332c5eca24823d433b8ee5ba3a524a06",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1342,
+    "total_tokens": 1344,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1965
+  },
+  "content": "```json\n{\n  \"69\": [],\n  \"69.1\": [\n    {\"span\": \"bị kết án\", \"type\": \"STATE\", \"rel\": \"MENTIONS\", \"aliases\": [\"bị tuyên án\", \"có tiền sử tội phạm\"]},\n    {\"span\": \"xóa án tích\", \"type\": \"ACTION\", \"rel\": \"DEFINED_IN\", \"aliases\": [\"xóa tẩy hồ sơ\", \"xóa vết tích pháp lý\"]},\n    {\"span\": \"chưa bị kết án\", \"type\": \"STATE\", \"rel\": \"MENTIONS\", \"aliases\": [\"không có tiền sử\", \"sạch sẽ pháp lý\"]}\n  ],\n  \"69.2\": [\n    {\"span\": \"bị kết án do lỗi vô ý\", \"type\": \"STATE\", \"rel\": \"MENTIONS\", \"aliases\": [\"vô tình vi phạm\"]},\n    {\"span\": \"tội phạm ít nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"MENTIONS\", \"aliases\": []},\n    {\"span\": \"tội phạm nghiêm trọng\", \"type\": \"CATEGORY\", \"rel\": \"MENTIONS\", \"aliases\": []},\n    {\"span\": \"được miễn hình phạt\", \"type\": \"STATE\", \"rel\": \"MENTIONS\", \"aliases\": [\"miễn tố\", \"không bị xử phạt\"]},\n    {\"span\": \"không bị coi là có án tích\", \"type\": \"STATE\", \"rel\": \"MENTIONS\", \"aliases\": []}\n  ]\n}\n```"
+}

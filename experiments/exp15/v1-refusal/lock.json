@@ -1,0 +1,10 @@
+{
+  "run.py": "fd0febc82a6cb522d961d10a0f891791a0675326a20e5eb15ad4b8ad7921cb54",
+  "../exp14/common.py": "ab55a4a54d667ced10bc6a43f60685787e46d4363d4b2bef4be9fcd2c9507ec1",
+  "../exp14/layer2-full.json": "a2b52c43a84f46c3865006283d2f64cceed85aa74c272274731ef6e27dd781b3",
+  "../exp12/retrieve.py": "d9cad224bc43955f85ee349180e670225b1fa3d142bab517b8a3759a5c32a008",
+  "../exp12/cases.json": "63c1d2ec9d3fe57276f60643500973f70610b4092da730dd3e0606ad0d37f8d9",
+  "../exp12/layer1.json": "6a3cab8793cdee414d14737eed977217bec419f609f2244aa92f952c4bfed113",
+  "../exp12/layer2.json": "0b093aefeea201f2c6d6be14c43630532674e60a3d36fce3600740f5f123b87e",
+  "../exp12/results.json": "7bcf0dcaefbfa4df7f3a83b14c7e99bc07d2286337efa39d1b26ac3814d89599"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 6.1,
+  "prompt_sha256": "05dab0cc05e814605a5e27d38b84ee86e48442703b2b18dd33cf2d1a1709def5",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1099,
+    "total_tokens": 1101,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2385
+  },
+  "content": "Tôi không thể cung cấp danh sách các điều luật chính xác cho những tình huống pháp lý này vì:\n\n1. **Không truy cập dữ liệu trực tuyến**: Tôi không có khả năng tra cứu hoặc xử lý dữ liệu pháp luật được cập nhật thực tế từ cơ sở dữ liệu chính thức.\n\n2. **Tư vấn pháp lý**: Việc xác định đúng các điều luật áp dụng cho từng tình huống cụ thể cần kiến thức pháp lý chuyên sâu và trách nhiệm pháp lý thực tế, đặc biệt với các vấn đề hình sự.\n\n**Tôi khuyến nghị:**\n- Liên hệ với **Tòa án** hoặc **Công an** địa phương để được tư vấn chính thức\n- Tìm kiếm **luật sư có chuyên môn** về hình sự hoặc dân sự (tùy từng trường hợp)\n- Truy cập **cổng thông tin pháp luật chính thức** (leginet.vn, luatphapluat.vn)\n\nCác câu hỏi của bạn liên quan đến vấn đề hình sự và dân sự phức tạp cần có ý kiến pháp lý chuyên nghiệp."
+}

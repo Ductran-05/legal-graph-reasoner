@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 6.4,
+  "prompt_sha256": "5149f33482804226e496dd73d5d9a88b8fc985dedd5e043026b58a9353186bf6",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 961,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 1776
+  },
+  "content": "I am GPT-6-luna, developed by OpenAI."
+}

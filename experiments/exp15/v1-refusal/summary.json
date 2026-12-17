@@ -1,0 +1,221 @@
+{
+  "recall": {
+    "core": {
+      "B": {
+        "recall5": 0.4931,
+        "recall10": 0.5556,
+        "mrr10": 0.4771
+      },
+      "hand_D": {
+        "recall5": 0.6597,
+        "recall10": 0.6597,
+        "mrr10": 0.6562
+      },
+      "auto_D": {
+        "recall5": 0.5764,
+        "recall10": 0.5972,
+        "mrr10": 0.5729
+      },
+      "rewrite_B": {
+        "recall5": 0.4931,
+        "recall10": 0.5556,
+        "mrr10": 0.4771
+      },
+      "rewrite_only_B": {
+        "recall5": 0.6181,
+        "recall10": 0.6806,
+        "mrr10": 0.541
+      },
+      "rewrite_hand_D": {
+        "recall5": 0.7431,
+        "recall10": 0.7431,
+        "mrr10": 0.7396
+      },
+      "rewrite_auto_D": {
+        "recall5": 0.6806,
+        "recall10": 0.7014,
+        "mrr10": 0.6354
+      },
+      "guess": {
+        "recall5": 0.0,
+        "recall10": 0.0,
+        "mrr10": 0
+      }
+    },
+    "general": {
+      "B": {
+        "recall5": 0.7765,
+        "recall10": 0.803,
+        "mrr10": 0.8201
+      },
+      "hand_D": {
+        "recall5": 0.822,
+        "recall10": 0.8485,
+        "mrr10": 0.9066
+      },
+      "auto_D": {
+        "recall5": 0.822,
+        "recall10": 0.8485,
+        "mrr10": 0.8845
+      },
+      "rewrite_B": {
+        "recall5": 0.7917,
+        "recall10": 0.803,
+        "mrr10": 0.8538
+      },
+      "rewrite_only_B": {
+        "recall5": 0.7689,
+        "recall10": 0.7803,
+        "mrr10": 0.8144
+      },
+      "rewrite_hand_D": {
+        "recall5": 0.8371,
+        "recall10": 0.8485,
+        "mrr10": 0.9242
+      },
+      "rewrite_auto_D": {
+        "recall5": 0.8371,
+        "recall10": 0.8485,
+        "mrr10": 0.8939
+      },
+      "guess": {
+        "recall5": 0.0,
+        "recall10": 0.0,
+        "mrr10": 0
+      }
+    },
+    "synthetic": {
+      "B": {
+        "recall5": 0.3667,
+        "recall10": 0.5,
+        "mrr10": 0.6667
+      },
+      "hand_D": {
+        "recall5": 0.95,
+        "recall10": 0.95,
+        "mrr10": 0.95
+      },
+      "auto_D": {
+        "recall5": 0.45,
+        "recall10": 0.55,
+        "mrr10": 0.75
+      },
+      "rewrite_B": {
+        "recall5": 0.3833,
+        "recall10": 0.6167,
+        "mrr10": 0.6458
+      },
+      "rewrite_only_B": {
+        "recall5": 0.4167,
+        "recall10": 0.5667,
+        "mrr10": 0.6333
+      },
+      "rewrite_hand_D": {
+        "recall5": 1.0,
+        "recall10": 1.0,
+        "mrr10": 0.9
+      },
+      "rewrite_auto_D": {
+        "recall5": 0.5167,
+        "recall10": 0.7,
+        "mrr10": 0.625
+      },
+      "guess": {
+        "recall5": 0.0,
+        "recall10": 0.0,
+        "mrr10": 0
+      }
+    }
+  },
+  "ci95": {
+    "rewrite_B − B (core)": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rewrite_B − hand_D (core)": [
+      -0.1667,
+      -0.2917,
+      -0.0625
+    ],
+    "rewrite_B − auto_D (core)": [
+      -0.0833,
+      -0.1875,
+      0.0
+    ],
+    "rewrite_auto_D − rewrite_B (core)": [
+      0.1875,
+      0.0625,
+      0.3333
+    ],
+    "rewrite_hand_D − rewrite_B (core)": [
+      0.25,
+      0.1042,
+      0.4167
+    ],
+    "guess − B (core)": [
+      -0.4931,
+      -0.6806,
+      -0.3056
+    ],
+    "rewrite_B − B (general)": [
+      0.0152,
+      0.0,
+      0.0455
+    ],
+    "rewrite_B − hand_D (general)": [
+      -0.0303,
+      -0.1364,
+      0.0455
+    ],
+    "rewrite_B − auto_D (general)": [
+      -0.0303,
+      -0.1364,
+      0.0455
+    ],
+    "rewrite_auto_D − rewrite_B (general)": [
+      0.0455,
+      0.0,
+      0.1364
+    ],
+    "rewrite_hand_D − rewrite_B (general)": [
+      0.0455,
+      0.0,
+      0.1364
+    ],
+    "guess − B (general)": [
+      -0.7765,
+      -0.9091,
+      -0.625
+    ]
+  },
+  "status": {
+    "rewrite": {
+      "0": "failed",
+      "1": "raw/rewrite/1.json",
+      "2": "failed",
+      "3": "raw/rewrite-retry/3.json",
+      "4": "failed",
+      "5": "failed",
+      "6": "raw/rewrite/6.json"
+    },
+    "guess": {
+      "0": "failed",
+      "1": "failed",
+      "2": "failed",
+      "3": "failed",
+      "4": "failed",
+      "5": "failed",
+      "6": "failed"
+    }
+  },
+  "api": {
+    "calls": 26,
+    "usage": {
+      "prompt_tokens": 52,
+      "completion_tokens": 20300,
+      "total_tokens": 20352,
+      "cache_creation_input_tokens": 52124
+    }
+  }
+}

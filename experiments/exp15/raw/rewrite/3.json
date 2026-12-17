@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "seconds": 6.4,
+  "prompt_sha256": "31fa26eda9cc4b943744694e3f1d7f717f8b558f5d0fcad4844f226dad500def",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 1115,
+    "total_tokens": 1117,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "cache_creation_input_tokens": 2333
+  },
+  "content": "```json\n{\n  \"9906\": [\"tội đánh bạc\", \"xóa án tích\", \"tiền án phí\", \"phiếu lý lịch tư pháp\", \"chấp hành hình phạt\", \"hình phạt tù giam\"],\n  \"8081\": [\"cướp xe\", \"thuê xe ô tô\", \"cầm cố\", \"đồng phạm\", \"trách nhiệm hình sự\", \"hành vi hỗ trợ\"],\n  \"8017\": [\"lừa đảo chiếm đoạt tài sản\", \"đồng phạm\", \"tài khoản ngân hàng\", \"chuyển tiền\", \"hành vi cung cấp phương tiện\"],\n  \"7111\": [\"cướp có vũ khí\", \"súng\", \"uy hiếp\", \"hành vi cướp chưa hoàn thành\", \"bắt giữ\"],\n  \"7108\": [\"cướp có vũ khí\", \"dao\", \"đe dọa\", \"chiếm đoạt tài sản\", \"cửa hàng tạp hóa\"],\n  \"7080\": [\"giết người\", \"trầm cảm sau sinh\", \"tình tiết giảm nhẹ\", \"đồng phạm\", \"che giấu tội phạm\", \"mức phạt\"],\n  \"6703\": [\"giả mạo chữ ký\", \"giả danh\", \"vay tiền gian lận\", \"đánh bạc\", \"hành vi giả mạo\", \"xử lý hình sự\"],\n  \"6503\": [\"giả mạo chứng thư\", \"lừa đảo\", \"hợp đồng gian lận\", \"chứng thư bảo lãnh\", \"hành vi giả mạo tài liệu\"]\n}\n```"
+}
