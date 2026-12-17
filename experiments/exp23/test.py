@@ -147,5 +147,18 @@ b = deepcopy(bundle)
 b['rules'][0]['source']['quote'] = 'Lời văn bị thay.'
 check('Không suy từ lời văn luật', Engine(b).evaluate('branch_173_1', base, bind)['result'] == T)
 
+# 11. Biến chưa gán (exp24): không rõ chủ tài sản hay vật thì UNKNOWN, không TRUE
+e = Engine(bundle)
+r = e.evaluate('branch_173_1', base, dict(bind, **{'$b': None}))
+check('Chưa rõ chủ tài sản cho UNKNOWN', r['result'] == U)
+check('DISTINCT với biến chưa gán cho UNKNOWN', r['trace']['when']['args'][3]['result'] == U)
+check('Thiếu chủ thì hỏi lại', any('OWNS' in m['pattern'] for m in r['missing']))
+r = e.evaluate('branch_173_1', base, dict(bind, **{'$x': None}))
+check('Chưa rõ vật cho UNKNOWN', r['result'] == U)
+c = deepcopy(base)
+c['facts'] = [f for f in c['facts'] if f['id'] != 'action']
+c['facts'][-1]['atom']['value'] = 1
+check('Biến chưa gán vẫn để FALSE thắng trong AND', e.evaluate('branch_173_1', c, dict(bind, **{'$b': None}))['result'] == F)
+
 save('engine-checks.json', {'total': len(passed), 'passed': passed})
 print('OK', len(passed))

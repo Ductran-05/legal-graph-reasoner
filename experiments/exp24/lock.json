@@ -1,0 +1,17 @@
+{
+ "version": 2,
+ "date": "2026-12-17 23:27",
+ "files": {
+  "run.py": "665e723a58d26515898cbde7cef51c40c5af82161121ec9f80965f71bf619560",
+  "gold.json": "dda1e67c396d1e765d8efcb1e24f4d1a39b17fddaa89c87b32ac2493f6daf206",
+  "../exp23/engine.py": "9805413b785033a09e12df5f325a3c7d900403a1cbd900d589efbc38a1c28836",
+  "../exp23/validate.py": "ca5084072a2114b3813a0161f60c0020a15b22f0b26cfd9bcaff6d3ecbad0d1c",
+  "../exp23/rules.json": "3b6467d3a9eb40f018aedfbf2922e59e9fc3844358ea767719e811aa03a46fa0"
+ },
+ "prompt_sha256": "a2ba94df8466a2ae813ad6eedf79e86c7b5a65866e1dbbf8cb3f8a099798901e",
+ "models": [
+  "deepseek-v4-1-flash",
+  "gpt-6-luna"
+ ],
+ "primary": "deepseek-v4-1-flash"
+}

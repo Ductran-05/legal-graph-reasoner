@@ -1,5 +1,5 @@
 {
-  "total": 143,
+  "total": 148,
   "passed": [
     "AND('TRUE', 'TRUE')",
     "AND('TRUE', 'FALSE')",
@@ -143,6 +143,11 @@
     "Phép gán thiếu biến",
     "Hai lần chạy giống hệt",
     "Không suy từ lời câu hỏi",
-    "Không suy từ lời văn luật"
+    "Không suy từ lời văn luật",
+    "Chưa rõ chủ tài sản cho UNKNOWN",
+    "DISTINCT với biến chưa gán cho UNKNOWN",
+    "Thiếu chủ thì hỏi lại",
+    "Chưa rõ vật cho UNKNOWN",
+    "Biến chưa gán vẫn để FALSE thắng trong AND"
   ]
 }

@@ -79,6 +79,11 @@ test.py gồm: bảng chân trị đầy đủ của AND, OR, NOT, EXACTLY_ONE (
 
 Truy vết của 5 ca ở [traces.txt](traces.txt), bản đầy đủ ở results.json. Ví dụ ca thiếu thông tin cho UNKNOWN và hỏi lại hai điều: cách lấy và mục đích, và giá trị chiếc máy.
 
+### Thay đổi cho exp24
+
+- Biến chưa gán (None, ví dụ không rõ chủ tài sản) cho UNKNOWN ở ATOM, DISTINCT và RANGE. Thêm 5 kiểm thử, test.py đạt 148/148.
+- validate.py đọc thêm số tiền dạng "13 triệu đồng", "1,3 triệu", "1 tỷ VNĐ" (parse_vnd). Không đọc số viết bằng chữ. check.py vẫn 50/50.
+
 ### Giới hạn
 
 - Chỉ chứng minh phần giữa chạy đúng kỹ thuật trên 2 nhánh và 4 phiếu soạn tay. Chưa đo LLM lập phiếu hay soạn quy tắc.

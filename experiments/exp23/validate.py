@@ -30,6 +30,14 @@ def atom(a,types,unit=None):
         c=a['concept']
         require(c in nodes and p==('HAS_METHOD' if c=='deceit' else 'HAS_ACTION'),'Sai loại concept')
         if unit:require(any(m['unit']==unit for m in nodes[c]['mentions']),'Concept khác nguồn')
+MULT={'tỷ':10**9,'triệu':10**6,'nghìn':10**3,'ngàn':10**3,None:1}
+def parse_vnd(s):
+    """Số tiền viết bằng chữ số: 2000000 đồng, 2.000.000 đồng, 13 triệu đồng, 1,3 triệu, 1 tỷ VNĐ. Không đọc số viết bằng chữ."""
+    m=re.fullmatch(r'(\d{1,3}(?:\.\d{3})+|\d+(?:,\d+)?)\s*(tỷ|triệu|nghìn|ngàn)?\s*(đồng|VND|VNĐ)?',nfc(s).strip())
+    if not m or not (m[2] or m[3]):return None
+    from decimal import Decimal
+    n=Decimal(m[1].replace('.','').replace(',','.'))*MULT[m[2]]
+    return int(n) if n==int(n) else None
 def validate_fact(data):
     validator('fact').validate(data)
     question=nfc(data['question'])
@@ -54,8 +62,7 @@ def validate_fact(data):
             elif ev['origin']=='stated':
                 require(a['value'] is not None,'Thiếu số')
                 s=nfc(ev['span']['quote'])
-                m=re.fullmatch(r'(\d{1,3}(?:\.\d{3})+|\d+)\s*(đồng|VND)',s)
-                require(m and int(m[1].replace('.',''))==a['value'],'Giá trị không khớp số tiền')
+                require(parse_vnd(s)==a['value'],'Giá trị không khớp số tiền')
             else:require(a['value'] is None,'Chưa xác nhận số')
         if 'concept' in a and ev['origin']=='stated':
             text=nfc(ev['span']['quote']).lower()

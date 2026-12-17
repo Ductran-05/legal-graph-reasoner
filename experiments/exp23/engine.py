@@ -10,6 +10,7 @@ Quy ước (cần xác nhận khi mở rộng):
 - DISTINCT: hai ID khác nhau trong cùng một phiếu là hai thực thể khác nhau
   (việc đồng tham chiếu đã được giải quyết khi lập phiếu). Ghi rõ giả định này trong truy vết.
 - Số tiền gần đúng (approximate) không đủ để so cận: UNKNOWN.
+- Biến chưa gán (None, ví dụ không rõ chủ tài sản) cho UNKNOWN ở ATOM, DISTINCT và RANGE. (exp24)
 """
 T, F, U = 'TRUE', 'FALSE', 'UNKNOWN'
 
@@ -114,7 +115,8 @@ class Engine:
             return self._range(x['bounds'], case, binding)
         if op == 'DISTINCT':
             l, r = binding[x['left']], binding[x['right']]
-            return {'op': op, 'result': T if l != r else F, 'left': l, 'right': r,
+            res = U if l is None or r is None else (T if l != r else F)
+            return {'op': op, 'result': res, 'left': l, 'right': r,
                     'assumption': 'ID khác nhau trong cùng phiếu là thực thể khác nhau'}
         raise EngineError('Toán tử lạ: ' + op)
 
@@ -122,9 +124,11 @@ class Engine:
         subj = binding[a['subject']]
         key = 'target' if 'target' in a else 'concept'
         val = binding[a['target']] if key == 'target' else a['concept']
-        hits = self._find(case, binding['$e'], subj, a['predicate'], key, val)
-        node = {'op': 'ATOM', 'pattern': f"{a['predicate']}({subj}, {val})"}
-        if not hits:
+        hits = [] if subj is None or val is None else self._find(case, binding['$e'], subj, a['predicate'], key, val)
+        node = {'op': 'ATOM', 'pattern': f"{a['predicate']}({subj or '?'}, {val or '?'})"}
+        if subj is None or val is None:
+            node.update(result=U, evidence=[], gap='Chưa gán biến', ask='Cần làm rõ ' + node['pattern'])
+        elif not hits:
             node.update(result=U, evidence=[], gap='Không có dữ kiện', ask=f"Cần làm rõ {a['predicate']}({subj}, {val})")
         else:
             node.update(result=hits[0]['evidence']['truth'], evidence=[self._cite(f) for f in hits])
@@ -134,7 +138,10 @@ class Engine:
         subj = binding[b['subject']]
         lo = ('[' if b['lower_closed'] else '(') + f"{b['lower']:,}"
         hi = f"{b['upper']:,}" + (']' if b['upper_closed'] else ')')
-        node = {'op': 'RANGE', 'pattern': f"{b['measure']}({subj}) ∈ {lo}; {hi} {b['unit']}".replace(',', '.')}
+        node = {'op': 'RANGE', 'pattern': f"{b['measure']}({subj or '?'}) ∈ {lo}; {hi} {b['unit']}".replace(',', '.')}
+        if subj is None:
+            node.update(result=U, evidence=[], gap='Chưa gán biến', ask='Cần làm rõ vật và giá trị')
+            return node
         hits = [f for f in self._facts(case, binding['$e'])
                 if f['atom']['subject'] == subj and f['atom']['predicate'] == 'HAS_VALUE'
                 and f['atom']['measure'] == b['measure']]
@@ -166,6 +173,9 @@ def missing(node):
     if node['result'] != U:
         return []
     op = node['op']
+    if op == 'DISTINCT':
+        return [{'pattern': f"DISTINCT({node['left'] or '?'}, {node['right'] or '?'})", 'gap': 'Chưa gán biến',
+                 'fact': None, 'ask': 'Cần làm rõ ai là chủ sở hữu và có khác người thực hiện không'}]
     if op in ('ATOM', 'RANGE'):
         ev = node.get('evidence') or [{}]
         ask = ev[0].get('ask') or node.get('ask') or ('Cần làm rõ ' + node['pattern'])
@@ -206,7 +216,7 @@ def render(node, depth=0):
     if op == 'CALL':
         return [f'{pad}CALL = {node["result"]}'] + render(node['call'], depth + 1)
     if op == 'DISTINCT':
-        return [f"{pad}DISTINCT({node['left']}, {node['right']}) = {node['result']}  (giả định: {node['assumption']})"]
+        return [f"{pad}DISTINCT({node['left'] or '?'}, {node['right'] or '?'}) = {node['result']}  (giả định: {node['assumption']})"]
     ev = node.get('evidence') or []
     why = '; '.join(f"{e['fact']}: «{e['quote']}»" if 'quote' in e else f"{e['fact']}: {e['origin']}" for e in ev)
     gap = f"  ← {node['gap']}" if node.get('gap') else ''

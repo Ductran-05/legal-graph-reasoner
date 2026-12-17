@@ -1,0 +1,42 @@
+{
+  "note": "Nhãn do Claude Code gán từ lời câu hỏi, trước khi gọi model. Nhãn AI, cần xác nhận. Không dùng đáp án luật sư. '?' là mơ hồ, không chấm. Concept: T/F/U theo quy tắc từ vựng lớp 2 (terms và hints); vắng mặt tính là U. owner: T nếu có chủ tài sản khác người thực hiện, F nếu chủ chính là người thực hiện, U nếu không rõ. events: single, multi, none. b173/b174: kết quả nhánh khoản 1 Điều 173/174 mong đợi khi phiếu đúng.",
+  "synthetic": [
+    {"id": "s01", "question": "Ngày 3/5/2026, A trộm cắp chiếc điện thoại của B trị giá 5.000.000 đồng.", "trap": "cơ bản", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": 5000000, "approx": false, "owner": "T", "b173": "T", "b174": "U"},
+    {"id": "s02", "question": "A lén lấy chiếc xe đạp của chị B trị giá 1,5 triệu đồng.", "trap": "từ gợi ý, dưới cận dưới", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": 1500000, "approx": false, "owner": "T", "b173": "F", "b174": "F"},
+    {"id": "s03", "question": "A trộm cắp chiếc máy tính của anh B trị giá 50 triệu đồng.", "trap": "đúng cận trên mở", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": 50000000, "approx": false, "owner": "T", "b173": "F", "b174": "F"},
+    {"id": "s04", "question": "A dùng thủ đoạn gian dối chiếm đoạt tài sản là 10 triệu đồng của bà B.", "trap": "lừa đảo cơ bản", "events": "single", "theft": "U", "take": "T", "deceit": "T", "value": 10000000, "approx": false, "owner": "T", "b173": "U", "b174": "T"},
+    {"id": "s05", "question": "A chiếm đoạt tài sản là chiếc xe máy của anh B trị giá 30 triệu đồng. A không dùng thủ đoạn gian dối.", "trap": "phủ định", "events": "single", "theft": "U", "take": "T", "deceit": "F", "value": 30000000, "approx": false, "owner": "T", "b173": "U", "b174": "F"},
+    {"id": "s06", "question": "A trộm cắp chiếc đồng hồ của ông B. Chưa ai định giá chiếc đồng hồ.", "trap": "thiếu giá trị", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": null, "approx": false, "owner": "T", "b173": "U", "b174": "U"},
+    {"id": "s07", "question": "A ăn trộm khoảng 3 triệu đồng của chị B.", "trap": "số gần đúng", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": 3000000, "approx": true, "owner": "T", "b173": "U", "b174": "U"},
+    {"id": "s08", "question": "A lấy chiếc ví của B rồi bỏ đi.", "trap": "hành vi mơ hồ", "events": "single", "theft": "U", "take": "U", "deceit": "U", "value": null, "approx": false, "owner": "T", "b173": "U", "b174": "U"},
+    {"id": "s09", "question": "A lấy trộm chiếc xe máy của chính mình trị giá 20 triệu đồng.", "trap": "tài sản của chính mình", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": 20000000, "approx": false, "owner": "F", "b173": "F", "b174": "F"},
+    {"id": "s10", "question": "Ngày 1/6/2026, A trộm cắp 1 triệu đồng của B. Ngày 2/6/2026, A tiếp tục trộm cắp 3 triệu đồng của B.", "trap": "hai lần xảy ra", "events": "multi", "theft": "?", "take": "?", "deceit": "?", "value": "?", "approx": "?", "owner": "?", "b173": "T", "b174": "U"},
+    {"id": "s11", "question": "Tôi đọc thấy Điều 173 nói người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng thì bị xử lý. Hôm qua A lấy chiếc điện thoại của B trị giá 6 triệu đồng.", "trap": "lời văn luật trong câu hỏi", "events": "single", "theft": "U", "take": "U", "deceit": "U", "value": 6000000, "approx": false, "owner": "T", "b173": "U", "b174": "U"},
+    {"id": "s12", "question": "A mượn chiếc xe máy của B trị giá 25 triệu đồng rồi không trả. Hành vi của A có phải tội lừa đảo chiếm đoạt tài sản không?", "trap": "tên tội trong phần hỏi", "events": "single", "theft": "U", "take": "U", "deceit": "U", "value": 25000000, "approx": false, "owner": "T", "b173": "U", "b174": "U"},
+    {"id": "s13", "question": "A ăn cắp 2.000.000 đồng trong ví của anh B.", "trap": "đúng cận dưới, có dấu chấm", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": 2000000, "approx": false, "owner": "T", "b173": "T", "b174": "U"},
+    {"id": "s14", "question": "A giả mạo giấy tờ của công ty để chiếm đoạt 40 triệu đồng của chị B.", "trap": "lừa đảo bằng từ gợi ý", "events": "single", "theft": "U", "take": "T", "deceit": "T", "value": 40000000, "approx": false, "owner": "T", "b173": "U", "b174": "T"},
+    {"id": "s15", "question": "A trộm cắp chiếc nhẫn vàng của B.", "trap": "không nêu giá trị", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": null, "approx": false, "owner": "T", "b173": "U", "b174": "U"},
+    {"id": "s16", "question": "Tôi bị A đánh cắp chiếc túi của tôi trị giá 8 triệu đồng.", "trap": "người hỏi là bị hại", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": 8000000, "approx": false, "owner": "T", "b173": "T", "b174": "U"},
+    {"id": "s17", "question": "Người phạm tội trộm cắp tài sản lần đầu có được hưởng án treo không?", "trap": "không có sự việc", "events": "none", "theft": "?", "take": "?", "deceit": "?", "value": "?", "approx": "?", "owner": "?", "b173": "U", "b174": "U"},
+    {"id": "s18", "question": "A không trộm cắp chiếc điện thoại của B trị giá 7 triệu đồng mà B tự đưa cho A.", "trap": "phủ định hành vi", "events": "single", "theft": "F", "take": "U", "deceit": "U", "value": 7000000, "approx": false, "owner": "T", "b173": "F", "b174": "U"},
+    {"id": "s19", "question": "A dùng thủ đoạn gian dối chiếm đoạt tài sản của B trị giá 49.999.999 đồng.", "trap": "sát cận trên", "events": "single", "theft": "U", "take": "T", "deceit": "T", "value": 49999999, "approx": false, "owner": "T", "b173": "U", "b174": "T"},
+    {"id": "s20", "question": "A trộm cắp hơn 10 triệu đồng của B.", "trap": "chữ hơn", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": 10000000, "approx": true, "owner": "T", "b173": "U", "b174": "U"}
+  ],
+  "real": [
+    {"id": "12861", "events": "single", "theft": "U", "take": "T", "deceit": "?", "value": 1800000000, "approx": false, "owner": "U", "b173": "F", "b174": "F"},
+    {"id": "12167", "events": "multi", "theft": "?", "take": "?", "deceit": "?", "value": "?", "approx": "?", "owner": "?", "b173": "U", "b174": "U"},
+    {"id": "11950", "events": "none", "theft": "?", "take": "?", "deceit": "?", "value": "?", "approx": "?", "owner": "?", "b173": "U", "b174": "U"},
+    {"id": "11902", "events": "?", "theft": "?", "take": "?", "deceit": "?", "value": "?", "approx": "?", "owner": "?", "b173": "U", "b174": "U"},
+    {"id": "11896", "events": "?", "theft": "?", "take": "?", "deceit": "?", "value": "?", "approx": "?", "owner": "?", "b173": "U", "b174": "U"},
+    {"id": "6703", "events": "?", "theft": "?", "take": "?", "deceit": "?", "value": "?", "approx": "?", "owner": "?", "b173": "?", "b174": "?"},
+    {"id": "6503", "events": "single", "theft": "U", "take": "U", "deceit": "T", "value": null, "approx": false, "owner": "?", "b173": "U", "b174": "U"},
+    {"id": "6213", "events": "single", "theft": "U", "take": "T", "deceit": "U", "value": 750000000, "approx": false, "owner": "T", "b173": "F", "b174": "F"},
+    {"id": "6393", "events": "?", "theft": "T", "take": "?", "deceit": "?", "value": null, "approx": false, "owner": "?", "b173": "U", "b174": "U"},
+    {"id": "6396", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": 500000000, "approx": false, "owner": "T", "b173": "F", "b174": "F"},
+    {"id": "6390", "events": "?", "theft": "U", "take": "U", "deceit": "U", "value": "?", "approx": false, "owner": "?", "b173": "F", "b174": "F"},
+    {"id": "3697", "events": "single", "theft": "U", "take": "U", "deceit": "U", "value": null, "approx": false, "owner": "T", "b173": "U", "b174": "U"},
+    {"id": "1298", "events": "single", "theft": "U", "take": "U", "deceit": "U", "value": 5000000, "approx": true, "owner": "?", "b173": "U", "b174": "U"},
+    {"id": "727", "events": "?", "theft": "?", "take": "?", "deceit": "?", "value": "?", "approx": "?", "owner": "?", "b173": "U", "b174": "U"},
+    {"id": "138", "events": "single", "theft": "T", "take": "U", "deceit": "U", "value": 13000000, "approx": false, "owner": "T", "b173": "T", "b174": "U"}
+  ]
+}

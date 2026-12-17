@@ -1,0 +1,2696 @@
+{
+ "deepseek-v4-1-flash": {
+  "summary": {
+   "synthetic": {
+    "cases": 20,
+    "valid": 20,
+    "first_try": 20,
+    "branch_correct": [
+     40,
+     40
+    ],
+    "branch_correct_valid_sheets": [
+     38,
+     38
+    ],
+    "overclaim": 0,
+    "underclaim": 0,
+    "T_F_flip": 0,
+    "strict_changed": 3,
+    "events_correct": [
+     20,
+     20
+    ],
+    "slots": {
+     "theft": [
+      18,
+      18
+     ],
+     "take": [
+      18,
+      18
+     ],
+     "deceit": [
+      18,
+      18
+     ],
+     "value": [
+      18,
+      18
+     ],
+     "approx": [
+      18,
+      18
+     ],
+     "owner": [
+      18,
+      18
+     ]
+    },
+    "tokens": 14055
+   },
+   "real": {
+    "cases": 15,
+    "valid": 12,
+    "first_try": 11,
+    "branch_correct": [
+     26,
+     28
+    ],
+    "branch_correct_valid_sheets": [
+     18,
+     20
+    ],
+    "overclaim": 0,
+    "underclaim": 2,
+    "T_F_flip": 0,
+    "strict_changed": 0,
+    "events_correct": [
+     2,
+     9
+    ],
+    "slots": {
+     "theft": [
+      1,
+      1
+     ],
+     "take": [
+      1,
+      1
+     ],
+     "deceit": [
+      1,
+      1
+     ],
+     "value": [
+      1,
+      1
+     ],
+     "approx": [
+      1,
+      1
+     ],
+     "owner": [
+      0,
+      1
+     ]
+    },
+    "tokens": 26526
+   }
+  },
+  "rows": [
+   {
+    "cid": "s01",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 5000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 5000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "T",
+     "b174": "U"
+    },
+    "tokens": 2076,
+    "errors": []
+   },
+   {
+    "cid": "s02",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 1500000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 1500000,
+     "approx": false,
+     "owner": "T",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 524,
+    "errors": []
+   },
+   {
+    "cid": "s03",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 50000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 50000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 625,
+    "errors": []
+   },
+   {
+    "cid": "s04",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "T"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "T"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 10000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 10000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "T"
+    },
+    "tokens": 595,
+    "errors": []
+   },
+   {
+    "cid": "s05",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "F",
+     "value": 30000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "F",
+     "value": 30000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "F"
+    },
+    "tokens": 597,
+    "errors": []
+   },
+   {
+    "cid": "s06",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 643,
+    "errors": []
+   },
+   {
+    "cid": "s07",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 3000000,
+     "approx": true,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 3000000,
+     "approx": true,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 709,
+    "errors": []
+   },
+   {
+    "cid": "s08",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 651,
+    "errors": []
+   },
+   {
+    "cid": "s09",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 20000000,
+     "approx": false,
+     "owner": "F"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 20000000,
+     "approx": false,
+     "owner": "F",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 613,
+    "errors": []
+   },
+   {
+    "cid": "s10",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "multi",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "T",
+     "b174": "U"
+    },
+    "tokens": 870,
+    "errors": []
+   },
+   {
+    "cid": "s11",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 6000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 6000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 742,
+    "errors": []
+   },
+   {
+    "cid": "s12",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 25000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 25000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 698,
+    "errors": []
+   },
+   {
+    "cid": "s13",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 2000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 2000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "T",
+     "b174": "U"
+    },
+    "tokens": 625,
+    "errors": []
+   },
+   {
+    "cid": "s14",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "T"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 40000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 40000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "T"
+    },
+    "tokens": 702,
+    "errors": []
+   },
+   {
+    "cid": "s15",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 625,
+    "errors": []
+   },
+   {
+    "cid": "s16",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 8000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 8000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "T",
+     "b174": "U"
+    },
+    "tokens": 628,
+    "errors": []
+   },
+   {
+    "cid": "s17",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": true,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "none"
+    },
+    "gold": {
+     "events": "none",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 273
+   },
+   {
+    "cid": "s18",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "F",
+     "take": "U",
+     "deceit": "U",
+     "value": 7000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "F",
+     "take": "U",
+     "deceit": "U",
+     "value": 7000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "F",
+     "b174": "U"
+    },
+    "tokens": 654,
+    "errors": []
+   },
+   {
+    "cid": "s19",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "T"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "T"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 49999999,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 49999999,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "T"
+    },
+    "tokens": 588,
+    "errors": []
+   },
+   {
+    "cid": "s20",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 10000000,
+     "approx": true,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 10000000,
+     "approx": true,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 617,
+    "errors": []
+   },
+   {
+    "cid": "q12861",
+    "set": "real",
+    "valid": true,
+    "first_try": false,
+    "attempts": 2,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "?",
+     "value": 1800000000,
+     "approx": false,
+     "owner": "U",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 2078,
+    "errors": [
+     "ValueError: Vật không thuộc ngữ cảnh ở fact value3: {\"id\": \"value3\", \"event\": \"e3\", \"atom\": {\"subject\": \"x\", \"predicate\": \"HAS_VALUE\", \"measure\": \"asset_value\", \"unit\": \"VND\", \"value\": 1800000000, \"approximate\": false}, \"evidence\": {\"truth\": \"TRUE\", \"origin\": \"stated\", \"span\": {\"start\": 186, \"end\": 204, \"quote\""
+    ]
+   },
+   {
+    "cid": "q12167",
+    "set": "real",
+    "valid": false,
+    "first_try": false,
+    "attempts": 3,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {},
+    "gold": {
+     "events": "multi",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 1740
+   },
+   {
+    "cid": "q11950",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": true,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "none"
+    },
+    "gold": {
+     "events": "none",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 273
+   },
+   {
+    "cid": "q11902",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": true,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "none"
+    },
+    "gold": {
+     "events": "?",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 319
+   },
+   {
+    "cid": "q11896",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "?",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 853,
+    "errors": []
+   },
+   {
+    "cid": "q6703",
+    "set": "real",
+    "valid": false,
+    "first_try": false,
+    "attempts": 3,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {},
+    "gold": {
+     "events": "?",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "?",
+     "b174": "?"
+    },
+    "tokens": 4779
+   },
+   {
+    "cid": "q6503",
+    "set": "real",
+    "valid": false,
+    "first_try": false,
+    "attempts": 3,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {},
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "T",
+     "value": null,
+     "approx": false,
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 6258
+   },
+   {
+    "cid": "q6213",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "U",
+     "value": 750000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 892,
+    "errors": []
+   },
+   {
+    "cid": "q6393",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "?",
+     "theft": "T",
+     "take": "?",
+     "deceit": "?",
+     "value": null,
+     "approx": false,
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 1841,
+    "errors": []
+   },
+   {
+    "cid": "q6396",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 500000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 911,
+    "errors": []
+   },
+   {
+    "cid": "q6390",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "?",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": "?",
+     "approx": false,
+     "owner": "?",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 1331,
+    "errors": []
+   },
+   {
+    "cid": "q3697",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "U"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 877,
+    "errors": []
+   },
+   {
+    "cid": "q1298",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 5000000,
+     "approx": true,
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 940,
+    "errors": []
+   },
+   {
+    "cid": "q727",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "?",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 2260,
+    "errors": []
+   },
+   {
+    "cid": "q138",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 13000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "T",
+     "b174": "U"
+    },
+    "tokens": 1174,
+    "errors": []
+   }
+  ]
+ },
+ "gpt-6-luna": {
+  "summary": {
+   "synthetic": {
+    "cases": 20,
+    "valid": 20,
+    "first_try": 17,
+    "branch_correct": [
+     40,
+     40
+    ],
+    "branch_correct_valid_sheets": [
+     38,
+     38
+    ],
+    "overclaim": 0,
+    "underclaim": 0,
+    "T_F_flip": 0,
+    "strict_changed": 3,
+    "events_correct": [
+     20,
+     20
+    ],
+    "slots": {
+     "theft": [
+      18,
+      18
+     ],
+     "take": [
+      18,
+      18
+     ],
+     "deceit": [
+      18,
+      18
+     ],
+     "value": [
+      18,
+      18
+     ],
+     "approx": [
+      18,
+      18
+     ],
+     "owner": [
+      18,
+      18
+     ]
+    },
+    "tokens": 31090
+   },
+   "real": {
+    "cases": 15,
+    "valid": 13,
+    "first_try": 9,
+    "branch_correct": [
+     22,
+     28
+    ],
+    "branch_correct_valid_sheets": [
+     12,
+     16
+    ],
+    "overclaim": 0,
+    "underclaim": 6,
+    "T_F_flip": 0,
+    "strict_changed": 0,
+    "events_correct": [
+     5,
+     9
+    ],
+    "slots": {
+     "theft": [
+      4,
+      4
+     ],
+     "take": [
+      4,
+      4
+     ],
+     "deceit": [
+      4,
+      4
+     ],
+     "value": [
+      4,
+      4
+     ],
+     "approx": [
+      4,
+      4
+     ],
+     "owner": [
+      2,
+      2
+     ]
+    },
+    "tokens": 104321
+   }
+  },
+  "rows": [
+   {
+    "cid": "s01",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 5000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 5000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "T",
+     "b174": "U"
+    },
+    "tokens": 1007,
+    "errors": []
+   },
+   {
+    "cid": "s02",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 1500000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 1500000,
+     "approx": false,
+     "owner": "T",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 1257,
+    "errors": []
+   },
+   {
+    "cid": "s03",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 50000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 50000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 1106,
+    "errors": []
+   },
+   {
+    "cid": "s04",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": false,
+    "attempts": 2,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "T"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "T"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 10000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 10000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "T"
+    },
+    "tokens": 2481,
+    "errors": [
+     "ValueError: Fact owner: quote không có nguyên văn trong câu hỏi: 'tài sản của bà B'"
+    ]
+   },
+   {
+    "cid": "s05",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "F",
+     "value": 30000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "F",
+     "value": 30000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "F"
+    },
+    "tokens": 1240,
+    "errors": []
+   },
+   {
+    "cid": "s06",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 1005,
+    "errors": []
+   },
+   {
+    "cid": "s07",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 3000000,
+     "approx": true,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 3000000,
+     "approx": true,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 1032,
+    "errors": []
+   },
+   {
+    "cid": "s08",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 1614,
+    "errors": []
+   },
+   {
+    "cid": "s09",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 20000000,
+     "approx": false,
+     "owner": "F"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 20000000,
+     "approx": false,
+     "owner": "F",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 1260,
+    "errors": []
+   },
+   {
+    "cid": "s10",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "multi",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "T",
+     "b174": "U"
+    },
+    "tokens": 1632,
+    "errors": []
+   },
+   {
+    "cid": "s11",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 6000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 6000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 1233,
+    "errors": []
+   },
+   {
+    "cid": "s12",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": false,
+    "attempts": 2,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 25000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 25000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 3378,
+    "errors": [
+     "ValueError: Fact action: quote không có nguyên văn trong câu hỏi: 'mượn rồi không trả'"
+    ]
+   },
+   {
+    "cid": "s13",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 2000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 2000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "T",
+     "b174": "U"
+    },
+    "tokens": 1627,
+    "errors": []
+   },
+   {
+    "cid": "s14",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": false,
+    "attempts": 2,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "T"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 40000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 40000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "T"
+    },
+    "tokens": 4467,
+    "errors": [
+     "ValueError: Vật không thuộc ngữ cảnh ở fact owner_cty: {\"id\": \"owner_cty\", \"event\": \"e1\", \"atom\": {\"subject\": \"cty\", \"predicate\": \"OWNS\", \"target\": \"giay\"}, \"evidence\": {\"truth\": \"TRUE\", \"origin\": \"stated\", \"span\": {\"start\": 10, \"end\": 29, \"quote\": \"giấy tờ của công ty\"}}}. Cách sửa: OWNS và HAS_VALUE của một v"
+    ]
+   },
+   {
+    "cid": "s15",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 1070,
+    "errors": []
+   },
+   {
+    "cid": "s16",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 8000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 8000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "T",
+     "b174": "U"
+    },
+    "tokens": 1640,
+    "errors": []
+   },
+   {
+    "cid": "s17",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": true,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "none"
+    },
+    "gold": {
+     "events": "none",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 539
+   },
+   {
+    "cid": "s18",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "F",
+     "take": "U",
+     "deceit": "U",
+     "value": 7000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "F",
+     "take": "U",
+     "deceit": "U",
+     "value": 7000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "F",
+     "b174": "U"
+    },
+    "tokens": 1266,
+    "errors": []
+   },
+   {
+    "cid": "s19",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "T"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "T"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 49999999,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "T",
+     "value": 49999999,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "T"
+    },
+    "tokens": 1296,
+    "errors": []
+   },
+   {
+    "cid": "s20",
+    "set": "synthetic",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 10000000,
+     "approx": true,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 10000000,
+     "approx": true,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 940,
+    "errors": []
+   },
+   {
+    "cid": "q12861",
+    "set": "real",
+    "valid": true,
+    "first_try": false,
+    "attempts": 3,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "?",
+     "value": 1800000000,
+     "approx": false,
+     "owner": "U",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 7001,
+    "errors": [
+     "ValueError: Fact e1_actor: quote không có nguyên văn trong câu hỏi: 'bạn của tôi nhờ'",
+     "ValueError: Thiếu thuật ngữ tường minh ở fact e2_method: {\"id\": \"e2_method\", \"event\": \"e2\", \"atom\": {\"subject\": \"e2\", \"predicate\": \"HAS_METHOD\", \"concept\": \"deceit\"}, \"evidence\": {\"truth\": \"TRUE\", \"origin\": \"stated\", \"span\": {\"start\": 167, \"end\": 174, \"quote\": \"lừa đảo\"}}}. Cách sửa: concept dạng stated cần quo"
+    ]
+   },
+   {
+    "cid": "q12167",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 5000000,
+     "approx": true,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "multi",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 7398,
+    "errors": []
+   },
+   {
+    "cid": "q11950",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": true,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "none"
+    },
+    "gold": {
+     "events": "none",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 518
+   },
+   {
+    "cid": "q11902",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": true,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "none"
+    },
+    "gold": {
+     "events": "?",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 613
+   },
+   {
+    "cid": "q11896",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": true,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "none"
+    },
+    "gold": {
+     "events": "?",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 662
+   },
+   {
+    "cid": "q6703",
+    "set": "real",
+    "valid": false,
+    "first_try": false,
+    "attempts": 3,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {},
+    "gold": {
+     "events": "?",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "?",
+     "b174": "?"
+    },
+    "tokens": 14786
+   },
+   {
+    "cid": "q6503",
+    "set": "real",
+    "valid": true,
+    "first_try": false,
+    "attempts": 2,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "T",
+     "value": null,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "T",
+     "value": null,
+     "approx": false,
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 5259,
+    "errors": [
+     "ValueError: Sai danh sách sự kiện ở fact actor: {\"id\": \"actor\", \"event\": \"e1\", \"atom\": {\"subject\": \"e1\", \"predicate\": \"HAS_ACTOR\", \"target\": \"i\"}, \"evidence\": {\"truth\": \"TRUE\", \"origin\": \"stated\", \"span\": {\"start\": 117, \"end\": 131, \"quote\": \"tôi có làm giả\"}}}. Cách sửa: mỗi thực thể EVENT phải có đúng một mục "
+    ]
+   },
+   {
+    "cid": "q6213",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "strict": {
+     "b173": "F",
+     "b174": "F"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "U",
+     "value": 750000000,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "T",
+     "deceit": "U",
+     "value": 750000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 2885,
+    "errors": []
+   },
+   {
+    "cid": "q6393",
+    "set": "real",
+    "valid": true,
+    "first_try": false,
+    "attempts": 3,
+    "no_event": true,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "none"
+    },
+    "gold": {
+     "events": "?",
+     "theft": "T",
+     "take": "?",
+     "deceit": "?",
+     "value": null,
+     "approx": false,
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 9620
+   },
+   {
+    "cid": "q6396",
+    "set": "real",
+    "valid": false,
+    "first_try": false,
+    "attempts": 3,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {},
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 500000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 9785
+   },
+   {
+    "cid": "q6390",
+    "set": "real",
+    "valid": true,
+    "first_try": false,
+    "attempts": 3,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "?",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": "?",
+     "approx": false,
+     "owner": "?",
+     "b173": "F",
+     "b174": "F"
+    },
+    "tokens": 22070,
+    "errors": [
+     "ValueError: Sai danh sách sự kiện ở fact actor_e1: {\"id\": \"actor_e1\", \"event\": \"e1\", \"atom\": {\"subject\": \"e1\", \"predicate\": \"HAS_ACTOR\", \"target\": \"a\"}, \"evidence\": {\"truth\": \"TRUE\", \"origin\": \"stated\", \"span\": {\"start\": 16, \"end\": 48, \"quote\": \"tôi có đến quán tạp hóa A để mua\"}}}. Cách sửa: mỗi thực thể EVENT",
+     "ValueError: Giá trị không khớp số tiền ở fact f4: {\"id\": \"f4\", \"event\": \"e1\", \"atom\": {\"subject\": \"x\", \"predicate\": \"HAS_VALUE\", \"measure\": \"asset_value\", \"unit\": \"VND\", \"value\": 1000000000, \"approximate\": false}, \"evidence\": {\"truth\": \"TRUE\", \"origin\": \"stated\", \"span\": {\"start\": 49, \"end\": 70, \"quote\": \"1 tỷ "
+    ]
+   },
+   {
+    "cid": "q3697",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": null,
+     "approx": false,
+     "owner": "T",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 3331,
+    "errors": []
+   },
+   {
+    "cid": "q1298",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 5000000,
+     "approx": true,
+     "owner": "F"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "U",
+     "take": "U",
+     "deceit": "U",
+     "value": 5000000,
+     "approx": true,
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 4355,
+    "errors": []
+   },
+   {
+    "cid": "q727",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": true,
+    "got": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "U",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "none"
+    },
+    "gold": {
+     "events": "?",
+     "theft": "?",
+     "take": "?",
+     "deceit": "?",
+     "value": "?",
+     "approx": "?",
+     "owner": "?",
+     "b173": "U",
+     "b174": "U"
+    },
+    "tokens": 2898
+   },
+   {
+    "cid": "q138",
+    "set": "real",
+    "valid": true,
+    "first_try": true,
+    "attempts": 1,
+    "no_event": false,
+    "got": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "strict": {
+     "b173": "T",
+     "b174": "U"
+    },
+    "slots": {
+     "events": "multi"
+    },
+    "gold": {
+     "events": "single",
+     "theft": "T",
+     "take": "U",
+     "deceit": "U",
+     "value": 13000000,
+     "approx": false,
+     "owner": "T",
+     "b173": "T",
+     "b174": "U"
+    },
+    "tokens": 13140,
+    "errors": []
+   }
+  ]
+ }
+}
